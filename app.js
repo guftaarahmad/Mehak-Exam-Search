@@ -33,7 +33,7 @@
   const els = {
     form: $("searchForm"), q: $("q"), chips: $("chips"), results: $("results"),
     empty: $("empty"), emptyTerm: $("emptyTerm"), toolbar: $("toolbar"),
-    summary: $("summary"), intro: $("intro"),
+    summary: $("summary"), intro: $("intro"), topbar: $("topbar"),
   };
 
   let DATA = [];
@@ -119,6 +119,7 @@
     if (query) url.searchParams.set("q", query); else url.searchParams.delete("q");
     history.replaceState(null, "", url);
 
+    els.topbar.hidden = !query;
     if (!query) {
       els.results.innerHTML = "";
       els.toolbar.hidden = true; els.empty.hidden = true; els.intro.hidden = false;
@@ -140,6 +141,13 @@
     render();
   }
 
+  $("homeBtn").addEventListener("click", () => {
+    els.q.value = ""; typeFilter = "all";
+    document.querySelectorAll(".filter").forEach((x) => x.classList.toggle("active", x.dataset.type === "all"));
+    search("");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    els.q.focus({ preventScroll: true });
+  });
   els.form.addEventListener("submit", (e) => { e.preventDefault(); search(els.q.value); els.q.blur(); });
   let t;
   els.q.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => search(els.q.value), 220); });
