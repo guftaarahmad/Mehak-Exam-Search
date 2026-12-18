@@ -1,0 +1,5470 @@
+{
+"papers": [
+{
+"id": "2016-nbf",
+"year": 2016,
+"label": "2016 (NBF)",
+"version": "National Book Foundation"
+},
+{
+"id": "2016-ptb-l",
+"year": 2016,
+"label": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)"
+},
+{
+"id": "2016-ptb-on",
+"year": 2016,
+"label": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)"
+},
+{
+"id": "2017-nbf",
+"year": 2017,
+"label": "2017 (NBF)",
+"version": "National Book Foundation"
+},
+{
+"id": "2017-ptb-l",
+"year": 2017,
+"label": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)"
+},
+{
+"id": "2017-ptb-on",
+"year": 2017,
+"label": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)"
+},
+{
+"id": "2018-nbf",
+"year": 2018,
+"label": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)"
+},
+{
+"id": "2018-nbf-on",
+"year": 2018,
+"label": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)"
+},
+{
+"id": "2018-ptb",
+"year": 2018,
+"label": "2018 (PTB)",
+"version": "Punjab Textbook Board"
+},
+{
+"id": "2019-nbf-l",
+"year": 2019,
+"label": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)"
+},
+{
+"id": "2019-nbf-on",
+"year": 2019,
+"label": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)"
+},
+{
+"id": "2019-ptb",
+"year": 2019,
+"label": "2019 (PTB)",
+"version": "Punjab Textbook Board"
+}
+],
+"questions": [
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(i)",
+"text": "In Human body cells, about ____ different types of tRNA have been identified so far.",
+"options": [
+"20",
+"45",
+"60",
+"61"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "____ is a non-competitive inhibitor of enzymes.",
+"options": [
+"Cyanide",
+"Penicillin",
+"Melonate",
+"Sulphonamides"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "The single stranded DNA virus that belongs to family parvoviridae is:",
+"options": [
+"Small Pox Virus",
+"Retrovirus",
+"Mumps and Measles virus",
+"Bacteriophage"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "____ is the difference between Gymnosperms and Angiosperms.",
+"options": [
+"Alternation of generation",
+"Ovule",
+"Fruit",
+"Vascular tissues"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(v)",
+"text": "The excessive use of ____ drug may contribute to Peptic Ulcer.",
+"options": [
+"Paracetamol",
+"Aspirin",
+"Decleron",
+"Amphicillin"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "The lowest rate of blood flow is in:",
+"options": [
+"Capillaries",
+"Arterioles",
+"Venules",
+"Veins"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Ribosomes are Ribonucleoproteins which are synthesised in:",
+"options": [
+"Endoplasmic reticulum",
+"Golgi bodies",
+"Cytosol",
+"Nucleolus"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "During photorespiration in C3 plants, the photosynthetic output is reduced upto:",
+"options": [
+"10%",
+"20%",
+"25%",
+"50%"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "In the sexual reproduction of basidiomycetes, the Karyogamy of nuclei is followed by meiosis, resulting into ____ Basidiospores on basidium.",
+"options": [
+"2",
+"4",
+"8",
+"Numerous"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(x)",
+"text": "____ is the property of Cyanobacteria which makes it different from bacteria.",
+"options": [
+"Prokaryotic cell",
+"Nitrogen fixation",
+"Oxygenic photosynthesis",
+"Gram staining"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "The enzyme ____ catalyses the breakdown of covalent bond and removal of a group without hydrolysis.",
+"options": [
+"Lyases",
+"Hydrolases",
+"Transferases",
+"Isomerases"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Catkin is the inflorescence of:",
+"options": [
+"Mustard",
+"Sunflower",
+"Achyranthus",
+"Mulberry"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "____ cells that leave the blood stream and transported to the area of infection are then called Macrophages.",
+"options": [
+"Neutrophil",
+"Monocyte",
+"Lymphocyte",
+"Basophil"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Conifers rely exclusively on ____ for the transportation of water.",
+"options": [
+"Xylem Vessels",
+"Sieve tubes",
+"Tracheids",
+"Companion cells"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "The generation time of a bacterial cell is:",
+"options": [
+"20 minutes",
+"60 minutes",
+"90 minutes",
+"One day"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "____ is also called wood.",
+"options": [
+"Cork Cambium",
+"Secondary Xylem",
+"Vascular Cambium",
+"Secondary Phloem"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Antipyretic drugs create their effect by inhibiting ____ production in the hypothalamus in order to maintain body temperature at nearer normal value.",
+"options": [
+"Arachidonic acid",
+"Vassopressin",
+"Prostaglandin",
+"Hormones"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(i)",
+"text": "Why is the S.A node called pacemaker of the heart?"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(ii)",
+"text": "What is tissue rejection?"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(iii)",
+"text": "How does Echinodermata closely resemble Chordata?"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(iv)",
+"text": "Write at least three differences between Monocot and Dicot plants."
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(v)",
+"text": "Why is Protista called a Polyphyletic group?"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(vi)",
+"text": "What are Antiseptics and Disinfectants? Give examples."
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(vii)",
+"text": "Differentiate between Active and passive Immunity."
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(viii)",
+"text": "What is the role of Hypothalamus in the maintenance of Blood pressure?"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(ix)",
+"text": "Define Coelome. Name the three animals groups based on the absence or presence of Coelome in their bodies, with example of each group."
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(x)",
+"text": "Write two differences and similarities between Basidiomycota and Ascomycota."
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xi)",
+"text": "Differentiate between Prions and Viroids."
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xii)",
+"text": "Name three Disaccharides found in nature along with their monosaccharides units."
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Draw the label diagram of Chloroplast."
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Compare C3 plants with C4 plants."
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xv)",
+"text": "What is the role of Gastrin and Secretin in Digestion?"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xvi)",
+"text": "How is the peptide bond formed? Draw the structure of glycylalanine (a Dipeptide)."
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xvii)",
+"text": "What are the applications of Centrifugation and Differential Staining?"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xviii)",
+"text": "What is the role of carotenoids in plants?"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xix)",
+"text": "Define the following: (a) Competitive Inhibitor (b) Allosteric enzyme (c) Activation energy"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "3a",
+"text": "Describe the process of digestion in the human stomach.",
+"marks": "5"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "3b",
+"text": "Discuss the movement of water in Xylem through TACT Mechanism.",
+"marks": "8"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "4a",
+"text": "Describe the chemical nature of Enzymes.",
+"marks": "5"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "4b",
+"text": "What are the symptoms of AIDS? Give the detail account of life cycle of HIV.",
+"marks": "2+6"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "5a",
+"text": "What is oxidative phosphorylation? Give the diagrammatic representation of Electron Transport Chain (ETC).",
+"marks": "1+4"
+},
+{
+"year": 2016,
+"paper": "2016 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "5b",
+"text": "Discuss growth and reproduction in Bacteria.",
+"marks": "8"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Heparin – a substance that inhibits blood clotting is produced by:",
+"options": [
+"Monocytes",
+"Basophils",
+"Neutrophils",
+"Eosinophils"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Who developed the technique of vaccination first time in 1796?",
+"options": [
+"Graham Bell",
+"Edward Brown",
+"Edward Jenner",
+"Flemming"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "Carbohydrates are also called Saccharides which is:",
+"options": [
+"French word",
+"German word",
+"English word",
+"Greek word"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Which structure is important in fibrous proteins?",
+"options": [
+"Quaternary",
+"Primary",
+"Secondary",
+"Tertiary"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Which one of the following is a powerful protein digesting enzyme?",
+"options": [
+"Pepsin",
+"Cellulose",
+"Lipase",
+"Amylase"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "There are 08 chromosomes in:",
+"options": [
+"Garden pea",
+"Frog",
+"Onion",
+"Fruit Fly"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Paramyxovirus causes:",
+"options": [
+"Small pox",
+"Polio",
+"Influenza",
+"Mumps & measles"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Germ theory of disease was formulated by:",
+"options": [
+"Robert Koch",
+"Louis Pasteur",
+"D'Herelle",
+"Charles chamberland"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Name the pathogenic organism which caused Irish potato famine of the 19th century?",
+"options": [
+"Physarium polycephalum",
+"Diatoms",
+"Penicillium notatum",
+"Phytophthora infestans"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Mycorrhizae are mutualistic association between Fungi and:",
+"options": [
+"Bryophytes",
+"Algae",
+"Blue green algae",
+"Roots of vascular plants"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Seed producing plants are:",
+"options": [
+"Arthrophytes",
+"Thallophytes",
+"Bryophytes",
+"Spermatophytes"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "One of the early reptiles that was found as fossil in Texas is called:",
+"options": [
+"Rhynia",
+"Archaeopteryx",
+"Cotylosaurs",
+"Varanope"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Which of the following splits proteins into peptones and polypeptides?",
+"options": [
+"Oxygenase",
+"Lipase",
+"Trypsin",
+"Amylase"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "10 pairs of spiracles are present in:",
+"options": [
+"Fish",
+"Earthworm",
+"Hydra",
+"Cockroach"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Heart of which one of the following animals never receives oxygenated blood?",
+"options": [
+"Man",
+"Fish",
+"Goat",
+"Elephant"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "What is the name of artery which supplies blood to the heart?",
+"options": [
+"Hepatic artery",
+"Renal artery",
+"Iliac artery",
+"Coronary artery"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Pressure Flow Theory was first proposed by:",
+"options": [
+"Robert Brown",
+"Mendel",
+"Morgan",
+"Ernst Munch"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(i)",
+"text": "What is endoplasmic reticulum?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(ii)",
+"text": "What are the following scientists famous for? a) Palade b) De duve c) Robert Brown"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(iii)",
+"text": "What are the Salient features of the Cell Theory?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(iv)",
+"text": "Define: a) Parasitology b) Biome c) Biotechnology"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(v)",
+"text": "Differentiate between Microbicidal and Microbistatic effect."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(vi)",
+"text": "What do you know about the: a) Saprophytic Bacteria b) Parasitic Bacteria"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(vii)",
+"text": "What are plasmids?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(viii)",
+"text": "Write down the scientific names of causative organisms responsible for the following disorders: a) Amoebic dysentry b) African Sleeping Sickness c) Malaria"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(ix)",
+"text": "What are Lichens?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(x)",
+"text": "What are amphibious plants? Write down their distinguishing characters."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(xi)",
+"text": "Write down the various steps involved in the evolution of seed habit."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(xii)",
+"text": "Differentiate between Diploblastic and Triploblastic organization. Give one example of each."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(xiii)",
+"text": "What do you know about: a) Salivary glands b) Accessory glands"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(xiv)",
+"text": "What is photolysis? Write down its significance."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(xv)",
+"text": "Write down the taxonomic classification of Class Mammalia upto sub class level with one example."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(xvi)",
+"text": "Define: a) Thrombus b) Thrombosis c) Thromboembolism"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(xvii)",
+"text": "Describe transportation. What are the basic components of human circulatory system?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(xviii)",
+"text": "What is immunity? Differentiate between Active and Passive immunity."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(xix)",
+"text": "What is respiratory surface? Describe the salient features of respiratory surfaces in animals."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "3a",
+"text": "Describe the life history of adiantum in detail with schematic diagram.",
+"marks": "9"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "3b",
+"text": "Write a note on lytic cycle of a bacteriophage.",
+"marks": "4"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "4a",
+"text": "What is digestion? Explain this process in detail with reference to the human stomach.",
+"marks": "9"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "4b",
+"text": "Describe the evolution process of leaf.",
+"marks": "4"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "5a",
+"text": "Define photosynthesis. Explain the details of Calvin Cycle only.",
+"marks": "8"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "5b",
+"text": "How is CO2 transported in human blood?",
+"marks": "5"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(i)",
+"text": "What type of pressure moves the sucrose and other substances in the sieve tube cells and then moves to sink?",
+"options": [
+"Hydrostatic pressure",
+"Blood pressure",
+"Atmospheric pressure",
+"Root pressure"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Guttation is the loss of liquid water through:",
+"options": [
+"Hydathodes",
+"Endodermis",
+"Phloem",
+"Cambium"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "Plants having foreign DNA incorporated into their cells are called:",
+"options": [
+"Transformed plants",
+"Xerophyte plants",
+"Transduced Plants",
+"Transgenic plants"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Heat vaporization is expressed as calories per ____ vaporized.",
+"options": [
+"Gram",
+"Kilometre",
+"Litre",
+"Kilogram"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Who used the technique of X-Ray diffraction to determine the structure of DNA?",
+"options": [
+"M. Wilkins and R.Franklin",
+"Alfred Harshey & Martha Chase",
+"Erwin Chargaff",
+"Watson & Crick"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "RNA is synthesized by DNA in a process known as:",
+"options": [
+"Reverse Transcription",
+"Conjugation",
+"Replication",
+"Transcription"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Thylakoids are found in:",
+"options": [
+"Mitochondria",
+"Nucleus",
+"Chloroplasts",
+"Golgi complex"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "The virus is:",
+"options": [
+"Saprophyte",
+"Ectoparasite",
+"Facultative parasite",
+"Obligate intracellular parasite"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Heterocysts are helpful in the fixation of atmospheric nitrogen in:",
+"options": [
+"Fungi",
+"Land plants",
+"Bacteriophages",
+"Cyanobacteria"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Which of the following organisms is used as an experimental organism in research on photosynthesis as well as an alternative source of food?",
+"options": [
+"Chlorella",
+"Rhizopus",
+"Plasmodium",
+"Ameoba"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Sexual phase has not been observed in:",
+"options": [
+"Ascomycota",
+"Deuteromycota",
+"Zygomycota",
+"Basidiomycota"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Gametophyte is the dominant plant body in:",
+"options": [
+"Adiantum",
+"Pinus",
+"Marchantia",
+"Rosa indica"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Which one of the following is not an eutherian mammal?",
+"options": [
+"Elephant",
+"Horse",
+"Whale",
+"Opossum"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Hepatic and pancreatic secretion are also stimulated by a hormone called:",
+"options": [
+"Secretin",
+"Testosterone",
+"Insulin",
+"Oxytocin"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Tiny thin walled ducts called parabronchi are present in the lungs of:",
+"options": [
+"Man",
+"Frog",
+"Cows",
+"Birds"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Which one group of the following organisms has not double circuit heart?",
+"options": [
+"Fishes",
+"Mammals",
+"Reptiles",
+"Birds"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Antiserum is a serum containing:",
+"options": [
+"Antigens",
+"Antiseptic",
+"Antibiotics",
+"Antibodies"
+]
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(i)",
+"text": "What is endocytosis?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(ii)",
+"text": "What are the main types of plastids?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(iii)",
+"text": "What do you know about induce fit model? Who proposed this model?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(iv)",
+"text": "What is: a) Gene Therapy b) population c) Environmental biology"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(v)",
+"text": "Differentiate between Autotrophs and Heterotrophs."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(vi)",
+"text": "Define: a) Lysogenic phage b) Lytic Phage c) Prions"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(vii)",
+"text": "What is mesosome?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(viii)",
+"text": "What are the complex vegetative and reproductive characteristics which enabled the vascular plants in general and flowering plants specifically to become predominant flora of land?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(ix)",
+"text": "What are Mycorrhizae?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(x)",
+"text": "Define Mycology. Write down the names of main taxonomic groups."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(xi)",
+"text": "What is alternation of generation? Draw a graphic sketch of this phenomenon with reference to a moss plant."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(xii)",
+"text": "Differentiate between the Acoelomates and Coelomates with examples."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(xiii)",
+"text": "What are the following scientists famous for? a) T.W. Engelmann b) Melvin Kelvin c) Carlous Linnaeus"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(xiv)",
+"text": "What is the main difference between photophosphorylation and oxidative phosphorylation?"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(xv)",
+"text": "Write down the methods of Heterotrophic nutrition in plants."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(xvi)",
+"text": "Describe the types of transpiration."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(xvii)",
+"text": "What do you know about Bleeding in plants? Write down two main factors for this process."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(xviii)",
+"text": "Describe only three paths taken by water to reach the xylem tissues from soil."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(xix)",
+"text": "Explain the process of exchanging the materials between Blood and the body tissues through capillaries."
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "3a",
+"text": "Describe the life cycle of an angiospermic plant.",
+"marks": "9"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "3b",
+"text": "Explain the Mitochondria in detail.",
+"marks": "4"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "4a",
+"text": "What is Lymphatic System? Explain with reference to the human body by highlighting various functions.",
+"marks": "7"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "4b",
+"text": "What is AIDS? How does HIV complete its infection cycle in man?",
+"marks": "2+4"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "5a",
+"text": "How is the movement of water molecules carried out in xylem cells according to Cohesion Tension Theory?",
+"marks": "8"
+},
+{
+"year": 2016,
+"paper": "2016 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "5b",
+"text": "What is plasma membrane? Describe its structure and functions.",
+"marks": "2+3"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(i)",
+"text": "The suppressor T cells release Cytokines that inhibit the activity of:",
+"options": [
+"T and B Cells",
+"Helper T Cell",
+"Macrophages",
+"Natural Killer Cells"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Trypsinogen is secreted by pancreas. Trypsinogen is converted into its active form, trypsin in the Duodenum in the presence of:",
+"options": [
+"Gastrin",
+"Secretin",
+"Enterokinase",
+"HCl"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "The ____ are exclusively marine animals.",
+"options": [
+"Coelentrates",
+"Echinodermates",
+"Platyhelminthes",
+"Mulluscans"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "The low level of ____ in the leaf favours the opening of stomata.",
+"options": [
+"Carbondioxide",
+"Glucose",
+"Water",
+"Oxygen"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(v)",
+"text": "One of the important features of Pteropsida is:",
+"options": [
+"Heterospory",
+"Club Shaped Strobili",
+"Presence of Rhizoids",
+"Circinate Vernation"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "____ is the procedure that separates molecules on the basis of their size, shape, molecular weight and surface charge.",
+"options": [
+"Centrifugation",
+"Electrophoresis",
+"Chromatography",
+"Spectrophotometry"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Which of the following is NOT true about Cellulose?",
+"options": [
+"It is an polymer of glucose",
+"It is an abundant carbohydrate",
+"It is an important food source for animals",
+"It is highly branched Polysaccharide"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "In the life cycle of HIV, penetration of virus into host cell is followed by:",
+"options": [
+"Reverse transcription",
+"Replication",
+"Biosynthesis",
+"Breakdown"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "All EXCEPT ____ is not associated with Protostomes.",
+"options": [
+"Spiral cleavage",
+"Schizocoelome",
+"Blastopore develop into anus",
+"Annelids"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(x)",
+"text": "____ cells of stomach secrete hydrochloric acid.",
+"options": [
+"Goblet Cells",
+"Chief cells",
+"Zymogen Cells",
+"Parietal cells"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "The largest multicellular algae, Kelps belongs to:",
+"options": [
+"Brown algae",
+"Red algae",
+"Dinoflagellates",
+"Green algae"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "____ is the example of facultative bacteria.",
+"options": [
+"Pseudomonas",
+"E.Coli",
+"Comphylobactor",
+"Spirochaeta"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Within the liver, blood is passed through a series of dilated capillaries called:",
+"options": [
+"Sinusoids",
+"Sinus venosus",
+"Sinus Channels",
+"Vena Cava"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "____ organelle is more active in the germinating seeds, the enzymes of which convert stored fats into carbohydrates.",
+"options": [
+"Leucoplast",
+"Lysosomes",
+"Golgi bodies",
+"Glyoxisomes"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "____ is NOT the property of enzymes.",
+"options": [
+"Proteinecious molecules",
+"Non-Specificity to substrate",
+"Sensitive to pH and Temperature variation",
+"Decrease activation energy"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "The precursor molecule to initiate Krebs Cycle is:",
+"options": [
+"Pyrovate",
+"Acetyle Co-A",
+"Malate",
+"Citrate"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "____ is a fibrous protein.",
+"options": [
+"Collagen",
+"Haemoglobin",
+"Enzyme",
+"Insulin"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(i)",
+"text": "The oxidative activity of RUBISCO enzyme is affected by temperature. Briefly describe."
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(ii)",
+"text": "Give similarities and differences between Chloroplast and Mitochondria."
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(iii)",
+"text": "Write down three functions of Proteins."
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(iv)",
+"text": "How can the transmission of HIV be prevented?"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(v)",
+"text": "Draw the structures of Aldo and Keto Triose Sugar."
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(vi)",
+"text": "Write one function of each (a) Rough Endoplasmic reticulum (b) Golgi Bodies (c) Lysosomes"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(vii)",
+"text": "What is endospore? When and why is it formed in a bacterium?"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(viii)",
+"text": "Give common features of Bryophytes."
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(ix)",
+"text": "How do Xerophytes maintain their osmoregulation?"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(x)",
+"text": "State the digestion of food in oral cavity?"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xi)",
+"text": "What are the advantages of Fever?"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xii)",
+"text": "Draw the label Diagram of Antibody."
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xiii)",
+"text": "What are the risks associated with atherosclerosis?"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Differentiate between primary and secondary growth in Plants."
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xv)",
+"text": "What do you know about Pulmonary circuit?"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xvi)",
+"text": "Name the two types of Zoids in Cnidarian with their functions."
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xvii)",
+"text": "How does the substrate concentration affect the rate of enzyme action?"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xviii)",
+"text": "Enlist three functions of large intestine."
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Short",
+"number": "2(xix)",
+"text": "What is bacterial conjugation? Give its importance for a Bacterium."
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "3a",
+"text": "Give the detail mechanism and Schematic representation of Calvin cycle.",
+"marks": "7"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "3b",
+"text": "Describe different classes of Enzymes.",
+"marks": "6"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "4a",
+"text": "How do the digestion and absorption of food occur in small intestine?",
+"marks": "7"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "4b",
+"text": "Describe the evolution of seed in plants.",
+"marks": "6"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "5a",
+"text": "Write the characteristics of Ascomycota.",
+"marks": "6"
+},
+{
+"year": 2017,
+"paper": "2017 (NBF)",
+"version": "National Book Foundation",
+"type": "Long",
+"number": "5b",
+"text": "Give a detail note on Human Lymphatic System.",
+"marks": "7"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(i)",
+"text": "The rate of transpiration decreases when:",
+"options": [
+"Intensity of light is strong",
+"Relative humidity of air is high",
+"Wind velocity is high",
+"Temperature is increased"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "In case of a snake bite when you treat a person by Antivenom serum which type of immunity is provided by this action?",
+"options": [
+"Humoral immune response",
+"Passive immunity",
+"Active immunity",
+"Naturally induced immunity"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "Select the one which is NOT an example of polysaccharide.",
+"options": [
+"Pectin",
+"Glucose",
+"Glycogen",
+"Cellulose"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Which period is NOT included in the Palaeozoic era?",
+"options": [
+"Permian",
+"Silurian",
+"Carboniferous",
+"Cretaceous"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(v)",
+"text": "If there is a protein molecule of about 2,000 amino acids how many nucleotides are present in the mRNA specific for this protein?",
+"options": [
+"3,000",
+"4,000",
+"2,000",
+"6,000"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Which of the following statements is incorrect about enzymes?",
+"options": [
+"Enzymes are sensitive to change in temperature",
+"Enzymes are fibrous proteins",
+"All enzymes are not solely made up of proteins",
+"Enzymes are specific in nature"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Indicate the one which is called serum Hepatitis:",
+"options": [
+"Hepatitis C",
+"Hepatitis D",
+"Hepatitis A",
+"Hepatitis B"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Choose the one which is NOT a function of smooth endoplasmic Reticulum:",
+"options": [
+"Detoxification of drugs",
+"Transmission of impulse",
+"Metabolism of lipids",
+"Production of glycolipids"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "All are the characteristics of plasmid except:",
+"options": [
+"It is double stranded DNA molecule",
+"It is essential for metabolism",
+"It is self-replicating",
+"It contains drug resistant genes"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Indicate the one which is a zooflagellate?",
+"options": [
+"Plasmodium",
+"Stentor",
+"Vorticella",
+"Trypanosoma"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Phycoerythrin and chlorophyll a is present in phylum:",
+"options": [
+"Rhodophyta",
+"Phaeophyta",
+"Chrysophyta",
+"Pyrrophyta"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Which plant is used against snake bite?",
+"options": [
+"Atropa belladona",
+"Arachis hypogea",
+"Clitoria ternatea",
+"Glycyrrhiza glabra"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Which one is NOT a bryophyte?",
+"options": [
+"Funaria",
+"Selaginella",
+"Marchantia",
+"Polytrichum"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Which of the following is NOT a characteristic of class cyclostomata?",
+"options": [
+"Suctorial mouth",
+"6 – 14 pairs of gills",
+"Body is long eel-like",
+"Skeleton is bony"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "In the respiratory electron transport chain the last cytochrome to accept electron is:",
+"options": [
+"Cytochrome a3",
+"Cytochrome c",
+"Cytochrome b",
+"Cytochrome a"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "In the digestive system of a cockroach partly digested food is stored in:",
+"options": [
+"Gizzard",
+"Hepatic caecum",
+"Mesenteron",
+"Crop"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Which pair is incorrectly matched?",
+"options": [
+"Tuberculosis – Contagious disease",
+"Emphysema – Alveoli with increase surface area",
+"Asthma – Allergic reaction",
+"Smoking – Lung cancer"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(i)",
+"text": "Define the following terms: a. Biome b. Prion c. Polysome"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(ii)",
+"text": "a. Draw structure of a triacyl glycerol. b. How is tertiary structure of protein formed?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(iii)",
+"text": "How are congenital diseases related to lysosomal enzymes? Briefly explain."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(iv)",
+"text": "State the functions of following with respect to a bacterial cell: a. Slime b. Mesosomes c. Pili"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(v)",
+"text": "What is meant by Mycorrhizae? Explain its types briefly."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(vi)",
+"text": "a. How are the ciliates different from other protozoans? b. Describe the structure of feeding stage of a slime mold."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(vii)",
+"text": "Describe techniques which are applied to control microorganisms physically."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(viii)",
+"text": "Complete the table for the three types of Hepatitis (HAV, HBV, HCV): mode of transmission and genome of virus."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(ix)",
+"text": "What are reversible inhibitors? Describe their types briefly."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "2(x)",
+"text": "a. What do you mean by parasexuality? b. What are the characteristics of Dinoflagellates?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "3(i)",
+"text": "Write down characteristics of Class Hirudinea."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "3(ii)",
+"text": "Summarize economic importance of phylum Mollusca."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "3(iii)",
+"text": "Write down the biological names of: a. Amaltas b. Red pepper c. Pin worm"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "3(iv)",
+"text": "Differentiate between Chlorophyll a and Chlorophyll b."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "3(v)",
+"text": "How does a hydra capture its prey? How is food digested in its body?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "3(vi)",
+"text": "Describe any two factors which affect capacity of haemoglobin to combine with oxygen?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "3(vii)",
+"text": "Relate starch sugar hypothesis to the opening closing of stomata."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "3(viii)",
+"text": "Enlist any three functions of the lymphatic system."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "3(ix)",
+"text": "Differentiate between Alcoholic and lactic acid fermentation."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Short",
+"number": "3(x)",
+"text": "Describe how a sporophyte of a horn wort is much advanced than other bryophytes?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "4a",
+"text": "How is carbondioxide transported in the body?",
+"marks": "5"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "4b",
+"text": "Explain life cycle of Adiantum.",
+"marks": "8"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "5a",
+"text": "Draw infection Cycle of HIV.",
+"marks": "7"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "5b",
+"text": "Describe Cyclic Phosphorylation with the help of a diagram.",
+"marks": "6"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "6a",
+"text": "Explain role of stomach in the digestion of food.",
+"marks": "8"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, L)",
+"version": "Punjab Textbook Board (paper code L)",
+"type": "Long",
+"number": "6b",
+"text": "Give an account of animal diseases caused by fungi.",
+"marks": "5"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Monocytes stay in blood for about ____ hours.",
+"options": [
+"10 – 30",
+"10 – 12",
+"10 – 20",
+"10 – 15"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Mg makes about ____ % of the total mass of a human being.",
+"options": [
+"0.15",
+"0.05",
+"0.17",
+"0.10"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "Hair of a human being are made up of protein:",
+"options": [
+"Keratin",
+"Actin",
+"Fibrin",
+"Tubulin"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Which one is NOT an inhibitor?",
+"options": [
+"Antimetabolites",
+"Cyanide",
+"Antibiotics",
+"Antigens"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Indicate which statement is NOT related to HIV?",
+"options": [
+"Single stranded DNA in genome",
+"Helper T. Lymphocyte",
+"Reverse transcriptase",
+"Single stranded RNA in genome"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Select the mismatched pair.",
+"options": [
+"Centriole – Formation of cilia",
+"Lysosomes – Extracellular digestion",
+"Secondary cell wall – Cutin",
+"Microtubules – Internal cell motion"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "The arrangement of cocci in grape like cluster is known as:",
+"options": [
+"Staphylococcus",
+"Tetrad",
+"Streptococcus",
+"Sarcina"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Radiolarians belong to the group of protozoa called:",
+"options": [
+"Foraminiferans",
+"Zooflagellates",
+"Apicomplexans",
+"Actinopods"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "All are the characteristics of class crustacea except:",
+"options": [
+"Absence of Antennae",
+"Presence of cephalothorax",
+"Presence of gills for respiration",
+"Presence of Carapace for exoskeleton"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Fungi can tolerate a range of pH from:",
+"options": [
+"3 – 6",
+"2 – 6",
+"2 – 9",
+"3 – 9"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Select the mismatched pair.",
+"options": [
+"Penicillium – antibiotic",
+"Aspergillus – Soyasauce",
+"Neurospora – Genetic research",
+"Lovastatin – Inhibit fungal growth"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Which characteristic is NOT related to phylum Mollusca?",
+"options": [
+"Rasping tongue radula",
+"Triploblastic coelomates",
+"Bilaterally symmetrical",
+"Excretory organ flame cells"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Each mesophyll cell has about ____ chloroplasts.",
+"options": [
+"30 – 100",
+"20 – 50",
+"30 – 50",
+"20 – 100"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Which enzyme converts proteins into amino acids?",
+"options": [
+"Trypsin",
+"Pepsin",
+"Aminopeptidase",
+"Erypsin"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Botanical name of oats is:",
+"options": [
+"Hordeum vulgare",
+"Zea mays",
+"Avena sativa",
+"Oryza sativa"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Which one is incorrect for inspiration?",
+"options": [
+"Increase in space of the chest cavity",
+"Ribcage move upwards",
+"Muscles of diaphragm relax",
+"Diaphragm becomes less dome shaped"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Choose the one which is NOT maintaining flow of lymph.",
+"options": [
+"Breathing movement",
+"Activity of skeletal muscles",
+"Movement of viscera",
+"Contraction of heart"
+]
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(i)",
+"text": "Define following terms: a. Cytosol b. Coenzyme c. Anticeptics"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(ii)",
+"text": "\"Water is an excellent solvent\" Justify this statement by your answer."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(iii)",
+"text": "a. Briefly describe composition and function of stroma. b. In which types of seeds glyoxysomes are present. What is their function?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(iv)",
+"text": "How cyanobacteria resemble eukaryotes in relation to photosynthesis?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(v)",
+"text": "What is penicillium? Give an account of asexual reproduction in it."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(vi)",
+"text": "a. What is the chemical composition of cell wall in Diatoms? What is a special feature about their cell wall? b. Briefly describe a symbiotic zooflagellate."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(vii)",
+"text": "Complete the table with reference to bacteria: chemical makeup of cell wall in Gram-Positive and Gram-Negative bacteria."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(viii)",
+"text": "What are the two basic ways to formulate a hypothesis? Briefly describe."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(ix)",
+"text": "a. What would happen if enzyme concentration is kept constant and amount of substrate is increased? b. Into how many regions active site of an enzyme is divided and what are their functions?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "2(x)",
+"text": "Describe characteristics of a virus."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "3(i)",
+"text": "Write down biological names of: a. Tape worm b. Corn c. Hook worm"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "3(ii)",
+"text": "Describe any three differences between proterostomes and Deuterostomes."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "3(iii)",
+"text": "Define polymorphism. In which phylum it exists? Give example of organism showing this phenomena."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "3(iv)",
+"text": "Write a briefly account of chemiosmosis."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "3(v)",
+"text": "a. Define compensation point. b. How would you distinguish between Absorption spectrum and Action spectrum?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "3(vi)",
+"text": "What is the composition and function of saliva?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "3(vii)",
+"text": "What are the factors which help in exchanging gases across alveoli?"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "3(viii)",
+"text": "How would you compare a thrombus and an embolus? Give reasons for thrombus formation."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "3(ix)",
+"text": "Explain briefly the structure of gametophyte of Adiantum."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Short",
+"number": "3(x)",
+"text": "Classify various proteins in plasma of blood and also write down their functions."
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "4a",
+"text": "What is a Megaphyllous leaf? Describe the evolution of a Megaphyllous leaf.",
+"marks": "7"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "4b",
+"text": "What are the general characteristics of polysaccharides? Explain any two examples.",
+"marks": "6"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "5a",
+"text": "Explain life Cycle of a Bacteriophage.",
+"marks": "8"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "5b",
+"text": "Draw Z-Scheme of light reaction.",
+"marks": "5"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "6a",
+"text": "Explain process of Digestion in cockroach.",
+"marks": "8"
+},
+{
+"year": 2017,
+"paper": "2017 (PTB, ON)",
+"version": "Punjab Textbook Board (paper code ON)",
+"type": "Long",
+"number": "6b",
+"text": "What is lymph? Describe various functions performed by lymphatic system.",
+"marks": "5"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(i)",
+"text": "During Interphase, nucleoli are formed by:",
+"options": [
+"Primary Constriction",
+"Secondary Constriction",
+"Satellite DNA",
+"Heterochromatin"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "All of the following proteins are part of Microfilament EXCEPT:",
+"options": [
+"Actin",
+"Tropomyosin",
+"Tubulin",
+"Troponin"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "The structural protein which provides support to the connective tissue is:",
+"options": [
+"Collagen",
+"Histone",
+"Keratin",
+"Elastin"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "The length of each turn of DNA is:",
+"options": [
+"2 nm",
+"10 nm",
+"3.4 nm",
+"34 nm"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Histidine decarboxylase is an example of ____ type of enzymes.",
+"options": [
+"Lyases",
+"Transferases",
+"Oxidoreductase",
+"Hydrolase"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "The genome of Retrovirus consists of:",
+"options": [
+"ss RNA",
+"ds RNA",
+"ss DNA",
+"ds DNA"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "The transfer of genetic material from one bacterium to another through third party is called:",
+"options": [
+"Conjugation",
+"Translation",
+"Transduction",
+"Transformation"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "The correct sequence of Ribosomal RNA of Archaea is:",
+"options": [
+"AACUCAAA",
+"AAACUUAAA",
+"AACUUCAA",
+"AAACUUAAC"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Trypanosoma is a/an:",
+"options": [
+"Ciliate",
+"Apicomplexan",
+"Actinopod",
+"Zooflagellate"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Which one of the following is NOT true about Bryophyta?",
+"options": [
+"Lack Vascular Tissues",
+"Have Independent Sporophyte",
+"Have Independent Gametophyte",
+"Have Multicellular Sex Organ"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "____ belongs to group Pteropsida.",
+"options": [
+"Psilotum",
+"Lycopodium",
+"Equisetum",
+"Adiantum"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Hepatic vein receives blood from Gall Bladder via ____ vein.",
+"options": [
+"Cystic",
+"Central",
+"Inferior Mesenteric",
+"Gastric"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "The enzyme produced by liver for blood clotting is:",
+"options": [
+"Histamine",
+"Biliverdin",
+"Histidine",
+"Heparin"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Macrophages are derived from:",
+"options": [
+"Monocytes",
+"Lymphocytes",
+"Neutrophils",
+"B. Cells"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Endogenous Pyrogens produced in response to infection cause decrease in:",
+"options": [
+"Body temperature",
+"Iron concentration",
+"Interferon production",
+"Macrophage production"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "The locomotory organ of Nereis is:",
+"options": [
+"Tube Feet",
+"Setae",
+"Parapodia",
+"Fins"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "The enzyme which consists of RNA and is found in ribosome is called:",
+"options": [
+"Polysome",
+"Mesosome",
+"Ribozyme",
+"Centrosome"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(i)",
+"text": "Which organelle is called 'Suicidal bag' and why?"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(ii)",
+"text": "Write about phases of Paper Chromatography."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(iii)",
+"text": "Name and define different types of Stereoisomers in monosaccharides."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(iv)",
+"text": "Write down the functions of Prostaglandins in Humans."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(v)",
+"text": "How does Bacteriophage cause infection to their host?"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(vi)",
+"text": "What is CLCuD? Write about its Transmission, Symptoms and Treatment."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(vii)",
+"text": "Define and explain briefly Photoautotrophic mode of Nutrition in bacteria. Also give an example."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(viii)",
+"text": "Draw and label life cycle of a Mushroom."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(ix)",
+"text": "Fungi are neither placed in Kingdom Animalia nor in Kingdom Plantae. Comment."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(x)",
+"text": "Differentiate between (one difference each): a. Action and Absorption spectrum b. Photophosphorylation and Photorespiration c. Prion and Viroid"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(i)",
+"text": "Name and explain briefly the hypotheses for the Evolution of Single Veined Leaves."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(ii)",
+"text": "Differentiate between the two groups of Coelomates."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(iii)",
+"text": "How did evolution of Integument around Megasporangium and Heterospory help in evolution of seed?"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(iv)",
+"text": "a. Define Vernalization and Photoperiodism b. Write any two adaptations in Xerophytic plants for osmotic adjustment."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(v)",
+"text": "Write down the Names, Location and Functions of divisions of Pharynx in Humans."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(vi)",
+"text": "Write any two major Functions of Large Intestine in Humans."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(vii)",
+"text": "What are the causes of Ulcer? How can it be treated?"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(viii)",
+"text": "Enlist any three types of Helper T-Cells with their functions."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(ix)",
+"text": "Skin is acting as First Line of Defence. Justify the statement."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(x)",
+"text": "Differentiate between Class Osteichthyes and Chondrichthyes (Any three differences)"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "4a",
+"text": "Explain the structure of Chambers and Valves present in Human Heart. Also draw a neat and labelled diagram of Human Heart.",
+"marks": "7+2"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "4b",
+"text": "Give an account of General Characteristics of Class Mammalia.",
+"marks": "4"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "5a",
+"text": "Describe the Components and Mechanism of TACT theory. Also draw the diagram.",
+"marks": "6+2"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "5b",
+"text": "Write a note on Non-competitive Inhibitors.",
+"marks": "5"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "6a",
+"text": "Discuss the steps involved in Kreb's cycle. Also draw well labelled cycle.",
+"marks": "7+2"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "6b",
+"text": "Outline the Phases of Bacterial Growth.",
+"marks": "4"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(i)",
+"text": "____ is called the Pacemaker of the heart.",
+"options": [
+"A.V Node",
+"Bundle of His",
+"Purkinje Fibres",
+"S.A Node"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "The Hepatic Portal vein is formed by the union of splenic vein and ____ vein.",
+"options": [
+"Cystic",
+"Superior Mesenteric",
+"Inferior Mesenteric",
+"Hepatic"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "Natural killer cells release proteins called ____ to kill their target.",
+"options": [
+"Interferon",
+"Interleukin",
+"Perforin",
+"Histamine"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "The basic protein subunit of Intermediate filament is:",
+"options": [
+"Actin",
+"Vimentin",
+"Tubulin",
+"Tropomyosin"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(v)",
+"text": "A plant cell stores Lipids in:",
+"options": [
+"Elaioplast",
+"Proteinoplast",
+"Etioplast",
+"Amyloplast"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Which one of the following is NOT a heteropolysaccharide?",
+"options": [
+"Chitin",
+"Peptidoglycan",
+"Agar",
+"Pectin"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Prostaglandins are derived from:",
+"options": [
+"Phosphatidic acid",
+"Arachidonic acid",
+"Linolenic acid",
+"Cholesterol"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Cyanides are potent poisons of living organisms as they act as ____ inhibitors.",
+"options": [
+"Reversible Non-competitive",
+"Non-competitive",
+"Irreversible Non-competitive",
+"Competitive"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Reovirus which causes diarrhoea is a ____ virus.",
+"options": [
+"ds RNA",
+"ss DNA",
+"ss RNA",
+"ds DNA"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Pleuritic pain, sudden chill and rusty red brown sputum are the main symptoms of:",
+"options": [
+"Tuberculosis",
+"Typhoid",
+"Herpes",
+"Pneumonia"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "The condition in bacterium in which it possesses a single flagellum at both ends is called:",
+"options": [
+"Amphibitrichous",
+"Amphilophotrichous",
+"Amphitrichous",
+"Monopolar Bitrichous"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "For the first time, the level of Monera was raised to Kingdom level by:",
+"options": [
+"John Hog",
+"Ehrenberg",
+"Ernst Haeckel",
+"Herbert Copland"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "All of the following are green algae EXCEPT:",
+"options": [
+"Ulva",
+"Laminaria",
+"Spirogyra",
+"Chlorella"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Horsetails is the common name of group:",
+"options": [
+"Lycopsida",
+"Pteropsida",
+"Sphenopsida",
+"Psilopsida"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Cartilaginous fishes possess all of the following characters EXCEPT:",
+"options": [
+"Four pairs of gills",
+"J. Shaped stomach",
+"Heterocercal tail",
+"Placoid scales"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "During development, Trochophore larva is formed in phylum:",
+"options": [
+"Mollusca",
+"Arthropoda",
+"Echinodermata",
+"Cnidaria"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Phellogen is also called:",
+"options": [
+"Vascular Cambium",
+"Cork Cambium",
+"Intercalary Meristem",
+"Lateral Meristem"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(i)",
+"text": "Name the types of Centrifugation. Also write their mechanism."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(ii)",
+"text": "Give functions of any three Plasma Membrane Proteins."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(iii)",
+"text": "Define Heat Capacity of water. How does it help organisms to live in different conditions?"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(iv)",
+"text": "Explain briefly the structure and function of mRNA."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(v)",
+"text": "Outline the mechanism of Photorespiration in plants."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(vi)",
+"text": "What are different uses of Bacteriophage in Genetic Engineering?"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(vii)",
+"text": "Write the structure of basic parts of a Flagellum in bacterium."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(viii)",
+"text": "Define and explain briefly Transformation and Transduction."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(ix)",
+"text": "Draw and label life cycle of Physarum."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(x)",
+"text": "Write about the structure of Envelope and Capsid of Human Immunodeficiency Virus."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(i)",
+"text": "Name and define the Pathways taken by water to reach xylem vessels in plants."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(ii)",
+"text": "Write about the General characteristics of Phylum Aschelminthes."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(iii)",
+"text": "Briefly explain Starch Sugar Theory for opening of stomata."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(iv)",
+"text": "How do Auxins affect stem, roots and floral buds in plants?"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(v)",
+"text": "Write about Aetiology, Prevention and Treatment of Dyspepsia?"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(vi)",
+"text": "Differentiate between Artificial Active Immunity and Artificial Passive Immunity."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(vii)",
+"text": "Outline the structure of a typical Antibody."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(viii)",
+"text": "Write a note on the structure of different layers of an Artery."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(ix)",
+"text": "How do Interferons act as protective proteins?"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(x)",
+"text": "a. What is the mechanism of Angioplasty? b. Name the largest Lymphatic Duct in human body."
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "4a",
+"text": "Explain the development of Male and Female gametophytes and Double Fertilization in Flowering Plants. Also draw the diagram of Life cycle of a Flowering Plant.",
+"marks": "7+2"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "4b",
+"text": "Give an account of General Characteristics and Evolutionary Adaptations of Class Amphibia.",
+"marks": "4"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "5a",
+"text": "Describe the main steps of Calvin cycle. Also draw a labelled Calvin cycle.",
+"marks": "6+2"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "5b",
+"text": "How is Fungi used in Baking, Genetic Engineering and Antibiotics production.",
+"marks": "5"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "6a",
+"text": "Give a detailed account of structure of Small Intestine in Humans.",
+"marks": "8"
+},
+{
+"year": 2018,
+"paper": "2018 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "6b",
+"text": "Describe the Groups of Enzymes on the basis of types of reactions.",
+"marks": "5"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(i)",
+"text": "At high altitude RBCs of human blood will:",
+"options": [
+"Decrease in size",
+"Decrease in number",
+"Increase in number",
+"Increase in size"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Guttation in plants is more notable when:",
+"options": [
+"Transpiration is low",
+"Imbibition starts",
+"Temperature is high",
+"Relative humidity is low"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "Which of the following bonds is found in the molecular structure of Carbohydrates?",
+"options": [
+"C – H",
+"C – S",
+"C – O",
+"C – N"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Pepsin (enzyme) works at the pH of:",
+"options": [
+"2.0",
+"6.5",
+"4.5",
+"5.5"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Tay Sach's disease is caused because of the absence of an enzyme that is involved in the catabolism of:",
+"options": [
+"Proteins",
+"Lipids",
+"Polysaccharides",
+"Monosaccharides"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Which one is NOT a viral disease?",
+"options": [
+"Small pox",
+"Poliomyelitis",
+"Influenza",
+"Anthrax"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "The tail of bacteriophage releases lysozyme to dissolve a portion of bacterial:",
+"options": [
+"Slime",
+"Capsule",
+"Cell wall",
+"Cell membrane"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Cyst formation is a characteristic of some species of bacteria. It is resistance to:",
+"options": [
+"Desication",
+"pH",
+"High temperature",
+"Chemical agent"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Which of the following organisms help in formation of lime stone deposits?",
+"options": [
+"Radiolarians",
+"Diatoms",
+"Zooflagellates",
+"Formas"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Which one of following is NOT included in Chlorophyta?",
+"options": [
+"Spirogyra",
+"Polysiphonia",
+"Ulva",
+"Acetabularia"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Which fungus is used for fermenting/producing soya sauce and soya paste from soya bean?",
+"options": [
+"Penicillium",
+"Agaricus",
+"Neurospora",
+"Aspergillus"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "The simplest of all bryophytes are:",
+"options": [
+"Liverworts",
+"Whisk ferns",
+"Mosses",
+"Hornworts"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "The common name of Oryza sativa is:",
+"options": [
+"Wheat",
+"Oats",
+"Rice",
+"Maize"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "The zoological name of earthworm is:",
+"options": [
+"Pheretima posthuma",
+"Enterobius vermicularis",
+"Hirudo medicinalis",
+"Ascaris lumbricoides"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Animals with jointed legs belong to which phylum?",
+"options": [
+"Annelida",
+"Echinodermata",
+"Mollusca",
+"Arthropoda"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Which one is NOT a phase of Calvin cycle?",
+"options": [
+"Regeneration of CO2 acceptor",
+"Phosphorylation",
+"Carbon fixation",
+"Reduction"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Gallstones are produced by the precipitation of:",
+"options": [
+"Glucose",
+"Vitamins",
+"Proteins",
+"Cholesterol"
+]
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(i)",
+"text": "Define following terms: a. Hydroponic Culture technique b. Integrated Disease Management c. Endangered Species"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(ii)",
+"text": "The formula R–CH(NH2)–COOH shows the structure of an amino acid. a. What groups do H2N and COOH represent in the formula? b. Name the bond formed between two such amino acids."
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(iii)",
+"text": "a. Name the non-protein part of an enzyme. b. Define inhibitors and name their types only."
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(iv)",
+"text": "Compare the structure and functions of Peroxisome and Glyoxysomes."
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(v)",
+"text": "a. What is hepatitis? Give its symptoms. b. What are causes of hepatitis B?"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(vi)",
+"text": "a. List two characteristics each of Gram-positive and Gram-negative bacteria. b. Differentiate between hormogonia and Akinetes."
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(vii)",
+"text": "a. What is the importance of marine algae? b. Name one animal of Zooflagellates and Apicomplexans."
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(viii)",
+"text": "a. What are water molds? b. What infamous role water molds have played in the human history?"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(ix)",
+"text": "a. Write down one difference between Rust and Smut. b. Define the following: i. Ascocarp ii. Parasexuality"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(x)",
+"text": "What economic losses occur because of fungi (especially owing to plants diseases and decomposition)."
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(i)",
+"text": "How have the bryophytes adapted terrestrial mode of life?"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(ii)",
+"text": "Which class of plants do the Equisetum and Adiantum belong to? Also write the characteristics of these classes."
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(iii)",
+"text": "Write down botanical names of the following angiospermic plants. a. Wheat b. Potato c. Amaltas"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(iv)",
+"text": "What are parasites? How have parasitic Platyhelminthes adapted themselves to parasitic mode of life?"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(v)",
+"text": "Why have the Echinoderms been placed closest to phylum Chordates? Give three reasons."
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(vi)",
+"text": "Write down the name and characteristics of the earliest bird fossil."
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(vii)",
+"text": "What are the raw material and products of light reactions of photosynthesis? Where do light reactions take place?"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(viii)",
+"text": "Show by reactions: a. Alcoholic fermentation b. Lactic Acid fermentation"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(ix)",
+"text": "a. What is pyrosis? List its causes. b. Name the pathogen that causes the disease tuberculosis."
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(x)",
+"text": "Name the respiratory pigments in humans. How do they help in the transport of oxygen within the body?"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "4a",
+"text": "What are plastids? Describe their various types. Also draw diagram.",
+"marks": "1+4+2"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "4b",
+"text": "Describe the life cycle of Rhizopus. Also draw diagram.",
+"marks": "4+2"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "5a",
+"text": "Explain different steps in evolution of Megaphyll leaf. Also draw diagram.",
+"marks": "3+1"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "5b",
+"text": "What is Glycolysis? Describe various reactions in Glycolysis. Also draw diagram.",
+"marks": "1+5+3"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "6a",
+"text": "Write in detail the two hypotheses which explain the opening and closing of Stomata.",
+"marks": "6"
+},
+{
+"year": 2018,
+"paper": "2018 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "6b",
+"text": "What is Cardiac cycle? Write down its various stages in humans. Also draw diagram.",
+"marks": "1+4+2"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(i)",
+"text": "The secretion of pancreatic juice is controlled by:",
+"options": [
+"Secretin",
+"Acetylcholine",
+"Erepsin",
+"Gastrin"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Deoxygenated blood from Gall bladder is collected by ____ vein.",
+"options": [
+"Hepatic Portal",
+"Splenic",
+"Mesenteric",
+"Cystic"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "After removal of infection from the body, the cells which shut down the immune response are ____ T-cells.",
+"options": [
+"Cytotoxic",
+"Helper",
+"Suppressor",
+"Memory"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Which one of the following is NOT the function of Smooth Endoplasmic Reticulum?",
+"options": [
+"Synthesis of Lipids",
+"Storage of Calcium",
+"Spindle formation",
+"Detoxification"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(v)",
+"text": "The percentage of water in Jelly Fish is about:",
+"options": [
+"90",
+"85",
+"99",
+"20"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Vitamin A is an example of:",
+"options": [
+"Diterpene",
+"Triterpene",
+"Polyterpene",
+"Monoterpene"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Histidine decarboxylase is an example of:",
+"options": [
+"Lyases",
+"Proteases",
+"Isomerases",
+"Transferases"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Flow of electrons from PSII to PSI in Electron Transport chain occurs through:",
+"options": [
+"PC → Cyt.b6 → Cyt.f → PQ",
+"PQ → Cyt.f → Cyt.b6 → PC",
+"Cyt.b6 → Cyt.f → PQ → PC",
+"PQ → Cyt.b6 → Cyt.f → PC"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Which one of the following virus has a polyhedral capsid with glycoprotein spikes at vertex?",
+"options": [
+"Bacteriophage",
+"Adenovirus",
+"Influenza Virus",
+"Tobacco Mosaic Virus"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(x)",
+"text": "The shape of Pseudomonas bacterium is:",
+"options": [
+"Spherical",
+"Spiral",
+"Coma like",
+"Rod like"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "The transfer of genetic material from one bacterium to the other through the third party is called:",
+"options": [
+"Transduction",
+"Transformation",
+"Binary Fission",
+"Conjugation"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "The term Protista was proposed by:",
+"options": [
+"Ernst Haeckel",
+"Robert Whittaker",
+"Herbert Copland",
+"John Hog"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Trypanosoma is a/an:",
+"options": [
+"Zooflagellate",
+"Apicomplexan",
+"Dinoflagellate",
+"Ciliate"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Ascomycota are commonly called ____ fungi.",
+"options": [
+"Sac",
+"Club",
+"Slime molds",
+"Conjugating"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "All of the following are parts of female gametophyte in Angiosperms EXCEPT:",
+"options": [
+"Synergids",
+"Egg cell",
+"Generative Nucleus",
+"Antipodal cells"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Sac like digestive system is a characteristic of phylum:",
+"options": [
+"Mollusca",
+"Cnidaria",
+"Arthropoda",
+"Annelida"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "TACT theory does NOT include:",
+"options": [
+"Translocation",
+"Tension",
+"Adhesion",
+"Transpiration"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(i)",
+"text": "Briefly explain any three diseases in Humans caused by Fungi."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(ii)",
+"text": "Write down the cause, symptoms and prevention of Pulmonary Tuberculosis."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(iii)",
+"text": "How are Red algae and Diatoms important for humans?"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(iv)",
+"text": "Define Non Competitive inhibitor. Also write about Reversible Non Competitive inhibitors."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(v)",
+"text": "How does concentration of enzyme affect the rate of an enzyme action?"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(vi)",
+"text": "Write any three unifying features of Archaea."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(vii)",
+"text": "Give any three differences between mRNA and tRNA."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(viii)",
+"text": "Enlist and define the types of Stereoisomers of Monosaccharides."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(ix)",
+"text": "Define: a. Electrophoresis b. Spectrophotometry c. Resolution"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "2(x)",
+"text": "Define Autophagy. How are lysosomes involved in it?"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(i)",
+"text": "Give any three differences between Protostomes and Deuterostomes."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(ii)",
+"text": "Briefly explain the Apoplast pathway taken by water to reach the root xylem."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(iii)",
+"text": "Write about the structure of Bark in plants."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(iv)",
+"text": "Two adjacent cells: Cell A (Ψw = −1400 kPa, Ψp = 600 kPa, Ψs = −2000 kPa) and Cell B (Ψw = −600 kPa, Ψp = 800 kPa, Ψs = −1400 kPa). a. Which cell has higher Water Potential? b. What will be the Water Potential and Solute Potential of cells at equilibrium?"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(v)",
+"text": "Write about the structure of layers of the heart wall."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(vi)",
+"text": "a. What is the role of Oral cavity in chemical digestion? b. Define Peristalsis."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(vii)",
+"text": "How are Arterioles involved in Vasoconstriction?"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(viii)",
+"text": "Write down the steps of action of the Complement System against a bacterium."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(ix)",
+"text": "Write about Natural Active and Natural Passive Immunity."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Short",
+"number": "3(x)",
+"text": "Briefly explain Coronary circulation in humans."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "4a",
+"text": "Explain the steps of Oxidative phase of Glycolysis. Also write their respective reactions.",
+"marks": "5+3"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "4b",
+"text": "Write down the general characteristics of Class Mammalia in detail.",
+"marks": "5"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "5a",
+"text": "Write a detailed account of functions of Human Stomach.",
+"marks": "8"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "5b",
+"text": "How does Bacteriophage replicate in a Lytic cycle? Also draw the diagram.",
+"marks": "4+1"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "6a",
+"text": "Explain Life cycle of a Fern. Also draw the diagram of its Life Cycle.",
+"marks": "8+2"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, L)",
+"version": "National Book Foundation (paper code L)",
+"type": "Long",
+"number": "6b",
+"text": "Write down the functions of Golgi complex.",
+"marks": "3"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Which of the following is involved in muscle contraction?",
+"options": [
+"Microfilaments",
+"Microtubules",
+"Intermediate Filaments",
+"Radial Spokes"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "The Stereoisomer of a Monosaccharide which has different arrangement of –H and –OH at only one asymmetric carbon are called:",
+"options": [
+"Enantiomers",
+"Polymer",
+"Epimers",
+"Diastereoisomer"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "The enzyme which can work in both alkaline and acidic conditions is:",
+"options": [
+"Pepsin",
+"Erepsin",
+"Papain",
+"Trypsin"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "The term \"Bacterium\" was introduced by ____ in 1882.",
+"options": [
+"John Hog",
+"Ehrenberg",
+"Ernst Haeckel",
+"Leeuwenhoek"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(v)",
+"text": "The example of Pleomorphic bacterium is:",
+"options": [
+"Pseudomonas",
+"Spirillum",
+"Helicobacter pylori",
+"Treponema pallidum"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "If a tuft of flagella is present at one end of the bacterium, the condition is:",
+"options": [
+"Amphitrichous",
+"Peritrichous",
+"Monopolar Monotrichous",
+"Lophotrichous"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Chlorella is an example of:",
+"options": [
+"Dinoflagellate",
+"Brown algae",
+"Red algae",
+"Green algae"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Phytophthora infestans is a:",
+"options": [
+"Slime Mold",
+"Water Mold",
+"Bread Mold",
+"Green Mold"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Hepatitis C is caused by:",
+"options": [
+"Picornavirus",
+"Hepadnavirus",
+"Flavivirus",
+"Parovirus"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Members of phylum Aschelminthes are also called:",
+"options": [
+"Ringworms",
+"Round worms",
+"Segmented worms",
+"Flat worms"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "The tongue like structure – Radula is present in:",
+"options": [
+"Tape worm",
+"Snail",
+"Leech",
+"Fruit Fly"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "____ cells of stomach secrete HCl.",
+"options": [
+"Parietal",
+"Chief",
+"Zymogen",
+"Endocrine"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Choose the CORRECT statement about the structure of Heart Wall.",
+"options": [
+"Epicardium – Inner – Cardiac Muscles",
+"Endocardium – Outer – Squamous Epithelium",
+"Myocardium – Outer – Smooth Muscles",
+"Myocardium – Middle – Cardiac Muscles"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "All of the following are functions of Endogenous Pyrogens EXCEPT:",
+"options": [
+"Reduce Iron in Blood",
+"Increase Temperature",
+"Reduce Viral Replication",
+"Produce Antibodies"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Selaginella belongs to ____ group of plants.",
+"options": [
+"Psilopsida",
+"Pteropsida",
+"Lycopsida",
+"Sphenopsida"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Which of the following character is NOT related to Dicots?",
+"options": [
+"Tap root",
+"Vascular Bundles in a ring in stem",
+"Parallel venation in leaf",
+"Pentamerous flowers"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Nervous spasm, convulsion and psychotic delusion occur in:",
+"options": [
+"Histoplasmosis",
+"Athlete's foot",
+"Candidiasis",
+"Ergotism"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(i)",
+"text": "What is the role of Fungi in medicine industry?"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(ii)",
+"text": "Name any three groups of Protozoa with one example of each."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(iii)",
+"text": "Briefly write about any two types of Archaea which inhabit extreme environmental conditions."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(iv)",
+"text": "Draw a flow sheet showing Calvin cycle."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(v)",
+"text": "Who proposed Induced Fit model for Enzyme Action? Briefly explain it."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(vi)",
+"text": "Define Irreversible Non-competitive inhibitors. Briefly explain with an example."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(vii)",
+"text": "Give any three differences between Starch and Glycogen."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(viii)",
+"text": "Define: a. Centrifugation b. Chromatography c. Heterochromatin"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(ix)",
+"text": "Why are Lysosomes called 'Suicidal Bags'? Explain briefly."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "2(x)",
+"text": "Write the names and functions of any three Plasma membrane proteins."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(i)",
+"text": "Briefly write about Land adaptation of Bryophytes for the absorption of Carbon dioxide."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(ii)",
+"text": "Briefly explain the role of evolution of pollen tube in evolution of seed."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(iii)",
+"text": "How do Chondrichthyes and Osteichthyes differ in Gills, Caudal fins and Skin?"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(iv)",
+"text": "a. What is the role of liver in Storage of Materials? b. How does defecation reflex occur in infants?"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(v)",
+"text": "Write about the groups of plants classified on the basis of Photoperiodism."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(vi)",
+"text": "Define vein and write down its structure."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(vii)",
+"text": "What do you know about Congenital Heart problem?"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(viii)",
+"text": "Write down the steps of Inflammatory response in second line of defence."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(ix)",
+"text": "Briefly explain Autoimmune diseases."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Short",
+"number": "3(x)",
+"text": "Write down the structure of a typical Antibody."
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "4a",
+"text": "Describe Life Cycle of HIV. Also draw the diagram.",
+"marks": "6+2"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "4b",
+"text": "Write about the general characteristics of class Aves in detail.",
+"marks": "5"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "5a",
+"text": "How does absorption of digested food occur in the Small Intestine of Humans?",
+"marks": "8"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "5b",
+"text": "Draw General structure of an amino acid. Write about Structural conformations in Proteins.",
+"marks": "1+4"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "6a",
+"text": "Write a detailed account of Mechanism of Translocation of organic solutes in plants. Also draw the diagram.",
+"marks": "4.5+1.5"
+},
+{
+"year": 2019,
+"paper": "2019 (NBF, ON)",
+"version": "National Book Foundation (paper code ON)",
+"type": "Long",
+"number": "6b",
+"text": "Write down the steps of Preparatory phase of Glycolysis. Also write the reactions.",
+"marks": "5+2"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Gastric juice is secreted by mucosal layer of the stomach. The Zymogen cells of mucosal layer secrete:",
+"options": [
+"Mucus",
+"Gastrin",
+"Hydrochloric acid",
+"Pepsinogen"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Respiration is MORE efficient and elaborate in:",
+"options": [
+"Reptiles",
+"Amphibians",
+"Birds",
+"Mammals"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "MOST of the photosynthetic food is transported in phloem in the form of:",
+"options": [
+"Lipids",
+"Sucrose",
+"Glucose",
+"Starch"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "The ____ level of organization is LESS definite in plants than it is in animals.",
+"options": [
+"Organs",
+"Cells",
+"Community",
+"Tissues"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(v)",
+"text": "The removal or degradation of environmental pollutant or toxic material by living organism is called:",
+"options": [
+"Biological control",
+"Bio magnification",
+"Bio accumulation",
+"Bioremediation"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "When a polysaccharide is broken down into monosaccharide units, this phenomenon is called:",
+"options": [
+"Synthesis",
+"Hydrolysis",
+"Decomposition",
+"Condensation"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Insulin hormone is a protein. It consists of 2 chains and both chains contain ____ amino acids.",
+"options": [
+"30",
+"141",
+"51",
+"21"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "A non-protein part of an enzyme covalently bonded to the protein is known as:",
+"options": [
+"Cofactor",
+"Coenzyme",
+"Activator",
+"Prosthetic group"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Which of the following is NOT the function of smooth endoplasmic reticulum?",
+"options": [
+"Transmission of impulses",
+"Lipid metabolism",
+"Detoxification of harmful drugs",
+"Protein synthesis"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(x)",
+"text": "It is also called the factory of ribosome synthesis:",
+"options": [
+"Nucleolus",
+"Nucleoplasm",
+"Golgi bodies",
+"Endoplasmic Reticulum"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "The complete mature and infectious particle is called:",
+"options": [
+"Viriod",
+"Capsid",
+"Prion",
+"Virion"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Which of the following bacterium is an example of facultative anaerobe?",
+"options": [
+"Camphylobacter",
+"Pseudomonas",
+"E. Coli",
+"Spirochete"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "African sleeping sickness is caused by:",
+"options": [
+"Trichonymphas",
+"Trichinella",
+"Apicomplexan",
+"Trypanosoma"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Parasitic fungi absorb nutrients directly from living host cytoplasm with the help of special hyphal tips called:",
+"options": [
+"Appressorium",
+"Haustoria",
+"Soredia",
+"Rhizoid"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Heterospory is the characteristics of:",
+"options": [
+"Lycopsida",
+"Sphenopsida",
+"Bryopsida",
+"Psilopsida"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Which of the following is NOT the property of chondrichthyes (cartilaginous fishes)?",
+"options": [
+"Separate sexes",
+"Presence of operculum",
+"No swim bladder",
+"Placoid scales"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "In the light dependent stage of photosynthesis, the final acceptor of electron is:",
+"options": [
+"NADP",
+"Oxygen",
+"Plastocyanin",
+"Ferredoxin"
+]
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(i)",
+"text": "a. What do you know about Biomes? b. What is inductive reasoning?"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(ii)",
+"text": "Draw the structure of triglyceride."
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(iii)",
+"text": "Write down the biological roles of plasma membrane."
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(iv)",
+"text": "a. What will happen if a chromosome loses its centromere? b. Enlist the functions of Leucoplast and Chromoplast."
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(v)",
+"text": "Why are scientific names more useful than the common names?"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(vi)",
+"text": "Differentiate between lytic and lysogenic life cycle of a bacteriophage."
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(vii)",
+"text": "How do autotrophic bacteria get food?"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(viii)",
+"text": "Why are green algae considered as an ancestor group of green plants?"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(ix)",
+"text": "Give the similarities and differences between fungi and plants."
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "2(x)",
+"text": "Why are yeasts heavily used in genetic and molecular biology research?"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(i)",
+"text": "Write down any three general characteristics of Bryophytes."
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(ii)",
+"text": "Differentiate between Proterostomia and Deuterostomia."
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(iii)",
+"text": "What do you know about infestation and disinfestation?"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(iv)",
+"text": "Write down the economic importance of sponges."
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(v)",
+"text": "a. What are accessory pigments? Give examples. b. How does the action spectrum in photosynthesis occur?"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(vi)",
+"text": "a. Why omnivores are capable of eating meat and plants? b. What are Nematocysts?"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(vii)",
+"text": "What are the factors that affect the oxygen carrying capacity of haemoglobin?"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(viii)",
+"text": "Write down the symptoms and causes of pulmonary tuberculosis."
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(ix)",
+"text": "Transpiration is a necessary evil. Briefly explain your answer with reasons."
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Short",
+"number": "3(x)",
+"text": "What functions are performed by lymphatic system?"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "4a",
+"text": "Describe the structure and working of human heart with diagrams.",
+"marks": "3.5+3.5+2"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "4b",
+"text": "Discuss the trends toward seed habit in plants.",
+"marks": "4"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "5a",
+"text": "Give a detailed account of digestion and absorption in small intestine with diagram.",
+"marks": "6+2"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "5b",
+"text": "Discuss the growth and reproduction in bacteria.",
+"marks": "5"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "6a",
+"text": "Describe Kreb's cycle in detail with a neat sketch.",
+"marks": "6+3"
+},
+{
+"year": 2019,
+"paper": "2019 (PTB)",
+"version": "Punjab Textbook Board",
+"type": "Long",
+"number": "6b",
+"text": "What are the factors that affect the rate of enzyme action?",
+"marks": "4"
+}
+]
+}
