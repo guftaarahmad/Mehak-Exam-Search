@@ -162,7 +162,7 @@
     if (e.target.classList.contains("chip")) { els.q.value = e.target.textContent; search(els.q.value); }
   });
 
-  fetch("data/questions.json")
+  fetch("data/questions.json?v=2")
     .then((r) => r.json())
     .then((json) => {
       DATA = json.questions.map((q) => ({ ...q, _hay: norm([q.text, ...(q.options || [])].join(" ")) }));
