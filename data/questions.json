@@ -71,6 +71,102 @@
 "year": 2019,
 "label": "2019 (PTB)",
 "version": "Punjab Textbook Board"
+},
+{
+"id": "2022-hardarea",
+"year": 2022,
+"label": "2022 (Hard Area)",
+"version": "Hard Area"
+},
+{
+"id": "2022-local",
+"year": 2022,
+"label": "2022 (Local)",
+"version": "Local"
+},
+{
+"id": "2023-hardarea",
+"year": 2023,
+"label": "2023 (Hard Area)",
+"version": "Hard Area"
+},
+{
+"id": "2023-local",
+"year": 2023,
+"label": "2023 (Local)",
+"version": "Local"
+},
+{
+"id": "2023-second",
+"year": 2023,
+"label": "2023 Second Session",
+"version": "Second Session"
+},
+{
+"id": "2024-hardarea",
+"year": 2024,
+"label": "2024 (Hard Area)",
+"version": "Hard Area"
+},
+{
+"id": "2024-local",
+"year": 2024,
+"label": "2024 (Local)",
+"version": "Local"
+},
+{
+"id": "2025-1st-new-B",
+"year": 2025,
+"label": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B"
+},
+{
+"id": "2025-1st-new-D",
+"year": 2025,
+"label": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D"
+},
+{
+"id": "2025-1st-old",
+"year": 2025,
+"label": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006"
+},
+{
+"id": "2025-2nd-new",
+"year": 2025,
+"label": "2025 2nd Annual (New)",
+"version": "New curriculum"
+},
+{
+"id": "2025-2nd-old",
+"year": 2025,
+"label": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006"
+},
+{
+"id": "2026-new-B",
+"year": 2026,
+"label": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B"
+},
+{
+"id": "2026-new-D",
+"year": 2026,
+"label": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D"
+},
+{
+"id": "2026-old-2006",
+"year": 2026,
+"label": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006"
+},
+{
+"id": "2026-old-2022",
+"year": 2026,
+"label": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23"
 }
 ],
 "questions": [
@@ -5465,6 +5561,7625 @@
 "number": "6b",
 "text": "What are the factors that affect the rate of enzyme action?",
 "marks": "4"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(i)",
+"text": "The DNA is present in:",
+"options": [
+"Mitochondria, Chloroplast, Centriole",
+"Mitochondria, Chloroplast, Plasmid",
+"Chloroplast, Centriole, Plasmid",
+"Mitochondria, Centriole, Plasmid"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Which one of the following is mismatched?",
+"options": [
+"Keratin – nails",
+"Casein – clotting",
+"Histone – DNA",
+"Hemoglobin – RBC"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "The technique used to separate fragments of charge bearing polymers is:",
+"options": [
+"Centrifugation",
+"Chromatography",
+"Electrophoresis",
+"Spectrophotometry"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "All of the following cells are part of Embryo sac EXCEPT:",
+"options": [
+"Male gamete",
+"Synergids",
+"Antipodal",
+"Female gamete"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Which of the following is NOT electron acceptor during cyclic photophosphorylation?",
+"options": [
+"Cytochromes",
+"Ferredoxin",
+"Plastocyanin",
+"NADP"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Choose the option which best describes the diagram:",
+"options": [
+"Haploid Green sporophyte",
+"Diploid Green gametophyte",
+"Diploid Independent sporophyte",
+"Haploid Independent gametophyte"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Agaricus belongs to:",
+"options": [
+"Basidiomycota",
+"Ascomycota",
+"Oomycota",
+"Zygomycota"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "The expected relationship between enzyme concentration and rate of enzyme catalyzed reaction is shown in the graph (choose the correct graph):",
+"options": [
+"Rate rises to a peak then falls",
+"Rate rises then plateaus",
+"Rate decreases steadily",
+"Rate increases in a straight line"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Allergic response is produced due to production of:",
+"options": [
+"Histamine",
+"Heparin",
+"Perforin",
+"Interleukin"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(x)",
+"text": "All of the following are coelomates EXCEPT:",
+"options": [
+"Mollusca",
+"Ashelminthes",
+"Annelida",
+"Arthropoda"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "TACT theory includes all of the following EXCEPT:",
+"options": [
+"Transpiration",
+"Tension",
+"Adhesion",
+"Translocation"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "An organism with Chlorophyll a, phycobilins and heterocyst is:",
+"options": [
+"Bacterium",
+"Alga",
+"Cyanobacterium",
+"Slime mold"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "In human stomach HCl is secreted by:",
+"options": [
+"Oxyntic cells",
+"Mucus cells",
+"Zymogen cells",
+"Chief cells"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "The causative agent of Cotton Curl Disease of Leaf is:",
+"options": [
+"Begomovirus",
+"Prions",
+"Viroids",
+"Herpes virus"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Which one of the following characteristic is NOT related to Algae?",
+"options": [
+"Have multicellular sex organs",
+"No embryo formation",
+"Have chlorophyll a and carotenoids",
+"Are simple multicellular"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "The thickest layer of left ventricle of human heart is:",
+"options": [
+"Epicardium",
+"Myocardium",
+"Endocardium",
+"Pericardium"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "The transfer of Antibodies from one individual to the other individual is a type of:",
+"options": [
+"Natural active immunity",
+"Artificial active immunity",
+"Natural passive immunity",
+"Artificial passive immunity"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(i)",
+"text": "Narrate the role of Peroxisomes and Glyoxisomes in plant cells.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(ii)",
+"text": "Describe three types of Cofactors with one example of each.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(iii)",
+"text": "Starch is a homopolysaccharide. (a) How can presence of starch be confirmed in a given sample? (b) Differentiate between its types.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(iv)",
+"text": "Complete the table: Property of water and Benefit to life (high polarity; as transport medium; ionization; protect from thermal changes; lower density of ice; maintain lipids integrity in membrane).",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(v)",
+"text": "List any three groups of enzymes on the basis of Types of Reactions with one respective enzyme example.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(vi)",
+"text": "Write any three Plasma Membrane Proteins with their respective functions.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(vii)",
+"text": "Draw Z-scheme for explaining the events of light dependent reactions of photosynthesis.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(viii)",
+"text": "What is Absorption Spectrum? How do Absorption Spectrum of Chl a, b and carotenoids differ?",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(ix)",
+"text": "Write down steps of Lytic cycle in Bacteriophage.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(x)",
+"text": "Complete the table: Disease, Causative agent, Symptoms, Prevention (Helicobacter pylori; immune system weakens; Sabin vaccine).",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xi)",
+"text": "Why Archaea are regarded as Extremophiles? Elaborate answer with examples.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xii)",
+"text": "In the given diagram, Identify and define the pathways labelled as A, B and C (pathways of water to xylem).",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Which cells produce Antibody Mediated Response and how?",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Relate the evolutionary adaptations in Digestion, Respiration and Nervous System of Echinoderms.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xv)",
+"text": "Elaborate major roles performed by large Intestine in humans.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xvi)",
+"text": "Draw and label life cycle of a slime mold.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xvii)",
+"text": "Fungi are neither placed in Plantae nor in Animalia but in a separate kingdom Fungi. Justify.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xviii)",
+"text": "Classify plants on the basis of Photoperiod with one example of each group.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xix)",
+"text": "What is Transduction and how it occurs in bacteria?",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xx)",
+"text": "If a cell is infected by microbes; How will Natural killer cells act?",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "3a",
+"text": "Describe the steps which lead to Evolution of Seed in seeded plants.",
+"marks": "2+3+2"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "3b",
+"text": "Liver is an Accessory Gland. Describe its Storage and Metabolic roles.",
+"marks": "2+4"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "4a",
+"text": "Describe General Characteristics of Mammals. Also name subgroups of Mammals.",
+"marks": "6.5+1.5"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "4b",
+"text": "Explain the main features of Watson and Crick model of DNA.",
+"marks": "5"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "5a",
+"text": "How SA node, AV node and Purkinje Fibers play a role in conducting a heart beat in human heart?",
+"marks": "8"
+},
+{
+"year": 2022,
+"paper": "2022 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "5b",
+"text": "Explain Mechanism of movement of Sugars in plant body. Illustrate with a labelled diagram.",
+"marks": "3+2"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(i)",
+"text": "The organelle which will be more active in liver cells after alcohol intake is:",
+"options": [
+"Lysosome",
+"Peroxisome",
+"Glyoxisome",
+"Polysome"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "The property of water which helps to maintain integrity of lipid bilayer is:",
+"options": [
+"High specific heat capacity",
+"Hydrogen bonding",
+"Cohesion and Tension",
+"Hydrophobic Exclusion"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "β 1-4 Glycosidic linkage is found in:",
+"options": [
+"Sucrose",
+"Lactose",
+"Maltose",
+"Amylose"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "The causative agent of Hepatitis D is:",
+"options": [
+"Virus",
+"Bacillus",
+"Viroid",
+"Prion"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(v)",
+"text": "The physical method used to control Bacteria is:",
+"options": [
+"Antiseptics",
+"Disinfectants",
+"Pasteurization",
+"Antibiotics"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "The products formed during light dependent reactions are:",
+"options": [
+"ATP, NADH2, O2",
+"ATP, NADPH, O2",
+"ATP, NADPH, CO2",
+"PGA, NADH, O2"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "A sequence of three nucleotides called anticodon is part of:",
+"options": [
+"tRNA",
+"cDNA",
+"rRNA",
+"mRNA"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Identify the type of immunity produced after using vaccine:",
+"options": [
+"Natural Active",
+"Artificial active",
+"Natural passive",
+"Artificial passive"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "In an electrocardiograph (ECG) T wave represents:",
+"options": [
+"Ventricular repolarization",
+"Ventricular depolarization",
+"Atrial repolarization",
+"Atrial depolarization"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Presence of fats in intestine causes release of bile under the influence of:",
+"options": [
+"Gastrin",
+"Acetylcholine",
+"Secretin",
+"Cholecystokinins"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Secondary xylem is produced by the activity of:",
+"options": [
+"Apical meristem",
+"Cork cambium",
+"Vascular cambium",
+"Intercalary meristem"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Presence of shelled egg, dry skin and internal fertilization are evolutionary adaptations in:",
+"options": [
+"Frog",
+"Lizard",
+"Kiwi",
+"Kangaroo"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "All of the following are characteristics of Chondrichthyes EXCEPT:",
+"options": [
+"Heterocercal tail",
+"5-7 pairs of gills",
+"Cartilaginous Endoskeleton",
+"Operculum over gills"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "The arrangement of flagella in bacterial cell shown in diagram is:",
+"options": [
+"Monotrichous",
+"Lophotrichous",
+"Peritrichous",
+"Monopolar bitrichous"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Cyclosis, the movement of cytoplasm is controlled by:",
+"options": [
+"Microtubules",
+"Intermediate Filaments",
+"Microfilaments",
+"Myosin filaments"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "In bacterial cell the absorption of DNA from medium to cell results in:",
+"options": [
+"Transformation",
+"Transduction",
+"Conjugation",
+"Translation"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "A–B + C → A + C–B. The above reaction can be catalyzed by:",
+"options": [
+"Oxidoreductases",
+"Hydrolases",
+"Transferases",
+"Lyases"
+]
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(i)",
+"text": "Compare Autophagy and Autolysis.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(ii)",
+"text": "Elaborate the structure of Cilia and Flagella. How does Cilia help in movement?",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(iii)",
+"text": "What are Stereoisomers? Why laboratory manufactured sweeteners are not metabolized in body?",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(iv)",
+"text": "Justify the significance of sequence of amino acids in Normal and Sickle Cell Haemoglobin.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(v)",
+"text": "What are Prostaglandins? Mention their role in living organisms.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(vi)",
+"text": "Narrate the mechanism of Induced Fit Model of enzyme working.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(vii)",
+"text": "Outline the steps of Kreb's cycle with labelling.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(viii)",
+"text": "a) List the events of Photorespiration. b) How is Photorespiration disadvantageous?",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(ix)",
+"text": "Compare characteristics of virus as non-living and living organism.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(x)",
+"text": "The diagram shows HIV. a) Name the parts labelled as A and B. b) Which cells are affected by HIV? c) List Opportunistic diseases caused by HIV infection.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xi)",
+"text": "Complete the table: Thickness, Peptidoglycan, Periplasmic space in Gram positive bacteria and Gram negative bacteria.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xii)",
+"text": "Differentiate photosynthesis in Cyanobacteria and Bacteria.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xiii)",
+"text": "List and elaborate any six salient features of Protozoa.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Write about cause, prevention and treatment of Dyspepsia.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xv)",
+"text": "Differentiate between Protostomes and Deuterostomes.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xvi)",
+"text": "Write about structure of a typical antibody.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xvii)",
+"text": "List the adaptations in Xerophytes which enable them to live in that specific environment.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xviii)",
+"text": "Inflammatory response is a type of Non-Specific Defence. State its events.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xix)",
+"text": "Write down the principle of Angioplasty.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xx)",
+"text": "What are Irreversible Non-Competitive Inhibitors? Describe with examples.",
+"marks": "3"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "3a",
+"text": "Describe Life Cycle of a Fern. Also Sketch and label the life cycle.",
+"marks": "6+2.5"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "3b",
+"text": "Describe Mutualism established in Mycorrhizae and Lichen Association.",
+"marks": "3+1.5"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "4a",
+"text": "Write General Characteristics of Phylum Arthropoda.",
+"marks": "5"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "4b",
+"text": "How blood flow through Heart is regulated by Valves?",
+"marks": "4"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "4c",
+"text": "In Systemic circulation, write about circulation of blood to heart, liver and kidneys.",
+"marks": "4"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "5a",
+"text": "Explain structure of a Villus. How is its structure well-suited for absorption of different digested food such as glucose, amino acids and fats?",
+"marks": "8"
+},
+{
+"year": 2022,
+"paper": "2022 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "5b",
+"text": "How does K+ ions influx and efflux control opening and closing of stomata?",
+"marks": "2.5+2.5"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Fluidity of cell membrane is due to:",
+"options": [
+"Lipids",
+"Proteins",
+"Carbohydrates",
+"Vitamins"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Which term describes both collagen and hemoglobin?",
+"options": [
+"Enzyme",
+"Fibrous Protein",
+"Globular Protein",
+"Macromolecule"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "The diagram shows an enzyme and an inhibitor. Which of the following describe the inhibitor?",
+"options": [
+"Competitive, irreversible",
+"Non competitive reversible",
+"Non competitive irreversible",
+"Competitive, reversible"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "During dark reactions of photosynthesis:",
+"options": [
+"Water is split off",
+"Chlorophyll is activated",
+"CO2 is reduced to organic compound",
+"Glucose is broken down"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Which of the following cells are responsible for antibody production?",
+"options": [
+"Macrophages",
+"T cells",
+"B cells",
+"Plasma cells"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Which of the following may build coral reefs along with coral animals?",
+"options": [
+"Myxomycota",
+"Red algae",
+"Brown algae",
+"Green algae"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "In given diagram of fungi structure 1 and structure 2 represent:",
+"options": [
+"Fungal capsule and mycelium",
+"Hyphae and lichen",
+"Spore and hyphae",
+"Lichen and mycelium"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Which part of flower develops into fruit?",
+"options": [
+"Ovary wall",
+"Ovule",
+"Anther",
+"Stigma"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "A butterfly excretes its wastes through:",
+"options": [
+"Spinnerter",
+"Malpighian tubules",
+"Spiracles",
+"Tracheal tubes"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(x)",
+"text": "The cambium and meristems are examples of ____ tissues.",
+"options": [
+"Support",
+"Protective",
+"Growth",
+"Transport"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "The given diagram shows the details of gastric gland in stomach wall. Which labelled part is concerned with secretion of HCl?",
+"options": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "The given diagram shows chambers of heart. Chamber labelled as 1 receives blood from which blood vessel?",
+"options": [
+"Aorta",
+"Vena Cava",
+"Pulmonary arteries",
+"Pulmonary veins"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "The lymphatic system performs which of the following functions?",
+"options": [
+"Transport tissue fluid back into blood stream",
+"Carries O2 and CO2 to and from body cell",
+"Control metabolism",
+"Exchange gases between blood and air"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "When a pathogen enters the body, usually which cells are the first to attack it?",
+"options": [
+"Macrophages",
+"T cells",
+"B cells",
+"Plasma cells"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Bacterial membrane differs from Eukaryotic membrane in lacking:",
+"options": [
+"Proteins",
+"Lipids",
+"Polysaccharide",
+"Cholesterol"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Which of the following bacteria are correctly matched for their energy requirements? (I Light – Obligate saprophytes; II Hydrogen – Archaebacteria; III Oxygen – Obligate anaerobes; IV Oxygen – Obligate aerobes)",
+"options": [
+"I",
+"II",
+"III",
+"IV"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Which of the following characters do all vertebrates have in common at some point in their development?",
+"options": [
+"I (Bilateral symmetry, Exoskeleton, Lungs)",
+"II (Back bone, Postanal tail, Lungs)",
+"III (Pharyngeal pouches, Notochord, Backbone)",
+"IV (Closed circulatory system, Segmented bodies, External fertilization)"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(i)",
+"text": "List any six structural features that are different in Prokaryotic and Eukaryotic cells.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(ii)",
+"text": "Complete the table which shows functional categories of proteins (transport of oxygen; enzyme; insulin; defensive; actin and myosin; storage).",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(iii)",
+"text": "Proteases are used in biological washing powder. How would it remove a blood stain on clothes? Why these washing powders are recommended for use at low washing temperature?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(iv)",
+"text": "Compare action spectrum and absorption spectrum of light with reference to photosynthesis.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(v)",
+"text": "What is meant by \"viruses are obligate intra cellular parasites\"?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(vi)",
+"text": "Describe the state of HIV virus in a person positive for HIV but not showing any symptom.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(vii)",
+"text": "What role do contractile vacuoles play in helping fresh water protozoans?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(viii)",
+"text": "Why are fungi placed in a separate kingdom?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(ix)",
+"text": "Why bryophytes are called amphibian plants?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(x)",
+"text": "When temperature increases and soil becomes drier, what happens to earth worms? How earth worms help to increase soil fertility?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xi)",
+"text": "Which organelle is a site for cellular respiration? Enlist any four of its characteristics.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xii)",
+"text": "Putting a ripened banana in a paper bag with an unriped fruit quickens its ripening. Explain what happens inside the bag.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Distinguish between: a. Lysosome – Peroxisomes b. Chloroplast – Chromoplast c. Microtubules – Microfilaments",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Explain why a person without a gall bladder is unable to digest fat efficiently?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xv)",
+"text": "Complete the concept map with the given terms: Liver, Bile, Small intestine, Stomach, Oesophagus, Gall bladder.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xvi)",
+"text": "When streptococcus bacterium causes severe throat infection, it can get into blood and damage heart valves. How does this affect heart function?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xvii)",
+"text": "The figure is a diagram of a secretory cell of Pancrease. Name the parts labelled as 1 and 2. Enlist the processes occuring here.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xviii)",
+"text": "Why is it adaptive for memory cell to remain in the immune system after an invasion by a pathogen?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xix)",
+"text": "Describe the structure and processes involved in innate immunity. How do these differ from acquired immunity?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xx)",
+"text": "In what kinds of environment is it expected to find slime mold? Give four salient features of slime mold.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "3a",
+"text": "The two strands of DNA are not identical but are complementary. Give reasons. Also explain double helical structure of DNA molecule.",
+"marks": "8"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "3b",
+"text": "How do bacteriophages reproduce? Explain lytic and lysogenic cycle in detail.",
+"marks": "5"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "4a",
+"text": "Below is a reaction of Calvin cycle: CO2 + Ribulose biphosphate → 3 Phospho glycerate. Which enzyme catalyses this reaction? Where does this reaction take place in plants? Explain next two phases of Calvin cycle.",
+"marks": "8"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "4b",
+"text": "Explain different modes of sexual reproduction in fungi. Also draw a labelled diagram of life cycle of flowering plant.",
+"marks": "5"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "5a",
+"text": "Explain the conducting system of the heart? Why cardiac muscles are said to be myogenic?",
+"marks": "8"
+},
+{
+"year": 2023,
+"paper": "2023 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "5b",
+"text": "How the structure of small intestine is adapted for absorption of digested products? Explain.",
+"marks": "5"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(i)",
+"text": "A person is given vaccine of COVID. This is an example of:",
+"options": [
+"Artificial Active immunity",
+"Natural Active immunity",
+"Artificial Passive immunity",
+"Natural Passive immunity"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Which structure is the genetic material of the virus? (bacteriophage diagram)",
+"options": [
+"II",
+"III",
+"IV",
+"I"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "Advantages to life on land for early amphibians included:",
+"options": [
+"Greater temperature variation",
+"More food and no predation",
+"Less O2 in the air than water",
+"More food and more predation"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "A group of ribosomes attached to mRNA is known as:",
+"options": [
+"Glyoxisomes",
+"Polysomes",
+"Lysosomes",
+"Peroxisomes"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Which of the following pair is mismatched?",
+"options": [
+"Fat – lipids",
+"Amino acid – protein",
+"Starch – nucleic acid",
+"Sugar – carbohydrate"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "What can be found in both DNA and messenger RNA?",
+"options": [
+"Sugar – phosphate chain",
+"Ribose",
+"Thymine",
+"Double helix structure"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "The compound that enters Kreb's cycle from glycolysis is:",
+"options": [
+"Oxaloacetate",
+"Pyruvic acid",
+"Acetyl-CoA",
+"Citric acid"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Mesosomes are infolding of the cell membrane and are involved in:",
+"options": [
+"Protein synthesis",
+"RNA synthesis",
+"Metabolism",
+"DNA replication"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Chitin is found in the cell wall of fungi, which is also found in exoskeleton of:",
+"options": [
+"Echinoderms",
+"Molluscs",
+"Chordates",
+"Arthropods"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(x)",
+"text": "The process illustrated in the figure (spore and hyphae) is called:",
+"options": [
+"Fertilization",
+"Germination",
+"Host invasion",
+"Photosynthesis"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "In spermatophyte, seed is formed from:",
+"options": [
+"Ovary",
+"Anther",
+"Embryo sac",
+"Ovule"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Which of the following pair of words are correctly matched?",
+"options": [
+"Scraping algae – siphon",
+"Predation – tentacle",
+"Nephridia – gizzard",
+"Filter feeding – radula"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Apical dominance is caused by:",
+"options": [
+"Cytokinin",
+"Ethene",
+"Auxins",
+"Gibberellins"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "A diagram of villus is given. Which labelled part is a vessel of lymphatic system?",
+"options": [
+"II",
+"III",
+"IV",
+"I"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Which heart chamber pumps blood to the lungs? (heart diagram)",
+"options": [
+"2",
+"3",
+"4",
+"1"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "In which of the following blood vessels the blood pressure is highest?",
+"options": [
+"Arteries",
+"Capillaries",
+"Veins",
+"Aorta"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Which of the following cells are destroyed in an AIDS infection?",
+"options": [
+"Helper T cells",
+"B cells",
+"Memory cells",
+"Macrophages"
+]
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(i)",
+"text": "List any three organelles bounded by a single membrane and any three organelles bounded by double membrane.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(ii)",
+"text": "State property of water that allows each of the following to take place. Briefly explain its importance: a. The cooling of skin during sweating b. The survival of fish in ice-covered lake",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(iii)",
+"text": "The graph shows the effect of temperature on the rate of reaction of an enzyme. a. What is indicated by X? b. What is happening in region A? c. What is happening in region B?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(iv)",
+"text": "Briefly explain what will happen if dead bodies are not decomposed by bacteria?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(v)",
+"text": "What will happen if plants are exposed to green light? Explain briefly.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(vi)",
+"text": "How penicillin affects bacterial cell? Describe briefly.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(vii)",
+"text": "Complete the concept map with the following terms: Amoeba, Protozoan, Flagellates, Sporozoans, Ciliates, Paramecium (animal like protists).",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(viii)",
+"text": "List six features of bryophytes which made them to adapt on land.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(ix)",
+"text": "Why many insects are pests to humans when they are larvae but are beneficial when they are adult? Explain briefly.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(x)",
+"text": "Complete concept map: Prototherian, Metatheria, Eutherian, Placenta, Kangaroo, Duckbill platypus (three groups of class Mammalia).",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xi)",
+"text": "Differentiate between: a. Collenchyma and sclerenchyma b. Photoperiodism and Phototropism c. Apoplast pathway and symplast pathway.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xii)",
+"text": "Many animals including humans eat seeds such as beans, peas, peanuts and almonds. Why are seeds a good food source?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xiii)",
+"text": "If stomach fails to produce HCl, how would this affect digestion? If left untreated how could this affect the body as whole?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Describe three functions of digestive system. Write down sequence of organs according to the order in which food passes through them.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xv)",
+"text": "How would chronic diarrhoea affect homeostasis of the body?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xvi)",
+"text": "What type of chemical reaction would be involved in the formation of glucose from starch or glycogen? Explain briefly.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xvii)",
+"text": "Complete the concept map with the given terms: Aorta, Left atrium, Left ventricle, Right atrium, Right ventricle, Lungs (blood moves from vena cava).",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xviii)",
+"text": "A new mother had chicken pox as a child. Why does not her new born child get the disease, even after being exposed to its virus?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xix)",
+"text": "How photosynthetic pigments are arranged in photosystem? Differentiate between the two types of photosystem.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xx)",
+"text": "Differentiate between viruses and viroid. Also give examples.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "3a",
+"text": "What is plasma membrane? Explain in detail fluid mosaic model of plasma membrane.",
+"marks": "8"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "3b",
+"text": "How does body give inflammatory response when tissues are damaged?",
+"marks": "5"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "4a",
+"text": "(i) How does a bacterium reproduce sexually? Briefly explain. (ii) Photosynthesis and respiration are said to be complementary. How are these chemical reactions connected?",
+"marks": "8"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "4b",
+"text": "Describe uses of fungi in genetic engineering and antibiotic production.",
+"marks": "5"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "5a",
+"text": "What does ECG stand for? Explain different phases with the help of labelled diagram.",
+"marks": "8"
+},
+{
+"year": 2023,
+"paper": "2023 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "5b",
+"text": "Compare the osmotic adjustments in different groups of plants in different environments.",
+"marks": "5"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(i)",
+"text": "The bicuspid and tricuspid valves of the heart close during:",
+"options": [
+"Ventricular Diastole",
+"Ventricular Systole",
+"Atrial Systole",
+"Atrial Diastole"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "The component of second line of defense in the following is:",
+"options": [
+"Natural killer cell",
+"Cytotoxic T lymphocyte",
+"Helper T lymphocyte",
+"B lymphocyte"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "Which of the following acts as cell identity markers or name tags just like the sign board of shops?",
+"options": [
+"Nucleoproteins",
+"Nucleic Acid",
+"Lipoproteins",
+"Glycolipids"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Human liver cells are specialized for the detoxification process, because they have abundant number of:",
+"options": [
+"Peroxisome",
+"Lysosome",
+"Ribosome",
+"Glyoxisome"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "They catalyze the breakdown of specific covalent bonds and removal of groups without hydrolysis.",
+"options": [
+"Lyases",
+"Ligases",
+"Transferases",
+"Hydrolases"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Which Hepatitis spreads due to poor sanitation and hygiene?",
+"options": [
+"Hepatitis C",
+"Hepatitis D",
+"Hepatitis A",
+"Hepatitis B"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(x)",
+"text": "The non-nucleated thick walled cell found in the trichome of Nostoc, associated with nitrogen fixation is called:",
+"options": [
+"Haustoria",
+"Sarcinae",
+"Nematocyst",
+"Heterocyst"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "The locomotory organ parapodia and setae are present on the body of:",
+"options": [
+"Annelids",
+"Echinoderms",
+"Nematods",
+"Mollusks"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Which one of the following DOES NOT pertain to deuterostomes?",
+"options": [
+"Enterocoelom",
+"Echinoderms",
+"Radial Cleavage",
+"Blastopore-Mouth"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "What happen to a cell when it is placed in a hypotonic solution?",
+"options": [
+"Cell shrinks due to exosmosis",
+"Cell gets flaccid",
+"Cell gets turgid",
+"Cell gets plasmolysed"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "All of the following are secondary meristems EXCEPT:",
+"options": [
+"Vascular Cambium",
+"Apical Meristem",
+"Intercalary Meristem",
+"Cork Cambium"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "These cells are associated with lowering of pH in the stomach.",
+"options": [
+"Zymogen Cells",
+"Chief Cells",
+"Goblet Cells",
+"Parietal Cells"
+]
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(i)",
+"text": "Why are lysosomes called autophagosomes?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(ii)",
+"text": "Differentiate microtubules and intermediate filaments in term of diameter, protein type and function in the cell.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(iii)",
+"text": "Stereoisomers are isomers that differ in their H and OH group orientation. a. What are enantiomers? b. Draw the structure of D and L-glucoses.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(iv)",
+"text": "Explain the given graph (rate of reaction against substrate concentration).",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(v)",
+"text": "Give any three carbohydrate digesting enzymes with their substrate and product.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(vi)",
+"text": "Write down any three differences between cyclic and non-cyclic photophosphorylation.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(vii)",
+"text": "Classify viruses on the basis of their genome.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(viii)",
+"text": "How slime layer and capsule increase the disease causing ability of bacteria?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(ix)",
+"text": "Normal bacterial flora in human body is a blessing. Explain briefly.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(x)",
+"text": "Why plants and green algae are considered monophyletic?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(xi)",
+"text": "Summarize the evolution of many veined leaf in plants.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(xii)",
+"text": "Give any three differences between cartilaginous and bony fishes.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(xiii)",
+"text": "State the adaptation in plants to cope with high temperature stress.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(xiv)",
+"text": "(a) What is ascent of sap? (b) Enlist the forces that are responsible for ascent of sap in plants.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(xv)",
+"text": "Basidiomycota is a class in Fungi: (a) Why is Basidiomycota called club fungi? (b) Write any two differences between Basidiomycota and Ascomycota.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(xvi)",
+"text": "Demonstrate the swallowing reflex in human.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(xvii)",
+"text": "What major functions are performed by large intestine?",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(xviii)",
+"text": "Draw the pulmonary circuit circulation.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(xix)",
+"text": "Outline the events of inflammatory responses in case a pin has broken the skin.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Short",
+"number": "2(xx)",
+"text": "State the natural and artificial active immunity.",
+"marks": "3"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Long",
+"number": "3a",
+"text": "Describe the structural components and roles of lymphatic system in human.",
+"marks": "7"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Long",
+"number": "3b",
+"text": "How is six carbon sugar converted into two molecules of 3-C compounds? Explain. Also draw diagram.",
+"marks": "6"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Long",
+"number": "4a",
+"text": "How is organic food translocated in vascular plants? Explain. Also draw diagram.",
+"marks": "7"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Long",
+"number": "4b",
+"text": "Write down the general characteristics and different sub-classes of Mammalia.",
+"marks": "6"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Long",
+"number": "5a",
+"text": "Explain the life cycle of flowering plant showing its Diploid and Haploid stages. Also draw diagram.",
+"marks": "7"
+},
+{
+"year": 2023,
+"paper": "2023 Second Session",
+"version": "Second Session",
+"type": "Long",
+"number": "5b",
+"text": "Justify the significance of amino acid sequence in proteins, taking the example of sickle cell anaemia.",
+"marks": "6"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(i)",
+"text": "The diagram represents a neutral lipid: a. Name the components X and Y. b. Name type of bond between X and Y. c. Why this molecule is called neutral lipid?",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(i) OR",
+"text": "Complete the table with reference to bacterial cell wall: Porins, Peptidoglycans, Thickness in Gram-negative and Gram-positive bacteria.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(ii)",
+"text": "What are mesophytes? How they adapt to their environment? (Any four adaptions)",
+"marks": "1+2"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "What are evolutionary adaptations in echinoderms regarding digestion, respiration and nervous system?",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(iii)",
+"text": "Differentiate between primary and secondary growth. (Any three differences)",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "Differentiate between Mitochondria and Chloroplasts. (Any three differences)",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(iv)",
+"text": "How does natural killer cell kill 'cells infected by bacteria' and 'cancerous cells'?",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "Laboratory manufactured sugars are not metabolized by enzymes in body. Justify.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(v)",
+"text": "How does pH affect the rate of an enzyme action? Compare the optimum pH for trypsin and papain.",
+"marks": "2+1"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(v) OR",
+"text": "How does temperature affect activities of RuBisCO?",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(vi)",
+"text": "Complete the table: Mode of Nutrition, Cell wall composition, Presence of centriole in Animal, Plant and Fungus.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "A student accidentally got a small cut on finger in lab. What series of events would occur as inflammatory response to this injury?",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(vii)",
+"text": "Draw the structure of an antibody. Label its parts. Write their specific roles.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Draw an outline of Calvin cycle mentioning substrates and products of each step.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(viii)",
+"text": "a. Why the Human Immunodeficiency Virus is called so? b. Name two opportunistic diseases caused by HIV. c. Name any two enzymes present in HIV core.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "a. Why bryophytes are called amphibious plants? b. Write any two distinguishing features of bryophytes.",
+"marks": "1+2"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(ix)",
+"text": "How does development of protostomes and deuterostomes differ in cleavage, coelom formation and blastopore fate?",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "Draw and label the steps of lysogenic cycle of bacteriophage.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(x)",
+"text": "How does blood circulation occur between heart and kidneys? Elaborate the answer.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(x) OR",
+"text": "What is feedback inhibition in enzymes? Elaborate with a proper example.",
+"marks": "1+2"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xi)",
+"text": "Enlist the parts of large intestine. Also write the specific roles of large intestine.",
+"marks": "1+2"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "What is photoperiodism? How does it affect short day and long day plants? Give one example of each.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xii)",
+"text": "Briefly explain Racemose and Cymose types of inflorescence.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "What is Mycorrhizae? Name and differentiate between its two types.",
+"marks": "1+2"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Name the parts of a bacterial flagellum. Also write their structures.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "Briefly describe any three benefits of bacterial flora of humans.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Complete the table: Group, Character, Example (whisk fern; jointed stem; Adiantum).",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Short",
+"number": "2(xiv) OR",
+"text": "Gametophyte of ferns is shown in the diagram: a. What is other name for this structure? b. Label parts A and B. c. How does gametophyte of ferns differ from other plants' gametophytes?",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "3a",
+"text": "Explain the components and mechanism of electron transport chain in mitochondria. Also draw the flow sheet.",
+"marks": "4+2"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "3b",
+"text": "Describe general characteristics of class Mammalia.",
+"marks": "6"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "4a",
+"text": "Describe the role of Lysosomes in Autophagy, intracellular digestion and autolysis. (Diagram is not required)",
+"marks": "3+2+2"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "4b",
+"text": "Explain the structure and role of different components of conducting system of human heart.",
+"marks": "4+3"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "5a",
+"text": "Write down general characteristics of polysaccharides. Describe characteristics and molecular structure of starch and cellulose.",
+"marks": "2+2+2"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "5b",
+"text": "Explain the mechanisms of pathways taken by water to reach xylem tissue in plants.",
+"marks": "6"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "6a",
+"text": "Explain development of male and female gametophytes in flowering plants. Also draw life cycle of a flowering plant.",
+"marks": "2+3+2"
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "Long",
+"number": "6b",
+"text": "Outline the structure of pancreas and explain its role as an exocrine gland.",
+"marks": "2+5"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(i)",
+"text": "Elaborate the role of peroxisomes in plant and animal cells.",
+"marks": "2+1"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(i) OR",
+"text": "Relate variety of proteins of plasma membrane with their respective roles. (Any three)",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(ii)",
+"text": "Illustrate the formation of glycosidic bonds in: a. Sucrose b. Maltose",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "Illustrate the process of non-cyclic photophosphorylation with labelling.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(iii)",
+"text": "Justify the significance of amino acid sequence by explaining example of sickle cell haemoglobin.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "Outline the process of C4 photosynthesis in a flow chart.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(iv)",
+"text": "How do oxidoreductases, hydrolases and lyases work? Also give one example of each group.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "How does endospore formation occur in bacteria? How does it help bacteria to withstand unfavorable conditions?",
+"marks": "2+1"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(v)",
+"text": "Describe steps of lytic cycle of bacteriophage.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(v) OR",
+"text": "Explain pathogenic role of fungi in human with their symptoms. (Any three)",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(vi)",
+"text": "A person was bitten by snake. Antivenom was injected. a. How does antivenom work? b. Why was passive immunity preferred?",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "A bacterium is shown in the diagram: a. Name the structures P and R. b. Write chemical composition of Q. c. Name the process by which bacteria reproduces asexually.",
+"marks": "1x3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(vii)",
+"text": "T-cells are involved in specific defence. Name any three types of T-cells with their specific roles.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Write about evolutionary adaptations in phylum arthropoda regarding respiration, excretion and nervous system.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(viii)",
+"text": "Briefly explain the flow of blood through heart as regulated by valves.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "Write down steps of swallowing action of bolus in oral cavity.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(ix)",
+"text": "a. How does temperature affect rate of an enzyme catalyzed reaction? b. Compare optimum temperature of enzymes in human and thermophilic bacteria in a graph.",
+"marks": "2+1"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "Name any three groups of Protista with one salient feature and example of each group.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(x)",
+"text": "In TACT theory of ascent of sap, how transpiration and adhesion help in process?",
+"marks": "2+1"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(x) OR",
+"text": "Name and explain two hypotheses for evolution of single veined leaves.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xi)",
+"text": "Complete the table: Phylum, Distinguishing character, Example (Cnidarian; metameric segmentation; Snail).",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "Life cycle of fern is shown in diagram: a. Name generations P and Q. b. Which processes are shown by X and Y? c. Which generation is dominant in ferns?",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xii)",
+"text": "Write causative agent of cotton leaf curl disease. Also write symptoms and treatment of disease.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "Write down the mechanism of translocation in plants.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xiii)",
+"text": "What are xerophytes? Enlist any four adaptations for their habitat. Also give example.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "How is dermis of skin involved in first line of defence?",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Name two growth promoter and one growth inhibitor in plants with one major effect of each on plant body.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Short",
+"number": "2(xiv) OR",
+"text": "Write mechanism of irreversible non-competitive enzyme inhibition with an example.",
+"marks": "3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "3a",
+"text": "Spermatophytes are seeded plants. How did seeds evolve?",
+"marks": "6"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "3b",
+"text": "How are influx and efflux of potassium ions involved in regulating opening and closing of stomata? Explain in detail.",
+"marks": "3+3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "4a",
+"text": "Explain mechanical and chemical digestion in human stomach.",
+"marks": "2+5"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "4b",
+"text": "Describe the structure and functions of Golgi complex. Also draw its diagram.",
+"marks": "2+4+1"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "5a",
+"text": "Give a detailed account of general characteristics of class Aves.",
+"marks": "6"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "5b",
+"text": "Explain steroids and prostaglandins as important group of lipids. Describe their roles in living organisms.",
+"marks": "3+3"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "6a",
+"text": "Bacteria show para sexuality. Explain transduction and transformation. Also draw diagrams showing processes.",
+"marks": "5+2"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "Long",
+"number": "6b",
+"text": "What is an electro cardio gram? Explain its different components. Also draw a neat sketch.",
+"marks": "1+5+1"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(i)",
+"text": "When energy flows from one trophic level to the next, the amount of energy lost is about:",
+"options": [
+"10%",
+"50%",
+"90%",
+"100%"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "The main function of progesterone in human female reproductive system is:",
+"options": [
+"Ovulation",
+"Follicle development",
+"Endometrium development",
+"Implantation of embryo"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "When RNA polymerase binds to promoter for transcription, the unit which detaches from it is:",
+"options": [
+"α (Alpha)",
+"β (Beta)",
+"γ (Gamma)",
+"σ (Sigma)"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "The stem cells which can differentiate into few cell types are:",
+"options": [
+"Totipotent",
+"Unipotent",
+"Pluripotent",
+"Oligopotent"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "The protein present in tendons and ligaments is:",
+"options": [
+"Casein",
+"Keratin",
+"Elastin",
+"Fibrinogen"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "The compound malonate is competitive inhibitor of:",
+"options": [
+"Fumarate",
+"Succinate dehydrogenase",
+"Histidine decarboxylase",
+"Succinic acid"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "The condition in which centromere of a chromosome is located slightly away from the center is termed as:",
+"options": [
+"Acrocentric",
+"Sub metacentric",
+"Telocentric",
+"Metacentric"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Which fungus is poisonous?",
+"options": [
+"Agaricus",
+"Morchella",
+"Aspergillus",
+"Amanita"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Hepatitis-D is caused by:",
+"options": [
+"Bacteria",
+"Virus",
+"Prions",
+"Viroids"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Bark is produced by:",
+"options": [
+"Cork cambium",
+"Lateral meristem",
+"Apical meristem",
+"Intercalary meristem"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "The sex linked traits which are more common in males than female are:",
+"options": [
+"Autosomal recessive",
+"Y-linked dominant",
+"X-linked dominant",
+"X-linked recessive"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "The organism having Chlorophyll-a, Phycocyanin and Heterocyst may be a/an:",
+"options": [
+"Bacterium",
+"Cyanobacterium",
+"Fungus",
+"Alga"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Which of the following structure is common to all chordate embryo?",
+"options": [
+"Placenta",
+"Notochord",
+"Vertebral column",
+"Lungs"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Which of the following is an example of homologous organs?",
+"options": [
+"Wing of an insect and a bird",
+"Forelimb of a bat and a human",
+"Wing of an insect and a bat",
+"Gills of fish and lungs of mammals"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(i)",
+"text": "How does Golgi complex play role in Cell secretion and Cell division?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(i) OR",
+"text": "Compare the characteristics of Cofactors of enzymes with one example of each.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(ii)",
+"text": "Write any three main features of Bryophytes.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "Enlist any three physical methods used to control bacteria with their mechanisms.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(iii)",
+"text": "Justify the statement \"Water is a universal solvent\".",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "Endospore formation is a mechanism in bacteria to survive under unfavorable conditions. Justify.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(iv)",
+"text": "List the Accessory glands associated with male reproductive system with their respective locations.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "What is incomplete dominance? Explain with a suitable example.",
+"marks": "1+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(v)",
+"text": "Why and how cyclic Photophosphorylation occurs in light reactions?",
+"marks": "1+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(v) OR",
+"text": "Write steps of lytic cycle in bacteriophage.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(vi)",
+"text": "What is mycorrhiza? Differentiate between its types.",
+"marks": "1+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "What is point mutation? How it causes sickle cell anaemia?",
+"marks": "1+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(vii)",
+"text": "Compare apoplast and symplast pathways involved in uptake of water by roots in plants.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Molecular biology provides evidence of evolution. Justify the statement with reference to any three examples.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(viii)",
+"text": "Write about de-nitrification and assimilation processes in nitrogen cycle.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "Write about the structure and functions of ovary and oviduct in female reproductive system.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(ix)",
+"text": "What is Y-linked inheritance? How these traits are transmitted? Also give two examples.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "Name and briefly explain Growth Phases of bacteria. (Any three)",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(x)",
+"text": "Complete the table with reference to enzymes: mechanism of action and example for Hydrolases, Lyases and Cytochrome oxidase.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(x) OR",
+"text": "Coat color in Labrador retriever shows epistasis. If a black (BbEe) and a chocolate (bbEe) Labrador retrievers are crossed: a. Show genotypes and phenotypes of offspring(s). b. Calculate the probability of black and yellow coat color.",
+"marks": "2+1"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(xi)",
+"text": "Illustrate the conversion of pyruvic acid to acetyl CoA as link reaction between glycolysis and Krebs cycle.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "Interpret the results of Meselson and Stahl experiment when they grew bacteria in N15 and then in N14 medium for 0, 20 and 40 minutes.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(xii)",
+"text": "Write difference in flower, stem and seed of dicots and monocots.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "Name any three enzymes with their functions involved in DNA replication.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Elaborate the endosymbiont theory regarding evolution of chloroplast and mitochondria.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "How is maltose different from sucrose in glycosidic linkage, monosaccharide units and specific role?",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(xiv)",
+"text": "What are the limitations of Lamarckism?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Short",
+"number": "2(xiv) OR",
+"text": "Write characteristics of angiosperms with reference to vascular tissues and alternation of generation.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Long",
+"number": "3a",
+"text": "Explain the steps of life cycle of Human Immunodeficiency Virus (HIV). Also draw its life cycle.",
+"marks": "5+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Long",
+"number": "3a OR",
+"text": "Explain different stages of xerarch succession on bare rock starting from lichens to flowering plants.",
+"marks": "7"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Long",
+"number": "4a",
+"text": "Explain translation process starting from initiation complex till termination. Also draw diagram of initiation complex and elongation steps.",
+"marks": "2+2+1+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Long",
+"number": "4a OR",
+"text": "How electrons move through electron transport chain till they reach final acceptor? Explain. Draw diagram of electron transport chain.",
+"marks": "5+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Long",
+"number": "5a",
+"text": "Describe the pathways involved in moving signals from outside to inside the cell with their diagrams.",
+"marks": "4+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Long",
+"number": "5a OR",
+"text": "Elaborate the structures and roles of steroids and prostaglandins as important group of lipids.",
+"marks": "3+3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Long",
+"number": "6a",
+"text": "Explain the mechanism of photoperiodism.",
+"marks": "6"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, B)",
+"version": "New curriculum, set B",
+"type": "Long",
+"number": "6a OR",
+"text": "Write three distinguishing characteristics and one example of each of the phylum Cnidaria, Arthropoda and Mollusca.",
+"marks": "2x3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(i)",
+"text": "In tRNA molecule, the main function of middle loop is to:",
+"options": [
+"Bind enzyme to modify activity",
+"Recognize codon on mRNA",
+"Recognize binding site on ribosome",
+"Attach amino acid to CCA"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Prostaglandins are derivatives of:",
+"options": [
+"Amino acids",
+"Steroids",
+"Arachidonic acid",
+"Nucleic acids"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Which enzymes break specific covalent bonds without hydrolysis?",
+"options": [
+"Oxidoreductases",
+"Hydrolases",
+"Transferases",
+"Lyases"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Viroids cause:",
+"options": [
+"Hepatitis A",
+"Hepatitis B",
+"Hepatitis C",
+"Hepatitis D"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Type of flagella arrangement shown in bacteria is:",
+"options": [
+"Lophotrichous",
+"Peritrichous",
+"Amphitrichous",
+"Monotrichous"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Genetic material moves from donor to recipient bacterium in:",
+"options": [
+"Binary fission",
+"Conjugation",
+"Transduction",
+"Transformation"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Mutualistic fungi which grows between root cells of plants and does not penetrate cells is:",
+"options": [
+"Lichens",
+"Endomycorrhiza",
+"Ectomycorrhiza",
+"Epiphytes"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Growth movements shown by climbing plants with a supporting structure is:",
+"options": [
+"Phototropism",
+"Geotropism",
+"Thigmotropism",
+"Chemotropism"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "During unwinding of DNA double helix, the hydrogen bonds between base pairs are broken by enzyme:",
+"options": [
+"Helicase",
+"Primase",
+"Polymerase",
+"Gyrase"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Radial symmetry and water vascular system are found in phylum:",
+"options": [
+"Hemichordata",
+"Echinodermata",
+"Chordata",
+"Vertebrata"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Uterine lining in female starts breaking due to less concentration of:",
+"options": [
+"Progesterone",
+"Estrogen",
+"Luteinizing hormone",
+"FSH"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "A forest was completely destroyed by fire. After about hundred year, a new forest was evolved. The type of succession shown is:",
+"options": [
+"Primary and xerarch",
+"Secondary and xerarch",
+"Primary and hydrarch",
+"Secondary and hydrarch"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Holandric traits show all of the following characteristics EXCEPT:",
+"options": [
+"Sons of affected father are affected",
+"Show Y-linked inheritance",
+"Porcupine man is an example",
+"Daughters of affected father are carriers"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "The structures which help bacteria to survive under unfavorable conditions are:",
+"options": [
+"Flagella and pili",
+"Pili and plasmid",
+"Endospores and akinetes",
+"Flagella and heterocyst"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(i)",
+"text": "The diagram shows the section through testis: a) Identify the parts A and B. b) Write functions of C and D. c) What is the function of inhibin hormone in males?",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(i) OR",
+"text": "Write the major points of theory of natural selection. (Any three)",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(ii)",
+"text": "Compare any three adaptations for osmotic adjustments in hydrophytes and mesophytes.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "Why post-transcriptional modifications occur in eukaryotic mRNA? Summarize the changes which occur during mRNA processing.",
+"marks": "1+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(iii)",
+"text": "Write about the structure of prions. Enlist two diseases caused by them.",
+"marks": "2+1"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "Write any three distinguishing characteristics of vascular plants.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(iv)",
+"text": "What are the homologous organs? Write an example. Which type of evolution is caused by them?",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "Write any three chemical methods with their mechanisms used to control bacteria.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(v)",
+"text": "Complete the table: Group, Character, Example for Bryophytes, Seedless plants and Rose.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(v) OR",
+"text": "Name the type of pattern of sex determination in humans. Also write mechanism of sex determination in man.",
+"marks": "1+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(vi)",
+"text": "Write the difference between leaf, seed and root of monocots and dicots.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "Write down any three roles of smooth endoplasmic reticulum in a cell.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(vii)",
+"text": "Peroxisomes are more abundant in liver cells. Justify.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Outline the process of non-cyclic photophosphorylation with the help of a labelled flow sheet.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(viii)",
+"text": "The diagram shows molecule of Lecithin: a) Identify parts A, B, C and D. b) Mention the polarity of E and F.",
+"marks": "2+1"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "Following is the diagram of HIV: a) Identify the parts A, B and C. b) Write the functions of protein gp41, gp120 and enzyme integrase in HIV.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(ix)",
+"text": "Differentiate between absorption spectrum of Chlorophyll-a, b and Carotenoids.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "How can a virus survive under unfavorable conditions outside the host?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(x)",
+"text": "Justify that O-negative persons are universal donors and AB-positive are universal recipients of blood.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(x) OR",
+"text": "How is photosynthesis in Cyanobacteria different from Bacteria? (any three differences)",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(xi)",
+"text": "How are Starch and Glycogen different from each other although both are polysaccharides?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "Why Lysosomes are also called suicidal bags?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(xii)",
+"text": "Enlist any three fungal diseases in humans with one symptom each.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "Name the types of chromosomes on the basis of position of centromere mentioning its location in each type. (Any three)",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Write about the structure and function of each of the three layers of uterus.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "How evolution of Giraffe neck can be explained on the basis of Lamarckism?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Write down the sources of mutagens with their examples. (Any three)",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Short",
+"number": "2(xiv) OR",
+"text": "Name any three main greenhouse gases and their sources of emission.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Long",
+"number": "3a",
+"text": "Explain Meselson-Stahl experiment and results to prove that DNA replication is semi conservative. Also draw the diagram.",
+"marks": "3+2+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Long",
+"number": "3a OR",
+"text": "Explain how the movement of protons across mitochondrial membrane is involved in ATP synthesis. Also draw diagram showing movement of electrons.",
+"marks": "5+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Long",
+"number": "4a",
+"text": "Describe Nitrogen Fixation, Ammonification and Nitrification stages involved in Nitrogen cycle. Also draw labelled Nitrogen cycle flow sheet.",
+"marks": "5+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Long",
+"number": "4a OR",
+"text": "Explain mechanism of enzyme action through 'induced fit' and 'lock and key' models.",
+"marks": "4+3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Long",
+"number": "5a",
+"text": "Epistasis is different from dominance. Explain with the example of coat color in Labrador retriever.",
+"marks": "6"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Long",
+"number": "5a OR",
+"text": "Identify and explain the properties of water which enable it to: a) Act as temperature stabilizer b) Help organisms to live in warm environment c) Help organisms to live under ice",
+"marks": "2x3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Long",
+"number": "6a",
+"text": "Describe the components of theory explaining the ascent of sap in plants. Also draw the diagram.",
+"marks": "4+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (New, D)",
+"version": "New curriculum, set D",
+"type": "Long",
+"number": "6a OR",
+"text": "Write three distinguishing characteristics and one example of each of the phylum Porifera, Platyhelminthes and Annelida.",
+"marks": "2x3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Pick the organelle which is NOT membrane bounded:",
+"options": [
+"Mitochondria",
+"Endoplasmic reticulum",
+"Nucleolus",
+"Lysosome"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "Five cornered ring in mono-saccharides is generally known as:",
+"options": [
+"Furanose",
+"Pyranose",
+"Thiophenose",
+"Aldose"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Vitamin-A is an example of:",
+"options": [
+"Steroids",
+"Terpenes",
+"Neutral lipid",
+"Phospholipid"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Which one of these is NOT the product of light reaction?",
+"options": [
+"Oxygen",
+"NADPH",
+"ATP",
+"Glucose"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "The TCA cycle starts with the condensation of oxaloacetate with:",
+"options": [
+"Citrate",
+"Acetyl group",
+"Ethanol",
+"Pyruvate"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "In ECG strip QRS represents:",
+"options": [
+"Atrial depolarization",
+"Ventricular depolarization",
+"Atrial repolarization",
+"Ventricular repolarization"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "They mainly kill cancerous and virally infected cells in body:",
+"options": [
+"B-lymphocytes",
+"T-lymphocytes",
+"Macrophages",
+"Natural killer cells"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "People were vaccinated all over the world in order to keep them safe against the covid virus. It is an example of:",
+"options": [
+"Natural active immunity",
+"Natural passive immunity",
+"Artificial active immunity",
+"Artificial passive immunity"
+]
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(i)",
+"text": "Which organelle removes old and damaged mitochondria from cell? Give its name, and briefly explain the process.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(i) OR",
+"text": "Separate the following mono saccharides as aldo and keto sugar: Ribulose, Glucose, Fructose, Ribose, Dihydroxyacetone, Glyceraldehyde.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ii)",
+"text": "Name the three types of cytoskeletal proteins, their diameter and one function in the cell.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "Give the distinctive features of apicomplexan group. Write one example of the group.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iii)",
+"text": "Where is the glyoxisome organelle found? State its role in those cell where it is found.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "Name the nucleosides and nucleotides found in DNA.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iv)",
+"text": "Why pepsinogen is secreted by stomach cells in inactive form? How it is activated then?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "Depict the reaction of alcoholic fermentation done by yeast cell.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(v)",
+"text": "How chemiosmosis is done in chloroplast?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(v) OR",
+"text": "Why opportunistic diseases often attack the AIDS patients? Give any two examples of such diseases.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vi)",
+"text": "Is virus living or non-living? Justify your answer with reason.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "Differentiate between bacteria and cyanobacteria in terms of their photosynthetic properties.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vii)",
+"text": "Suggest the appropriate name for the following bacteria according to their flagella distribution.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Complete the table related to inhibitors: name of inhibitor, competitive or non-competitive, name of enzyme inhibited (Melonate, Cyanide).",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(viii)",
+"text": "Justify the names of slime molds and water molds. Give one example of each group.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "Give any three differences between naked seed plants and enclosed seed plants.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ix)",
+"text": "The three amino acids given in diagram are glycine, alanine and serine. Display the peptide bonds in them to make a tripeptide molecule.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "Name the parts A and B of the given plant. Write one difference between the two parts.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(x)",
+"text": "What are the acoelomate, pseudocoelomate and coelomate animals? Mention at least one animal each belonging to each group.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(x) OR",
+"text": "How the plants living in saline soil osmoregulate?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xi)",
+"text": "What advancements are shown by reptile over amphibians?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "Classify the plants on the basis of photo period and give one example of each class.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xii)",
+"text": "Enlist human teeth, in their correct order with their function.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "Outline the inflammatory response of body when skin is pricked.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Mention the different parts of conduction system of heart with their accurate order.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "Which blood cell is called antigen presenting cell? Why antigen presenting cell is important in immune response?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Differentiate cell mediated immunity from humoral immunity.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiv) OR",
+"text": "Make the flow chart of pulmonary circuit.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "3a",
+"text": "Explain the detail structure of chloroplast, and show arrangement of photosynthetic pigment in it. Draw only label sketch of C3 cycle.",
+"marks": "4+3"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "3a OR",
+"text": "What is lymph? How lymph is returned back to blood? Explain the detailed structures of lymphatic system.",
+"marks": "1+2+4"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "4a",
+"text": "How stomach function is regulated by nervous and endocrine systems? Explain the different types of gastric gland cells and their role in chemical digestion of food in stomach. (Do not draw stomach diagram)",
+"marks": "3+4"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "4a OR",
+"text": "Explain the life cycle of fern plant. Show the alternation of generation with the help of diagram.",
+"marks": "5+2"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "5a",
+"text": "Explain pressure flow mechanism that describe the translocation of organic solutes in plants.",
+"marks": "6"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "5a OR",
+"text": "Write any two general characteristics of class zygomycetes. Explain the method of sexual and asexual reproduction in rhizopus. Draw diagram.",
+"marks": "2+4+1"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "6a",
+"text": "Explain the mechanism of photoperiodism with reference to the inter conversion of phytochromes in flowering plants.",
+"marks": "6"
+},
+{
+"year": 2025,
+"paper": "2025 1st Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "6a OR",
+"text": "Write down the general characteristics of pouched and placental mammals and give their examples.",
+"marks": "6"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(i)",
+"text": "The control center of the cell is:",
+"options": [
+"Mitochondria",
+"Nucleus",
+"Ribosome",
+"Chloroplast"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Which of the following is NOT a carbohydrate?",
+"options": [
+"Glucose",
+"Starch",
+"Hemoglobin",
+"Cellulose"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "Which polysaccharide serves as the main structural component in plant cell walls?",
+"options": [
+"Starch",
+"Cellulose",
+"Glycogen",
+"Chitin"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Which model explains enzyme action by showing a change in the active site to fit the substrate?",
+"options": [
+"Michaelis-Menten Model",
+"Lock and Key Model",
+"Induced Fit Model",
+"Transition State Model"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Which of the following best describes the role of ATP synthase in cellular respiration?",
+"options": [
+"Splits glucose into pyruvate",
+"Transfers electrons along ETC",
+"Utilizes proton gradient to form ATP",
+"Transfers acetyl group to oxaloacetate"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "HIV primarily attacks which type of human cells?",
+"options": [
+"Red blood cells",
+"B cells",
+"T-helper lymphocytes",
+"Platelets"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Which structure is present in bacteria for movement?",
+"options": [
+"Pili",
+"Capsule",
+"Flagellum",
+"Cilia"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Mycorrhiza represents which type of ecological relationship?",
+"options": [
+"Parasitism",
+"Commensalism",
+"Competition",
+"Mutualism"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Which group of plants is characterized by the absence of vascular tissue?",
+"options": [
+"Pteridophytes",
+"Gymnosperms",
+"Angiosperms",
+"Bryophytes"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Which plant tissue is responsible for the transport of sugars?",
+"options": [
+"Phloem",
+"Xylem",
+"Collenchyma",
+"Sclerenchyma"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Which phylum is characterized by a water vascular system used in locomotion and feeding?",
+"options": [
+"Annelida",
+"Arthropoda",
+"Mollusca",
+"Echinodermata"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Which hormone regulates the development of male secondary sexual characteristics?",
+"options": [
+"Testosterone",
+"Progesterone",
+"Estrogen",
+"FSH"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "The semi-conservative model of DNA replication was experimentally proven by:",
+"options": [
+"Watson and Crick",
+"Hershey and Chase",
+"Meselson and Stahl",
+"Griffith"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "The presence of wings in bats and insects, used for flight but with different structural origins, is an example of:",
+"options": [
+"Homologous structures",
+"Analogous structures",
+"Vestigial structures",
+"Adaptive radiation"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Animals in which blastopore develops into mouth are called:",
+"options": [
+"Pseudocoelomates",
+"Acoelomates",
+"Protostomes",
+"Chordates"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(i)",
+"text": "How mitochondria developed according to endosymbiont theory? Briefly explain.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(i) OR",
+"text": "Draw ultrastructure of an animal cell and label three organelles which are present only in animal cell.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(ii)",
+"text": "Compare amylose starch with amylopectin on the basis of structures, linkage and solubility.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "Briefly describe the composition and role of 'capsule' in bacterial cell.",
+"marks": "2+1"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(iii)",
+"text": "Distinguish between saturated and unsaturated fatty acids with examples.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "What are three types of cofactors? Give one example of each.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(iv)",
+"text": "Identify the role of active site of enzyme. Also mention its component parts.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "Briefly explain hormonal control of sperm production in negative feedback system.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(v)",
+"text": "Briefly explain importance of competitive inhibitors.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(v) OR",
+"text": "Complete the table: specimen (Rhynia, Lycopodium, Equisetum), name of sub-division, one special characteristic.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(vi)",
+"text": "Briefly explain three steps of oxidation of pyruvate into acetyl CoA.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "Why are the chances of a husband and wife having either a boy or a girl 50:50?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(vii)",
+"text": "Complete the table: proton jumping site and enzyme involved at Site 1, Site 2 and Site 3 of electron transport chain.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Draw labelled life cycle of HIV.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(viii)",
+"text": "Name three types of enzymes for HIV replication and write role of each.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "What is heat of vaporization? What is its importance for animals?",
+"marks": "1+2"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(ix)",
+"text": "Briefly explain any three prokaryotic features of cyanobacteria.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "Differentiate between incomplete dominance and codominance.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(x)",
+"text": "Illustrate with diagrams three types of rod shape bacteria.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(x) OR",
+"text": "Draw a labeled Calvin cycle.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(xi)",
+"text": "Enlist any six stages of endospore formation in bacteria as a mechanism of survival to withstand unfavourable conditions.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "Classify animals on the basis of body cavity with one example of each.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(xii)",
+"text": "Describe genomic organization of bacteria with respect to circular DNA and plasmids.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "Why post transcriptional modification of mRNA is necessary for eukaryotes? Give at least three reasons.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Write down names and causative agents of any three fungal diseases in man.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "Briefly describe population, community and ecosystem.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Describe any three general features of vascular plants.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Short",
+"number": "2(xiv) OR",
+"text": "Briefly state three sources of mutation with examples.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Long",
+"number": "3a",
+"text": "Explain formation and functions of lysosomes with suitable sketch.",
+"marks": "7"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Long",
+"number": "3a OR",
+"text": "Draw pay off phase of Glycolysis pathway and explain its steps.",
+"marks": "2+5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Long",
+"number": "4a",
+"text": "Explain double helical structure of DNA with suitable sketch as proposed by Watson and Crick.",
+"marks": "5+2"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Long",
+"number": "4a OR",
+"text": "Explain steps of infection process of bacteriophage and replication of bacteriophage in lysogenic cycle.",
+"marks": "3+4"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Long",
+"number": "5a",
+"text": "Explain components of TACT force and its mechanism.",
+"marks": "4+2"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Long",
+"number": "5a OR",
+"text": "Explain four steps of Griffith experiment and conclusions to prove DNA hereditary material.",
+"marks": "4+2"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Long",
+"number": "6a",
+"text": "Explain inheritance of wheat grain colour. Make a suitable checker board as an example of polygenic inheritance.",
+"marks": "3+3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (New)",
+"version": "New curriculum",
+"type": "Long",
+"number": "6a OR",
+"text": "What is greenhouse effect? Explain any five impacts of greenhouse gases on climate change.",
+"marks": "1+5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Resolution power of human naked eye is:",
+"options": [
+"0.1 mm",
+"0.4 cm",
+"0.2 mm",
+"0.2 μm"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Which one of the following is responsible for cyclosis?",
+"options": [
+"Microtubule",
+"Microfilament",
+"Vimentin",
+"Intermediate filament"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "In RNA nitrogen base that takes the place of thymine is:",
+"options": [
+"Adenine",
+"Cytosine",
+"Guanine",
+"Uracil"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Which term includes all others?",
+"options": [
+"Carbohydrate",
+"Starch",
+"Monosaccharide",
+"Polysaccharide"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Which cells of the immune system are responsible for producing antibodies?",
+"options": [
+"T-cells",
+"Macrophages",
+"B-cells",
+"Natural Killer cells (NKCs)"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "The specificity of enzyme is due to their:",
+"options": [
+"Surface configuration",
+"pH",
+"Hydrogen bonding",
+"High molecular weight"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Which structure of the small intestine contains blood capillaries and lacteals for absorption of digested food?",
+"options": [
+"Gastric pits",
+"Villi",
+"Rugae",
+"Duodenum"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "In C3 plants first stable product of photosynthesis during dark reaction is:",
+"options": [
+"PGA",
+"G3P",
+"RUBP",
+"Oxaloacetate"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Which hormone stimulates the secretion of both bile and pancreatic juice?",
+"options": [
+"Gastrin",
+"Secretin",
+"Insulin",
+"Pepsin"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(x)",
+"text": "The HIV primarily infects:",
+"options": [
+"Plasma cells",
+"WBCs",
+"Helper T-cells",
+"RBCs"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Pili are made up of pilin which is:",
+"options": [
+"Carbohydrate",
+"Lipid",
+"Protein",
+"Triglyceride"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "A bacterium with flagella all around is:",
+"options": [
+"Monotrichous",
+"Lophotrichous",
+"Amphitrichous",
+"Peritrichous"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "The feeding stage of a slime mold is called:",
+"options": [
+"Plasmodium",
+"Hyphae",
+"Rhizoids",
+"Mycelium"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Which structure of the heart generates the initial electrical impulse that regulates the heartbeat?",
+"options": [
+"AV node",
+"Bundle of His",
+"Purkinje fibers",
+"SA node"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Whisk ferns belong to group:",
+"options": [
+"Pteropsida",
+"Cycas",
+"Psilopsida",
+"Lycopsida"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Which of the following is deuterostome?",
+"options": [
+"Mollusks",
+"Annelids",
+"Echinoderms",
+"Arthropods"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Which of the following is macronutrient?",
+"options": [
+"Zinc",
+"Boron",
+"Magnesium",
+"Manganese"
+]
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(i)",
+"text": "Differentiate between resolution and magnification with examples.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(i) OR",
+"text": "Briefly explain Condensation and Hydrolysis with examples.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ii)",
+"text": "Compare 'Lock and Key model' and 'Induced Fit model' of enzyme action.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "Compare three differences in cell wall of gram +ve and gram -ve bacteria.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iii)",
+"text": "Why artificial sweeteners cannot be metabolized by enzymes of Human body? Justify.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "Briefly explain any three evolutionary adaptations in class Aves.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iv)",
+"text": "Why is green algae considered as ancestor of plants?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "Classify proteins into globular and fibrous with examples.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(v)",
+"text": "State the three key features that distinguish fungi from other groups.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(v) OR",
+"text": "Briefly explain the effect of temperature on enzyme action. (No graph required)",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vi)",
+"text": "Draw labeled life cycle of ferns.",
+"marks": "2+1"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "Draw and label the phases in bacterial growth curve.",
+"marks": "2+1"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vii)",
+"text": "Differentiate between diploblastic and triploblastic animals with examples.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Briefly describe the types of heterotrophic nutrition in bacteria.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(viii)",
+"text": "Briefly explain TACT mechanism for movement of water in xylem.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "Briefly explain the structure of bacterial flagellum. (No diagram required)",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ix)",
+"text": "Describe briefly any two structural features that increase the surface area of small intestine.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "Describe bacterial endospore formation as an adaptation.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(x)",
+"text": "Briefly explain the coronary circulation.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(x) OR",
+"text": "Briefly state three economic gains of fungus yeast.",
+"marks": "1x3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xi)",
+"text": "Distinguish between natural active immunity and artificial active immunity.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "Briefly explain any three adaptations of bryophytes for terrestrial life.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xii)",
+"text": "Differentiate among acoelomates and coelomates with examples.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "Describe the role of lateral meristems in plant growth.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Briefly explain obesity in terms of its causes and preventions.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "Briefly explain the roles of spleen as a lymphoid organ.",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiv)",
+"text": "What are autoimmune diseases? Give two examples.",
+"marks": "2+1"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiv) OR",
+"text": "How do lysosomes act as Suicidal bags?",
+"marks": "3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "3a",
+"text": "Explain structure and function of mitochondria. Also draw suitable labeled sketch of Mitochondria.",
+"marks": "7"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "3a OR",
+"text": "Draw labelled Calvin Cycle. Explain regeneration of RUBP only.",
+"marks": "4+3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "4a",
+"text": "Explain Lytic and Lysogenic Cycles of bacteriophage. Also draw diagram.",
+"marks": "4+3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "4a OR",
+"text": "Explain the role of the SA node, AV node, AV bundle and Purkinje fibers in the regulation of the heartbeat. Describe how these specialized structures maintain rhythmic contraction of the heart.",
+"marks": "7"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "5a",
+"text": "Differentiate among Osteichthyes and Chondrichthyes.",
+"marks": "3+3"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "5a OR",
+"text": "Explain the movement of water through roots by describing the symplast, apoplast, and vacuolar pathways.",
+"marks": "6"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "6a",
+"text": "Describe in detail any six differences between monocots and dicots with reference to their structural and reproductive features.",
+"marks": "6"
+},
+{
+"year": 2025,
+"paper": "2025 2nd Annual (Old curriculum)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "6a OR",
+"text": "Draw and explain events of inflammatory responses as second line of defence.",
+"marks": "2+4"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Which organelle is responsible for modifying and packaging proteins?",
+"options": [
+"Ribosome",
+"Golgi apparatus",
+"Nucleus",
+"Lysosome"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Cellulose is mainly found in:",
+"options": [
+"Animal cells",
+"Plant cell walls",
+"Fungal cell walls",
+"Bacterial capsules"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "During anaerobic respiration in human muscles, pyruvate is converted into:",
+"options": [
+"Ethanol",
+"Carbon dioxide",
+"Lactic acid",
+"Glucose"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "The minimum energy required to start a chemical reaction is called:",
+"options": [
+"Potential energy",
+"Activation energy",
+"Kinetic energy",
+"Heat energy"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Viruses are classified structurally based on:",
+"options": [
+"Size only",
+"Shape and nucleic acid type",
+"Colour",
+"Habitat"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Which vitamin is commonly produced by intestinal bacteria?",
+"options": [
+"Vitamin A",
+"Vitamin C",
+"Vitamin K",
+"Vitamin D"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Which plant traps insects using sticky leaves?",
+"options": [
+"Nepenthes",
+"Saltwort",
+"Sunflower",
+"Pine"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "A triglyceride molecule is formed by:",
+"options": [
+"One fatty acid and glycerol",
+"One glycerol and three fatty acids",
+"Two fatty acids and one phosphate",
+"Amino acids and glycerol"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Mycorrhiza is an association between:",
+"options": [
+"Bacteria and roots",
+"Algae and fungi",
+"Plants and insects",
+"Fungi and plant roots"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Holozoic nutrition is found in:",
+"options": [
+"Plants",
+"Fungi",
+"Bacteria",
+"Animals"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Example of vascular plant:",
+"options": [
+"Fern",
+"Algae",
+"Moss",
+"Fungi"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Which phylum includes animals with jointed appendages?",
+"options": [
+"Arthropoda",
+"Annelida",
+"Mollusca",
+"Echinodermata"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Polygenic inheritance results in:",
+"options": [
+"Single trait expression",
+"Continuous variation",
+"Dominant traits only",
+"Mutation only"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Menstrual cycle is controlled by:",
+"options": [
+"Enzymes",
+"Vitamins",
+"Minerals",
+"Hormones"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Molecular evidence of evolution is obtained from:",
+"options": [
+"DNA analysis",
+"Embryology",
+"Anatomy",
+"Fossils"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "According to Griffith and Hershey-Chase experiments:",
+"options": [
+"Proteins are hereditary material",
+"DNA is hereditary material",
+"RNA is hereditary material",
+"Lipids carry genetic information"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(i)",
+"text": "Differentiate between smooth and rough endoplasmic reticulum (any three points).",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(i) OR",
+"text": "State any three general characteristics of Whisk Ferns.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(ii)",
+"text": "Classify enzymes on the basis of the substrates they act upon, giving any three examples.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "Outline steps of preparatory phase of glycolysis.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(iii)",
+"text": "Describe any three general characteristics of sponges.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "State three conclusions of Griffith experiments.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(iv)",
+"text": "Describe three effects of amino acid sequence change in haemoglobin.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "Enlist any six stages of HIV life cycle.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(v)",
+"text": "Briefly explain three types of plant movements.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(v) OR",
+"text": "Compare photosynthetic bacteria and chemosynthetic bacteria. (Three points)",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(vi)",
+"text": "Give three characteristics of bryophytes.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "Briefly explain three physical methods to control bacteria.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(vii)",
+"text": "What is meant by minimum temperature? How it affects enzymatic action?",
+"marks": "1+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Draw and briefly explain three events of Endosymbiotic theory.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(viii)",
+"text": "Explain three ways of nitrogen fixation.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "Enlist three advantages of endospore formation.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(ix)",
+"text": "Name three hormones of male reproductive system and write role of each hormone.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "State three events of menstrual phase of menstrual cycle.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(x)",
+"text": "Explain through a cross that incomplete dominance is a deviation from Mendel's law of segregation.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(x) OR",
+"text": "Describe three steps of polypeptide elongation during protein synthesis.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(xi)",
+"text": "State three characteristics which are common in all chordates.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "Name and explain any three diseases caused by fungi in humans.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(xii)",
+"text": "Briefly elaborate three drawbacks of Lamarckism.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "Describe three characteristics of angiosperms, that make them successful land plants.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Differentiate between convergent and divergent evolution. (Three points)",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "State three roles of ATP-Synthetase during chemiosmosis.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Long",
+"number": "3a",
+"text": "Identify the cycle of Bacteriophage and explain its infection and replication in host cell.",
+"marks": "1+3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Long",
+"number": "3a OR",
+"text": "Identify parts A-F in DNA replication process and briefly explain each part.",
+"marks": "6"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Long",
+"number": "4a",
+"text": "Explain the double helical structure of DNA as proposed by Watson and Crick. Also draw diagram.",
+"marks": "4+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Long",
+"number": "4a OR",
+"text": "Explain kinds and general stages of succession.",
+"marks": "3+3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Long",
+"number": "5a",
+"text": "Describe the structure and functions of mitochondria. Also draw suitable figure of mitochondria.",
+"marks": "6"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Long",
+"number": "5a OR",
+"text": "Describe the mechanism involved in opening and closing of stomata by K+ ion influx/efflux theory.",
+"marks": "6"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Long",
+"number": "6a",
+"text": "Draw events of non-cyclic photophosphorylation and explain absorption of light by PS-II and chemiosmotic synthesis of ATP during light reaction.",
+"marks": "2+2+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, B)",
+"version": "New scheme of studies 2024, set B",
+"type": "Long",
+"number": "6a OR",
+"text": "a. Explain genetics of hemophilia with reference to pattern of inheritance. b. Can two normal parents have a hemophilic child? Work out the probability.",
+"marks": "5+3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Smooth endoplasmic reticulum is mainly involved in:",
+"options": [
+"Protein synthesis",
+"DNA replication",
+"Lipid synthesis",
+"Respiration"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Which polysaccharide is storage carbohydrate in animals?",
+"options": [
+"Starch",
+"Glycogen",
+"Cellulose",
+"Chitin"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "End product of anaerobic respiration in yeast is:",
+"options": [
+"Lactic acid",
+"Water",
+"Oxygen",
+"Ethanol"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Enzymes speed up reactions by:",
+"options": [
+"Increasing activation energy",
+"Decreasing activation energy",
+"Consuming substrates",
+"Changing products"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Viruses that infect bacteria are called:",
+"options": [
+"Plant viruses",
+"Animal viruses",
+"Bacteriophages",
+"Retroviruses"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Gut bacteria helps in the synthesis of:",
+"options": [
+"Vitamin K",
+"Proteins",
+"Lipids",
+"DNA"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Venus flytrap responds to:",
+"options": [
+"Touch stimulus",
+"Heat",
+"Light stimulus",
+"Gravity stimulus"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "A phospholipid molecule contains:",
+"options": [
+"Three fatty acids only",
+"Glycerol, two fatty acids and phosphate group",
+"Only glucose units",
+"Only amino acids"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "In lichens, the fungus mainly provides:",
+"options": [
+"Food",
+"Protection and moisture",
+"Oxygen",
+"Carbon dioxide"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Organisms that obtain food from dead organic matter are:",
+"options": [
+"Autotrophs",
+"Parasites",
+"Saprophytes",
+"Predators"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(xi)",
+"text": "Which group includes enclosed seed plants?",
+"options": [
+"Gymnosperms",
+"Fern",
+"Bryophytes",
+"Angiosperms"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "Which animal group has a water vascular system?",
+"options": [
+"Arthropods",
+"Molluscs",
+"Echinoderms",
+"Annelids"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Polygenic inheritance results in:",
+"options": [
+"Discrete variation",
+"Mutation only",
+"No variation",
+"Continuous variation"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "In Labrador retrievers, coat colour inheritance is an example of:",
+"options": [
+"Incomplete dominance",
+"Codominance",
+"Mutation",
+"Epistasis"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Ovulation occurs around:",
+"options": [
+"Day 1",
+"Day 7",
+"Day 14",
+"Day 28"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Which molecule provides strong evidence for evolution due to similarity among species?",
+"options": [
+"DNA",
+"Lipids",
+"Carbohydrates",
+"Minerals"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "According to Griffith and Hershey-Chase genetic material proved to be:",
+"options": [
+"DNA",
+"Protein",
+"RNA",
+"Lipid"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(i)",
+"text": "State any three general characteristics of club mosses.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(i) OR",
+"text": "State three structural features of mitochondria.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(ii)",
+"text": "Write any three examples of enzymes and their specific substrates.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "Outline steps of payoff phase of Glycolysis.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(iii)",
+"text": "State three characteristics of cnidarians.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "What were the findings of Hershey-Chase experiment? Write briefly.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(iv)",
+"text": "Compare sickle cell hemoglobin and normal hemoglobin. (Any three points)",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "Draw a labeled HIV life cycle.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(v)",
+"text": "State three stimuli affecting plant movement.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(v) OR",
+"text": "Describe three differences between saprotrophic and parasitic nutrition.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(vi)",
+"text": "Why are bryophytes called amphibious plants? Give three reasons.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "Briefly explain three chemical methods to control bacteria.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(vii)",
+"text": "What is meant by maximum temperature? How it affects enzymatic action?",
+"marks": "1+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Briefly explain origin of mitochondria and chloroplasts as explained by Endosymbiotic theory.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(viii)",
+"text": "Enlist six stages of endospore formation.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "State the events of nitrification in nitrogen cycle.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(ix)",
+"text": "Enlist names and location of three accessory glands of male reproductive system.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "State three events of secretory phase of menstrual cycle.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(x)",
+"text": "When Red 4 o'clock flower is crossed with white flower, what is the probability of red, white and pink flowers?",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(x) OR",
+"text": "Describe three stages of formation of initiation complex during translation process.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(xi)",
+"text": "What is notochord? What is fate of notochord in all vertebrates?",
+"marks": "1+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "Name and explain three diseases caused by fungi in plants.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(xii)",
+"text": "Give one example each supporting use and disuse of organs according to Lamarck theory.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "Give three differences between monocots and dicots.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(xiii)",
+"text": "Compare homologous and analogous structures. (Three points)",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "Write down composition and roles of parts of ATP synthetase.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Long",
+"number": "3a",
+"text": "Identify the cycle of bacteriophage and explain its infection and replication in host cell.",
+"marks": "1+3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Long",
+"number": "3a OR",
+"text": "Identify parts A-F in DNA replication process and briefly explain each part.",
+"marks": "6"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Long",
+"number": "4a",
+"text": "Explain the double helical structure of DNA as proposed by Watson and Crick. Draw diagram as well.",
+"marks": "4+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Long",
+"number": "4a OR",
+"text": "Describe xerarch succession on bare rock from lichens to flowering plants.",
+"marks": "1x6"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Long",
+"number": "5a",
+"text": "Describe the mechanism involved in opening and closing of stomata by starch sugar inter conversion theory.",
+"marks": "3+3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Long",
+"number": "5a OR",
+"text": "Describe the structure and functions of Golgi apparatus. Also draw a suitable figure of Golgi apparatus.",
+"marks": "2+4"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Long",
+"number": "6a",
+"text": "Explain genetics of colour-blindness with reference to pattern of inheritance. Can two normal parents have a colourblind child? Work out the probability.",
+"marks": "3+3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (New, D)",
+"version": "New scheme of studies 2024, set D",
+"type": "Long",
+"number": "6a OR",
+"text": "Draw events of non-cyclic photophosphorylation and explain absorption of light by PS-I and electron flow from PS-I to NADP+.",
+"marks": "2+2+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Free floating structure in cytoplasm and also attached to membrane bound structure:",
+"options": [
+"Mitochondria",
+"Golgi complex",
+"Ribosomes",
+"Lysosomes"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "How many single stranded RNA molecules are present in HIV?",
+"options": [
+"Two",
+"Three",
+"One",
+"Four"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Carnivorous plants can be classified as:",
+"options": [
+"Ingestive heterotrophs",
+"Autotrophs",
+"Absorptive heterotrophs",
+"Scavengers"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Which adaptation in bryophyte is very important for water absorption and attachment?",
+"options": [
+"Rhizome",
+"Paraphyses",
+"Roots",
+"Rhizoids"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Which one of the following is responsible for lower density of ice?",
+"options": [
+"Adhesion",
+"Cohesion",
+"Hydrophobic exclusion",
+"Hydrogen bonding"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Calvin cycle in C4 photosynthesis occurs in:",
+"options": [
+"Mesophyll cell",
+"Bundle sheath cell",
+"Epidermal cell",
+"Guard cell"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "Bacteria protect themselves from macrophages with the help of ____ to prevent phagocytosis.",
+"options": [
+"Mesosomes",
+"Capsule",
+"Slime",
+"Cell membrane"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(x)",
+"text": "If a DNA sequence has 27% adenine what will be percentage of cytosine in DNA sequence?",
+"options": [
+"27%",
+"54%",
+"23%",
+"46%"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Blood circulatory system which begins and ends with capillaries:",
+"options": [
+"Coronary circulation",
+"Systemic circulation",
+"Renal circulation",
+"Hepatic portal system"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Substance which is responsible for inflammatory response:",
+"options": [
+"Histamine",
+"Pyrogens",
+"Perforin",
+"Granzymes"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "Double fertilization is the characteristic feature of:",
+"options": [
+"Gymnosperms",
+"Angiosperms",
+"Bryophytes",
+"Seedless plants"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(i)",
+"text": "Write the differences between primary and secondary cell wall based on the following criteria: a. Location b. Composition c. Nature",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(i) OR",
+"text": "Give three examples of functional proteins along with their roles.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ii)",
+"text": "How enzyme speed up the rate of reaction by lowering energy of activation? Explain through graph.",
+"marks": "1+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "Describe three steps for conversion of pyruvate into acetyl CoA.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iii)",
+"text": "What is parasexuality? Explain transduction in bacteria.",
+"marks": "1+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "How members of mycorrhizae benefit from each other? Also write difference between types of mycorrhizae.",
+"marks": "1+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iv)",
+"text": "Give any three land adaptations shown by bryophytes.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "Complete the table: symmetry and body cavity of Mollusca, Platyhelminthes and Echinodermata.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(v)",
+"text": "How are annual rings formed? Which information annual rings provide?",
+"marks": "1.5+1.5"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(v) OR",
+"text": "Write any three osmotic adaptations of xerophytes.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vi)",
+"text": "How gastrin hormone influence the secretion of gastric juices?",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "What is baroreflex? How high pressure arterial baroreceptor work?",
+"marks": "1+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vii)",
+"text": "How natural killer cells work to provide immunity?",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Explain briefly the structure of flagella.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(viii)",
+"text": "Irreversible non-competitive inhibition is more dangerous than feedback mechanism. Justify the statement with one example.",
+"marks": "2+1"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "How and why endospores are formed in bacteria?",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ix)",
+"text": "Why plants and algae are believed to have common ancestor?",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "How female gametophyte is formed in angiosperms?",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(x)",
+"text": "Write any three distinguishing features of phylum Arthropoda that make it different from other phylum.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(x) OR",
+"text": "Explain symplast pathway used by roots for the transportation of water.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xi)",
+"text": "Write down the importance of following: a. High specific heat capacity of water b. Lower density of ice",
+"marks": "1.5+1.5"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "Explain the secretion of bile from liver regulated through hormonal secretion.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xii)",
+"text": "Compare the mixing waves and peristaltic waves during movement of food.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "Why neutrophils are short lived? Also give its mode of action.",
+"marks": "2+1"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiii)",
+"text": "What is splicing? Why is it important?",
+"marks": "1+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "Write roles of prostaglandin hormone as local hormones.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Elongated appendages present in bacteria which are smaller than flagella: a. What are they called? b. Write its chemical composition. c. Write down its role.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Short",
+"number": "2(xiv) OR",
+"text": "Describe how open chain structure of ribose is being converted into ring structure? Also draw ring structure of ribose.",
+"marks": "2+1"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "3a",
+"text": "Explain intracellular digestion, autophagy and autolysis by lysosomes along with diagram.",
+"marks": "5+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "3a OR",
+"text": "Describe the life cycle of HIV along with diagram.",
+"marks": "5+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "4a",
+"text": "Explain conducting system of heart with diagram.",
+"marks": "4+3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "4a OR",
+"text": "Explain seven features of phylum Cnidaria.",
+"marks": "1x7"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "5a",
+"text": "Explain components of non-cyclic photophosphorylation and draw Z-scheme: a. Absorption of light by PS-II b. Electron flow from PS-II to PS-I",
+"marks": "2+2+1"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "5a OR",
+"text": "Explain opening and closing of stomata through K+ ion influx efflux theory.",
+"marks": "4+3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "6a",
+"text": "Differentiate between monocots and dicots plants. (Give at least five differences and one example)",
+"marks": "5+1"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2006)",
+"version": "Old curriculum 2006",
+"type": "Long",
+"number": "6a OR",
+"text": "Compare the activation of T cells and B cells.",
+"marks": "3+3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(i)",
+"text": "Which organelle is responsible for detoxification of harmful substances?",
+"options": [
+"Lysosome",
+"Golgi apparatus",
+"Peroxisome",
+"Ribosome"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(ii)",
+"text": "Which polysaccharide is the main storage form of carbohydrates in animals?",
+"options": [
+"Starch",
+"Cellulose",
+"Chitin",
+"Glycogen"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(iii)",
+"text": "In anaerobic respiration in muscles, pyruvate is converted into:",
+"options": [
+"Ethanol",
+"Carbon dioxide",
+"Lactic acid",
+"Glucose"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(iv)",
+"text": "Enzymes increase the rate of reaction by:",
+"options": [
+"Increasing substrate concentration",
+"Increasing temperature",
+"Lowering activation energy",
+"Changing pH permanently"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(v)",
+"text": "Viruses that infect bacteria are called:",
+"options": [
+"Plant viruses",
+"Animal viruses",
+"Bacteriophages",
+"Retroviruses"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(vi)",
+"text": "Normal bacterial flora in humans help in:",
+"options": [
+"Causing diseases",
+"Destroying tissues",
+"Synthesizing vitamin K",
+"Reducing oxygen"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(vii)",
+"text": "Which of the following is a carnivorous plant?",
+"options": [
+"Sunflower",
+"Wheat",
+"Pitcher plant",
+"Mango"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(viii)",
+"text": "A phospholipid molecule consists of:",
+"options": [
+"Only fatty acids",
+"Only glycerol",
+"Glycerol, fatty acids and phosphate group",
+"Amino acids"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(ix)",
+"text": "Lichens represent a mutualistic relationship between:",
+"options": [
+"Bacteria and fungi",
+"Plants and bacteria",
+"Algae and fungi",
+"Virus and bacteria"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(x)",
+"text": "Organisms that make their own food are:",
+"options": [
+"Heterotrophs",
+"Parasites",
+"Saprophytes",
+"Autotrophs"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(xii)",
+"text": "The Hershey and Chase experiment demonstrated that:",
+"options": [
+"Proteins are hereditary material",
+"Lipids carry genetic information",
+"RNA is hereditary material",
+"DNA is the hereditary material"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(xiii)",
+"text": "Which phylum is characterized by radial symmetry and presence of stinging cells?",
+"options": [
+"Porifera",
+"Mollusca",
+"Cnidaria",
+"Annelida"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(xiv)",
+"text": "Which group of animals possesses a segmented body?",
+"options": [
+"Nematodes",
+"Molluscs",
+"Annelids",
+"Echinoderms"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(xv)",
+"text": "Polygenic inheritance is controlled by:",
+"options": [
+"Single gene only",
+"Multiple genes acting together",
+"Two alleles only",
+"Dominant genes only"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(xvi)",
+"text": "Which of the following is an example of polygenic inheritance?",
+"options": [
+"Blood group",
+"Human skin colour",
+"Eye colour",
+"Tongue rolling"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "MCQ",
+"number": "1(xvii)",
+"text": "In Labrador retrievers, coat colour is an example of:",
+"options": [
+"Incomplete dominance",
+"Codominance",
+"Epistasis",
+"Mutation"
+]
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(i)",
+"text": "Explain briefly any three types of stem cells.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(i) OR",
+"text": "Briefly describe following characteristic of pteridophytes: a. Strobilus b. Circinate vernation",
+"marks": "1.5+1.5"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(ii)",
+"text": "Classify any three enzymes and write one example of each on the basis of reaction they catalyze.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(ii) OR",
+"text": "Why absorption spectrum of chlorophyll a is different from absorption spectrum of chlorophyll b?",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(iii)",
+"text": "Write down three general characteristics shared by all chordates.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(iii) OR",
+"text": "Why did Hershey and Chase label one batch of bacteriophages with 32P and other batch with 35S? How did this help them to conclude that DNA is genetic material?",
+"marks": "1.5+1.5"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(iv)",
+"text": "Write down Chargaff rules.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(iv) OR",
+"text": "Write down roles of reverse transcriptase, integrase and protease enzymes.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(v)",
+"text": "Why does a long-day plant flower when the night length is shorter than the critical period? Explain your answer with reference to phytochromes.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(v) OR",
+"text": "Differentiate between cyanobacteria and photosynthetic bacteria (any three).",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(vi)",
+"text": "Write unique characteristics of bryophytes not represented by other land plants. (Any three)",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(vi) OR",
+"text": "Briefly explain conjugation in bacteria.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(vii)",
+"text": "What are non competitive irreversible inhibitors? Give one example along with its mode of action.",
+"marks": "1.5+1.5"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(vii) OR",
+"text": "Copy and complete the following table representing disaccharides: Sucrose, Maltose, Lactose (monomers, glycosidic linkage).",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(viii)",
+"text": "Describe any three ways by which normal bacterial flora supports human immune system and helps to protect body from infections.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(viii) OR",
+"text": "Explain nitrification step of nitrogen cycle.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(ix)",
+"text": "Draw a flow chart showing hormonal control of male reproductive system.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(ix) OR",
+"text": "Write down names and functions of any three hormones involved in menstrual cycle.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(x)",
+"text": "Explain sex determination in human by Punnett square.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(x) OR",
+"text": "Why promoter region is required for transcription? How this region is different in prokaryotes and eukaryotes?",
+"marks": "1+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(xi)",
+"text": "What is meant by degeneracy of genetic code?",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(xi) OR",
+"text": "Write any three characteristics of angiosperms.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(xii)",
+"text": "How does endosymbiont theory explain the origin of eukaryotic cells from prokaryotic cells?",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(xii) OR",
+"text": "Which type of evolution is indicated by the presence of homologous organs in organisms? Explain your answer with suitable example.",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(xiii)",
+"text": "How does biogeographical distribution of organisms validate theory of evolution?",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(xiii) OR",
+"text": "Compare cyclic and noncyclic phosphorylation (any three points).",
+"marks": "1x3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(xiv)",
+"text": "Write down any three distinguishing features of cnidaria.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Short",
+"number": "2(xiv) OR",
+"text": "Briefly explain lichen as a type of mutualistic association.",
+"marks": "3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Long",
+"number": "3a",
+"text": "Explain structure and functions of lysosomes. Also draw diagram of function of lysosomes.",
+"marks": "7"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Long",
+"number": "3a OR",
+"text": "Explain Meselson Stahl model of semi conservative model of replication.",
+"marks": "7"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Long",
+"number": "4a",
+"text": "Describe properties and roles of acylglycerols and phospholipids in detail.",
+"marks": "3+4"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Long",
+"number": "4a OR",
+"text": "Explain in detail xerarch succession on a bare rock.",
+"marks": "5+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Long",
+"number": "5a",
+"text": "Describe pressure flow theory of translocation of food in plants with the help of diagram.",
+"marks": "4+2"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Long",
+"number": "5a OR",
+"text": "Describe and draw the major steps in the life cycle of bacteriophage during lytic cycle.",
+"marks": "3+3"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Long",
+"number": "6a",
+"text": "Explain epistasis with reference to inheritance of coat colour in labrador retriever.",
+"marks": "6"
+},
+{
+"year": 2026,
+"paper": "2026 1st Annual (Old 2022)",
+"version": "Old curriculum 2022-23",
+"type": "Long",
+"number": "6a OR",
+"text": "Draw and describe steps of citric acid cycle.",
+"marks": "3+3"
 }
 ]
 }
