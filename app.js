@@ -108,7 +108,7 @@
             </div>
             <p class="q-text">${highlight(q.text, lastTerms)}</p>
             ${q.options && q.options.length ? `<ul class="q-opts">${q.options.map((o, i) =>
-              `<li><b>${"ABCD"[i] || ""}</b>${highlight(o, lastTerms)}</li>`).join("")}</ul>` : ""}
+              `<li><b>${"ABCD"[i] || ""}</b>${esc(o)}</li>`).join("")}</ul>` : ""}
           </div>`).join("")}
       </article>`).join("");
   }
@@ -162,10 +162,10 @@
     if (e.target.classList.contains("chip")) { els.q.value = e.target.textContent; search(els.q.value); }
   });
 
-  fetch("data/questions.json?v=2")
+  fetch("data/questions.json?v=3")
     .then((r) => r.json())
     .then((json) => {
-      DATA = json.questions.map((q) => ({ ...q, _hay: norm([q.text, ...(q.options || [])].join(" ")) }));
+      DATA = json.questions.map((q) => ({ ...q, _hay: norm(q.text) }));
       const papers = json.papers || [];
       const years = [...new Set(DATA.map((q) => q.year))].sort();
       $("statQ").textContent = DATA.length;
