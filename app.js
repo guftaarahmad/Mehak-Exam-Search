@@ -2,7 +2,7 @@
   "use strict";
 
   // Related terms, so a student finds questions even when the paper uses a different word.
-  const SYNONYMS = {
+  const BIO_SYNONYMS = {
     "cell membrane": ["plasma membrane", "fluid mosaic"],
     "plasma membrane": ["cell membrane", "fluid mosaic"],
     "enzyme": ["enzymes", "catalyst", "active site", "substrate", "inhibitor", "coenzyme", "cofactor"],
@@ -29,6 +29,78 @@
     "classification": ["kingdom", "taxonomy", "binomial nomenclature"],
   };
 
+  const CHEM_SYNONYMS = {
+    "mole": ["moles", "avogadro", "molar mass", "number of molecules"],
+    "stoichiometry": ["limiting reactant", "percentage yield", "theoretical yield", "mole"],
+    "limiting reactant": ["non-limiting", "excess reactant", "limiting reagent"],
+    "yield": ["percentage yield", "theoretical yield", "actual yield"],
+    "atomic structure": ["bohr", "quantum number", "orbital", "electronic configuration", "spectrum"],
+    "bohr": ["bohr's", "radius of", "orbit"],
+    "quantum number": ["quantum numbers", "azimuthal", "principal", "magnetic", "spin"],
+    "electronic configuration": ["electron configuration", "aufbau", "hund", "pauli", "n + l", "n+l"],
+    "spectrum": ["spectral", "balmer", "lyman", "paschen", "wave number"],
+    "x-rays": ["x-ray", "moseley"],
+    "chemical bonding": ["hybridization", "vsepr", "sigma", "pi bond", "molecular orbital", "valence bond", "dipole moment", "bond energy"],
+    "hybridization": ["hybridisation", "sp3", "sp2", "hybrid orbitals"],
+    "vsepr": ["shape", "geometry", "lone pair", "bond angle"],
+    "molecular orbital": ["mot", "bond order", "paramagnetic", "diamagnetic"],
+    "dipole moment": ["polar", "polarity", "ionic character"],
+    "gas": ["gases", "boyle", "charles", "graham", "dalton", "ideal gas", "real gas", "kinetic molecular", "van der waals"],
+    "gas laws": ["boyle", "charles", "avogadro's law", "general gas equation", "ideal gas"],
+    "real gas": ["van der waals", "deviation", "non-ideal", "compressibility"],
+    "diffusion": ["effusion", "graham"],
+    "liquid": ["liquids", "vapour pressure", "vapor pressure", "boiling point", "surface tension", "viscosity", "evaporation", "hydrogen bonding"],
+    "intermolecular forces": ["london dispersion", "dipole-dipole", "hydrogen bonding", "hydrogen bond"],
+    "hydrogen bonding": ["hydrogen bond", "h-bond"],
+    "solid": ["solids", "crystalline", "amorphous", "lattice", "unit cell", "isomorphism", "polymorphism", "anisotropy"],
+    "crystal": ["crystals", "crystalline", "unit cell", "cleavage"],
+    "lattice energy": ["born-haber", "born haber", "lattice"],
+    "equilibrium": ["equilibria", "le chatelier", "kc", "kp", "reversible", "haber"],
+    "le chatelier": ["le chatelier's", "lechatelier", "le-chatelier"],
+    "acid": ["acids", "base", "bronsted", "lewis", "ph", "pka", "buffer"],
+    "ph": ["poh", "pka", "pkb", "buffer"],
+    "buffer": ["buffers", "buffer solution", "buffer capacity"],
+    "solubility product": ["ksp", "precipitation", "common ion"],
+    "kinetics": ["rate of reaction", "rate constant", "order of reaction", "half-life", "half life", "activation energy", "catalyst", "arrhenius", "collision theory"],
+    "rate of reaction": ["reaction rate", "rate law", "rate equation", "rate constant", "order of reaction"],
+    "catalyst": ["catalysis", "catalysts", "enzyme"],
+    "solution": ["solutions", "molarity", "molality", "mole fraction", "raoult", "colligative", "osmotic", "freezing point", "boiling point"],
+    "colligative": ["colligative properties", "vapour pressure", "freezing point", "boiling point", "osmotic", "raoult"],
+    "concentration": ["molarity", "molality", "mole fraction", "ppm", "percentage"],
+    "thermochemistry": ["enthalpy", "hess", "calorimeter", "calorimetry", "exothermic", "endothermic", "heat of", "internal energy", "thermodynamics"],
+    "enthalpy": ["heat of", "hess", "born-haber", "atomization", "combustion", "formation"],
+    "hess's law": ["hess", "energy cycle"],
+    "electrochemistry": ["electrode", "cell", "emf", "redox", "oxidation number", "electrolysis", "battery", "faraday", "corrosion"],
+    "redox": ["oxidation", "reduction", "oxidation number", "ion-electron", "half reaction"],
+    "battery": ["cell", "dry cell", "lead storage", "accumulator", "fuel cell"],
+    "periodic table": ["periodicity", "ionization", "electron affinity", "electronegativity", "atomic radius", "group", "period"],
+    "halogen": ["halogens", "halide", "halides", "chlorine", "fluorine", "bromine", "iodine"],
+    "sulphur": ["sulfur", "so2", "so3", "h2so4"],
+    "organic": ["hydrocarbon", "alkane", "alkene", "alcohol", "aldehyde", "ketone", "carboxylic", "amine", "isomer", "functional group"],
+    "alkane": ["alkanes", "methane", "ethane", "free radical"],
+    "alkene": ["alkenes", "ethene", "propene", "markovnikov", "ozonolysis"],
+    "alkyl halide": ["alkyl halides", "halogenoalkane", "haloalkane", "ethyl bromide", "ethyl chloride", "nucleophilic substitution"],
+    "alcohol": ["alcohols", "ethanol", "methanol", "propanol", "lucas"],
+    "aldehyde": ["aldehydes", "ketone", "carbonyl", "tollens", "fehling", "iodoform", "2,4-dnph"],
+    "carboxylic acid": ["carboxylic acids", "ethanoic acid", "acetic acid", "ester", "esterification"],
+    "amine": ["amines", "ethyl amine", "methylamine"],
+    "isomerism": ["isomer", "isomers", "chain", "positional", "functional group isomer", "metamer"],
+    "environment": ["acid rain", "smog", "pan", "peroxyacetyl", "water", "pollution"],
+  };
+
+  const SUBJECTS = {
+    biology: {
+      name: "Biology", data: "data/questions.json?v=3", synonyms: BIO_SYNONYMS,
+      placeholder: "Try photosynthesis, enzymes, mitosis…",
+      topics: ["Enzymes", "Cell membrane", "Photosynthesis", "Mitosis", "Viruses", "Carbohydrates", "Kingdom Fungi", "Respiration"],
+    },
+    chemistry: {
+      name: "Chemistry", data: "data/chemistry.json?v=1", synonyms: CHEM_SYNONYMS,
+      placeholder: "Try hybridization, buffer, Hess's law…",
+      topics: ["Hybridization", "Buffer", "Hess's law", "Limiting reactant", "VSEPR", "Equilibrium", "Rate of reaction", "Alcohol"],
+    },
+  };
+
   const $ = (id) => document.getElementById(id);
   const els = {
     form: $("searchForm"), q: $("q"), chips: $("chips"), results: $("results"),
@@ -36,6 +108,9 @@
     summary: $("summary"), intro: $("intro"), topbar: $("topbar"),
   };
 
+  let subject = SUBJECTS[new URL(location.href).searchParams.get("subject")] ? new URL(location.href).searchParams.get("subject") : "biology";
+  let SYNONYMS = SUBJECTS[subject].synonyms;
+  const cache = {};
   let DATA = [];
   let lastMatches = [];
   let lastTerms = [];
@@ -65,7 +140,7 @@
     const phrases = new Set([q]);
     for (const p of stemVariants(q)) {
       phrases.add(p);
-      (SYNONYMS[p] || []).forEach((s) => phrases.add(norm(s)));
+      Object.keys(SYNONYMS).filter((k) => norm(k) === p).forEach((k) => SYNONYMS[k].forEach((s) => phrases.add(norm(s))));
     }
     const words = q.split(" ").filter((w) => w.length > 1);
     return { phrases: [...phrases], words };
@@ -117,6 +192,7 @@
     query = query.trim();
     const url = new URL(location.href);
     if (query) url.searchParams.set("q", query); else url.searchParams.delete("q");
+    if (subject !== "biology") url.searchParams.set("subject", subject); else url.searchParams.delete("subject");
     history.replaceState(null, "", url);
 
     els.topbar.hidden = !query;
@@ -156,25 +232,55 @@
     typeFilter = b.dataset.type; render();
   }));
 
-  const TOPICS = ["Enzymes", "Cell membrane", "Photosynthesis", "Mitosis", "Viruses", "Carbohydrates", "Kingdom Fungi", "Respiration"];
-  els.chips.innerHTML = TOPICS.map((t) => `<button type="button" class="chip">${t}</button>`).join("");
   els.chips.addEventListener("click", (e) => {
     if (e.target.classList.contains("chip")) { els.q.value = e.target.textContent; search(els.q.value); }
   });
 
-  fetch("data/questions.json?v=3")
-    .then((r) => r.json())
-    .then((json) => {
-      DATA = json.questions.map((q) => ({ ...q, _hay: norm(q.text) }));
-      const papers = json.papers || [];
-      const years = [...new Set(DATA.map((q) => q.year))].sort();
-      $("statQ").textContent = DATA.length;
-      $("statP").textContent = papers.length;
-      $("statY").textContent = years.length;
-      $("papersList").textContent = years.join(", ") || "none yet";
-      if (years.length) $("yearRange").textContent = `${years[0]} to ${years[years.length - 1]}`;
-      const initial = new URL(location.href).searchParams.get("q");
-      if (initial) { els.q.value = initial; search(initial); }
-    })
-    .catch(() => { $("papersList").textContent = "could not load questions"; });
+  function loadSubject(name) {
+    const cfg = SUBJECTS[name];
+    if (!cache[name]) {
+      cache[name] = fetch(cfg.data).then((r) => r.json()).then((json) => ({
+        questions: json.questions.map((q) => ({ ...q, _hay: norm(q.text) })),
+        papers: json.papers || [],
+      }));
+    }
+    return cache[name];
+  }
+
+  function setSubject(name, initialQuery) {
+    subject = name;
+    const cfg = SUBJECTS[name];
+    SYNONYMS = cfg.synonyms;
+    document.querySelectorAll(".subject").forEach((b) => {
+      const on = b.dataset.subject === name;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-checked", String(on));
+    });
+    document.querySelectorAll(".subj-name").forEach((el) => { el.textContent = cfg.name; });
+    els.q.placeholder = cfg.placeholder;
+    els.chips.innerHTML = cfg.topics.map((t) => `<button type="button" class="chip">${esc(t)}</button>`).join("");
+    DATA = [];
+    $("papersList").textContent = "loading…";
+    return loadSubject(name)
+      .then(({ questions, papers }) => {
+        if (subject !== name) return;
+        DATA = questions;
+        const years = [...new Set(DATA.map((q) => q.year))].sort();
+        $("statQ").textContent = DATA.length;
+        $("statP").textContent = papers.length;
+        $("statY").textContent = years.length;
+        $("papersList").textContent = years.join(", ") || "none yet";
+        if (years.length) $("yearRange").textContent = `${years[0]} to ${years[years.length - 1]}`;
+        const q = initialQuery !== undefined ? initialQuery : els.q.value;
+        if (initialQuery !== undefined) els.q.value = initialQuery;
+        search(q);
+      })
+      .catch(() => { $("papersList").textContent = "could not load questions"; });
+  }
+
+  document.querySelectorAll(".subject").forEach((b) => b.addEventListener("click", () => {
+    if (b.dataset.subject !== subject) setSubject(b.dataset.subject);
+  }));
+
+  setSubject(subject, new URL(location.href).searchParams.get("q") || "");
 })();
