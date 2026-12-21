@@ -4,7 +4,7 @@ Pick a subject (Biology, Chemistry or Physics), type a topic and see every FBISE
 
 Live site: https://guftaarahmad.github.io/Mehak-Exam-Search/
 
-- `index.html`: home page with a subject menu and three main buttons: Exam Question Finder, Take an MCQ Test and Practice MCQs. Old links with `?q=` are forwarded to the search page.
+- `index.html`: home page with a subject menu and three main buttons: Past paper Questions by Topic, MCQ test from Past papers and Advanced MCQ Practice Test. Old links with `?q=` are forwarded to the search page.
 - `search.html`, `app.js`: the topic search page (no build step). The subject menu switches data files; `?subject=chemistry` or `?subject=physics` opens that subject directly.
 - `style.css`: shared styles for all pages.
 - `data/questions.json`: all Biology questions, generated from per-paper files.
