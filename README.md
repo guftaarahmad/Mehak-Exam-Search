@@ -4,7 +4,7 @@ Pick a subject (Biology, Chemistry or Physics), type a topic and see every FBISE
 
 Live site: https://guftaarahmad.github.io/Mehak-Exam-Search/
 
-- `index.html`: home page with a subject menu and two main buttons, Exam Question Finder and Take an MCQ Test. Old links with `?q=` are forwarded to the search page.
+- `index.html`: home page with a subject menu and three main buttons: Exam Question Finder, Take an MCQ Test and Practice MCQs. Old links with `?q=` are forwarded to the search page.
 - `search.html`, `app.js`: the topic search page (no build step). The subject menu switches data files; `?subject=chemistry` or `?subject=physics` opens that subject directly.
 - `style.css`: shared styles for all pages.
 - `data/questions.json`: all Biology questions, generated from per-paper files.
@@ -26,3 +26,12 @@ No HSSC-I exam was held in 2020 and no 2021 paper was found.
 - Chapters follow the newest NBF 11th class books (National Curriculum 2022-23, examined by FBISE from 2025): Biology 15 chapters, Chemistry 22, Physics 14. MCQs on older-syllabus topics that are not in the new 11th book (chapter 0 in the keys) are left out of tests; they still show up in the question finder.
 - Answers, chapters and confidence live in `keys/<subject>.json` (key: `paper|number`). After rebuilding a data file with `build.py`, run `python3 tools/add_keys.py data/<file>.json keys/<subject>.json` to add `answer` (0-3 or null), `chapter` and `conf` to each MCQ.
 - FBISE does not publish MCQ answer keys. The only official key found is in the Physics-I (Local) 2022 marking scheme (version 3081), so those 17 answers are `official`. All other answers were worked out and rated `high`, `medium` or `low` confidence; the result page shows this, and low-confidence answers stand out most. MCQs with `answer: null` (diagram questions, or options with no correct answer as typed) are left out of tests.
+
+## Practice MCQs (generated, not past papers)
+
+`practice.html` + `practice.js` (third button on the home page) run the same kind of test as `test.html`, but on **generated practice MCQs** written chapter by chapter from the NBF 11th class Biology book (1st edition 2024, National Curriculum 2022-23) for students sitting the 2027 exams. They are not FBISE past paper questions and their answers are not official; the page says so at the top and tags every question "Practice".
+
+- Biology only for now: 724 MCQs (50 per chapter; Chapters 11 and 14 have 37).
+- After submitting, each answer shows the book page/section and a one-line reason. Items marked `medium` confidence (unclear book wording, or the book differs from other references) carry a note, and the setup page can leave them out.
+- Source files: `practice-src/biology/chNN-*.json` (one per chapter). Rebuild the page data with `python3 tools/make_practice.py practice-src/biology data/practice-biology.json`.
+- The past paper search and MCQ test do not use these files.

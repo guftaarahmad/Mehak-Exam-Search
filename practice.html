@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice MCQs: FBISE 11th Biology, Chapter-wise from the New NBF Book | Mehak's Exam Search</title>
+  <meta name="description" content="724 new practice MCQs for FBISE HSSC-I (11th class) Biology, written chapter-wise from the new NBF 11th book for 2027 exams. Pick chapters, answer shuffled MCQs and see your score with the correct answer and book page for each.">
+  <meta name="theme-color" content="#0f2a24">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body class="test-page practice-page">
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <a class="home-btn" href="./" id="homeLink" aria-label="Back to home page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>
+        Home
+      </a>
+      <span class="topbar-title">Practice MCQs · Biology</span>
+      <a class="top-link" href="test.html">Past paper MCQ test &rarr;</a>
+    </div>
+  </div>
+
+  <header class="hero hero-test">
+    <div class="wrap">
+      <p class="eyebrow">Mehak's Exam Search · Practice MCQs (generated)</p>
+      <h1>Practice MCQs from<br><em>every chapter of the new book.</em></h1>
+      <p class="lede">New MCQs written chapter by chapter from the NBF 11th class Biology book (National Curriculum 2022-23) for students sitting the 2027 FBISE exams. Questions and options are shuffled every time.</p>
+      <p class="practice-badge"><strong>Generated practice questions, not past paper questions.</strong> They were written in FBISE's MCQ style from the textbook, so the answers are not official.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Setup -->
+    <section id="setup" class="panel">
+      <h2 class="panel-title">1. Choose chapters</h2>
+      <p class="panel-note">Biology only for now. Chapters follow the NBF 11th class Biology book (1st edition 2024). The number next to each chapter is how many practice MCQs it has.</p>
+      <div class="quick">
+        <button type="button" class="pill" id="selAll">All MCQs</button>
+        <button type="button" class="pill" id="selNone">Clear</button>
+      </div>
+      <div id="chapters" class="chapters"></div>
+
+      <h2 class="panel-title">2. Number of questions</h2>
+      <div class="counts" id="counts" role="radiogroup" aria-label="Number of questions">
+        <button type="button" class="pill" data-n="10">10</button>
+        <button type="button" class="pill active" data-n="20">20</button>
+        <button type="button" class="pill" data-n="30">30</button>
+        <button type="button" class="pill" data-n="50">50</button>
+        <button type="button" class="pill" data-n="0">All</button>
+      </div>
+      <label class="check"><input type="checkbox" id="skipLow"> Leave out MCQs marked medium confidence (unclear wording in the book)</label>
+
+      <div class="start-row">
+        <button type="button" class="btn-primary" id="startBtn" disabled>Start test</button>
+        <span id="pool" class="muted"></span>
+      </div>
+      <details class="legend">
+        <summary>Where do these questions come from?</summary>
+        <p>Every question was written from the NBF Grade 11 Biology book and checked against the book's text. After you submit, each answer shows the book page it comes from and a one-line reason.</p>
+        <ul>
+          <li><span class="conf high">High confidence</span> the book states it clearly.</li>
+          <li><span class="conf medium">Medium confidence</span> the book's wording is unclear, or it differs from other references; a note explains why.</li>
+        </ul>
+        <p>None of these questions are copied from FBISE past papers. For real past paper MCQs, use the <a href="test.html">MCQ Test</a>.</p>
+      </details>
+    </section>
+
+    <!-- Test -->
+    <section id="test" hidden>
+      <div class="test-bar">
+        <span id="progress" class="muted"></span>
+        <button type="button" class="btn-primary" id="submitBtn">Submit</button>
+      </div>
+      <p id="unansweredNote" class="warn" hidden></p>
+      <ol id="qlist" class="qlist"></ol>
+      <div class="test-foot">
+        <button type="button" class="btn-primary" id="submitBtn2">Submit test</button>
+      </div>
+    </section>
+
+    <!-- Result -->
+    <section id="result" hidden>
+      <div class="score-card">
+        <div class="score-big"><span id="scoreNum"></span><small id="scorePct"></small></div>
+        <div>
+          <p id="scoreLine" class="score-line"></p>
+          <div class="result-actions">
+            <button type="button" class="pill active" id="showWrong">Mistakes only</button>
+            <button type="button" class="pill" id="showAll">All questions</button>
+            <button type="button" class="pill" id="retakeBtn">Retake same test</button>
+            <button type="button" class="pill" id="newBtn">New test</button>
+          </div>
+        </div>
+      </div>
+      <div id="byChapter" class="by-chapter"></div>
+      <ol id="review" class="qlist"></ol>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Practice MCQs are generated from the NBF 11th class Biology book (1st edition 2024) and are not FBISE past paper questions. Answers are not official, so check any doubtful answer with your teacher or textbook.</p>
+  </footer>
+
+  <script src="practice.js?v=1" defer></script>
+</body>
+</html>
