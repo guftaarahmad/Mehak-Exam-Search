@@ -1,15 +1,18 @@
 # Mehak's Exam Search
 
-Pick a subject (Biology or Chemistry), type a topic and see every FBISE HSSC-I (11th class) past paper question on it.
+Pick a subject (Biology, Chemistry or Physics), type a topic and see every FBISE HSSC-I (11th class) past paper question on it.
 
 Live site: https://guftaarahmad.github.io/Mehak-Exam-Search/
 
-- `index.html`, `style.css`, `app.js`: the static search page (no build step). The subject menu switches data files; `?subject=chemistry` opens Chemistry directly.
+- `index.html`, `style.css`, `app.js`: the static search page (no build step). The subject menu switches data files; `?subject=chemistry` or `?subject=physics` opens that subject directly.
 - `data/questions.json`: all Biology questions, generated from per-paper files.
 - `data/chemistry.json`: all Chemistry questions, generated the same way.
+- `data/physics.json`: all Physics questions, generated the same way.
 
 Biology papers: 2016 to 2019 (National Book Foundation and Punjab Textbook Board versions) and 2022 to 2026 (Local, Hard Area, new and old curriculum sets).
 
 Chemistry papers: 2016 to 2019 (Revised and Old syllabus versions, paper codes L and ON) and 2022 to 2026 (Local, Hard Area, SP and Second Session for 2023, versions B and D for 2024, new and old curriculum sets for 2025 and 2026). FBISE published no MCQ section for 2024. A few MCQs from 2016 and 2022 that could not be read clearly from the scans were left out.
+
+Physics papers: 2016 to 2018 (paper codes L and ON), 2019 (Revised L and ON, and Old syllabus) and 2022 to 2026 (Local and Hard Area for 2022 and 2023, Second Session for 2023, versions B and D for 2024, new and old curriculum sets for 2025 and 2026). One 2023 Hard Area MCQ whose options are graphs was left out.
 
 No HSSC-I exam was held in 2020 and no 2021 paper was found.
