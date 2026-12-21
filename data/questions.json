@@ -7865,6 +7865,216 @@
 "year": 2024,
 "paper": "2024 (Hard Area)",
 "version": "Hard Area",
+"type": "MCQ",
+"number": "1(2)",
+"text": "Glyoxisomes will most probably be abundant in the seeds of:",
+"options": [
+"Wheat",
+"Pea",
+"Beans",
+"Peanut"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(3)",
+"text": "Which property of water helps to stabilize lipid bilayer of plasma membrane?",
+"options": [
+"Cohesion",
+"Ionization",
+"Hydrophobic exclusion",
+"High polarity"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(4)",
+"text": "The disease caused by viroids in human is:",
+"options": [
+"Hepatitis D",
+"Hepatitis A",
+"Hepatitis B",
+"Hepatitis C"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(5)",
+"text": "The difference between photosynthesis of cyanobacteria and algae is in:",
+"options": [
+"Release of oxygen",
+"Accessory pigments",
+"Source of carbon",
+"Source of hydrogen"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(7)",
+"text": "All the following characteristics are related to monocots EXCEPT:",
+"options": [
+"Vascular bundles in a ring",
+"Floral parts multiple of three",
+"Fibrous roots",
+"Parallel veins"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(8)",
+"text": "In phylum Platyhelminthes, most systems are poorly developed EXCEPT:",
+"options": [
+"Excretory system",
+"Reproductive system",
+"Digestive system",
+"Nervous system"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(9)",
+"text": "Phellogen is also called:",
+"options": [
+"Vascular cambium",
+"Intercalary meristem",
+"Lateral meristem",
+"Cork cambium"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(10)",
+"text": "Water potential Ψw, solute potential Ψs and pressure potential Ψp are interrelated. If in a cell Ψw = -2100 kPa, Ψs = -3000 kPa, then Ψp will be:",
+"options": [
+"5100 kPa",
+"-5100 kPa",
+"-900 kPa",
+"900 kPa"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(11)",
+"text": "Increase in proportion of unsaturated fatty acids in plasma membrane is an adaptation in plants living in:",
+"options": [
+"Water logged environment",
+"Saline environment",
+"Cold environment",
+"Hot environment"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(12)",
+"text": "The mechanical tissue in seed coat are:",
+"options": [
+"Collenchyma",
+"Fibers",
+"Sclerids",
+"Parenchyma"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(13)",
+"text": "If bolus accidentally enters larynx instead of esophagus, it may be due to:",
+"options": [
+"Lubrication in oral cavity",
+"Wave of contraction and relaxation",
+"Downward movement of larynx",
+"Upward movement of palate"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(14)",
+"text": "The thickest layer of heart is:",
+"options": [
+"Pericardium",
+"Epicardium",
+"Endocardium",
+"Myocardium"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(15)",
+"text": "Identify the vein which does NOT open in vena cava?",
+"options": [
+"Pulmonary vein",
+"Hepatic vein",
+"Iliac vein",
+"Jugular vein"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(16)",
+"text": "Which pair describes aortic valve? I. Semilunar valve II. Between left ventricle and aorta III. Atrio ventricular valve IV. Passes deoxygenated blood",
+"options": [
+"I, IV",
+"I, II",
+"II, III",
+"III, IV"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
+"type": "MCQ",
+"number": "1(17)",
+"text": "The technique used to separate photosynthetic pigments is:",
+"options": [
+"Chromatography",
+"Electrophoresis",
+"Spectrophotometry",
+"Centrifugation"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Hard Area)",
+"version": "Hard Area",
 "type": "Short",
 "number": "2(i)",
 "text": "The diagram represents a neutral lipid: a. Name the components X and Y. b. Name type of bond between X and Y. c. Why this molecule is called neutral lipid?",
@@ -8184,6 +8394,230 @@
 "number": "6b",
 "text": "Outline the structure of pancreas and explain its role as an exocrine gland.",
 "marks": "2+5"
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(1)",
+"text": "Which protein provides support for tendons and ligaments?",
+"options": [
+"Histone",
+"Elastin",
+"Casein",
+"Keratin"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(2)",
+"text": "RNA lacks:",
+"options": [
+"Cytosine",
+"Adenine",
+"Thymine",
+"Guanine"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(3)",
+"text": "High specific heat capacity of water helps in:",
+"options": [
+"Thermo stabilization",
+"Producing cooling effect",
+"Maintaining pH of medium",
+"Transport of materials"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(4)",
+"text": "Absorption of different wavelengths by photosynthetic pigments is measured by:",
+"options": [
+"Differential staining",
+"Chromatography",
+"Spectrophotometry",
+"Electrophoresis"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(5)",
+"text": "Which one of the following enzymes is NOT present in core of HIV?",
+"options": [
+"Protease",
+"Reverse transcriptase",
+"Integrase",
+"Transferase"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(6)",
+"text": "In which phase of bacterial growth, 'only increase in cell size' occurs?",
+"options": [
+"Decline phase",
+"Lag phase",
+"Log phase",
+"Stationary phase"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(7)",
+"text": "Which of the following is a bacterial disease?",
+"options": [
+"Sleeping sickness",
+"Herpes",
+"Malaria",
+"Ulcer"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(8)",
+"text": "The photosynthetic partner in a lichen is often:",
+"options": [
+"Diatoms",
+"Green algae",
+"Brown algae",
+"Dinoflagellates"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(9)",
+"text": "The cell supporting herbaceous parts of plants having extra cellular deposition of cellulose and living protoplasm are:",
+"options": [
+"Parenchyma",
+"Sclerenchyma",
+"Collenchyma",
+"Tracheids"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(10)",
+"text": "Liver is NOT involved in the synthesis of:",
+"options": [
+"Heparin",
+"Albumin",
+"Vitamin A",
+"Cholecystokinin"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(11)",
+"text": "Identify the characteristic related to chondrichthyes:",
+"options": [
+"Placoid scales on body",
+"Homocercal caudal fin",
+"Presence of operculum",
+"Swim bladder for buoyancy"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(12)",
+"text": "Wood produced by the activity of vascular cambium is also called:",
+"options": [
+"Inner bark",
+"Phellogen",
+"Secondary xylem",
+"Secondary phloem"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(14)",
+"text": "Identify the phylum with bilateral symmetry, saclike digestive system and no coelom:",
+"options": [
+"Aschelminthes",
+"Cnidaria",
+"Nematoda",
+"Platyhelminthes"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(15)",
+"text": "Dicots have:",
+"options": [
+"Reticulate venation in leaf",
+"Fibrous roots",
+"Floral parts multiple of 3",
+"Dispersed vascular bundles"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(16)",
+"text": "Morels and truffles are examples of:",
+"options": [
+"Basidiomycota",
+"Zygomycota",
+"Deuteromycota",
+"Ascomycota"
+]
+},
+{
+"year": 2024,
+"paper": "2024 (Local)",
+"version": "Local",
+"type": "MCQ",
+"number": "1(17)",
+"text": "Natural rubber is a type of:",
+"options": [
+"Waxes",
+"Phospholipids",
+"Terpenes",
+"Steroids"
+]
 },
 {
 "year": 2024,
