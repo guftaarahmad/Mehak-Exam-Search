@@ -22,6 +22,9 @@ for q in data["questions"]:
     q.update(answer=k["answer"], chapter=k["chapter"], conf=k["conf"])
     # Biology: MCQs on FORMATIVE SLOs (not examined, see assessment-framework/) are flagged, not deleted.
     q.pop("formative", None); q.pop("af_slo", None); q.pop("af_ambiguous", None); q.pop("af_note", None)
+    q.pop("practical", None)
+    if k.get("practical"):
+        q["practical"] = True
     if k.get("formative"):
         q.update(formative=True, af_slo=k["af_slo"], af_ambiguous=k["af_ambiguous"], af_note=k["af_note"])
 json.dump(data, open(data_path, "w"), ensure_ascii=False, indent=0)

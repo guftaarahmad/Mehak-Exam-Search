@@ -5,11 +5,13 @@
   // Curriculum 2022-23), NOT FBISE past paper questions. Same flow as the
   // past paper test (test.js): pick chapters and a number, answer shuffled
   // questions, then see the score, mistakes and the book page for each answer.
-  const DATA = "data/practice-biology.json?v=2";
+  const DATA = "data/practice-biology.json?v=3";
   // FBISE's Assessment Framework marks some SLOs "formative": taught but NOT examined.
   // MCQs on those topics stay in the data file (flag "formative") but are skipped here.
   // Set to false to bring them back.
   const EXCLUDE_FORMATIVE = true;
+  // MCQs on SLOs that are "summative for practical" (PBA) only are kept for class 12 but left out here.
+  const EXCLUDE_PRACTICAL = true;
   const CHAPTERS = ["Cells and Sub-Cellular Organelles", "Molecular Biology", "Enzymes", "Bioenergetics", "Acellular Life",
     "Prokaryotes", "Protista and Fungi", "Kingdom Plantae", "Diversity in Plant Functions", "Animalia",
     "Reproduction", "Inheritance", "Chromosome and DNA", "Evolution", "Ecology"];
@@ -186,7 +188,7 @@
 
   $("chapters").textContent = "Loading MCQs…";
   fetch(DATA).then((r) => r.json()).then((j) => {
-    pool = j.questions.filter((q) => Number.isInteger(q.answer) && q.options && q.options.length === 4 && !(EXCLUDE_FORMATIVE && q.formative));
+    pool = j.questions.filter((q) => Number.isInteger(q.answer) && q.options && q.options.length === 4 && !(EXCLUDE_FORMATIVE && q.formative) && !(EXCLUDE_PRACTICAL && q.practical));
     renderChapters();
     selectAll();
   }).catch(() => { $("chapters").textContent = "Could not load MCQs. Please refresh the page."; });

@@ -329,7 +329,8 @@
 ],
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2016,
@@ -883,7 +884,8 @@
 ],
 "answer": 3,
 "chapter": 10,
-"conf": "low"
+"conf": "low",
+"practical": true
 },
 {
 "year": 2016,
@@ -934,7 +936,8 @@
 ],
 "answer": 1,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2016,
@@ -1369,7 +1372,8 @@
 ],
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2016,
@@ -1403,7 +1407,8 @@
 ],
 "answer": 3,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2016,
@@ -1437,7 +1442,8 @@
 ],
 "answer": 3,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2016,
@@ -1454,7 +1460,8 @@
 ],
 "answer": 0,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2016,
@@ -1864,7 +1871,8 @@
 ],
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2017,
@@ -2346,7 +2354,8 @@
 ],
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2017,
@@ -2363,7 +2372,8 @@
 ],
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2017,
@@ -2819,7 +2829,8 @@
 ],
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2017,
@@ -3351,7 +3362,8 @@
 ],
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2018,
@@ -3934,7 +3946,8 @@
 ],
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2018,
@@ -4284,7 +4297,8 @@
 ],
 "answer": 0,
 "chapter": 3,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2018,
@@ -4390,7 +4404,8 @@
 ],
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2018,
@@ -4948,7 +4963,8 @@
 ],
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2019,
@@ -4965,7 +4981,8 @@
 ],
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2019,
@@ -5289,7 +5306,8 @@
 ],
 "answer": 2,
 "chapter": 3,
-"conf": "medium"
+"conf": "medium",
+"practical": true
 },
 {
 "year": 2019,
@@ -5357,7 +5375,8 @@
 ],
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2019,
@@ -5374,7 +5393,8 @@
 ],
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2019,
@@ -5779,7 +5799,8 @@
 ],
 "answer": 2,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2019,
@@ -5970,7 +5991,8 @@
 ],
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2019,
@@ -6375,7 +6397,8 @@
 ],
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2022,
@@ -6392,7 +6415,8 @@
 ],
 "answer": 3,
 "chapter": 3,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2022,
@@ -6515,7 +6539,8 @@
 ],
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2022,
@@ -6987,7 +7012,8 @@
 ],
 "answer": 1,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2022,
@@ -7893,7 +7919,8 @@
 ],
 "answer": 1,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2023,
@@ -9649,7 +9676,8 @@
 ],
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2024,
@@ -12382,7 +12410,8 @@
 ],
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true
 },
 {
 "year": 2025,

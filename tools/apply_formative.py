@@ -9,6 +9,7 @@ Inputs (assessment-framework/):
   biology-slos.json            SLO list copied from pages 1-32 of the framework
   practice-topic-map.json      practice-MCQ topic -> SLO(s), plus per-question overrides
   test-formative.json          past-paper MCQs on formative SLOs ("paper|number" -> SLO)
+  test-practical.json          past-paper MCQs on SLOs that are summative for the practical (PBA) only
 
 Usage (run from the repo root):
   python3 tools/apply_formative.py            # updates practice-src/biology/*.json and keys/biology.json
@@ -50,6 +51,8 @@ for path in sorted(glob.glob("practice-src/biology/ch*.json")):
         q["af_status"] = ("formative" if formative else "no-slo" if not t["slos"]
                           else "summative-practical-only" if pba and forms == {"summative"} else "summative")
         q["formative"] = formative
+        # Summative for practical only (PBA): not in the 11th written MCQ pool, kept for class 12.
+        q["practical"] = q["af_status"] == "summative-practical-only"
         q["af_ambiguous"] = ambiguous
         q["af_note"] = note
     with open(path, "w", encoding="utf-8") as f:
@@ -59,11 +62,18 @@ for path in sorted(glob.glob("practice-src/biology/ch*.json")):
 # ---- past paper MCQs ----
 keys = json.load(open("keys/biology.json"))
 flags = json.load(open(AF + "test-formative.json"))
+practical = json.load(open(AF + "test-practical.json"))
 for k, v in keys.items():
+    v.pop("practical", None); v.pop("af_practical_slo", None)
     v.pop("formative", None); v.pop("af_slo", None); v.pop("af_ambiguous", None); v.pop("af_note", None)
 for k, v in flags.items():
     if k not in keys:
         raise SystemExit(f"{k}: not in keys/biology.json")
     keys[k].update(formative=True, af_slo=v["slo"], af_ambiguous=v["ambiguous"], af_note=v["note"])
+json.dump(keys, open("keys/biology.json", "w"), ensure_ascii=False, indent=0)
+for k, v in practical.items():
+    if k not in keys or keys[k].get("formative"):
+        raise SystemExit(f"{k}: missing or already formative")
+    keys[k].update(practical=True, af_practical_slo=v["slo"])
 json.dump(keys, open("keys/biology.json", "w"), ensure_ascii=False, indent=0)
 print("practice-src and keys updated; flagged past-paper MCQs:", len(flags))

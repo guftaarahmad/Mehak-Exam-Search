@@ -36,6 +36,7 @@ def main(src, out):
                 "note": q.get("confidence_note", ""),
                 # FBISE Assessment Framework flags (tools/apply_formative.py); pages skip formative ones.
                 "formative": q.get("formative", False),
+                "practical": q.get("practical", False),
                 "af_status": q.get("af_status", ""),
                 "af_slo": q.get("af_slo", []),
                 "af_ambiguous": q.get("af_ambiguous", False),

@@ -50,7 +50,9 @@
 "2016 (NBF)|1(ix)": {
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-31"
 },
 "2016 (NBF)|1(x)": {
 "answer": 2,
@@ -158,7 +160,9 @@
 "2016 (PTB, L)|1(xii)": {
 "answer": 3,
 "chapter": 10,
-"conf": "low"
+"conf": "low",
+"practical": true,
+"af_practical_slo": "B-11-B-22"
 },
 "2016 (PTB, L)|1(xiii)": {
 "answer": 2,
@@ -173,7 +177,9 @@
 "2016 (PTB, L)|1(xv)": {
 "answer": 1,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-B-22"
 },
 "2016 (PTB, L)|1(xvi)": {
 "answer": 3,
@@ -246,7 +252,9 @@
 "2016 (PTB, ON)|1(xi)": {
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-31"
 },
 "2016 (PTB, ON)|1(xii)": {
 "answer": 2,
@@ -256,7 +264,9 @@
 "2016 (PTB, ON)|1(xiii)": {
 "answer": 3,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-B-22"
 },
 "2016 (PTB, ON)|1(xiv)": {
 "answer": 0,
@@ -266,12 +276,16 @@
 "2016 (PTB, ON)|1(xv)": {
 "answer": 3,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-B-22"
 },
 "2016 (PTB, ON)|1(xvi)": {
 "answer": 0,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-B-22"
 },
 "2016 (PTB, ON)|1(xvii)": {
 "answer": 3,
@@ -331,7 +345,9 @@
 "2017 (NBF)|1(xi)": {
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2017 (NBF)|1(xii)": {
 "answer": 1,
@@ -415,12 +431,16 @@
 "2017 (PTB, L)|1(x)": {
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2017 (PTB, L)|1(xi)": {
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2017 (PTB, L)|1(xii)": {
 "answer": 2,
@@ -494,7 +514,9 @@
 "2017 (PTB, ON)|1(viii)": {
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2017 (PTB, ON)|1(ix)": {
 "answer": 0,
@@ -596,7 +618,9 @@
 "2018 (NBF, ON)|1(ix)": {
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2018 (NBF, ON)|1(x)": {
 "answer": 1,
@@ -713,7 +737,9 @@
 "2018 (NBF, L)|1(xiii)": {
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2018 (NBF, L)|1(xiv)": {
 "answer": 2,
@@ -753,7 +779,9 @@
 "2018 (PTB)|1(iv)": {
 "answer": 0,
 "chapter": 3,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-F-07"
 },
 "2018 (PTB)|1(v)": {
 "answer": 1,
@@ -787,7 +815,9 @@
 "2018 (PTB)|1(x)": {
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2018 (PTB)|1(xi)": {
 "answer": 3,
@@ -891,12 +921,16 @@
 "2019 (NBF, L)|1(xiii)": {
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2019 (NBF, L)|1(xiv)": {
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-31"
 },
 "2019 (NBF, L)|1(xv)": {
 "answer": 2,
@@ -934,7 +968,9 @@
 "2019 (NBF, ON)|1(iii)": {
 "answer": 2,
 "chapter": 3,
-"conf": "medium"
+"conf": "medium",
+"practical": true,
+"af_practical_slo": "B-11-F-07"
 },
 "2019 (NBF, ON)|1(iv)": {
 "answer": 1,
@@ -954,12 +990,16 @@
 "2019 (NBF, ON)|1(vii)": {
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2019 (NBF, ON)|1(viii)": {
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2019 (NBF, ON)|1(ix)": {
 "answer": 2,
@@ -1018,7 +1058,9 @@
 "2019 (PTB)|1(ii)": {
 "answer": 2,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-B-22"
 },
 "2019 (PTB)|1(iii)": {
 "answer": 1,
@@ -1077,7 +1119,9 @@
 "2019 (PTB)|1(xiii)": {
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2019 (PTB)|1(xiv)": {
 "answer": 1,
@@ -1136,12 +1180,16 @@
 "2022 (Hard Area)|1(vii)": {
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-31"
 },
 "2022 (Hard Area)|1(viii)": {
 "answer": 3,
 "chapter": 3,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-F-08"
 },
 "2022 (Hard Area)|1(ix)": {
 "answer": 0,
@@ -1180,7 +1228,9 @@
 "2022 (Hard Area)|1(xv)": {
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2022 (Hard Area)|1(xvi)": {
 "answer": 1,
@@ -1250,7 +1300,9 @@
 "2022 (Local)|1(xii)": {
 "answer": 1,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-B-22"
 },
 "2022 (Local)|1(xiii)": {
 "answer": 3,
@@ -1379,7 +1431,9 @@
 "2023 (Local)|1(iii)": {
 "answer": 1,
 "chapter": 10,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-B-22"
 },
 "2023 (Local)|1(iv)": {
 "answer": 1,
@@ -1671,7 +1725,9 @@
 "2024 (Local)|1(16)": {
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-31"
 },
 "2024 (Local)|1(17)": {
 "answer": 2,
@@ -2004,7 +2060,9 @@
 "2025 2nd Annual (Old curriculum)|1(xiii)": {
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"practical": true,
+"af_practical_slo": "B-11-O-27"
 },
 "2025 2nd Annual (Old curriculum)|1(xiv)": {
 "answer": 3,

@@ -57,7 +57,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-002",
@@ -86,7 +87,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-003",
@@ -115,7 +117,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-004",
@@ -143,7 +146,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": true,
-   "af_note": "Ambiguous: no SLO on Archaea features; closest is O-01 (domains Archaea and Bacteria) which is formative"
+   "af_note": "Ambiguous: no SLO on Archaea features; closest is O-01 (domains Archaea and Bacteria) which is formative",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-005",
@@ -171,7 +175,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": true,
-   "af_note": "Ambiguous: no SLO on Archaea features; closest is O-01 (domains Archaea and Bacteria) which is formative"
+   "af_note": "Ambiguous: no SLO on Archaea features; closest is O-01 (domains Archaea and Bacteria) which is formative",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-006",
@@ -199,7 +204,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-007",
@@ -227,7 +233,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-008",
@@ -255,7 +262,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-009",
@@ -283,7 +291,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-010",
@@ -311,7 +320,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-011",
@@ -339,7 +349,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-012",
@@ -367,7 +378,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-013",
@@ -395,7 +407,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-014",
@@ -423,7 +436,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-015",
@@ -451,7 +465,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-016",
@@ -479,7 +494,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-017",
@@ -507,7 +523,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-018",
@@ -535,7 +552,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-019",
@@ -563,7 +581,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-020",
@@ -591,7 +610,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-021",
@@ -619,7 +639,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-022",
@@ -647,7 +668,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-023",
@@ -675,7 +697,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-024",
@@ -704,7 +727,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-025",
@@ -733,7 +757,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-026",
@@ -761,7 +786,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-027",
@@ -789,7 +815,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-028",
@@ -817,7 +844,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-029",
@@ -845,7 +873,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-030",
@@ -873,7 +902,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-031",
@@ -901,7 +931,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-032",
@@ -929,7 +960,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-033",
@@ -958,7 +990,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-034",
@@ -987,7 +1020,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-035",
@@ -1016,7 +1050,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-036",
@@ -1045,7 +1080,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": true,
-   "af_note": "Nitrification as recycling: O-19 (summative); kept"
+   "af_note": "Nitrification as recycling: O-19 (summative); kept",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-037",
@@ -1074,7 +1110,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": true,
-   "af_note": "Antibiotic sources: closest SLO O-20 (formative)"
+   "af_note": "Antibiotic sources: closest SLO O-20 (formative)",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-038",
@@ -1103,7 +1140,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": "O-19 (recyclers) summative; O-20 (use in research and technology) formative"
+   "af_note": "O-19 (recyclers) summative; O-20 (use in research and technology) formative",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-039",
@@ -1132,7 +1170,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": "O-19 (recyclers) summative; O-20 (use in research and technology) formative"
+   "af_note": "O-19 (recyclers) summative; O-20 (use in research and technology) formative",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-040",
@@ -1161,7 +1200,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": "O-19 (recyclers) summative; O-20 (use in research and technology) formative"
+   "af_note": "O-19 (recyclers) summative; O-20 (use in research and technology) formative",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-041",
@@ -1189,7 +1229,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-042",
@@ -1217,7 +1258,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-043",
@@ -1245,7 +1287,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-044",
@@ -1273,7 +1316,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-045",
@@ -1301,7 +1345,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-046",
@@ -1329,7 +1374,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-047",
@@ -1357,7 +1403,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-048",
@@ -1385,7 +1432,8 @@
    "af_status": "formative",
    "formative": true,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-049",
@@ -1413,7 +1461,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH06-050",
@@ -1441,7 +1490,8 @@
    "af_status": "summative",
    "formative": false,
    "af_ambiguous": false,
-   "af_note": ""
+   "af_note": "",
+   "practical": false
   }
  ]
 }

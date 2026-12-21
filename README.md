@@ -45,4 +45,5 @@ FBISE's Assessment Framework for Biology Grade XI (National Curriculum 2022-23, 
 - `assessment-framework/test-formative.json`: past paper MCQs on formative SLOs (found by reading the question text; 31 so far).
 - `python3 tools/apply_formative.py` writes the flags (`formative`, `af_slo`, `af_status`, `af_ambiguous`, `af_note`) into `practice-src/biology/*.json` and `keys/biology.json`; then rebuild with `tools/make_practice.py` and `tools/add_keys.py`.
 - To bring the questions back, set `EXCLUDE_FORMATIVE = false` at the top of `practice.js` and `test.js`.
-- `af_ambiguous: true` means the question could belong to a formative or a summative SLO; see `af_note`. Questions whose SLO is "summative for practical only" (PBA) are kept, flagged `af_status: summative-practical-only`.
+- Questions on SLOs that are "summative for practical only" (PBA) are flagged `practical: true` (list in `assessment-framework/test-practical.json` for past papers) and also skipped (`EXCLUDE_PRACTICAL`); they are kept for class 12.
+- `af_ambiguous: true` means the question could belong to a formative or a summative SLO; see `af_note`. 

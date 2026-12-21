@@ -8,9 +8,11 @@
   // Biology MCQs on those topics stay in the data (flag "formative") but are left out of tests.
   // Set to false to bring them back.
   const EXCLUDE_FORMATIVE = true;
+  // MCQs on SLOs that are "summative for practical" (PBA) only are kept for class 12 but left out here.
+  const EXCLUDE_PRACTICAL = true;
   const SUBJECTS = {
     biology: {
-      name: "Biology", data: "data/questions.json?v=7",
+      name: "Biology", data: "data/questions.json?v=8",
       chapters: ["Cells and Sub-Cellular Organelles", "Molecular Biology", "Enzymes", "Bioenergetics", "Acellular Life",
         "Prokaryotes", "Protista and Fungi", "Kingdom Plantae", "Diversity in Plant Functions", "Animalia",
         "Reproduction", "Inheritance", "Chromosome and DNA", "Evolution", "Ecology"],
@@ -51,7 +53,7 @@
   function load(name) {
     if (!cache[name]) {
       cache[name] = fetch(SUBJECTS[name].data).then((r) => r.json())
-        .then((j) => j.questions.filter((q) => q.type === "MCQ" && q.chapter > 0 && Number.isInteger(q.answer) && q.options && q.options.length === 4 && !(EXCLUDE_FORMATIVE && q.formative)));
+        .then((j) => j.questions.filter((q) => q.type === "MCQ" && q.chapter > 0 && Number.isInteger(q.answer) && q.options && q.options.length === 4 && !(EXCLUDE_FORMATIVE && q.formative) && !(EXCLUDE_PRACTICAL && q.practical)));
     }
     return cache[name];
   }
