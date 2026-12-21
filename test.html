@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCQ Test: FBISE 11th Biology, Chemistry and Physics Past Paper MCQs | Mehak's Exam Search</title>
+  <meta name="description" content="Take a timed-free practice test from FBISE HSSC-I (11th class) Biology, Chemistry and Physics past paper MCQs. Pick all MCQs or chapters from the new NBF 11th books, answer, and get your score with every correct answer.">
+  <meta name="theme-color" content="#0f2a24">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body class="test-page">
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <a class="home-btn" href="./" id="searchLink">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>
+        Search
+      </a>
+      <span class="topbar-title">Mehak's Exam Search · MCQ Test · <span class="subj-name">Biology</span></span>
+    </div>
+  </div>
+
+  <header class="hero hero-test">
+    <div class="wrap">
+      <p class="eyebrow">Mehak's Exam Search · FBISE HSSC-I MCQ Test</p>
+      <h1>Test yourself on<br><em>real past paper MCQs.</em></h1>
+      <p class="lede">Pick a subject, choose all MCQs or only some chapters, answer them and see your score with the correct answers. Questions and options are shuffled every time.</p>
+      <div class="subjects" role="radiogroup" aria-label="Subject" id="subjects">
+        <button type="button" class="subject active" role="radio" aria-checked="true" data-subject="biology">Biology</button>
+        <button type="button" class="subject" role="radio" aria-checked="false" data-subject="chemistry">Chemistry</button>
+        <button type="button" class="subject" role="radio" aria-checked="false" data-subject="physics">Physics</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Setup -->
+    <section id="setup" class="panel">
+      <h2 class="panel-title">1. Choose chapters</h2>
+      <p class="panel-note">Chapters follow the newest NBF 11th class <span class="subj-name">Biology</span> book (National Curriculum 2022-23, examined by FBISE from 2025). The number next to each chapter is how many MCQs it has.</p>
+      <div class="quick">
+        <button type="button" class="pill" id="selAll">All MCQs</button>
+        <button type="button" class="pill" id="selNone">Clear</button>
+      </div>
+      <div id="chapters" class="chapters"></div>
+
+      <h2 class="panel-title">2. Number of questions</h2>
+      <div class="counts" id="counts" role="radiogroup" aria-label="Number of questions">
+        <button type="button" class="pill" data-n="10">10</button>
+        <button type="button" class="pill active" data-n="20">20</button>
+        <button type="button" class="pill" data-n="30">30</button>
+        <button type="button" class="pill" data-n="50">50</button>
+        <button type="button" class="pill" data-n="0">All</button>
+      </div>
+      <label class="check"><input type="checkbox" id="skipLow"> Leave out MCQs whose answer has low confidence</label>
+
+      <div class="start-row">
+        <button type="button" class="btn-primary" id="startBtn" disabled>Start test</button>
+        <span id="pool" class="muted"></span>
+      </div>
+      <details class="legend">
+        <summary>Where do the answers come from?</summary>
+        <p>FBISE does not publish answer keys for MCQs, except the Physics 2022 (Local) paper, whose official key is used here. All other answers were worked out carefully but are not official. Each answer shows how sure we are:</p>
+        <ul>
+          <li><span class="conf official">Official FBISE key</span> from FBISE's own marking scheme.</li>
+          <li><span class="conf high">High confidence</span> standard fact or a calculation with one clear answer.</li>
+          <li><span class="conf medium">Medium confidence</span> depends on a figure or wording from the textbook.</li>
+          <li><span class="conf low">Low confidence, please check</span> the question is ambiguous or more than one option could be argued.</li>
+        </ul>
+        <p>MCQs that need a diagram, or whose options do not contain a correct answer as typed, are left out of tests.</p>
+      </details>
+    </section>
+
+    <!-- Test -->
+    <section id="test" hidden>
+      <div class="test-bar">
+        <span id="progress" class="muted"></span>
+        <button type="button" class="btn-primary" id="submitBtn">Submit</button>
+      </div>
+      <p id="unansweredNote" class="warn" hidden></p>
+      <ol id="qlist" class="qlist"></ol>
+      <div class="test-foot">
+        <button type="button" class="btn-primary" id="submitBtn2">Submit test</button>
+      </div>
+    </section>
+
+    <!-- Result -->
+    <section id="result" hidden>
+      <div class="score-card">
+        <div class="score-big"><span id="scoreNum"></span><small id="scorePct"></small></div>
+        <div>
+          <p id="scoreLine" class="score-line"></p>
+          <div class="result-actions">
+            <button type="button" class="pill active" id="showWrong">Mistakes only</button>
+            <button type="button" class="pill" id="showAll">All questions</button>
+            <button type="button" class="pill" id="retakeBtn">Retake same test</button>
+            <button type="button" class="pill" id="newBtn">New test</button>
+          </div>
+        </div>
+      </div>
+      <div id="byChapter" class="by-chapter"></div>
+      <ol id="review" class="qlist"></ol>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Questions are typed from FBISE HSSC-I past papers (2016 to 2026). Only the Physics 2022 (Local) answers come from an official FBISE key; the rest were worked out and marked by confidence, so check any doubtful answer with your teacher or textbook.</p>
+  </footer>
+
+  <script src="test.js?v=1" defer></script>
+</body>
+</html>

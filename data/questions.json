@@ -182,7 +182,10 @@
 "45",
 "60",
 "61"
-]
+],
+"answer": 1,
+"chapter": 13,
+"conf": "medium"
 },
 {
 "year": 2016,
@@ -196,7 +199,10 @@
 "Penicillin",
 "Melonate",
 "Sulphonamides"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -210,7 +216,10 @@
 "Retrovirus",
 "Mumps and Measles virus",
 "Bacteriophage"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "low"
 },
 {
 "year": 2016,
@@ -224,7 +233,10 @@
 "Ovule",
 "Fruit",
 "Vascular tissues"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -238,7 +250,10 @@
 "Aspirin",
 "Decleron",
 "Amphicillin"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -252,7 +267,10 @@
 "Arterioles",
 "Venules",
 "Veins"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -266,7 +284,10 @@
 "Golgi bodies",
 "Cytosol",
 "Nucleolus"
-]
+],
+"answer": 3,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -280,7 +301,10 @@
 "20%",
 "25%",
 "50%"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "medium"
 },
 {
 "year": 2016,
@@ -294,7 +318,10 @@
 "4",
 "8",
 "Numerous"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -308,7 +335,10 @@
 "Nitrogen fixation",
 "Oxygenic photosynthesis",
 "Gram staining"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -322,7 +352,10 @@
 "Hydrolases",
 "Transferases",
 "Isomerases"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -336,7 +369,10 @@
 "Sunflower",
 "Achyranthus",
 "Mulberry"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -350,7 +386,10 @@
 "Monocyte",
 "Lymphocyte",
 "Basophil"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -364,7 +403,10 @@
 "Sieve tubes",
 "Tracheids",
 "Companion cells"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -378,7 +420,10 @@
 "60 minutes",
 "90 minutes",
 "One day"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "medium"
 },
 {
 "year": 2016,
@@ -392,7 +437,10 @@
 "Secondary Xylem",
 "Vascular Cambium",
 "Secondary Phloem"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -406,7 +454,10 @@
 "Vassopressin",
 "Prostaglandin",
 "Hormones"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -626,7 +677,10 @@
 "Basophils",
 "Neutrophils",
 "Eosinophils"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -640,7 +694,10 @@
 "Edward Brown",
 "Edward Jenner",
 "Flemming"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -654,7 +711,10 @@
 "German word",
 "English word",
 "Greek word"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "medium"
 },
 {
 "year": 2016,
@@ -668,7 +728,10 @@
 "Primary",
 "Secondary",
 "Tertiary"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -682,7 +745,10 @@
 "Cellulose",
 "Lipase",
 "Amylase"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -696,7 +762,10 @@
 "Frog",
 "Onion",
 "Fruit Fly"
-]
+],
+"answer": 3,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -710,7 +779,10 @@
 "Polio",
 "Influenza",
 "Mumps & measles"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -724,7 +796,10 @@
 "Louis Pasteur",
 "D'Herelle",
 "Charles chamberland"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "medium"
 },
 {
 "year": 2016,
@@ -738,7 +813,10 @@
 "Diatoms",
 "Penicillium notatum",
 "Phytophthora infestans"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -752,7 +830,10 @@
 "Algae",
 "Blue green algae",
 "Roots of vascular plants"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -766,7 +847,10 @@
 "Thallophytes",
 "Bryophytes",
 "Spermatophytes"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -780,7 +864,10 @@
 "Archaeopteryx",
 "Cotylosaurs",
 "Varanope"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "low"
 },
 {
 "year": 2016,
@@ -794,7 +881,10 @@
 "Lipase",
 "Trypsin",
 "Amylase"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "low"
 },
 {
 "year": 2016,
@@ -808,7 +898,10 @@
 "Earthworm",
 "Hydra",
 "Cockroach"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -822,7 +915,10 @@
 "Fish",
 "Goat",
 "Elephant"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -836,7 +932,10 @@
 "Renal artery",
 "Iliac artery",
 "Coronary artery"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -850,7 +949,10 @@
 "Mendel",
 "Morgan",
 "Ernst Munch"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "medium"
 },
 {
 "year": 2016,
@@ -1070,7 +1172,10 @@
 "Blood pressure",
 "Atmospheric pressure",
 "Root pressure"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1084,7 +1189,10 @@
 "Endodermis",
 "Phloem",
 "Cambium"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1098,7 +1206,10 @@
 "Xerophyte plants",
 "Transduced Plants",
 "Transgenic plants"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1112,7 +1223,10 @@
 "Kilometre",
 "Litre",
 "Kilogram"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1126,7 +1240,10 @@
 "Alfred Harshey & Martha Chase",
 "Erwin Chargaff",
 "Watson & Crick"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1140,7 +1257,10 @@
 "Conjugation",
 "Replication",
 "Transcription"
-]
+],
+"answer": 3,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1154,7 +1274,10 @@
 "Nucleus",
 "Chloroplasts",
 "Golgi complex"
-]
+],
+"answer": 2,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1168,7 +1291,10 @@
 "Ectoparasite",
 "Facultative parasite",
 "Obligate intracellular parasite"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1182,7 +1308,10 @@
 "Land plants",
 "Bacteriophages",
 "Cyanobacteria"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1196,7 +1325,10 @@
 "Rhizopus",
 "Plasmodium",
 "Ameoba"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1210,7 +1342,10 @@
 "Deuteromycota",
 "Zygomycota",
 "Basidiomycota"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1224,7 +1359,10 @@
 "Pinus",
 "Marchantia",
 "Rosa indica"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1238,7 +1376,10 @@
 "Horse",
 "Whale",
 "Opossum"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1252,7 +1393,10 @@
 "Testosterone",
 "Insulin",
 "Oxytocin"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1266,7 +1410,10 @@
 "Frog",
 "Cows",
 "Birds"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1280,7 +1427,10 @@
 "Mammals",
 "Reptiles",
 "Birds"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1294,7 +1444,10 @@
 "Antiseptic",
 "Antibiotics",
 "Antibodies"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1514,7 +1667,10 @@
 "Helper T Cell",
 "Macrophages",
 "Natural Killer Cells"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1528,7 +1684,10 @@
 "Secretin",
 "Enterokinase",
 "HCl"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1542,7 +1701,10 @@
 "Echinodermates",
 "Platyhelminthes",
 "Mulluscans"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1556,7 +1718,10 @@
 "Glucose",
 "Water",
 "Oxygen"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1570,7 +1735,10 @@
 "Club Shaped Strobili",
 "Presence of Rhizoids",
 "Circinate Vernation"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "medium"
 },
 {
 "year": 2017,
@@ -1584,7 +1752,10 @@
 "Electrophoresis",
 "Chromatography",
 "Spectrophotometry"
-]
+],
+"answer": 1,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1598,7 +1769,10 @@
 "It is an abundant carbohydrate",
 "It is an important food source for animals",
 "It is highly branched Polysaccharide"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1612,7 +1786,10 @@
 "Replication",
 "Biosynthesis",
 "Breakdown"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1626,7 +1803,10 @@
 "Schizocoelome",
 "Blastopore develop into anus",
 "Annelids"
-]
+],
+"answer": 2,
+"chapter": 10,
+"conf": "low"
 },
 {
 "year": 2017,
@@ -1640,7 +1820,10 @@
 "Chief cells",
 "Zymogen Cells",
 "Parietal cells"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1654,7 +1837,10 @@
 "Red algae",
 "Dinoflagellates",
 "Green algae"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1668,7 +1854,10 @@
 "E.Coli",
 "Comphylobactor",
 "Spirochaeta"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1682,7 +1871,10 @@
 "Sinus venosus",
 "Sinus Channels",
 "Vena Cava"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1696,7 +1888,10 @@
 "Lysosomes",
 "Golgi bodies",
 "Glyoxisomes"
-]
+],
+"answer": 3,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1710,7 +1905,10 @@
 "Non-Specificity to substrate",
 "Sensitive to pH and Temperature variation",
 "Decrease activation energy"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1724,7 +1922,10 @@
 "Acetyle Co-A",
 "Malate",
 "Citrate"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1738,7 +1939,10 @@
 "Haemoglobin",
 "Enzyme",
 "Insulin"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1958,7 +2162,10 @@
 "Relative humidity of air is high",
 "Wind velocity is high",
 "Temperature is increased"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1972,7 +2179,10 @@
 "Passive immunity",
 "Active immunity",
 "Naturally induced immunity"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1986,7 +2196,10 @@
 "Glucose",
 "Glycogen",
 "Cellulose"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2000,7 +2213,10 @@
 "Silurian",
 "Carboniferous",
 "Cretaceous"
-]
+],
+"answer": 3,
+"chapter": 14,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2014,7 +2230,10 @@
 "4,000",
 "2,000",
 "6,000"
-]
+],
+"answer": 3,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2028,7 +2247,10 @@
 "Enzymes are fibrous proteins",
 "All enzymes are not solely made up of proteins",
 "Enzymes are specific in nature"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2042,7 +2264,10 @@
 "Hepatitis D",
 "Hepatitis A",
 "Hepatitis B"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2056,7 +2281,10 @@
 "Transmission of impulse",
 "Metabolism of lipids",
 "Production of glycolipids"
-]
+],
+"answer": 3,
+"chapter": 1,
+"conf": "low"
 },
 {
 "year": 2017,
@@ -2070,7 +2298,10 @@
 "It is essential for metabolism",
 "It is self-replicating",
 "It contains drug resistant genes"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2084,7 +2315,10 @@
 "Stentor",
 "Vorticella",
 "Trypanosoma"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2098,7 +2332,10 @@
 "Phaeophyta",
 "Chrysophyta",
 "Pyrrophyta"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2112,7 +2349,10 @@
 "Arachis hypogea",
 "Clitoria ternatea",
 "Glycyrrhiza glabra"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "medium"
 },
 {
 "year": 2017,
@@ -2126,7 +2366,10 @@
 "Selaginella",
 "Marchantia",
 "Polytrichum"
-]
+],
+"answer": 1,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2140,7 +2383,10 @@
 "6 – 14 pairs of gills",
 "Body is long eel-like",
 "Skeleton is bony"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2154,7 +2400,10 @@
 "Cytochrome c",
 "Cytochrome b",
 "Cytochrome a"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2168,7 +2417,10 @@
 "Hepatic caecum",
 "Mesenteron",
 "Crop"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2182,7 +2434,10 @@
 "Emphysema – Alveoli with increase surface area",
 "Asthma – Allergic reaction",
 "Smoking – Lung cancer"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2410,7 +2665,10 @@
 "10 – 12",
 "10 – 20",
 "10 – 15"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "low"
 },
 {
 "year": 2017,
@@ -2424,7 +2682,10 @@
 "0.05",
 "0.17",
 "0.10"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "medium"
 },
 {
 "year": 2017,
@@ -2438,7 +2699,10 @@
 "Actin",
 "Fibrin",
 "Tubulin"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2452,7 +2716,10 @@
 "Cyanide",
 "Antibiotics",
 "Antigens"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2466,7 +2733,10 @@
 "Helper T. Lymphocyte",
 "Reverse transcriptase",
 "Single stranded RNA in genome"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2480,7 +2750,10 @@
 "Lysosomes – Extracellular digestion",
 "Secondary cell wall – Cutin",
 "Microtubules – Internal cell motion"
-]
+],
+"answer": 2,
+"chapter": 1,
+"conf": "low"
 },
 {
 "year": 2017,
@@ -2494,7 +2767,10 @@
 "Tetrad",
 "Streptococcus",
 "Sarcina"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2508,7 +2784,10 @@
 "Zooflagellates",
 "Apicomplexans",
 "Actinopods"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2522,7 +2801,10 @@
 "Presence of cephalothorax",
 "Presence of gills for respiration",
 "Presence of Carapace for exoskeleton"
-]
+],
+"answer": 0,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2536,7 +2818,10 @@
 "2 – 6",
 "2 – 9",
 "3 – 9"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "medium"
 },
 {
 "year": 2017,
@@ -2550,7 +2835,10 @@
 "Aspergillus – Soyasauce",
 "Neurospora – Genetic research",
 "Lovastatin – Inhibit fungal growth"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2564,7 +2852,10 @@
 "Triploblastic coelomates",
 "Bilaterally symmetrical",
 "Excretory organ flame cells"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2578,7 +2869,10 @@
 "20 – 50",
 "30 – 50",
 "20 – 100"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "medium"
 },
 {
 "year": 2017,
@@ -2592,7 +2886,10 @@
 "Pepsin",
 "Aminopeptidase",
 "Erypsin"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "low"
 },
 {
 "year": 2017,
@@ -2606,7 +2903,10 @@
 "Zea mays",
 "Avena sativa",
 "Oryza sativa"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2620,7 +2920,10 @@
 "Ribcage move upwards",
 "Muscles of diaphragm relax",
 "Diaphragm becomes less dome shaped"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2634,7 +2937,10 @@
 "Activity of skeletal muscles",
 "Movement of viscera",
 "Contraction of heart"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2862,7 +3168,10 @@
 "Secondary Constriction",
 "Satellite DNA",
 "Heterochromatin"
-]
+],
+"answer": 1,
+"chapter": 1,
+"conf": "medium"
 },
 {
 "year": 2018,
@@ -2876,7 +3185,10 @@
 "Tropomyosin",
 "Tubulin",
 "Troponin"
-]
+],
+"answer": 2,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -2890,7 +3202,10 @@
 "Histone",
 "Keratin",
 "Elastin"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -2904,7 +3219,10 @@
 "10 nm",
 "3.4 nm",
 "34 nm"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -2918,7 +3236,10 @@
 "Transferases",
 "Oxidoreductase",
 "Hydrolase"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -2932,7 +3253,10 @@
 "ds RNA",
 "ss DNA",
 "ds DNA"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -2946,7 +3270,10 @@
 "Translation",
 "Transduction",
 "Transformation"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -2960,7 +3287,10 @@
 "AAACUUAAA",
 "AACUUCAA",
 "AAACUUAAC"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "low"
 },
 {
 "year": 2018,
@@ -2974,7 +3304,10 @@
 "Apicomplexan",
 "Actinopod",
 "Zooflagellate"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -2988,7 +3321,10 @@
 "Have Independent Sporophyte",
 "Have Independent Gametophyte",
 "Have Multicellular Sex Organ"
-]
+],
+"answer": 1,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3002,7 +3338,10 @@
 "Lycopodium",
 "Equisetum",
 "Adiantum"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3016,7 +3355,10 @@
 "Central",
 "Inferior Mesenteric",
 "Gastric"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3030,7 +3372,10 @@
 "Biliverdin",
 "Histidine",
 "Heparin"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3044,7 +3389,10 @@
 "Lymphocytes",
 "Neutrophils",
 "B. Cells"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3058,7 +3406,10 @@
 "Iron concentration",
 "Interferon production",
 "Macrophage production"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "medium"
 },
 {
 "year": 2018,
@@ -3072,7 +3423,10 @@
 "Setae",
 "Parapodia",
 "Fins"
-]
+],
+"answer": 2,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3086,7 +3440,10 @@
 "Mesosome",
 "Ribozyme",
 "Centrosome"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3314,7 +3671,10 @@
 "Bundle of His",
 "Purkinje Fibres",
 "S.A Node"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3328,7 +3688,10 @@
 "Superior Mesenteric",
 "Inferior Mesenteric",
 "Hepatic"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3342,7 +3705,10 @@
 "Interleukin",
 "Perforin",
 "Histamine"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3356,7 +3722,10 @@
 "Vimentin",
 "Tubulin",
 "Tropomyosin"
-]
+],
+"answer": 1,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3370,7 +3739,10 @@
 "Proteinoplast",
 "Etioplast",
 "Amyloplast"
-]
+],
+"answer": 0,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3384,7 +3756,10 @@
 "Peptidoglycan",
 "Agar",
 "Pectin"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3398,7 +3773,10 @@
 "Arachidonic acid",
 "Linolenic acid",
 "Cholesterol"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3412,7 +3790,10 @@
 "Non-competitive",
 "Irreversible Non-competitive",
 "Competitive"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "low"
 },
 {
 "year": 2018,
@@ -3426,7 +3807,10 @@
 "ss DNA",
 "ss RNA",
 "ds DNA"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3440,7 +3824,10 @@
 "Typhoid",
 "Herpes",
 "Pneumonia"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "medium"
 },
 {
 "year": 2018,
@@ -3454,7 +3841,10 @@
 "Amphilophotrichous",
 "Amphitrichous",
 "Monopolar Bitrichous"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3468,7 +3858,10 @@
 "Ehrenberg",
 "Ernst Haeckel",
 "Herbert Copland"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "medium"
 },
 {
 "year": 2018,
@@ -3482,7 +3875,10 @@
 "Laminaria",
 "Spirogyra",
 "Chlorella"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3496,7 +3892,10 @@
 "Pteropsida",
 "Sphenopsida",
 "Psilopsida"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3510,7 +3909,10 @@
 "J. Shaped stomach",
 "Heterocercal tail",
 "Placoid scales"
-]
+],
+"answer": 0,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3524,7 +3926,10 @@
 "Arthropoda",
 "Echinodermata",
 "Cnidaria"
-]
+],
+"answer": 0,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3538,7 +3943,10 @@
 "Cork Cambium",
 "Intercalary Meristem",
 "Lateral Meristem"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3766,7 +4174,10 @@
 "Decrease in number",
 "Increase in number",
 "Increase in size"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3780,7 +4191,10 @@
 "Imbibition starts",
 "Temperature is high",
 "Relative humidity is low"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3794,7 +4208,10 @@
 "C – S",
 "C – O",
 "C – N"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "low"
 },
 {
 "year": 2018,
@@ -3808,7 +4225,10 @@
 "6.5",
 "4.5",
 "5.5"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3822,7 +4242,10 @@
 "Lipids",
 "Polysaccharides",
 "Monosaccharides"
-]
+],
+"answer": 1,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3836,7 +4259,10 @@
 "Poliomyelitis",
 "Influenza",
 "Anthrax"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3850,7 +4276,10 @@
 "Capsule",
 "Cell wall",
 "Cell membrane"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3864,7 +4293,10 @@
 "pH",
 "High temperature",
 "Chemical agent"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3878,7 +4310,10 @@
 "Diatoms",
 "Zooflagellates",
 "Formas"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "medium"
 },
 {
 "year": 2018,
@@ -3892,7 +4327,10 @@
 "Polysiphonia",
 "Ulva",
 "Acetabularia"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3906,7 +4344,10 @@
 "Agaricus",
 "Neurospora",
 "Aspergillus"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3920,7 +4361,10 @@
 "Whisk ferns",
 "Mosses",
 "Hornworts"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "low"
 },
 {
 "year": 2018,
@@ -3934,7 +4378,10 @@
 "Oats",
 "Rice",
 "Maize"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3948,7 +4395,10 @@
 "Enterobius vermicularis",
 "Hirudo medicinalis",
 "Ascaris lumbricoides"
-]
+],
+"answer": 0,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3962,7 +4412,10 @@
 "Echinodermata",
 "Mollusca",
 "Arthropoda"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3976,7 +4429,10 @@
 "Phosphorylation",
 "Carbon fixation",
 "Reduction"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3990,7 +4446,10 @@
 "Vitamins",
 "Proteins",
 "Cholesterol"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -4218,7 +4677,10 @@
 "Acetylcholine",
 "Erepsin",
 "Gastrin"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4232,7 +4694,10 @@
 "Splenic",
 "Mesenteric",
 "Cystic"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4246,7 +4711,10 @@
 "Helper",
 "Suppressor",
 "Memory"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4260,7 +4728,10 @@
 "Storage of Calcium",
 "Spindle formation",
 "Detoxification"
-]
+],
+"answer": 2,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4274,7 +4745,10 @@
 "85",
 "99",
 "20"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "medium"
 },
 {
 "year": 2019,
@@ -4288,7 +4762,10 @@
 "Triterpene",
 "Polyterpene",
 "Monoterpene"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4302,7 +4779,10 @@
 "Proteases",
 "Isomerases",
 "Transferases"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4316,7 +4796,10 @@
 "PQ → Cyt.f → Cyt.b6 → PC",
 "Cyt.b6 → Cyt.f → PQ → PC",
 "PQ → Cyt.b6 → Cyt.f → PC"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4330,7 +4813,10 @@
 "Adenovirus",
 "Influenza Virus",
 "Tobacco Mosaic Virus"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4344,7 +4830,10 @@
 "Spiral",
 "Coma like",
 "Rod like"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4358,7 +4847,10 @@
 "Transformation",
 "Binary Fission",
 "Conjugation"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4372,7 +4864,10 @@
 "Robert Whittaker",
 "Herbert Copland",
 "John Hog"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4386,7 +4881,10 @@
 "Apicomplexan",
 "Dinoflagellate",
 "Ciliate"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4400,7 +4898,10 @@
 "Club",
 "Slime molds",
 "Conjugating"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4414,7 +4915,10 @@
 "Egg cell",
 "Generative Nucleus",
 "Antipodal cells"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4428,7 +4932,10 @@
 "Cnidaria",
 "Arthropoda",
 "Annelida"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4442,7 +4949,10 @@
 "Tension",
 "Adhesion",
 "Transpiration"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4670,7 +5180,10 @@
 "Microtubules",
 "Intermediate Filaments",
 "Radial Spokes"
-]
+],
+"answer": 0,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4684,7 +5197,10 @@
 "Polymer",
 "Epimers",
 "Diastereoisomer"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4698,7 +5214,10 @@
 "Erepsin",
 "Papain",
 "Trypsin"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "medium"
 },
 {
 "year": 2019,
@@ -4712,7 +5231,10 @@
 "Ehrenberg",
 "Ernst Haeckel",
 "Leeuwenhoek"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "medium"
 },
 {
 "year": 2019,
@@ -4726,7 +5248,10 @@
 "Spirillum",
 "Helicobacter pylori",
 "Treponema pallidum"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "low"
 },
 {
 "year": 2019,
@@ -4740,7 +5265,10 @@
 "Peritrichous",
 "Monopolar Monotrichous",
 "Lophotrichous"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4754,7 +5282,10 @@
 "Brown algae",
 "Red algae",
 "Green algae"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4768,7 +5299,10 @@
 "Water Mold",
 "Bread Mold",
 "Green Mold"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4782,7 +5316,10 @@
 "Hepadnavirus",
 "Flavivirus",
 "Parovirus"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4796,7 +5333,10 @@
 "Round worms",
 "Segmented worms",
 "Flat worms"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4810,7 +5350,10 @@
 "Snail",
 "Leech",
 "Fruit Fly"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4824,7 +5367,10 @@
 "Chief",
 "Zymogen",
 "Endocrine"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4838,7 +5384,10 @@
 "Endocardium – Outer – Squamous Epithelium",
 "Myocardium – Outer – Smooth Muscles",
 "Myocardium – Middle – Cardiac Muscles"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4852,7 +5401,10 @@
 "Increase Temperature",
 "Reduce Viral Replication",
 "Produce Antibodies"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "medium"
 },
 {
 "year": 2019,
@@ -4866,7 +5418,10 @@
 "Pteropsida",
 "Lycopsida",
 "Sphenopsida"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4880,7 +5435,10 @@
 "Vascular Bundles in a ring in stem",
 "Parallel venation in leaf",
 "Pentamerous flowers"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4894,7 +5452,10 @@
 "Athlete's foot",
 "Candidiasis",
 "Ergotism"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "medium"
 },
 {
 "year": 2019,
@@ -5122,7 +5683,10 @@
 "Gastrin",
 "Hydrochloric acid",
 "Pepsinogen"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5136,7 +5700,10 @@
 "Amphibians",
 "Birds",
 "Mammals"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5150,7 +5717,10 @@
 "Sucrose",
 "Glucose",
 "Starch"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5164,7 +5734,10 @@
 "Cells",
 "Community",
 "Tissues"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "low"
 },
 {
 "year": 2019,
@@ -5178,7 +5751,10 @@
 "Bio magnification",
 "Bio accumulation",
 "Bioremediation"
-]
+],
+"answer": 3,
+"chapter": 15,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5192,7 +5768,10 @@
 "Hydrolysis",
 "Decomposition",
 "Condensation"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5206,7 +5785,10 @@
 "141",
 "51",
 "21"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5220,7 +5802,10 @@
 "Coenzyme",
 "Activator",
 "Prosthetic group"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5234,7 +5819,10 @@
 "Lipid metabolism",
 "Detoxification of harmful drugs",
 "Protein synthesis"
-]
+],
+"answer": 3,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5248,7 +5836,10 @@
 "Nucleoplasm",
 "Golgi bodies",
 "Endoplasmic Reticulum"
-]
+],
+"answer": 0,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5262,7 +5853,10 @@
 "Capsid",
 "Prion",
 "Virion"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5276,7 +5870,10 @@
 "Pseudomonas",
 "E. Coli",
 "Spirochete"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5290,7 +5887,10 @@
 "Trichinella",
 "Apicomplexan",
 "Trypanosoma"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5304,7 +5904,10 @@
 "Haustoria",
 "Soredia",
 "Rhizoid"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5318,7 +5921,10 @@
 "Sphenopsida",
 "Bryopsida",
 "Psilopsida"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "medium"
 },
 {
 "year": 2019,
@@ -5332,7 +5938,10 @@
 "Presence of operculum",
 "No swim bladder",
 "Placoid scales"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5346,7 +5955,10 @@
 "Oxygen",
 "Plastocyanin",
 "Ferredoxin"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -5574,7 +6186,10 @@
 "Mitochondria, Chloroplast, Plasmid",
 "Chloroplast, Centriole, Plasmid",
 "Mitochondria, Centriole, Plasmid"
-]
+],
+"answer": 1,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5588,7 +6203,10 @@
 "Casein – clotting",
 "Histone – DNA",
 "Hemoglobin – RBC"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5602,7 +6220,10 @@
 "Chromatography",
 "Electrophoresis",
 "Spectrophotometry"
-]
+],
+"answer": 2,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5616,7 +6237,10 @@
 "Synergids",
 "Antipodal",
 "Female gamete"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5630,7 +6254,10 @@
 "Ferredoxin",
 "Plastocyanin",
 "NADP"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5644,7 +6271,10 @@
 "Diploid Green gametophyte",
 "Diploid Independent sporophyte",
 "Haploid Independent gametophyte"
-]
+],
+"answer": null,
+"chapter": 8,
+"conf": "none"
 },
 {
 "year": 2022,
@@ -5658,7 +6288,10 @@
 "Ascomycota",
 "Oomycota",
 "Zygomycota"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5672,7 +6305,10 @@
 "Rate rises then plateaus",
 "Rate decreases steadily",
 "Rate increases in a straight line"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5686,7 +6322,10 @@
 "Heparin",
 "Perforin",
 "Interleukin"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5700,7 +6339,10 @@
 "Ashelminthes",
 "Annelida",
 "Arthropoda"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5714,7 +6356,10 @@
 "Tension",
 "Adhesion",
 "Translocation"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5728,7 +6373,10 @@
 "Alga",
 "Cyanobacterium",
 "Slime mold"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5742,7 +6390,10 @@
 "Mucus cells",
 "Zymogen cells",
 "Chief cells"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5756,7 +6407,10 @@
 "Prions",
 "Viroids",
 "Herpes virus"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5770,7 +6424,10 @@
 "No embryo formation",
 "Have chlorophyll a and carotenoids",
 "Are simple multicellular"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5784,7 +6441,10 @@
 "Myocardium",
 "Endocardium",
 "Pericardium"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5798,7 +6458,10 @@
 "Artificial active immunity",
 "Natural passive immunity",
 "Artificial passive immunity"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "low"
 },
 {
 "year": 2022,
@@ -6046,7 +6709,10 @@
 "Peroxisome",
 "Glyoxisome",
 "Polysome"
-]
+],
+"answer": 1,
+"chapter": 1,
+"conf": "medium"
 },
 {
 "year": 2022,
@@ -6060,7 +6726,10 @@
 "Hydrogen bonding",
 "Cohesion and Tension",
 "Hydrophobic Exclusion"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6074,7 +6743,10 @@
 "Lactose",
 "Maltose",
 "Amylose"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6088,7 +6760,10 @@
 "Bacillus",
 "Viroid",
 "Prion"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "low"
 },
 {
 "year": 2022,
@@ -6102,7 +6777,10 @@
 "Disinfectants",
 "Pasteurization",
 "Antibiotics"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6116,7 +6794,10 @@
 "ATP, NADPH, O2",
 "ATP, NADPH, CO2",
 "PGA, NADH, O2"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6130,7 +6811,10 @@
 "cDNA",
 "rRNA",
 "mRNA"
-]
+],
+"answer": 0,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6144,7 +6828,10 @@
 "Artificial active",
 "Natural passive",
 "Artificial passive"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6158,7 +6845,10 @@
 "Ventricular depolarization",
 "Atrial repolarization",
 "Atrial depolarization"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6172,7 +6862,10 @@
 "Acetylcholine",
 "Secretin",
 "Cholecystokinins"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6186,7 +6879,10 @@
 "Cork cambium",
 "Vascular cambium",
 "Intercalary meristem"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6200,7 +6896,10 @@
 "Lizard",
 "Kiwi",
 "Kangaroo"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6214,7 +6913,10 @@
 "5-7 pairs of gills",
 "Cartilaginous Endoskeleton",
 "Operculum over gills"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6228,7 +6930,10 @@
 "Lophotrichous",
 "Peritrichous",
 "Monopolar bitrichous"
-]
+],
+"answer": null,
+"chapter": 6,
+"conf": "none"
 },
 {
 "year": 2022,
@@ -6242,7 +6947,10 @@
 "Intermediate Filaments",
 "Microfilaments",
 "Myosin filaments"
-]
+],
+"answer": 2,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6256,7 +6964,10 @@
 "Transduction",
 "Conjugation",
 "Translation"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6270,7 +6981,10 @@
 "Hydrolases",
 "Transferases",
 "Lyases"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -6527,7 +7241,10 @@
 "Proteins",
 "Carbohydrates",
 "Vitamins"
-]
+],
+"answer": 0,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6541,7 +7258,10 @@
 "Fibrous Protein",
 "Globular Protein",
 "Macromolecule"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6555,7 +7275,10 @@
 "Non competitive reversible",
 "Non competitive irreversible",
 "Competitive, reversible"
-]
+],
+"answer": null,
+"chapter": 3,
+"conf": "none"
 },
 {
 "year": 2023,
@@ -6569,7 +7292,10 @@
 "Chlorophyll is activated",
 "CO2 is reduced to organic compound",
 "Glucose is broken down"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6583,7 +7309,10 @@
 "T cells",
 "B cells",
 "Plasma cells"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6597,7 +7326,10 @@
 "Red algae",
 "Brown algae",
 "Green algae"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6611,7 +7343,10 @@
 "Hyphae and lichen",
 "Spore and hyphae",
 "Lichen and mycelium"
-]
+],
+"answer": null,
+"chapter": 7,
+"conf": "none"
 },
 {
 "year": 2023,
@@ -6625,7 +7360,10 @@
 "Ovule",
 "Anther",
 "Stigma"
-]
+],
+"answer": 0,
+"chapter": 11,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6639,7 +7377,10 @@
 "Malpighian tubules",
 "Spiracles",
 "Tracheal tubes"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6653,7 +7394,10 @@
 "Protective",
 "Growth",
 "Transport"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "medium"
 },
 {
 "year": 2023,
@@ -6667,7 +7411,10 @@
 "2",
 "3",
 "4"
-]
+],
+"answer": null,
+"chapter": 0,
+"conf": "none"
 },
 {
 "year": 2023,
@@ -6681,7 +7428,10 @@
 "Vena Cava",
 "Pulmonary arteries",
 "Pulmonary veins"
-]
+],
+"answer": null,
+"chapter": 0,
+"conf": "none"
 },
 {
 "year": 2023,
@@ -6695,7 +7445,10 @@
 "Carries O2 and CO2 to and from body cell",
 "Control metabolism",
 "Exchange gases between blood and air"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6709,7 +7462,10 @@
 "T cells",
 "B cells",
 "Plasma cells"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6723,7 +7479,10 @@
 "Lipids",
 "Polysaccharide",
 "Cholesterol"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6737,7 +7496,10 @@
 "II",
 "III",
 "IV"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6751,7 +7513,10 @@
 "II (Back bone, Postanal tail, Lungs)",
 "III (Pharyngeal pouches, Notochord, Backbone)",
 "IV (Closed circulatory system, Segmented bodies, External fertilization)"
-]
+],
+"answer": 2,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6999,7 +7764,10 @@
 "Natural Active immunity",
 "Artificial Passive immunity",
 "Natural Passive immunity"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7013,7 +7781,10 @@
 "III",
 "IV",
 "I"
-]
+],
+"answer": null,
+"chapter": 5,
+"conf": "none"
 },
 {
 "year": 2023,
@@ -7027,7 +7798,10 @@
 "More food and no predation",
 "Less O2 in the air than water",
 "More food and more predation"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7041,7 +7815,10 @@
 "Polysomes",
 "Lysosomes",
 "Peroxisomes"
-]
+],
+"answer": 1,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7055,7 +7832,10 @@
 "Amino acid – protein",
 "Starch – nucleic acid",
 "Sugar – carbohydrate"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7069,7 +7849,10 @@
 "Ribose",
 "Thymine",
 "Double helix structure"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7083,7 +7866,10 @@
 "Pyruvic acid",
 "Acetyl-CoA",
 "Citric acid"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7097,7 +7883,10 @@
 "RNA synthesis",
 "Metabolism",
 "DNA replication"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7111,7 +7900,10 @@
 "Molluscs",
 "Chordates",
 "Arthropods"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7125,7 +7917,10 @@
 "Germination",
 "Host invasion",
 "Photosynthesis"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "low"
 },
 {
 "year": 2023,
@@ -7139,7 +7934,10 @@
 "Anther",
 "Embryo sac",
 "Ovule"
-]
+],
+"answer": 3,
+"chapter": 11,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7153,7 +7951,10 @@
 "Predation – tentacle",
 "Nephridia – gizzard",
 "Filter feeding – radula"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7167,7 +7968,10 @@
 "Ethene",
 "Auxins",
 "Gibberellins"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7181,7 +7985,10 @@
 "III",
 "IV",
 "I"
-]
+],
+"answer": null,
+"chapter": 0,
+"conf": "none"
 },
 {
 "year": 2023,
@@ -7195,7 +8002,10 @@
 "3",
 "4",
 "1"
-]
+],
+"answer": null,
+"chapter": 0,
+"conf": "none"
 },
 {
 "year": 2023,
@@ -7209,7 +8019,10 @@
 "Capillaries",
 "Veins",
 "Aorta"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "low"
 },
 {
 "year": 2023,
@@ -7223,7 +8036,10 @@
 "B cells",
 "Memory cells",
 "Macrophages"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7471,7 +8287,10 @@
 "Ventricular Systole",
 "Atrial Systole",
 "Atrial Diastole"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7485,7 +8304,10 @@
 "Cytotoxic T lymphocyte",
 "Helper T lymphocyte",
 "B lymphocyte"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7499,7 +8321,10 @@
 "Nucleic Acid",
 "Lipoproteins",
 "Glycolipids"
-]
+],
+"answer": 3,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7513,7 +8338,10 @@
 "Lysosome",
 "Ribosome",
 "Glyoxisome"
-]
+],
+"answer": 0,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7527,7 +8355,10 @@
 "Ligases",
 "Transferases",
 "Hydrolases"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7541,7 +8372,10 @@
 "Hepatitis D",
 "Hepatitis A",
 "Hepatitis B"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7555,7 +8389,10 @@
 "Sarcinae",
 "Nematocyst",
 "Heterocyst"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7569,7 +8406,10 @@
 "Echinoderms",
 "Nematods",
 "Mollusks"
-]
+],
+"answer": 0,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7583,7 +8423,10 @@
 "Echinoderms",
 "Radial Cleavage",
 "Blastopore-Mouth"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7597,7 +8440,10 @@
 "Cell gets flaccid",
 "Cell gets turgid",
 "Cell gets plasmolysed"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7611,7 +8457,10 @@
 "Apical Meristem",
 "Intercalary Meristem",
 "Cork Cambium"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7625,7 +8474,10 @@
 "Chief Cells",
 "Goblet Cells",
 "Parietal Cells"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7873,7 +8725,10 @@
 "Pea",
 "Beans",
 "Peanut"
-]
+],
+"answer": 3,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7887,7 +8742,10 @@
 "Ionization",
 "Hydrophobic exclusion",
 "High polarity"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7901,7 +8759,10 @@
 "Hepatitis A",
 "Hepatitis B",
 "Hepatitis C"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7915,7 +8776,10 @@
 "Accessory pigments",
 "Source of carbon",
 "Source of hydrogen"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "low"
 },
 {
 "year": 2024,
@@ -7929,7 +8793,10 @@
 "Floral parts multiple of three",
 "Fibrous roots",
 "Parallel veins"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7943,7 +8810,10 @@
 "Reproductive system",
 "Digestive system",
 "Nervous system"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7957,7 +8827,10 @@
 "Intercalary meristem",
 "Lateral meristem",
 "Cork cambium"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7971,7 +8844,10 @@
 "-5100 kPa",
 "-900 kPa",
 "900 kPa"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7985,7 +8861,10 @@
 "Saline environment",
 "Cold environment",
 "Hot environment"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "medium"
 },
 {
 "year": 2024,
@@ -7999,7 +8878,10 @@
 "Fibers",
 "Sclerids",
 "Parenchyma"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8013,7 +8895,10 @@
 "Wave of contraction and relaxation",
 "Downward movement of larynx",
 "Upward movement of palate"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "low"
 },
 {
 "year": 2024,
@@ -8027,7 +8912,10 @@
 "Epicardium",
 "Endocardium",
 "Myocardium"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8041,7 +8929,10 @@
 "Hepatic vein",
 "Iliac vein",
 "Jugular vein"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8055,7 +8946,10 @@
 "I, II",
 "II, III",
 "III, IV"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8069,7 +8963,10 @@
 "Electrophoresis",
 "Spectrophotometry",
 "Centrifugation"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8407,7 +9304,10 @@
 "Elastin",
 "Casein",
 "Keratin"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8421,7 +9321,10 @@
 "Adenine",
 "Thymine",
 "Guanine"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8435,7 +9338,10 @@
 "Producing cooling effect",
 "Maintaining pH of medium",
 "Transport of materials"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8449,7 +9355,10 @@
 "Chromatography",
 "Spectrophotometry",
 "Electrophoresis"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8463,7 +9372,10 @@
 "Reverse transcriptase",
 "Integrase",
 "Transferase"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8477,7 +9389,10 @@
 "Lag phase",
 "Log phase",
 "Stationary phase"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8491,7 +9406,10 @@
 "Herpes",
 "Malaria",
 "Ulcer"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8505,7 +9423,10 @@
 "Green algae",
 "Brown algae",
 "Dinoflagellates"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8519,7 +9440,10 @@
 "Sclerenchyma",
 "Collenchyma",
 "Tracheids"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8533,7 +9457,10 @@
 "Albumin",
 "Vitamin A",
 "Cholecystokinin"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8547,7 +9474,10 @@
 "Homocercal caudal fin",
 "Presence of operculum",
 "Swim bladder for buoyancy"
-]
+],
+"answer": 0,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8561,7 +9491,10 @@
 "Phellogen",
 "Secondary xylem",
 "Secondary phloem"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8575,7 +9508,10 @@
 "Cnidaria",
 "Nematoda",
 "Platyhelminthes"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8589,7 +9525,10 @@
 "Fibrous roots",
 "Floral parts multiple of 3",
 "Dispersed vascular bundles"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8603,7 +9542,10 @@
 "Zygomycota",
 "Deuteromycota",
 "Ascomycota"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8617,7 +9559,10 @@
 "Phospholipids",
 "Terpenes",
 "Steroids"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8955,7 +9900,10 @@
 "50%",
 "90%",
 "100%"
-]
+],
+"answer": 2,
+"chapter": 15,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8969,7 +9917,10 @@
 "Follicle development",
 "Endometrium development",
 "Implantation of embryo"
-]
+],
+"answer": 2,
+"chapter": 11,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8983,7 +9934,10 @@
 "β (Beta)",
 "γ (Gamma)",
 "σ (Sigma)"
-]
+],
+"answer": 3,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8997,7 +9951,10 @@
 "Unipotent",
 "Pluripotent",
 "Oligopotent"
-]
+],
+"answer": 3,
+"chapter": 1,
+"conf": "medium"
 },
 {
 "year": 2025,
@@ -9011,7 +9968,10 @@
 "Keratin",
 "Elastin",
 "Fibrinogen"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9025,7 +9985,10 @@
 "Succinate dehydrogenase",
 "Histidine decarboxylase",
 "Succinic acid"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9039,7 +10002,10 @@
 "Sub metacentric",
 "Telocentric",
 "Metacentric"
-]
+],
+"answer": 1,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9053,7 +10019,10 @@
 "Morchella",
 "Aspergillus",
 "Amanita"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9067,7 +10036,10 @@
 "Virus",
 "Prions",
 "Viroids"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "low"
 },
 {
 "year": 2025,
@@ -9081,7 +10053,10 @@
 "Lateral meristem",
 "Apical meristem",
 "Intercalary meristem"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9095,7 +10070,10 @@
 "Y-linked dominant",
 "X-linked dominant",
 "X-linked recessive"
-]
+],
+"answer": 3,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9109,7 +10087,10 @@
 "Cyanobacterium",
 "Fungus",
 "Alga"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9123,7 +10104,10 @@
 "Notochord",
 "Vertebral column",
 "Lungs"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9137,7 +10121,10 @@
 "Forelimb of a bat and a human",
 "Wing of an insect and a bat",
 "Gills of fish and lungs of mammals"
-]
+],
+"answer": 1,
+"chapter": 14,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9475,7 +10462,10 @@
 "Recognize codon on mRNA",
 "Recognize binding site on ribosome",
 "Attach amino acid to CCA"
-]
+],
+"answer": 1,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9489,7 +10479,10 @@
 "Steroids",
 "Arachidonic acid",
 "Nucleic acids"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9503,7 +10496,10 @@
 "Hydrolases",
 "Transferases",
 "Lyases"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9517,7 +10513,10 @@
 "Hepatitis B",
 "Hepatitis C",
 "Hepatitis D"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2025,
@@ -9531,7 +10530,10 @@
 "Peritrichous",
 "Amphitrichous",
 "Monotrichous"
-]
+],
+"answer": null,
+"chapter": 6,
+"conf": "none"
 },
 {
 "year": 2025,
@@ -9545,7 +10547,10 @@
 "Conjugation",
 "Transduction",
 "Transformation"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9559,7 +10564,10 @@
 "Endomycorrhiza",
 "Ectomycorrhiza",
 "Epiphytes"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9573,7 +10581,10 @@
 "Geotropism",
 "Thigmotropism",
 "Chemotropism"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9587,7 +10598,10 @@
 "Primase",
 "Polymerase",
 "Gyrase"
-]
+],
+"answer": 0,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9601,7 +10615,10 @@
 "Echinodermata",
 "Chordata",
 "Vertebrata"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9615,7 +10632,10 @@
 "Estrogen",
 "Luteinizing hormone",
 "FSH"
-]
+],
+"answer": 0,
+"chapter": 11,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9629,7 +10649,10 @@
 "Secondary and xerarch",
 "Primary and hydrarch",
 "Secondary and hydrarch"
-]
+],
+"answer": 1,
+"chapter": 15,
+"conf": "medium"
 },
 {
 "year": 2025,
@@ -9643,7 +10666,10 @@
 "Show Y-linked inheritance",
 "Porcupine man is an example",
 "Daughters of affected father are carriers"
-]
+],
+"answer": 3,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9657,7 +10683,10 @@
 "Pili and plasmid",
 "Endospores and akinetes",
 "Flagella and heterocyst"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9995,7 +11024,10 @@
 "Endoplasmic reticulum",
 "Nucleolus",
 "Lysosome"
-]
+],
+"answer": 2,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10009,7 +11041,10 @@
 "Pyranose",
 "Thiophenose",
 "Aldose"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10023,7 +11058,10 @@
 "Terpenes",
 "Neutral lipid",
 "Phospholipid"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10037,7 +11075,10 @@
 "NADPH",
 "ATP",
 "Glucose"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10051,7 +11092,10 @@
 "Acetyl group",
 "Ethanol",
 "Pyruvate"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10065,7 +11109,10 @@
 "Ventricular depolarization",
 "Atrial repolarization",
 "Ventricular repolarization"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10079,7 +11126,10 @@
 "T-lymphocytes",
 "Macrophages",
 "Natural killer cells"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10093,7 +11143,10 @@
 "Natural passive immunity",
 "Artificial active immunity",
 "Artificial passive immunity"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10431,7 +11484,10 @@
 "Nucleus",
 "Ribosome",
 "Chloroplast"
-]
+],
+"answer": 1,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10445,7 +11501,10 @@
 "Starch",
 "Hemoglobin",
 "Cellulose"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10459,7 +11518,10 @@
 "Cellulose",
 "Glycogen",
 "Chitin"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10473,7 +11535,10 @@
 "Lock and Key Model",
 "Induced Fit Model",
 "Transition State Model"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10487,7 +11552,10 @@
 "Transfers electrons along ETC",
 "Utilizes proton gradient to form ATP",
 "Transfers acetyl group to oxaloacetate"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10501,7 +11569,10 @@
 "B cells",
 "T-helper lymphocytes",
 "Platelets"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10515,7 +11586,10 @@
 "Capsule",
 "Flagellum",
 "Cilia"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10529,7 +11603,10 @@
 "Commensalism",
 "Competition",
 "Mutualism"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10543,7 +11620,10 @@
 "Gymnosperms",
 "Angiosperms",
 "Bryophytes"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10557,7 +11637,10 @@
 "Xylem",
 "Collenchyma",
 "Sclerenchyma"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10571,7 +11654,10 @@
 "Arthropoda",
 "Mollusca",
 "Echinodermata"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10585,7 +11671,10 @@
 "Progesterone",
 "Estrogen",
 "FSH"
-]
+],
+"answer": 0,
+"chapter": 11,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10599,7 +11688,10 @@
 "Hershey and Chase",
 "Meselson and Stahl",
 "Griffith"
-]
+],
+"answer": 2,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10613,7 +11705,10 @@
 "Analogous structures",
 "Vestigial structures",
 "Adaptive radiation"
-]
+],
+"answer": 1,
+"chapter": 14,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10627,7 +11722,10 @@
 "Acoelomates",
 "Protostomes",
 "Chordates"
-]
+],
+"answer": 2,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10965,7 +12063,10 @@
 "0.4 cm",
 "0.2 mm",
 "0.2 μm"
-]
+],
+"answer": 0,
+"chapter": 1,
+"conf": "low"
 },
 {
 "year": 2025,
@@ -10979,7 +12080,10 @@
 "Microfilament",
 "Vimentin",
 "Intermediate filament"
-]
+],
+"answer": 1,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10993,7 +12097,10 @@
 "Cytosine",
 "Guanine",
 "Uracil"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11007,7 +12114,10 @@
 "Starch",
 "Monosaccharide",
 "Polysaccharide"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11021,7 +12131,10 @@
 "Macrophages",
 "B-cells",
 "Natural Killer cells (NKCs)"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11035,7 +12148,10 @@
 "pH",
 "Hydrogen bonding",
 "High molecular weight"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11049,7 +12165,10 @@
 "Villi",
 "Rugae",
 "Duodenum"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11063,7 +12182,10 @@
 "G3P",
 "RUBP",
 "Oxaloacetate"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11077,7 +12199,10 @@
 "Secretin",
 "Insulin",
 "Pepsin"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11091,7 +12216,10 @@
 "WBCs",
 "Helper T-cells",
 "RBCs"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11105,7 +12233,10 @@
 "Lipid",
 "Protein",
 "Triglyceride"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11119,7 +12250,10 @@
 "Lophotrichous",
 "Amphitrichous",
 "Peritrichous"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11133,7 +12267,10 @@
 "Hyphae",
 "Rhizoids",
 "Mycelium"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11147,7 +12284,10 @@
 "Bundle of His",
 "Purkinje fibers",
 "SA node"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11161,7 +12301,10 @@
 "Cycas",
 "Psilopsida",
 "Lycopsida"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11175,7 +12318,10 @@
 "Annelids",
 "Echinoderms",
 "Arthropods"
-]
+],
+"answer": 2,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11189,7 +12335,10 @@
 "Boron",
 "Magnesium",
 "Manganese"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11527,7 +12676,10 @@
 "Golgi apparatus",
 "Nucleus",
 "Lysosome"
-]
+],
+"answer": 1,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11541,7 +12693,10 @@
 "Plant cell walls",
 "Fungal cell walls",
 "Bacterial capsules"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11555,7 +12710,10 @@
 "Carbon dioxide",
 "Lactic acid",
 "Glucose"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11569,7 +12727,10 @@
 "Activation energy",
 "Kinetic energy",
 "Heat energy"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11583,7 +12744,10 @@
 "Shape and nucleic acid type",
 "Colour",
 "Habitat"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11597,7 +12761,10 @@
 "Vitamin C",
 "Vitamin K",
 "Vitamin D"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11611,7 +12778,10 @@
 "Saltwort",
 "Sunflower",
 "Pine"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11625,7 +12795,10 @@
 "One glycerol and three fatty acids",
 "Two fatty acids and one phosphate",
 "Amino acids and glycerol"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11639,7 +12812,10 @@
 "Algae and fungi",
 "Plants and insects",
 "Fungi and plant roots"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11653,7 +12829,10 @@
 "Fungi",
 "Bacteria",
 "Animals"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11667,7 +12846,10 @@
 "Algae",
 "Moss",
 "Fungi"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11681,7 +12863,10 @@
 "Annelida",
 "Mollusca",
 "Echinodermata"
-]
+],
+"answer": 0,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11695,7 +12880,10 @@
 "Continuous variation",
 "Dominant traits only",
 "Mutation only"
-]
+],
+"answer": 1,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11709,7 +12897,10 @@
 "Vitamins",
 "Minerals",
 "Hormones"
-]
+],
+"answer": 3,
+"chapter": 11,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11723,7 +12914,10 @@
 "Embryology",
 "Anatomy",
 "Fossils"
-]
+],
+"answer": 0,
+"chapter": 14,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11737,7 +12931,10 @@
 "DNA is hereditary material",
 "RNA is hereditary material",
 "Lipids carry genetic information"
-]
+],
+"answer": 1,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12057,7 +13254,10 @@
 "DNA replication",
 "Lipid synthesis",
 "Respiration"
-]
+],
+"answer": 2,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12071,7 +13271,10 @@
 "Glycogen",
 "Cellulose",
 "Chitin"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12085,7 +13288,10 @@
 "Water",
 "Oxygen",
 "Ethanol"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12099,7 +13305,10 @@
 "Decreasing activation energy",
 "Consuming substrates",
 "Changing products"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12113,7 +13322,10 @@
 "Animal viruses",
 "Bacteriophages",
 "Retroviruses"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12127,7 +13339,10 @@
 "Proteins",
 "Lipids",
 "DNA"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12141,7 +13356,10 @@
 "Heat",
 "Light stimulus",
 "Gravity stimulus"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12155,7 +13373,10 @@
 "Glycerol, two fatty acids and phosphate group",
 "Only glucose units",
 "Only amino acids"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12169,7 +13390,10 @@
 "Protection and moisture",
 "Oxygen",
 "Carbon dioxide"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12183,7 +13407,10 @@
 "Parasites",
 "Saprophytes",
 "Predators"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12197,7 +13424,10 @@
 "Fern",
 "Bryophytes",
 "Angiosperms"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12211,7 +13441,10 @@
 "Molluscs",
 "Echinoderms",
 "Annelids"
-]
+],
+"answer": 2,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12225,7 +13458,10 @@
 "Mutation only",
 "No variation",
 "Continuous variation"
-]
+],
+"answer": 3,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12239,7 +13475,10 @@
 "Codominance",
 "Mutation",
 "Epistasis"
-]
+],
+"answer": 3,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12253,7 +13492,10 @@
 "Day 7",
 "Day 14",
 "Day 28"
-]
+],
+"answer": 2,
+"chapter": 11,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12267,7 +13509,10 @@
 "Lipids",
 "Carbohydrates",
 "Minerals"
-]
+],
+"answer": 0,
+"chapter": 14,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12281,7 +13526,10 @@
 "Protein",
 "RNA",
 "Lipid"
-]
+],
+"answer": 0,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12601,7 +13849,10 @@
 "Golgi complex",
 "Ribosomes",
 "Lysosomes"
-]
+],
+"answer": 2,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12615,7 +13866,10 @@
 "Three",
 "One",
 "Four"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12629,7 +13883,10 @@
 "Autotrophs",
 "Absorptive heterotrophs",
 "Scavengers"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12643,7 +13900,10 @@
 "Paraphyses",
 "Roots",
 "Rhizoids"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12657,7 +13917,10 @@
 "Cohesion",
 "Hydrophobic exclusion",
 "Hydrogen bonding"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12671,7 +13934,10 @@
 "Bundle sheath cell",
 "Epidermal cell",
 "Guard cell"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12685,7 +13951,10 @@
 "Capsule",
 "Slime",
 "Cell membrane"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12699,7 +13968,10 @@
 "54%",
 "23%",
 "46%"
-]
+],
+"answer": 2,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12713,7 +13985,10 @@
 "Systemic circulation",
 "Renal circulation",
 "Hepatic portal system"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12727,7 +14002,10 @@
 "Pyrogens",
 "Perforin",
 "Granzymes"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12741,7 +14019,10 @@
 "Angiosperms",
 "Bryophytes",
 "Seedless plants"
-]
+],
+"answer": 1,
+"chapter": 11,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13079,7 +14360,10 @@
 "Golgi apparatus",
 "Peroxisome",
 "Ribosome"
-]
+],
+"answer": 2,
+"chapter": 1,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13093,7 +14377,10 @@
 "Cellulose",
 "Chitin",
 "Glycogen"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13107,7 +14394,10 @@
 "Carbon dioxide",
 "Lactic acid",
 "Glucose"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13121,7 +14411,10 @@
 "Increasing temperature",
 "Lowering activation energy",
 "Changing pH permanently"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13135,7 +14428,10 @@
 "Animal viruses",
 "Bacteriophages",
 "Retroviruses"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13149,7 +14445,10 @@
 "Destroying tissues",
 "Synthesizing vitamin K",
 "Reducing oxygen"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13163,7 +14462,10 @@
 "Wheat",
 "Pitcher plant",
 "Mango"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13177,7 +14479,10 @@
 "Only glycerol",
 "Glycerol, fatty acids and phosphate group",
 "Amino acids"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13191,7 +14496,10 @@
 "Plants and bacteria",
 "Algae and fungi",
 "Virus and bacteria"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13205,7 +14513,10 @@
 "Parasites",
 "Saprophytes",
 "Autotrophs"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13219,7 +14530,10 @@
 "Lipids carry genetic information",
 "RNA is hereditary material",
 "DNA is the hereditary material"
-]
+],
+"answer": 3,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13233,7 +14547,10 @@
 "Mollusca",
 "Cnidaria",
 "Annelida"
-]
+],
+"answer": 2,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13247,7 +14564,10 @@
 "Molluscs",
 "Annelids",
 "Echinoderms"
-]
+],
+"answer": 2,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13261,7 +14581,10 @@
 "Multiple genes acting together",
 "Two alleles only",
 "Dominant genes only"
-]
+],
+"answer": 1,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13275,7 +14598,10 @@
 "Human skin colour",
 "Eye colour",
 "Tongue rolling"
-]
+],
+"answer": 1,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13289,7 +14615,10 @@
 "Codominance",
 "Epistasis",
 "Mutation"
-]
+],
+"answer": 2,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2026,
