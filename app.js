@@ -176,7 +176,7 @@
       topics: ["Enzymes", "Cell membrane", "Photosynthesis", "Mitosis", "Viruses", "Carbohydrates", "Kingdom Fungi", "Respiration"],
     },
     chemistry: {
-      name: "Chemistry", data: "data/chemistry.json?v=1", synonyms: CHEM_SYNONYMS,
+      name: "Chemistry", data: "data/chemistry.json?v=2", synonyms: CHEM_SYNONYMS,
       placeholder: "Try hybridization, buffer, Hess's law…",
       topics: ["Hybridization", "Buffer", "Hess's law", "Limiting reactant", "VSEPR", "Equilibrium", "Rate of reaction", "Alcohol"],
     },
