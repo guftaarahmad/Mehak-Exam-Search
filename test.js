@@ -100,7 +100,9 @@
     const url = new URL(location.href);
     if (name !== "biology") url.searchParams.set("subject", name); else url.searchParams.delete("subject");
     history.replaceState(null, "", url);
-    $("searchLink").href = name === "biology" ? "./" : `./?subject=${name}`;
+    const sq = name === "biology" ? "" : `?subject=${name}`;
+    $("searchLink").href = `search.html${sq}`;
+    $("homeLink").href = `./${sq}`;
     document.querySelectorAll(".subject").forEach((b) => {
       const on = b.dataset.subject === name;
       b.classList.toggle("active", on);

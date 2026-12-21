@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Question Finder: FBISE 11th Biology, Chemistry and Physics Past Paper Questions by Topic</title>
+  <meta name="description" content="Search every FBISE HSSC-I (11th class) Biology, Chemistry and Physics past paper question by topic. Type a topic like enzymes, hybridization or projectile and see all MCQs, short and long questions from the last 10 years.">
+  <meta name="theme-color" content="#0f2a24">
+  <meta property="og:title" content="Mehak's Exam Search: FBISE 11th Biology, Chemistry and Physics Questions by Topic">
+  <meta property="og:description" content="Pick Biology, Chemistry or Physics, type a topic and see every FBISE HSSC-I past paper question on it, year by year.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=6">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Mehak's Exam Search","applicationCategory":"EducationalApplication","operatingSystem":"Any","description":"Search FBISE HSSC-I Biology, Chemistry and Physics past paper questions by topic.","educationalLevel":"HSSC-I (Class 11)","offers":{"@type":"Offer","price":"0","priceCurrency":"PKR"}}
+  </script>
+</head>
+<body>
+  <div class="topbar" id="topbar">
+    <div class="wrap topbar-in">
+      <a class="home-btn" id="homeBtn" href="./" aria-label="Back to home page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>
+        Home
+      </a>
+      <span class="topbar-title">Question Finder · <span class="subj-name">Biology</span></span>
+      <a class="top-link" id="topTestLink" href="test.html">Take a test &rarr;</a>
+    </div>
+  </div>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Mehak's Exam Search · FBISE HSSC-I <span class="subj-name">Biology</span></p>
+      <h1>Every past paper question,<br><em>one topic at a time.</em></h1>
+      <p class="lede">Type a topic and see all the questions FBISE has asked on it in 11th class <span class="subj-name">Biology</span> papers from <span id="yearRange">2016 to 2026</span>.</p>
+
+      <div class="subjects" role="radiogroup" aria-label="Subject" id="subjects">
+        <button type="button" class="subject active" role="radio" aria-checked="true" data-subject="biology">Biology</button>
+        <button type="button" class="subject" role="radio" aria-checked="false" data-subject="chemistry">Chemistry</button>
+        <button type="button" class="subject" role="radio" aria-checked="false" data-subject="physics">Physics</button>
+      </div>
+
+      <form class="search" id="searchForm" role="search" autocomplete="off">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="sr-only" for="q">Topic</label>
+        <input id="q" name="q" type="search" placeholder="Try photosynthesis, enzymes, mitosis…" aria-describedby="hint">
+        <button type="submit">Search</button>
+      </form>
+      <div class="chips" id="chips" aria-label="Popular topics"></div>
+      <a class="test-cta" id="testLink" href="test.html">Take an MCQ test with answers &rarr;</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="toolbar" id="toolbar" hidden>
+      <p id="summary" class="summary" aria-live="polite"></p>
+      <div class="filters" role="group" aria-label="Filter by question type">
+        <button class="filter active" data-type="all">All</button>
+        <button class="filter" data-type="MCQ">MCQs</button>
+        <button class="filter" data-type="Short">Short</button>
+        <button class="filter" data-type="Long">Long</button>
+      </div>
+    </section>
+
+    <section id="results" class="results"></section>
+
+    <section id="empty" class="empty" hidden>
+      <div class="empty-icon" aria-hidden="true">∅</div>
+      <h2>No questions from this topic in the last 10 years</h2>
+      <p>FBISE has not asked about <strong id="emptyTerm"></strong> in the 11th class <span class="subj-name">Biology</span> papers we have. Try a related word or a broader topic.</p>
+    </section>
+
+    <section id="intro" class="intro">
+      <div class="stat"><span id="statQ">0</span><small>questions</small></div>
+      <div class="stat"><span id="statP">0</span><small>papers</small></div>
+      <div class="stat"><span id="statY">0</span><small>years covered</small></div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p id="hint">Papers covered: <span id="papersList">loading…</span>. No HSSC-I <span class="subj-name">Biology</span> paper was held in 2020 (exams cancelled), and no copy of the 2021 paper is available.</p>
+    <p>Questions are typed from FBISE HSSC-I <span class="subj-name">Biology</span> papers (2016 to 2019 from scans; 2022 to 2026 from the official papers, with a few diagrams, formulas and structures written out in plain text). Small typing errors are possible, so always check the official paper at <a href="https://www.fbise.edu.pk" rel="noopener">fbise.edu.pk</a>.</p>
+  </footer>
+
+  <script src="app.js?v=8" defer></script>
+</body>
+</html>

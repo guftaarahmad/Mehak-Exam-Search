@@ -9,16 +9,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body class="test-page">
   <div class="topbar">
     <div class="wrap topbar-in">
-      <a class="home-btn" href="./" id="searchLink">
+      <a class="home-btn" href="./" id="homeLink" aria-label="Back to home page">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>
-        Search
+        Home
       </a>
-      <span class="topbar-title">Mehak's Exam Search · MCQ Test · <span class="subj-name">Biology</span></span>
+      <span class="topbar-title">MCQ Test · <span class="subj-name">Biology</span></span>
+      <a class="top-link" id="searchLink" href="search.html">Find questions &rarr;</a>
     </div>
   </div>
 
@@ -109,6 +110,6 @@
     <p>Questions are typed from FBISE HSSC-I past papers (2016 to 2026). Only the Physics 2022 (Local) answers come from an official FBISE key; the rest were worked out and marked by confidence, so check any doubtful answer with your teacher or textbook.</p>
   </footer>
 
-  <script src="test.js?v=1" defer></script>
+  <script src="test.js?v=2" defer></script>
 </body>
 </html>
