@@ -1,0 +1,2217 @@
+{
+"2016 (NBF)|1(i)": {
+"answer": 1,
+"chapter": 13,
+"conf": "medium"
+},
+"2016 (NBF)|1(ii)": {
+"answer": 0,
+"chapter": 3,
+"conf": "high"
+},
+"2016 (NBF)|1(iii)": {
+"answer": 3,
+"chapter": 5,
+"conf": "low"
+},
+"2016 (NBF)|1(iv)": {
+"answer": 2,
+"chapter": 8,
+"conf": "high"
+},
+"2016 (NBF)|1(v)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (NBF)|1(vi)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (NBF)|1(vii)": {
+"answer": 3,
+"chapter": 1,
+"conf": "high"
+},
+"2016 (NBF)|1(viii)": {
+"answer": 2,
+"chapter": 4,
+"conf": "medium"
+},
+"2016 (NBF)|1(ix)": {
+"answer": 1,
+"chapter": 7,
+"conf": "high"
+},
+"2016 (NBF)|1(x)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2016 (NBF)|1(xi)": {
+"answer": 0,
+"chapter": 3,
+"conf": "high"
+},
+"2016 (NBF)|1(xii)": {
+"answer": 3,
+"chapter": 8,
+"conf": "high"
+},
+"2016 (NBF)|1(xiii)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (NBF)|1(xiv)": {
+"answer": 2,
+"chapter": 9,
+"conf": "high"
+},
+"2016 (NBF)|1(xv)": {
+"answer": 0,
+"chapter": 6,
+"conf": "medium"
+},
+"2016 (NBF)|1(xvi)": {
+"answer": 1,
+"chapter": 9,
+"conf": "high"
+},
+"2016 (NBF)|1(xvii)": {
+"answer": 2,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (PTB, L)|1(i)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (PTB, L)|1(ii)": {
+"answer": 2,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (PTB, L)|1(iii)": {
+"answer": 3,
+"chapter": 2,
+"conf": "medium"
+},
+"2016 (PTB, L)|1(iv)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2016 (PTB, L)|1(v)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (PTB, L)|1(vi)": {
+"answer": 3,
+"chapter": 13,
+"conf": "high"
+},
+"2016 (PTB, L)|1(vii)": {
+"answer": 3,
+"chapter": 5,
+"conf": "high"
+},
+"2016 (PTB, L)|1(viii)": {
+"answer": 1,
+"chapter": 6,
+"conf": "medium"
+},
+"2016 (PTB, L)|1(ix)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2016 (PTB, L)|1(x)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2016 (PTB, L)|1(xi)": {
+"answer": 3,
+"chapter": 8,
+"conf": "high"
+},
+"2016 (PTB, L)|1(xii)": {
+"answer": 3,
+"chapter": 10,
+"conf": "low"
+},
+"2016 (PTB, L)|1(xiii)": {
+"answer": 2,
+"chapter": 0,
+"conf": "low"
+},
+"2016 (PTB, L)|1(xiv)": {
+"answer": 3,
+"chapter": 10,
+"conf": "high"
+},
+"2016 (PTB, L)|1(xv)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (PTB, L)|1(xvi)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (PTB, L)|1(xvii)": {
+"answer": 3,
+"chapter": 9,
+"conf": "medium"
+},
+"2016 (PTB, ON)|1(i)": {
+"answer": 0,
+"chapter": 9,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(ii)": {
+"answer": 0,
+"chapter": 9,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(iii)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(iv)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(v)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(vi)": {
+"answer": 3,
+"chapter": 13,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(vii)": {
+"answer": 2,
+"chapter": 1,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(viii)": {
+"answer": 3,
+"chapter": 5,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(ix)": {
+"answer": 3,
+"chapter": 6,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(x)": {
+"answer": 0,
+"chapter": 7,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(xi)": {
+"answer": 1,
+"chapter": 7,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(xii)": {
+"answer": 2,
+"chapter": 8,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(xiii)": {
+"answer": 3,
+"chapter": 10,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(xiv)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(xv)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(xvi)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2016 (PTB, ON)|1(xvii)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2017 (NBF)|1(i)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2017 (NBF)|1(ii)": {
+"answer": 2,
+"chapter": 0,
+"conf": "high"
+},
+"2017 (NBF)|1(iii)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2017 (NBF)|1(iv)": {
+"answer": 0,
+"chapter": 9,
+"conf": "high"
+},
+"2017 (NBF)|1(v)": {
+"answer": 3,
+"chapter": 8,
+"conf": "medium"
+},
+"2017 (NBF)|1(vi)": {
+"answer": 1,
+"chapter": 1,
+"conf": "high"
+},
+"2017 (NBF)|1(vii)": {
+"answer": 3,
+"chapter": 2,
+"conf": "high"
+},
+"2017 (NBF)|1(viii)": {
+"answer": 0,
+"chapter": 5,
+"conf": "high"
+},
+"2017 (NBF)|1(ix)": {
+"answer": 2,
+"chapter": 10,
+"conf": "low"
+},
+"2017 (NBF)|1(x)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2017 (NBF)|1(xi)": {
+"answer": 0,
+"chapter": 7,
+"conf": "high"
+},
+"2017 (NBF)|1(xii)": {
+"answer": 1,
+"chapter": 6,
+"conf": "high"
+},
+"2017 (NBF)|1(xiii)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2017 (NBF)|1(xiv)": {
+"answer": 3,
+"chapter": 1,
+"conf": "high"
+},
+"2017 (NBF)|1(xv)": {
+"answer": 1,
+"chapter": 3,
+"conf": "high"
+},
+"2017 (NBF)|1(xvi)": {
+"answer": 1,
+"chapter": 4,
+"conf": "high"
+},
+"2017 (NBF)|1(xvii)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2017 (PTB, L)|1(i)": {
+"answer": 1,
+"chapter": 9,
+"conf": "high"
+},
+"2017 (PTB, L)|1(ii)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2017 (PTB, L)|1(iii)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2017 (PTB, L)|1(iv)": {
+"answer": 3,
+"chapter": 14,
+"conf": "high"
+},
+"2017 (PTB, L)|1(v)": {
+"answer": 3,
+"chapter": 13,
+"conf": "high"
+},
+"2017 (PTB, L)|1(vi)": {
+"answer": 1,
+"chapter": 3,
+"conf": "high"
+},
+"2017 (PTB, L)|1(vii)": {
+"answer": 3,
+"chapter": 5,
+"conf": "high"
+},
+"2017 (PTB, L)|1(viii)": {
+"answer": 3,
+"chapter": 1,
+"conf": "low"
+},
+"2017 (PTB, L)|1(ix)": {
+"answer": 1,
+"chapter": 6,
+"conf": "high"
+},
+"2017 (PTB, L)|1(x)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2017 (PTB, L)|1(xi)": {
+"answer": 0,
+"chapter": 7,
+"conf": "high"
+},
+"2017 (PTB, L)|1(xii)": {
+"answer": 2,
+"chapter": 8,
+"conf": "medium"
+},
+"2017 (PTB, L)|1(xiii)": {
+"answer": 1,
+"chapter": 8,
+"conf": "high"
+},
+"2017 (PTB, L)|1(xiv)": {
+"answer": 3,
+"chapter": 10,
+"conf": "high"
+},
+"2017 (PTB, L)|1(xv)": {
+"answer": 0,
+"chapter": 4,
+"conf": "high"
+},
+"2017 (PTB, L)|1(xvi)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2017 (PTB, L)|1(xvii)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(i)": {
+"answer": 2,
+"chapter": 0,
+"conf": "low"
+},
+"2017 (PTB, ON)|1(ii)": {
+"answer": 1,
+"chapter": 2,
+"conf": "medium"
+},
+"2017 (PTB, ON)|1(iii)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(iv)": {
+"answer": 3,
+"chapter": 3,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(v)": {
+"answer": 0,
+"chapter": 5,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(vi)": {
+"answer": 2,
+"chapter": 1,
+"conf": "low"
+},
+"2017 (PTB, ON)|1(vii)": {
+"answer": 0,
+"chapter": 6,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(viii)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(ix)": {
+"answer": 0,
+"chapter": 10,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(x)": {
+"answer": 2,
+"chapter": 7,
+"conf": "medium"
+},
+"2017 (PTB, ON)|1(xi)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(xii)": {
+"answer": 3,
+"chapter": 10,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(xiii)": {
+"answer": 3,
+"chapter": 4,
+"conf": "medium"
+},
+"2017 (PTB, ON)|1(xiv)": {
+"answer": 3,
+"chapter": 0,
+"conf": "low"
+},
+"2017 (PTB, ON)|1(xv)": {
+"answer": 2,
+"chapter": 8,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(xvi)": {
+"answer": 2,
+"chapter": 0,
+"conf": "high"
+},
+"2017 (PTB, ON)|1(xvii)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(i)": {
+"answer": 1,
+"chapter": 1,
+"conf": "medium"
+},
+"2018 (NBF, ON)|1(ii)": {
+"answer": 2,
+"chapter": 1,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(iii)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(iv)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(v)": {
+"answer": 0,
+"chapter": 3,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(vi)": {
+"answer": 0,
+"chapter": 5,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(vii)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(viii)": {
+"answer": 1,
+"chapter": 6,
+"conf": "low"
+},
+"2018 (NBF, ON)|1(ix)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(x)": {
+"answer": 1,
+"chapter": 8,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(xi)": {
+"answer": 3,
+"chapter": 8,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(xii)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(xiii)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(xiv)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(xv)": {
+"answer": 1,
+"chapter": 0,
+"conf": "medium"
+},
+"2018 (NBF, ON)|1(xvi)": {
+"answer": 2,
+"chapter": 10,
+"conf": "high"
+},
+"2018 (NBF, ON)|1(xvii)": {
+"answer": 2,
+"chapter": 3,
+"conf": "high"
+},
+"2018 (NBF, L)|1(i)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2018 (NBF, L)|1(ii)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2018 (NBF, L)|1(iii)": {
+"answer": 2,
+"chapter": 0,
+"conf": "high"
+},
+"2018 (NBF, L)|1(iv)": {
+"answer": 1,
+"chapter": 1,
+"conf": "high"
+},
+"2018 (NBF, L)|1(v)": {
+"answer": 0,
+"chapter": 1,
+"conf": "high"
+},
+"2018 (NBF, L)|1(vi)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2018 (NBF, L)|1(vii)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2018 (NBF, L)|1(viii)": {
+"answer": 1,
+"chapter": 3,
+"conf": "low"
+},
+"2018 (NBF, L)|1(ix)": {
+"answer": 0,
+"chapter": 5,
+"conf": "high"
+},
+"2018 (NBF, L)|1(x)": {
+"answer": 3,
+"chapter": 6,
+"conf": "medium"
+},
+"2018 (NBF, L)|1(xi)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2018 (NBF, L)|1(xii)": {
+"answer": 3,
+"chapter": 6,
+"conf": "medium"
+},
+"2018 (NBF, L)|1(xiii)": {
+"answer": 1,
+"chapter": 7,
+"conf": "high"
+},
+"2018 (NBF, L)|1(xiv)": {
+"answer": 2,
+"chapter": 8,
+"conf": "high"
+},
+"2018 (NBF, L)|1(xv)": {
+"answer": 0,
+"chapter": 10,
+"conf": "high"
+},
+"2018 (NBF, L)|1(xvi)": {
+"answer": 0,
+"chapter": 10,
+"conf": "high"
+},
+"2018 (NBF, L)|1(xvii)": {
+"answer": 1,
+"chapter": 9,
+"conf": "high"
+},
+"2018 (PTB)|1(i)": {
+"answer": 2,
+"chapter": 0,
+"conf": "high"
+},
+"2018 (PTB)|1(ii)": {
+"answer": 0,
+"chapter": 9,
+"conf": "high"
+},
+"2018 (PTB)|1(iii)": {
+"answer": 2,
+"chapter": 2,
+"conf": "low"
+},
+"2018 (PTB)|1(iv)": {
+"answer": 0,
+"chapter": 3,
+"conf": "high"
+},
+"2018 (PTB)|1(v)": {
+"answer": 1,
+"chapter": 1,
+"conf": "high"
+},
+"2018 (PTB)|1(vi)": {
+"answer": 3,
+"chapter": 5,
+"conf": "high"
+},
+"2018 (PTB)|1(vii)": {
+"answer": 2,
+"chapter": 5,
+"conf": "high"
+},
+"2018 (PTB)|1(viii)": {
+"answer": 0,
+"chapter": 6,
+"conf": "high"
+},
+"2018 (PTB)|1(ix)": {
+"answer": 3,
+"chapter": 7,
+"conf": "medium"
+},
+"2018 (PTB)|1(x)": {
+"answer": 1,
+"chapter": 7,
+"conf": "high"
+},
+"2018 (PTB)|1(xi)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2018 (PTB)|1(xii)": {
+"answer": 3,
+"chapter": 8,
+"conf": "low"
+},
+"2018 (PTB)|1(xiii)": {
+"answer": 2,
+"chapter": 8,
+"conf": "high"
+},
+"2018 (PTB)|1(xiv)": {
+"answer": 0,
+"chapter": 10,
+"conf": "high"
+},
+"2018 (PTB)|1(xv)": {
+"answer": 3,
+"chapter": 10,
+"conf": "high"
+},
+"2018 (PTB)|1(xvi)": {
+"answer": 1,
+"chapter": 4,
+"conf": "high"
+},
+"2018 (PTB)|1(xvii)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2019 (NBF, L)|1(i)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2019 (NBF, L)|1(ii)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2019 (NBF, L)|1(iii)": {
+"answer": 2,
+"chapter": 0,
+"conf": "high"
+},
+"2019 (NBF, L)|1(iv)": {
+"answer": 2,
+"chapter": 1,
+"conf": "high"
+},
+"2019 (NBF, L)|1(v)": {
+"answer": 2,
+"chapter": 2,
+"conf": "medium"
+},
+"2019 (NBF, L)|1(vi)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2019 (NBF, L)|1(vii)": {
+"answer": 0,
+"chapter": 3,
+"conf": "high"
+},
+"2019 (NBF, L)|1(viii)": {
+"answer": 3,
+"chapter": 4,
+"conf": "high"
+},
+"2019 (NBF, L)|1(ix)": {
+"answer": 1,
+"chapter": 5,
+"conf": "high"
+},
+"2019 (NBF, L)|1(x)": {
+"answer": 3,
+"chapter": 6,
+"conf": "high"
+},
+"2019 (NBF, L)|1(xi)": {
+"answer": 0,
+"chapter": 6,
+"conf": "high"
+},
+"2019 (NBF, L)|1(xii)": {
+"answer": 0,
+"chapter": 7,
+"conf": "high"
+},
+"2019 (NBF, L)|1(xiii)": {
+"answer": 0,
+"chapter": 7,
+"conf": "high"
+},
+"2019 (NBF, L)|1(xiv)": {
+"answer": 0,
+"chapter": 7,
+"conf": "high"
+},
+"2019 (NBF, L)|1(xv)": {
+"answer": 2,
+"chapter": 8,
+"conf": "high"
+},
+"2019 (NBF, L)|1(xvi)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2019 (NBF, L)|1(xvii)": {
+"answer": 0,
+"chapter": 9,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(i)": {
+"answer": 0,
+"chapter": 1,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(ii)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(iii)": {
+"answer": 2,
+"chapter": 3,
+"conf": "medium"
+},
+"2019 (NBF, ON)|1(iv)": {
+"answer": 1,
+"chapter": 6,
+"conf": "medium"
+},
+"2019 (NBF, ON)|1(v)": {
+"answer": 2,
+"chapter": 6,
+"conf": "low"
+},
+"2019 (NBF, ON)|1(vi)": {
+"answer": 3,
+"chapter": 6,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(vii)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(viii)": {
+"answer": 1,
+"chapter": 7,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(ix)": {
+"answer": 2,
+"chapter": 5,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(x)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(xi)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(xii)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(xiii)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(xiv)": {
+"answer": 3,
+"chapter": 0,
+"conf": "medium"
+},
+"2019 (NBF, ON)|1(xv)": {
+"answer": 2,
+"chapter": 8,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(xvi)": {
+"answer": 2,
+"chapter": 8,
+"conf": "high"
+},
+"2019 (NBF, ON)|1(xvii)": {
+"answer": 3,
+"chapter": 7,
+"conf": "medium"
+},
+"2019 (PTB)|1(i)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2019 (PTB)|1(ii)": {
+"answer": 2,
+"chapter": 0,
+"conf": "high"
+},
+"2019 (PTB)|1(iii)": {
+"answer": 1,
+"chapter": 9,
+"conf": "high"
+},
+"2019 (PTB)|1(iv)": {
+"answer": 0,
+"chapter": 0,
+"conf": "low"
+},
+"2019 (PTB)|1(v)": {
+"answer": 3,
+"chapter": 15,
+"conf": "high"
+},
+"2019 (PTB)|1(vi)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2019 (PTB)|1(vii)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2019 (PTB)|1(viii)": {
+"answer": 3,
+"chapter": 3,
+"conf": "high"
+},
+"2019 (PTB)|1(ix)": {
+"answer": 3,
+"chapter": 1,
+"conf": "high"
+},
+"2019 (PTB)|1(x)": {
+"answer": 0,
+"chapter": 1,
+"conf": "high"
+},
+"2019 (PTB)|1(xi)": {
+"answer": 3,
+"chapter": 5,
+"conf": "high"
+},
+"2019 (PTB)|1(xii)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2019 (PTB)|1(xiii)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2019 (PTB)|1(xiv)": {
+"answer": 1,
+"chapter": 7,
+"conf": "high"
+},
+"2019 (PTB)|1(xv)": {
+"answer": 0,
+"chapter": 8,
+"conf": "medium"
+},
+"2019 (PTB)|1(xvi)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2019 (PTB)|1(xvii)": {
+"answer": 0,
+"chapter": 4,
+"conf": "high"
+},
+"2022 (Hard Area)|1(i)": {
+"answer": 1,
+"chapter": 1,
+"conf": "high"
+},
+"2022 (Hard Area)|1(ii)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2022 (Hard Area)|1(iii)": {
+"answer": 2,
+"chapter": 1,
+"conf": "high"
+},
+"2022 (Hard Area)|1(iv)": {
+"answer": 0,
+"chapter": 8,
+"conf": "high"
+},
+"2022 (Hard Area)|1(v)": {
+"answer": 3,
+"chapter": 4,
+"conf": "high"
+},
+"2022 (Hard Area)|1(vi)": {
+"answer": null,
+"chapter": 8,
+"conf": "none"
+},
+"2022 (Hard Area)|1(vii)": {
+"answer": 0,
+"chapter": 7,
+"conf": "high"
+},
+"2022 (Hard Area)|1(viii)": {
+"answer": 3,
+"chapter": 3,
+"conf": "high"
+},
+"2022 (Hard Area)|1(ix)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2022 (Hard Area)|1(x)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2022 (Hard Area)|1(xi)": {
+"answer": 3,
+"chapter": 9,
+"conf": "high"
+},
+"2022 (Hard Area)|1(xii)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2022 (Hard Area)|1(xiii)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2022 (Hard Area)|1(xiv)": {
+"answer": 0,
+"chapter": 5,
+"conf": "high"
+},
+"2022 (Hard Area)|1(xv)": {
+"answer": 0,
+"chapter": 7,
+"conf": "high"
+},
+"2022 (Hard Area)|1(xvi)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2022 (Hard Area)|1(xvii)": {
+"answer": 3,
+"chapter": 0,
+"conf": "low"
+},
+"2022 (Local)|1(i)": {
+"answer": 1,
+"chapter": 1,
+"conf": "medium"
+},
+"2022 (Local)|1(ii)": {
+"answer": 3,
+"chapter": 2,
+"conf": "high"
+},
+"2022 (Local)|1(iii)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2022 (Local)|1(iv)": {
+"answer": 2,
+"chapter": 5,
+"conf": "low"
+},
+"2022 (Local)|1(v)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2022 (Local)|1(vi)": {
+"answer": 1,
+"chapter": 4,
+"conf": "high"
+},
+"2022 (Local)|1(vii)": {
+"answer": 0,
+"chapter": 13,
+"conf": "high"
+},
+"2022 (Local)|1(viii)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2022 (Local)|1(ix)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2022 (Local)|1(x)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2022 (Local)|1(xi)": {
+"answer": 2,
+"chapter": 9,
+"conf": "high"
+},
+"2022 (Local)|1(xii)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2022 (Local)|1(xiii)": {
+"answer": 3,
+"chapter": 10,
+"conf": "high"
+},
+"2022 (Local)|1(xiv)": {
+"answer": null,
+"chapter": 6,
+"conf": "none"
+},
+"2022 (Local)|1(xv)": {
+"answer": 2,
+"chapter": 1,
+"conf": "high"
+},
+"2022 (Local)|1(xvi)": {
+"answer": 0,
+"chapter": 6,
+"conf": "high"
+},
+"2022 (Local)|1(xvii)": {
+"answer": 2,
+"chapter": 3,
+"conf": "high"
+},
+"2023 (Hard Area)|1(i)": {
+"answer": 0,
+"chapter": 1,
+"conf": "high"
+},
+"2023 (Hard Area)|1(ii)": {
+"answer": 3,
+"chapter": 2,
+"conf": "high"
+},
+"2023 (Hard Area)|1(iii)": {
+"answer": null,
+"chapter": 3,
+"conf": "none"
+},
+"2023 (Hard Area)|1(iv)": {
+"answer": 2,
+"chapter": 4,
+"conf": "high"
+},
+"2023 (Hard Area)|1(v)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2023 (Hard Area)|1(vi)": {
+"answer": 1,
+"chapter": 7,
+"conf": "high"
+},
+"2023 (Hard Area)|1(vii)": {
+"answer": null,
+"chapter": 7,
+"conf": "none"
+},
+"2023 (Hard Area)|1(viii)": {
+"answer": 0,
+"chapter": 11,
+"conf": "high"
+},
+"2023 (Hard Area)|1(ix)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2023 (Hard Area)|1(x)": {
+"answer": 2,
+"chapter": 9,
+"conf": "medium"
+},
+"2023 (Hard Area)|1(xi)": {
+"answer": null,
+"chapter": 0,
+"conf": "none"
+},
+"2023 (Hard Area)|1(xii)": {
+"answer": null,
+"chapter": 0,
+"conf": "none"
+},
+"2023 (Hard Area)|1(xiii)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2023 (Hard Area)|1(xiv)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2023 (Hard Area)|1(xv)": {
+"answer": 3,
+"chapter": 6,
+"conf": "high"
+},
+"2023 (Hard Area)|1(xvi)": {
+"answer": 3,
+"chapter": 6,
+"conf": "high"
+},
+"2023 (Hard Area)|1(xvii)": {
+"answer": 2,
+"chapter": 10,
+"conf": "high"
+},
+"2023 (Local)|1(i)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2023 (Local)|1(ii)": {
+"answer": null,
+"chapter": 5,
+"conf": "none"
+},
+"2023 (Local)|1(iii)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2023 (Local)|1(iv)": {
+"answer": 1,
+"chapter": 1,
+"conf": "high"
+},
+"2023 (Local)|1(v)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2023 (Local)|1(vi)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2023 (Local)|1(vii)": {
+"answer": 2,
+"chapter": 4,
+"conf": "high"
+},
+"2023 (Local)|1(viii)": {
+"answer": 3,
+"chapter": 6,
+"conf": "high"
+},
+"2023 (Local)|1(ix)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2023 (Local)|1(x)": {
+"answer": 1,
+"chapter": 7,
+"conf": "low"
+},
+"2023 (Local)|1(xi)": {
+"answer": 3,
+"chapter": 11,
+"conf": "high"
+},
+"2023 (Local)|1(xii)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2023 (Local)|1(xiii)": {
+"answer": 2,
+"chapter": 9,
+"conf": "high"
+},
+"2023 (Local)|1(xiv)": {
+"answer": null,
+"chapter": 0,
+"conf": "none"
+},
+"2023 (Local)|1(xv)": {
+"answer": null,
+"chapter": 0,
+"conf": "none"
+},
+"2023 (Local)|1(xvi)": {
+"answer": 3,
+"chapter": 0,
+"conf": "low"
+},
+"2023 (Local)|1(xvii)": {
+"answer": 0,
+"chapter": 5,
+"conf": "high"
+},
+"2023 Second Session|1(i)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2023 Second Session|1(ii)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2023 Second Session|1(iii)": {
+"answer": 3,
+"chapter": 1,
+"conf": "high"
+},
+"2023 Second Session|1(v)": {
+"answer": 0,
+"chapter": 1,
+"conf": "high"
+},
+"2023 Second Session|1(vii)": {
+"answer": 0,
+"chapter": 3,
+"conf": "high"
+},
+"2023 Second Session|1(ix)": {
+"answer": 2,
+"chapter": 5,
+"conf": "high"
+},
+"2023 Second Session|1(x)": {
+"answer": 3,
+"chapter": 6,
+"conf": "high"
+},
+"2023 Second Session|1(xiii)": {
+"answer": 0,
+"chapter": 10,
+"conf": "high"
+},
+"2023 Second Session|1(xiv)": {
+"answer": 3,
+"chapter": 10,
+"conf": "high"
+},
+"2023 Second Session|1(xv)": {
+"answer": 2,
+"chapter": 9,
+"conf": "high"
+},
+"2023 Second Session|1(xvi)": {
+"answer": 1,
+"chapter": 9,
+"conf": "high"
+},
+"2023 Second Session|1(xvii)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2024 (Hard Area)|1(2)": {
+"answer": 3,
+"chapter": 1,
+"conf": "high"
+},
+"2024 (Hard Area)|1(3)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2024 (Hard Area)|1(4)": {
+"answer": 0,
+"chapter": 5,
+"conf": "high"
+},
+"2024 (Hard Area)|1(5)": {
+"answer": 1,
+"chapter": 6,
+"conf": "low"
+},
+"2024 (Hard Area)|1(7)": {
+"answer": 0,
+"chapter": 8,
+"conf": "high"
+},
+"2024 (Hard Area)|1(8)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2024 (Hard Area)|1(9)": {
+"answer": 3,
+"chapter": 9,
+"conf": "high"
+},
+"2024 (Hard Area)|1(10)": {
+"answer": 3,
+"chapter": 9,
+"conf": "high"
+},
+"2024 (Hard Area)|1(11)": {
+"answer": 2,
+"chapter": 9,
+"conf": "medium"
+},
+"2024 (Hard Area)|1(12)": {
+"answer": 2,
+"chapter": 9,
+"conf": "high"
+},
+"2024 (Hard Area)|1(13)": {
+"answer": 2,
+"chapter": 0,
+"conf": "low"
+},
+"2024 (Hard Area)|1(14)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2024 (Hard Area)|1(15)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2024 (Hard Area)|1(16)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2024 (Hard Area)|1(17)": {
+"answer": 0,
+"chapter": 4,
+"conf": "high"
+},
+"2024 (Local)|1(1)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2024 (Local)|1(2)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2024 (Local)|1(3)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2024 (Local)|1(4)": {
+"answer": 2,
+"chapter": 4,
+"conf": "high"
+},
+"2024 (Local)|1(5)": {
+"answer": 3,
+"chapter": 5,
+"conf": "high"
+},
+"2024 (Local)|1(6)": {
+"answer": 1,
+"chapter": 6,
+"conf": "high"
+},
+"2024 (Local)|1(7)": {
+"answer": 3,
+"chapter": 6,
+"conf": "high"
+},
+"2024 (Local)|1(8)": {
+"answer": 1,
+"chapter": 7,
+"conf": "high"
+},
+"2024 (Local)|1(9)": {
+"answer": 2,
+"chapter": 9,
+"conf": "high"
+},
+"2024 (Local)|1(10)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2024 (Local)|1(11)": {
+"answer": 0,
+"chapter": 10,
+"conf": "high"
+},
+"2024 (Local)|1(12)": {
+"answer": 2,
+"chapter": 9,
+"conf": "high"
+},
+"2024 (Local)|1(14)": {
+"answer": 3,
+"chapter": 10,
+"conf": "high"
+},
+"2024 (Local)|1(15)": {
+"answer": 0,
+"chapter": 8,
+"conf": "high"
+},
+"2024 (Local)|1(16)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2024 (Local)|1(17)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(i)": {
+"answer": 2,
+"chapter": 15,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(iii)": {
+"answer": 2,
+"chapter": 11,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(iv)": {
+"answer": 3,
+"chapter": 13,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(vi)": {
+"answer": 3,
+"chapter": 1,
+"conf": "medium"
+},
+"2025 1st Annual (New, B)|1(vii)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(viii)": {
+"answer": 1,
+"chapter": 3,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(ix)": {
+"answer": 1,
+"chapter": 13,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(x)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(xi)": {
+"answer": 3,
+"chapter": 5,
+"conf": "low"
+},
+"2025 1st Annual (New, B)|1(xii)": {
+"answer": 0,
+"chapter": 9,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(xiii)": {
+"answer": 3,
+"chapter": 12,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(xiv)": {
+"answer": 1,
+"chapter": 6,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(xv)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2025 1st Annual (New, B)|1(xvii)": {
+"answer": 1,
+"chapter": 14,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(i)": {
+"answer": 1,
+"chapter": 13,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(ii)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(v)": {
+"answer": 3,
+"chapter": 3,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(vi)": {
+"answer": 3,
+"chapter": 5,
+"conf": "medium"
+},
+"2025 1st Annual (New, D)|1(vii)": {
+"answer": null,
+"chapter": 6,
+"conf": "none"
+},
+"2025 1st Annual (New, D)|1(viii)": {
+"answer": 1,
+"chapter": 6,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(ix)": {
+"answer": 2,
+"chapter": 7,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(x)": {
+"answer": 2,
+"chapter": 9,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(xi)": {
+"answer": 0,
+"chapter": 13,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(xii)": {
+"answer": 1,
+"chapter": 10,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(xiii)": {
+"answer": 0,
+"chapter": 11,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(xiv)": {
+"answer": 1,
+"chapter": 15,
+"conf": "medium"
+},
+"2025 1st Annual (New, D)|1(xv)": {
+"answer": 3,
+"chapter": 12,
+"conf": "high"
+},
+"2025 1st Annual (New, D)|1(xvii)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2025 1st Annual (Old curriculum)|1(i)": {
+"answer": 2,
+"chapter": 1,
+"conf": "high"
+},
+"2025 1st Annual (Old curriculum)|1(iii)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2025 1st Annual (Old curriculum)|1(iv)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2025 1st Annual (Old curriculum)|1(vi)": {
+"answer": 3,
+"chapter": 4,
+"conf": "high"
+},
+"2025 1st Annual (Old curriculum)|1(vii)": {
+"answer": 1,
+"chapter": 4,
+"conf": "high"
+},
+"2025 1st Annual (Old curriculum)|1(xv)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2025 1st Annual (Old curriculum)|1(xvi)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2025 1st Annual (Old curriculum)|1(xvii)": {
+"answer": 2,
+"chapter": 0,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(i)": {
+"answer": 1,
+"chapter": 1,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(ii)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(iii)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(iv)": {
+"answer": 2,
+"chapter": 3,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(v)": {
+"answer": 2,
+"chapter": 4,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(vi)": {
+"answer": 2,
+"chapter": 5,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(vii)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(viii)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(ix)": {
+"answer": 3,
+"chapter": 8,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(x)": {
+"answer": 0,
+"chapter": 9,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(xi)": {
+"answer": 3,
+"chapter": 10,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(xii)": {
+"answer": 0,
+"chapter": 11,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(xv)": {
+"answer": 2,
+"chapter": 13,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(xvi)": {
+"answer": 1,
+"chapter": 14,
+"conf": "high"
+},
+"2025 2nd Annual (New)|1(xvii)": {
+"answer": 2,
+"chapter": 10,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(i)": {
+"answer": 0,
+"chapter": 1,
+"conf": "low"
+},
+"2025 2nd Annual (Old curriculum)|1(ii)": {
+"answer": 1,
+"chapter": 1,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(iii)": {
+"answer": 3,
+"chapter": 2,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(iv)": {
+"answer": 0,
+"chapter": 2,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(v)": {
+"answer": 2,
+"chapter": 0,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(vi)": {
+"answer": 0,
+"chapter": 3,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(vii)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(viii)": {
+"answer": 0,
+"chapter": 4,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(ix)": {
+"answer": 1,
+"chapter": 0,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(x)": {
+"answer": 2,
+"chapter": 5,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(xi)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(xii)": {
+"answer": 3,
+"chapter": 6,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(xiii)": {
+"answer": 0,
+"chapter": 7,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(xiv)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(xv)": {
+"answer": 2,
+"chapter": 8,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(xvi)": {
+"answer": 2,
+"chapter": 10,
+"conf": "high"
+},
+"2025 2nd Annual (Old curriculum)|1(xvii)": {
+"answer": 2,
+"chapter": 9,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(i)": {
+"answer": 1,
+"chapter": 1,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(ii)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(iii)": {
+"answer": 2,
+"chapter": 4,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(iv)": {
+"answer": 1,
+"chapter": 3,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(v)": {
+"answer": 1,
+"chapter": 5,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(vi)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(vii)": {
+"answer": 0,
+"chapter": 9,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(viii)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(ix)": {
+"answer": 3,
+"chapter": 7,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(x)": {
+"answer": 3,
+"chapter": 10,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(xi)": {
+"answer": 0,
+"chapter": 8,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(xii)": {
+"answer": 0,
+"chapter": 10,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(xiii)": {
+"answer": 1,
+"chapter": 12,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(xv)": {
+"answer": 3,
+"chapter": 11,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(xvi)": {
+"answer": 0,
+"chapter": 14,
+"conf": "high"
+},
+"2026 1st Annual (New, B)|1(xvii)": {
+"answer": 1,
+"chapter": 13,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(i)": {
+"answer": 2,
+"chapter": 1,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(ii)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(iii)": {
+"answer": 3,
+"chapter": 4,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(iv)": {
+"answer": 1,
+"chapter": 3,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(v)": {
+"answer": 2,
+"chapter": 5,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(vi)": {
+"answer": 0,
+"chapter": 6,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(vii)": {
+"answer": 0,
+"chapter": 9,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(viii)": {
+"answer": 1,
+"chapter": 2,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(ix)": {
+"answer": 1,
+"chapter": 7,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(x)": {
+"answer": 2,
+"chapter": 7,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(xi)": {
+"answer": 3,
+"chapter": 8,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(xii)": {
+"answer": 2,
+"chapter": 10,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(xiii)": {
+"answer": 3,
+"chapter": 12,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(xiv)": {
+"answer": 3,
+"chapter": 12,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(xv)": {
+"answer": 2,
+"chapter": 11,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(xvi)": {
+"answer": 0,
+"chapter": 14,
+"conf": "high"
+},
+"2026 1st Annual (New, D)|1(xvii)": {
+"answer": 0,
+"chapter": 13,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(i)": {
+"answer": 2,
+"chapter": 1,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(iii)": {
+"answer": 0,
+"chapter": 5,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(iv)": {
+"answer": 0,
+"chapter": 9,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(v)": {
+"answer": 3,
+"chapter": 8,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(vi)": {
+"answer": 3,
+"chapter": 2,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(vii)": {
+"answer": 1,
+"chapter": 4,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(viii)": {
+"answer": 1,
+"chapter": 6,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(x)": {
+"answer": 2,
+"chapter": 13,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(xiii)": {
+"answer": 3,
+"chapter": 0,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(xiv)": {
+"answer": 0,
+"chapter": 0,
+"conf": "high"
+},
+"2026 1st Annual (Old 2006)|1(xvii)": {
+"answer": 1,
+"chapter": 11,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(i)": {
+"answer": 2,
+"chapter": 1,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(ii)": {
+"answer": 3,
+"chapter": 2,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(iii)": {
+"answer": 2,
+"chapter": 4,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(iv)": {
+"answer": 2,
+"chapter": 3,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(v)": {
+"answer": 2,
+"chapter": 5,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(vi)": {
+"answer": 2,
+"chapter": 6,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(vii)": {
+"answer": 2,
+"chapter": 9,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(viii)": {
+"answer": 2,
+"chapter": 2,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(ix)": {
+"answer": 2,
+"chapter": 7,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(x)": {
+"answer": 3,
+"chapter": 4,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(xii)": {
+"answer": 3,
+"chapter": 13,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(xiii)": {
+"answer": 2,
+"chapter": 10,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(xiv)": {
+"answer": 2,
+"chapter": 10,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(xv)": {
+"answer": 1,
+"chapter": 12,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(xvi)": {
+"answer": 1,
+"chapter": 12,
+"conf": "high"
+},
+"2026 1st Annual (Old 2022)|1(xvii)": {
+"answer": 2,
+"chapter": 12,
+"conf": "high"
+}
+}

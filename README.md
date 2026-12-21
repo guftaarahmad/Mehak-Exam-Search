@@ -16,3 +16,11 @@ Chemistry papers: 2016 to 2019 (Revised and Old syllabus versions, paper codes L
 Physics papers: 2016 to 2018 (paper codes L and ON), 2019 (Revised L and ON, and Old syllabus) and 2022 to 2026 (Local and Hard Area for 2022 and 2023, Second Session for 2023, versions B and D for 2024, new and old curriculum sets for 2025 and 2026). One 2023 Hard Area MCQ whose options are graphs was left out.
 
 No HSSC-I exam was held in 2020 and no 2021 paper was found.
+
+## MCQ test
+
+`test.html` + `test.js` (linked from the search page) let a student pick a subject, choose all MCQs or one or more chapters, set the number of questions and take a test. Questions and options are shuffled every time. On submit the page shows the score, a per-chapter score and every question with the correct answer; mistakes are highlighted.
+
+- Chapters follow the newest NBF 11th class books (National Curriculum 2022-23, examined by FBISE from 2025): Biology 15 chapters, Chemistry 22, Physics 14. MCQs on topics that are not in the new 11th book are grouped as "Older syllabus topics" (chapter 0).
+- Answers, chapters and confidence live in `keys/<subject>.json` (key: `paper|number`). After rebuilding a data file with `build.py`, run `python3 tools/add_keys.py data/<file>.json keys/<subject>.json` to add `answer` (0-3 or null), `chapter` and `conf` to each MCQ.
+- FBISE does not publish MCQ answer keys. The only official key found is in the Physics-I (Local) 2022 marking scheme (version 3081), so those 17 answers are `official`. All other answers were worked out and rated `high`, `medium` or `low` confidence; the result page shows this, and low-confidence answers stand out most. MCQs with `answer: null` (diagram questions, or options with no correct answer as typed) are left out of tests.

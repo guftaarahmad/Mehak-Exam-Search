@@ -176,7 +176,10 @@
 "Increases as the reaction proceeds",
 "Decreases as the reaction proceeds",
 "Remains the same as the reaction proceeds"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -190,7 +193,10 @@
 "1.008 g",
 "0.184 g",
 "0.55 mg"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -204,7 +210,10 @@
 "Law of mass action",
 "Amount of solvent",
 "Distribution law"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -218,7 +227,10 @@
 "It has tight structure",
 "There are no free electrons in the crystal of diamond",
 "It has high density"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -232,7 +244,10 @@
 "Glass",
 "NaCl",
 "CaF2"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -246,7 +261,10 @@
 "H",
 "He+",
 "Li2+"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -260,7 +278,10 @@
 "1 and 3",
 "3 and zero",
 "3 and 2"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -274,7 +295,10 @@
 "7.00",
 "8.00",
 "7.35"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -288,7 +312,10 @@
 "5.85% solution of NaCl",
 "18.0% solution of glucose",
 "6.0% solution of urea"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -302,7 +329,10 @@
 "Drops to zero",
 "Does not change",
 "Decreases slowly"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -316,7 +346,10 @@
 "Oxidation potential",
 "Reduction potential",
 "Redox potential"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -330,7 +363,10 @@
 "Temperature",
 "Concentration of reactants",
 "Concentration of products"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -344,7 +380,10 @@
 "Urease",
 "Zymase",
 "Invertase"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -610,7 +649,10 @@
 "Rate law",
 "Boyle's law",
 "Henry's law"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -624,7 +666,10 @@
 "+5",
 "+8",
 "+7"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -638,7 +683,10 @@
 "18.75 grams",
 "142 grams",
 "71 grams"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -652,7 +700,10 @@
 "-1.7588 x 10^11 C",
 "1.6 x 10^-19 C",
 "6.67 x 10^34 C"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -666,7 +717,10 @@
 "Neutrino",
 "Positron",
 "Proton"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -680,7 +734,10 @@
 "Octahedral",
 "Trigonal planar",
 "Tetrahedral"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -694,7 +751,10 @@
 "London forces",
 "Bond length",
 "Bond order"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -708,7 +768,10 @@
 "Carbon dioxide gas (CO2)",
 "Chlorine gas (Cl2)",
 "Methane gas (CH4)"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -722,7 +785,10 @@
 "Zero kinetic energy of molecules",
 "Large empty spaces",
 "High kinetic energy of molecules"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -736,7 +802,10 @@
 "Destructive distillation",
 "Fractional distillation",
 "Vacuum distillation"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -750,7 +819,10 @@
 "Anisotropy",
 "Polymorphism",
 "Allotropy"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -764,7 +836,10 @@
 "Concentrations of reactants and products become constant",
 "Concentrations of reactants and products become equal",
 "Concentration of reactants becomes zero"
-]
+],
+"answer": 1,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -778,7 +853,10 @@
 "Very large Kp value",
 "Very large Kc value",
 "Very small Kc value"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -792,7 +870,10 @@
 "BF3",
 "NH3",
 "H2O"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -806,7 +887,10 @@
 "Equal to the energy of activation of reaction",
 "Higher than that of reactants",
 "Lower than that of reactants"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -820,7 +904,10 @@
 "0.95% NaCl solution",
 "Pure water",
 "9.5% NaCl solution"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -834,7 +921,10 @@
 "Ebullioscopic constant",
 "Rate constant",
 "Equilibrium constant"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1109,7 +1199,10 @@
 "96487 coulombs",
 "964 coulombs",
 "9648 coulombs"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1123,7 +1216,10 @@
 "Number of hydrogen atoms as in one mole of butane (C4H10)",
 "Number of carbon atoms as in one mole of methane (CH4)",
 "Number of molecules as in one mole of ethane (C2H6)"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1137,7 +1233,10 @@
 "50 x 10^6 m^-1",
 "0.5 x 10^8 m^-1",
 "5 x 10^6 m^-1"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "low"
 },
 {
 "year": 2016,
@@ -1151,7 +1250,10 @@
 "He2",
 "He2+",
 "He+"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "low"
 },
 {
 "year": 2016,
@@ -1165,7 +1267,10 @@
 "Trigonal bipyramidal",
 "Trigonal planar",
 "Trigonal pyramidal"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1179,7 +1284,10 @@
 "101325 Pa",
 "760 Pa",
 "1 Pa"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1193,7 +1301,10 @@
 "Inversely proportional to the square root of the molecular mass of the gas",
 "Inversely proportional to the absolute temperature",
 "Inversely proportional to the square root of absolute temperature"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1207,7 +1318,10 @@
 "Isomeric",
 "Isotropic",
 "Anisotropic"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1221,7 +1335,10 @@
 "Cubic",
 "Monoclinic",
 "Orthorhombic"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2016,
@@ -1235,7 +1352,10 @@
 "Pressure",
 "Temperature",
 "Initial concentrations"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1249,7 +1369,10 @@
 "Reaction must stop",
 "System must remain unchanged",
 "System must shift to left side"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1263,7 +1386,10 @@
 "1.0",
 "Zero",
 "5.0"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1277,7 +1403,10 @@
 "Biocatalysis",
 "Homogeneous catalysis",
 "Enzyme catalysis"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1291,7 +1420,10 @@
 "Ideal solutions",
 "Completely immiscible liquids",
 "Partially miscible liquids"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1305,7 +1437,10 @@
 "Henry's law",
 "Raoult's law",
 "Boyle's law"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2016,
@@ -1571,7 +1706,10 @@
 "Different V/H value",
 "Different m/e value",
 "Velocities of the ions"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1585,7 +1723,10 @@
 "1.26 dm3",
 "1.12 dm3",
 "112 dm3"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1599,7 +1740,10 @@
 "Large sized crystals",
 "Premature crystallization of the substance",
 "No crystallization"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "low"
 },
 {
 "year": 2017,
@@ -1613,7 +1757,10 @@
 "A curve with maximum",
 "A curve with minimum",
 "A parabolic curve called isotherm"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2017,
@@ -1627,7 +1774,10 @@
 "It has a small size",
 "It has low polarizability",
 "It has four lone pairs in it"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2017,
@@ -1641,7 +1791,10 @@
 "Chloroform",
 "Ethanol",
 "Water"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1655,7 +1808,10 @@
 "Four unit cells",
 "Only one unit cell",
 "Eight unit cells"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1669,7 +1825,10 @@
 "7s",
 "7p",
 "7d"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1683,7 +1842,10 @@
 "CHCl3",
 "H2O",
 "BF3"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1697,7 +1859,10 @@
 "41.84 J",
 "4.184 J",
 "418.4 J"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1711,7 +1876,10 @@
 "mol^-2 dm^6",
 "mol dm^-3",
 "Having no units"
-]
+],
+"answer": 1,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1725,7 +1893,10 @@
 "Decreases",
 "Is not affected",
 "Is affected only when the solution is infinitely diluted"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "low"
 },
 {
 "year": 2017,
@@ -1739,7 +1910,10 @@
 "Fe is precipitated out",
 "Cu and Fe both dissolve",
 "No reaction takes place"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1753,7 +1927,10 @@
 "Second order reaction",
 "Third order reaction",
 "Zero order reaction"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1767,7 +1944,10 @@
 "75",
 "12.5",
 "50"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1781,7 +1961,10 @@
 "Two",
 "Three",
 "Four"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -1795,7 +1978,10 @@
 "Filtration",
 "Chromatography",
 "Solvent extraction"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2061,7 +2247,10 @@
 "Na",
 "K",
 "Ca"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2075,7 +2264,10 @@
 "3.01 x 10^23",
 "6.02 x 10^23",
 "6.02 x 10^24"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2089,7 +2281,10 @@
 "1st orbit",
 "2nd orbit",
 "3rd orbit"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2103,7 +2298,10 @@
 "n=1, l=1, m=0",
 "n=2, l=0, m=0",
 "n=3, l=1, m=-1"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2117,7 +2315,10 @@
 "BeCl2",
 "BF3",
 "H2O"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2131,7 +2332,10 @@
 "C=O",
 "C≡N",
 "C=C"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2145,7 +2349,10 @@
 "CO2",
 "N2",
 "NH3"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2159,7 +2366,10 @@
 "Become double",
 "Increase four times",
 "Become half"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2173,7 +2383,10 @@
 "H2O > NH3 > HF",
 "H2O > HF > NH3",
 "HF > H2O > NH3"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2187,7 +2400,10 @@
 "Anisotropy",
 "Isomorphism",
 "Polymorphism"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2201,7 +2417,10 @@
 "Increasing the temperature",
 "Increasing the pressure",
 "Decreasing the volume"
-]
+],
+"answer": 1,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2215,7 +2434,10 @@
 "KCl",
 "NaBr",
 "NH4Cl"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2229,7 +2451,10 @@
 "0",
 "4",
 "2"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2243,7 +2468,10 @@
 "100.52 °C",
 "100.052 °C",
 "101.86 °C"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2257,7 +2485,10 @@
 "10",
 "1.8",
 "0.01"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2271,7 +2502,10 @@
 "O3",
 "H2O",
 "NaCl"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2285,7 +2519,10 @@
 "6.25 x 10^18 electrons",
 "1.602 x 10^-19 electrons",
 "6.02 x 10^23 electrons"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2533,7 +2770,10 @@
 "1.204 x 10^23",
 "1.806 x 10^23",
 "2.40 x 10^23"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2547,7 +2787,10 @@
 "Beta rays",
 "Gamma rays",
 "X-rays"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "medium"
 },
 {
 "year": 2017,
@@ -2561,7 +2804,10 @@
 "0.2645 Å",
 "0.529 Å",
 "2.116 Å"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2575,7 +2821,10 @@
 "PbCl2",
 "PCl3",
 "BCl3"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2589,7 +2838,10 @@
 "O2",
 "F2 (ion)",
 "F2"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2603,7 +2855,10 @@
 "2.24 dm3",
 "11.2 dm3",
 "22.4 dm3"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2617,7 +2872,10 @@
 "1:2",
 "1:4",
 "4:1"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2631,7 +2889,10 @@
 "Solubility of CH3OH in water",
 "Cleansing action of soap",
 "Existence of C6H14 in liquid state"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2645,7 +2906,10 @@
 "KCl",
 "MgCl2",
 "CaCl2"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2659,7 +2923,10 @@
 "2SO2 + O2 ⇌ 2SO3",
 "N2 + O2 ⇌ 2NO",
 "N2O4 ⇌ 2NO2"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2673,7 +2940,10 @@
 "2.7",
 "11",
 "11.3"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2687,7 +2957,10 @@
 "1",
 "2",
 "3"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2701,7 +2974,10 @@
 "0.5 M",
 "1.0 M",
 "1.5 M"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2715,7 +2991,10 @@
 "Gel",
 "Aerosol",
 "Emulsion"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2729,7 +3008,10 @@
 "Enthalpy of solution",
 "Enthalpy of atomization",
 "Enthalpy of combustion"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2743,7 +3025,10 @@
 "1.0 mole",
 "1.5 moles",
 "3 moles"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -2757,7 +3042,10 @@
 "2e",
 "3e",
 "4e"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2017,
@@ -3005,7 +3293,10 @@
 "35%",
 "45%",
 "50%"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3019,7 +3310,10 @@
 "Trigonal planar",
 "V-shaped",
 "Trigonal pyramidal"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3033,7 +3327,10 @@
 "14.7 psi",
 "760 torr",
 "273 °C"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3047,7 +3344,10 @@
 "Water",
 "Methanol",
 "Ethanol"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "low"
 },
 {
 "year": 2018,
@@ -3061,7 +3361,10 @@
 "Polymorphism",
 "Allotropy",
 "Anisotropy"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3075,7 +3378,10 @@
 "The reaction is of first order with respect to O3",
 "If [O3] is constant and [NO] is increased twice, the rate of reaction will be increased thrice",
 "If [NO] is constant and [O3] is increased twice, the rate of reaction will be increased twice"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3089,7 +3395,10 @@
 "-9.0",
 "-7.0",
 "-3.0"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3103,7 +3412,10 @@
 "mol dm^3 s^-1",
 "mol dm^-3 s",
 "dm^3 mol^-1 s^-1"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3117,7 +3429,10 @@
 "90 g of H2O",
 "100 g of H2O",
 "110 g of H2O"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3131,7 +3446,10 @@
 "Joule-Thomson effect",
 "Hess's law",
 "Law of conservation of energy"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3145,7 +3463,10 @@
 "Equivalent weight",
 "Formula weight",
 "Empirical formula weight"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3159,7 +3480,10 @@
 "Tetrahedral",
 "Octahedral",
 "Trigonal bipyramidal"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3173,7 +3497,10 @@
 "2 x 6.022 x 10^23",
 "3 x 6.022 x 10^23",
 "4 x 6.022 x 10^23"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3187,7 +3514,10 @@
 "They can produce X-rays when they strike on an anode",
 "They cast a shadow when an opaque medium is placed in their path",
 "Their e/m value depends upon the nature of gas in discharge tube"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3201,7 +3531,10 @@
 "Δn = 1",
 "Δn = 2",
 "Δn = 3"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3215,7 +3548,10 @@
 "Dilute solution",
 "Concentrated solution",
 "Buffer solution"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3463,7 +3799,10 @@
 "1.5 mole of O2",
 "1.0 mole of CO2",
 "0.5 mole of NH3"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3477,7 +3816,10 @@
 "2 x 6.022 x 10^23",
 "1/2 x 6.022 x 10^23",
 "1/4 x 6.022 x 10^23"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3491,7 +3833,10 @@
 "n=2, l=1, m=0, s=+1/2",
 "n=2, l=1, m=0, s=-1/2",
 "n=1, l=1, m=0, s=-1/2"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3505,7 +3850,10 @@
 "1",
 "2",
 "3"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3519,7 +3867,10 @@
 "Avogadro's law",
 "Dalton's law",
 "Charles' law"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3533,7 +3884,10 @@
 "6 and 6",
 "6 and 4",
 "3 and 3"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3547,7 +3901,10 @@
 "High pressure, low temperature, removal of NH3 from reaction mixture",
 "Low pressure, low temperature, removal of N2 from reaction mixture",
 "Low pressure, high temperature, removal of H2 from reaction mixture"
-]
+],
+"answer": 1,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3561,7 +3918,10 @@
 "H2SO4",
 "C6H5COOH",
 "CH3COOH"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3575,7 +3935,10 @@
 "mol^2 dm^-6",
 "mol^-2 dm^6",
 "No unit"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3589,7 +3952,10 @@
 "0.5 molar sugar solution in water",
 "1.0 molar sugar solution in water",
 "1.5 molar sugar solution in water"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3603,7 +3969,10 @@
 "Metallic solids",
 "Covalent solids",
 "Molecular solids"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3617,7 +3986,10 @@
 "+2",
 "+3",
 "+4"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3631,7 +4003,10 @@
 "Dalton's law of partial pressure",
 "Graham's law of diffusion",
 "Boyle's law"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "low"
 },
 {
 "year": 2018,
@@ -3645,7 +4020,10 @@
 "Trigonal planar",
 "V-shaped",
 "Trigonal pyramidal"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3659,7 +4037,10 @@
 "Charge on one electron is 1.6022 x 10^-19 coulomb",
 "Electrons are negatively charged",
 "e/m of electron is 1.7588 x 10^11 C/kg"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2018,
@@ -3907,7 +4288,10 @@
 "Copper calorimeter",
 "Coffee-cup calorimeter",
 "Glass calorimeter"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -3921,7 +4305,10 @@
 "Bond energy",
 "Hydration energy",
 "Potential energy"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -3935,7 +4322,10 @@
 "2H+, 3e-",
 "2H+, 4e-",
 "2H+, 2e-"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -3949,7 +4339,10 @@
 "10 g of NO2",
 "10 g of N2O4",
 "10 g of N2O"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -3963,7 +4356,10 @@
 "6.5",
 "13",
 "4.5"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -3977,7 +4373,10 @@
 "6s",
 "4f",
 "5p"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -3991,7 +4390,10 @@
 "Gamma rays",
 "X-rays",
 "Alpha rays"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "low"
 },
 {
 "year": 2019,
@@ -4005,7 +4407,10 @@
 "sp3",
 "dsp2",
 "sp"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4019,7 +4424,10 @@
 "101.325 bars",
 "101325 N/m2",
 "101325 kPa"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4033,7 +4441,10 @@
 "N2 & CO",
 "CO & CO2",
 "O2 & SO2"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4047,7 +4458,10 @@
 "Br2",
 "I2",
 "F2"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4061,7 +4475,10 @@
 "Allotropy",
 "Anisotropy",
 "Isomerism"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4075,7 +4492,10 @@
 "Q = Kc",
 "Q = 1/2 Kc",
 "Q > Kc"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4089,7 +4509,10 @@
 "11",
 "10^-11",
 "3"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4103,7 +4526,10 @@
 "NaCl",
 "NH4NO3",
 "NaCN"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4117,7 +4543,10 @@
 "3",
 "Zero",
 "1"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4131,7 +4560,10 @@
 "Nicotine-water",
 "Benzene-water",
 "Phenol-water"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4379,7 +4811,10 @@
 "Enthalpy of neutralization",
 "Enthalpy of solution",
 "Enthalpy of atomization"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4393,7 +4828,10 @@
 "NaCl",
 "ZnO",
 "N2"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4407,7 +4845,10 @@
 "+4",
 "+5",
 "+2"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4421,7 +4862,10 @@
 "11 g",
 "33 g",
 "44 g"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4435,7 +4879,10 @@
 "Paschen series",
 "Pfund series",
 "Lyman series"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4449,7 +4896,10 @@
 "Triangular pyramid",
 "Angular",
 "Tetrahedral"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4463,7 +4913,10 @@
 "2:1",
 "√2:1",
 "1:√2"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4477,7 +4930,10 @@
 "NH3",
 "H2",
 "SO2"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4491,7 +4947,10 @@
 "H2O",
 "H2S",
 "HF"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4505,7 +4964,10 @@
 "London dispersion forces",
 "Electrostatic forces",
 "Hydrogen bonding"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4519,7 +4981,10 @@
 "Electrical conductivity",
 "Cleavage",
 "Viscosity"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2019,
@@ -4533,7 +4998,10 @@
 "Molecular crystals",
 "Liquid crystals",
 "Covalent crystals"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4547,7 +5015,10 @@
 "Kp = Kc(RT)^2",
 "Kp = Kc(RT)^-2",
 "Kp = Kc"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4561,7 +5032,10 @@
 "Increasing the pressure",
 "Decreasing the pressure",
 "Increasing the temperature"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4575,7 +5049,10 @@
 "Cr2O3",
 "NO2",
 "Na2O"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4589,7 +5066,10 @@
 "1/2",
 "-1",
 "4"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4603,7 +5083,10 @@
 "Aerosol",
 "Emulsion",
 "Sol"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2019,
@@ -4851,7 +5334,10 @@
 "3.61 x 10^24",
 "2.45 x 10^24",
 "36.8 x 10^23"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -4865,7 +5351,10 @@
 "56 g",
 "58.3 g",
 "12 g"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -4879,7 +5368,10 @@
 "Volume",
 "Temperature",
 "Work"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -4893,7 +5385,10 @@
 "26.5 x 10^-19 J",
 "26.5 x 10^19 J",
 "26.5 x 10^18 J"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -4907,7 +5402,10 @@
 "Low wave number",
 "Shorter wavelength",
 "Low energy"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -4921,7 +5419,10 @@
 "3 sigma and 2 pi bonds",
 "5 sigma and 3 pi bonds",
 "3 sigma and 5 pi bonds"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -4935,7 +5436,10 @@
 "NH3",
 "H2O",
 "H2S"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -4949,7 +5453,10 @@
 "30% HNO3",
 "30% H2SO4",
 "30% HBr"
-]
+],
+"answer": 2,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -4963,7 +5470,10 @@
 "Kept high",
 "Kept same",
 "Temperature has no effect"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -4977,7 +5487,10 @@
 "SO3",
 "H2S",
 "SCl2"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -4991,7 +5504,10 @@
 "Anisotropy",
 "Isotropy",
 "Isomorphism"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5005,7 +5521,10 @@
 "Graphite",
 "Silver",
 "Copper"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5019,7 +5538,10 @@
 "Molality",
 "% v/v",
 "% m/v"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5033,7 +5555,10 @@
 "HF",
 "NH3",
 "H2O"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5047,7 +5572,10 @@
 "4.0 M",
 "0.0001 M",
 "0.0004 M"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5061,7 +5589,10 @@
 "2.37",
 "0.64",
 "0.40"
-]
+],
+"answer": 1,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5075,7 +5606,10 @@
 "SO2",
 "SO3",
 "Cl2"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5323,7 +5857,10 @@
 "24.08 x 10^24",
 "1.204 x 10^24",
 "6.02 x 10^23"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5337,7 +5874,10 @@
 "I.R",
 "Visible",
 "Microwaves"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5351,7 +5891,10 @@
 "n=3, l=1, m=1",
 "n=3, l=2, m=1",
 "n=4, l=1, m=2"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5365,7 +5908,10 @@
 "sp2",
 "sp",
 "dsp2"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5379,7 +5925,10 @@
 "NH3",
 "He",
 "CO2"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5393,7 +5942,10 @@
 "v ∝ m",
 "v ∝ √(1/m)",
 "v ∝ 1/m"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5407,7 +5959,10 @@
 "Universal gas constant",
 "Temperature",
 "Radius"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5421,7 +5976,10 @@
 "-1",
 "Zero",
 "-2"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5435,7 +5993,10 @@
 "Weak",
 "Moderate",
 "Water soluble"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5449,7 +6010,10 @@
 "NH4Cl",
 "CH3COONa",
 "K2SO4"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "low"
 },
 {
 "year": 2022,
@@ -5463,7 +6027,10 @@
 "First order reactions",
 "2nd order reactions",
 "3rd order reactions"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5477,7 +6044,10 @@
 "H2",
 "N2",
 "NH3"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5491,7 +6061,10 @@
 "Work",
 "Surrounding",
 "Internal energy"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2022,
@@ -5739,7 +6312,10 @@
 "Chlorine",
 "Ozone",
 "Ammonia"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5753,7 +6329,10 @@
 "32 g",
 "9.6 g",
 "96 g"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5767,7 +6346,10 @@
 "3 times",
 "6 times",
 "9 times"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5781,7 +6363,10 @@
 "n=3, l=2, m=-2",
 "n=3, l=2, m=-1",
 "n=3, l=1, m=+1"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "low"
 },
 {
 "year": 2023,
@@ -5795,7 +6380,10 @@
 "Trigonal pyramid",
 "Trigonal planar",
 "Angular"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5809,7 +6397,10 @@
 "-10 °C, 5 atm",
 "0 °C, 1 atm",
 "0 °C, 5 atm"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5823,7 +6414,10 @@
 "Cl2",
 "Br2",
 "I2"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5837,7 +6431,10 @@
 "Anisotropy",
 "Allotropy",
 "Symmetry"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5851,7 +6448,10 @@
 "NaCl",
 "KCl",
 "MgCl2"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5865,7 +6465,10 @@
 "Kc > Kp",
 "Kc = Kp",
 "Kp = 1/2 Kc"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5879,7 +6482,10 @@
 "Increasing temperature, decreasing pressure",
 "Decreasing temperature, increasing pressure",
 "Decreasing temperature, decreasing pressure"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5893,7 +6499,10 @@
 "0.5 M HNO3",
 "0.5 M H2SO4",
 "0.5 M CH3COOH"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5907,7 +6516,10 @@
 "1",
 "2",
 "3"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5921,7 +6533,10 @@
 "Elevation in boiling point",
 "Osmotic pressure",
 "Transition temperature"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5935,7 +6550,10 @@
 "ΔH > ΔE",
 "ΔH < ΔE",
 "ΔH = 1/2 ΔE"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5949,7 +6567,10 @@
 "S",
 "H",
 "O"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -5963,7 +6584,10 @@
 "Zn",
 "Fe",
 "Cu"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6211,7 +6835,10 @@
 "22.4 dm3",
 "33.6 dm3",
 "44.8 dm3"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6225,7 +6852,10 @@
 "Near IR region",
 "Mid IR region",
 "Visible region"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6239,7 +6869,10 @@
 "AlF3",
 "NF3",
 "NH3"
-]
+],
+"answer": null,
+"chapter": 3,
+"conf": "none"
 },
 {
 "year": 2023,
@@ -6253,7 +6886,10 @@
 "1,2-Dichlorobenzene",
 "1,3-Dichlorobenzene",
 "Benzene"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6267,7 +6903,10 @@
 "cm3 torr K^-1 mol^-1",
 "dm3 mmHg K^-1 mol^-1",
 "N m K^-1 mol^-1"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2023,
@@ -6281,7 +6920,10 @@
 "rH2 = 1.41 rHe",
 "rH2 = 4 rHe",
 "rH2 = 2 rHe"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6295,7 +6937,10 @@
 "Non-crystalline solid",
 "Liquid crystal",
 "Clear liquid"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2023,
@@ -6309,7 +6954,10 @@
 "Dipole-dipole forces",
 "London dispersion forces",
 "Electrostatic forces"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6323,7 +6971,10 @@
 "Electrical conductivity",
 "Coefficient of thermal expansion",
 "Polymorphism"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6337,7 +6988,10 @@
 "ZnSO4 and NiSO4",
 "CaCO3 and NaNO3",
 "Ag2SO4 and CdSO4"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2023,
@@ -6351,7 +7005,10 @@
 "Δn = -1",
 "Δn = 1/2",
 "Δn = 0"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6365,7 +7022,10 @@
 "14.0",
 "1.7",
 "12.3"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6379,7 +7039,10 @@
 "1st order reaction",
 "2nd order reaction",
 "3rd order reaction"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6393,7 +7056,10 @@
 "100.052 °C",
 "101.52 °C",
 "101.052 °C"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6407,7 +7073,10 @@
 "Gel",
 "Aerosol",
 "Emulsion"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6421,7 +7090,10 @@
 "J K^-1 g^-1",
 "J K^-1 mol^-1",
 "J mol^-1"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6435,7 +7107,10 @@
 "3",
 "5",
 "6"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6683,7 +7358,10 @@
 "Hydrogen bond",
 "Pi (π) covalent bond",
 "Sigma (σ) covalent bond"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6697,7 +7375,10 @@
 "100 nm^-1",
 "0.5 x 10^-8 nm^-1",
 "0.1 x 10^8 nm^-1"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6711,7 +7392,10 @@
 "32 g of oxygen",
 "8 g of oxygen",
 "16 g of oxygen"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6725,7 +7409,10 @@
 "Zeeman effect",
 "Stark's effect",
 "Compton effect"
-]
+],
+"answer": 1,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6739,7 +7426,10 @@
 "Beryllium is more electronegative than sulphur",
 "H2S is linear, BeF2 is angular",
 "H2S is angular, BeF2 is linear"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6753,7 +7443,10 @@
 "He and Ne",
 "H2 and O2",
 "H2 and He"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6767,7 +7460,10 @@
 "Dipole-dipole",
 "Ion-dipole",
 "Dipole-induced dipole"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6781,7 +7477,10 @@
 "Amorphous sulphur",
 "Rhombic sulphur",
 "Monoclinic sulphur"
-]
+],
+"answer": 1,
+"chapter": 11,
+"conf": "low"
 },
 {
 "year": 2023,
@@ -6795,7 +7494,10 @@
 "Electrolytic effect",
 "Solubility product",
 "Common ion effect"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6809,7 +7511,10 @@
 "14",
 "5",
 "7"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6823,7 +7528,10 @@
 "Mixture of NH4Cl and NH4OH",
 "Mixture of NH4Cl and NH4NO3",
 "Mixture of NH4Cl and NaCl"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6837,7 +7545,10 @@
 "Aluminium alloy",
 "Aluminium foil",
 "Aluminium cubes"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6851,7 +7562,10 @@
 "Second order reaction",
 "Fractional order reaction",
 "Pseudo first order reaction"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6865,7 +7579,10 @@
 "0.2 x 10^9 ppm",
 "0.2 x 10^6 ppm",
 "0.4 x 10^6 ppm"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6879,7 +7596,10 @@
 "+23 kJ/mol",
 "+788 kJ/mol",
 "+184 kJ/mol"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6893,7 +7613,10 @@
 "C6H5NH2",
 "C6H6",
 "C6H5NO2"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -6907,7 +7630,10 @@
 "No reaction takes place",
 "Cu is precipitated out",
 "Fe is precipitated out"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7155,7 +7881,10 @@
 "Consolute temperature",
 "Standard temperature",
 "Transition temperature"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7169,7 +7898,10 @@
 "0 to 5",
 "2 to 5",
 "0 to -2"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7183,7 +7915,10 @@
 "Cl2 is reducing agent",
 "MgCl2 is oxidizing agent",
 "Mg is oxidizing agent"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7197,7 +7932,10 @@
 "2.4 x 10^24",
 "24.1 x 10^24",
 "3.01 x 10^23"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7211,7 +7949,10 @@
 "6(h/π)",
 "6(h/π^2)",
 "3(h/2π)"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7225,7 +7966,10 @@
 "HBr",
 "HI",
 "HF"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7239,7 +7983,10 @@
 "25% of e-",
 "30% of e-",
 "12% of e-"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7253,7 +8000,10 @@
 "Van der Waals forces between their molecules",
 "Force of repulsion between their molecules",
 "Force of attraction between their molecules"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2023,
@@ -7267,7 +8017,10 @@
 "Dehydrate with H2SO4",
 "React with pure ether",
 "Measure its boiling point"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7281,7 +8034,10 @@
 "Molar heat of condensation",
 "Molar heat of fusion",
 "Molar heat of sublimation"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7295,7 +8051,10 @@
 "Allotropy",
 "Anisotropy",
 "Polymorphism"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7309,7 +8068,10 @@
 "It has no free electrons",
 "It is transparent to light",
 "It has tight structure"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7323,7 +8085,10 @@
 "Kp = Kn",
 "Kn < Kc",
 "Kp > Kc"
-]
+],
+"answer": 1,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7337,7 +8102,10 @@
 "By decreasing pressure",
 "By increasing pressure",
 "By adding SO3 at equilibrium"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7351,7 +8119,10 @@
 "1.07 x 10^-5 mol dm^-3",
 "2.15 x 10^-5 mol dm^-3",
 "2.51 x 10^-11 mol dm^-3"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7365,7 +8136,10 @@
 "Concentration of CH3Cl is doubled",
 "Concentrations of CH3Cl and H2O are reduced to half",
 "Concentration of H2O is doubled"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7379,7 +8153,10 @@
 "0.3 M",
 "0.5 M",
 "0.25 M"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2023,
@@ -7627,7 +8404,10 @@
 "Measuring its boiling point",
 "Reacting with ethanol",
 "Burning it completely"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7641,7 +8421,10 @@
 "0.7 dm3",
 "0.7 cm3",
 "700 dm3"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7655,7 +8438,10 @@
 "44 g of CO2",
 "98 g of H2SO4",
 "36 g of H2O"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7669,7 +8455,10 @@
 "Shorter wavelength",
 "Longer wavelength",
 "High frequency"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7683,7 +8472,10 @@
 "n4 → n2",
 "n5 → n2",
 "n5 → n1"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7697,7 +8489,10 @@
 "H-F",
 "H-Cl",
 "H-Br"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7711,7 +8506,10 @@
 "Octahedral",
 "Pyramidal",
 "Triangular planar"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7725,7 +8523,10 @@
 "CO and NO",
 "NO and C2H6",
 "NH3 and PH3"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7739,7 +8540,10 @@
 "Electrons",
 "Cations",
 "Anions"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "low"
 },
 {
 "year": 2024,
@@ -7753,7 +8557,10 @@
 "Condensation",
 "Fusion",
 "Sublimation"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7767,7 +8574,10 @@
 "Cubic",
 "Tetrahedral",
 "Pyramidal"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2024,
@@ -7781,7 +8591,10 @@
 "NO3^-1",
 "Cl^-1",
 "SO4^2-"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7795,7 +8608,10 @@
 "10^-30",
 "1",
 "10^+30"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7809,7 +8625,10 @@
 "1st order",
 "2nd order",
 "3rd order"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7823,7 +8642,10 @@
 "Evaporation",
 "Decomposition",
 "Boiling"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7837,7 +8659,10 @@
 "Temperature",
 "Pressure",
 "Volume"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -7851,7 +8676,10 @@
 "E° of Zn > E° of Al",
 "E° of Zn < E° of Al",
 "E° of Zn = E° of Al"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8189,7 +9017,10 @@
 "Fuel cell",
 "NICAD cell",
 "Dry cell"
-]
+],
+"answer": 1,
+"chapter": 22,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8203,7 +9034,10 @@
 "C4H10",
 "H2",
 "NH3"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8217,7 +9051,10 @@
 "3.01 x 10^24",
 "6.02 x 10^23",
 "3.01 x 10^23"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8231,7 +9068,10 @@
 "32 g of O2 and 32 g of N2",
 "16 g of O2 and 14 g of N2",
 "8 g of O2 and 22 g of CO2"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8245,7 +9085,10 @@
 "m + s is minimum",
 "n + l is maximum",
 "n + l is minimum"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8259,7 +9102,10 @@
 "50000 nm",
 "5 nm",
 "500 nm"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8273,7 +9119,10 @@
 "NH3",
 "H2O",
 "NF3"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8287,7 +9136,10 @@
 "BF3 (Triangular Planar)",
 "NH3 (Pyramidal)",
 "H2O (Bent)"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8301,7 +9153,10 @@
 "NH3 and PH3",
 "CO and NO",
 "NO and C2H6"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8315,7 +9170,10 @@
 "NH3 and HCl",
 "H2 and N2",
 "Ne and He"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8329,7 +9187,10 @@
 "N m^-2 s",
 "poise^-1",
 "kg m^-1 s^-1"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8343,7 +9204,10 @@
 "NaCl and MgO",
 "MgO and CaCO3",
 "KNO3 and NaCl"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8357,7 +9221,10 @@
 "Na2CO3 + H2CO3",
 "NaOH + HCl",
 "HNO3 + NH4NO3"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8371,7 +9238,10 @@
 "4.0",
 "0.4",
 "0.0001"
-]
+],
+"answer": 3,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8385,7 +9255,10 @@
 "Becomes infinite",
 "Increases",
 "Decreases"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8399,7 +9272,10 @@
 "Osmosis",
 "Elevation of Boiling point",
 "Depression of Freezing point"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8413,7 +9289,10 @@
 "Moseley's law",
 "Faraday's law",
 "Hess's law"
-]
+],
+"answer": 3,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2024,
@@ -8751,7 +9630,10 @@
 "Group-2 (II-A)",
 "Group-17 (VII-A)",
 "Group-18 (VIII-A)"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8765,7 +9647,10 @@
 "B & Cl",
 "Na & O",
 "H & Cl"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8779,7 +9664,10 @@
 "H-F > H-Cl",
 "H-Cl > H-Br",
 "H-Br > H-I"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8793,7 +9681,10 @@
 "1.204 x 10^24",
 "1.806 x 10^24",
 "2.4 x 10^24"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8807,7 +9698,10 @@
 "-3 kJ/mol",
 "+1569 kJ/mol",
 "-1569 kJ/mol"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8821,7 +9715,10 @@
 "Increasing pressure",
 "Adding H2 gas",
 "Removing NH3"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8835,7 +9732,10 @@
 "KNO3",
 "CuSO4",
 "Na2CO3"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8849,7 +9749,10 @@
 "In Group-2 (II-A)",
 "In Group-13 (III-A)",
 "In Group-14 (IV-A)"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8863,7 +9766,10 @@
 "Hydrogen sulphide",
 "Oxides of phosphorus",
 "Unburned hydrocarbons"
-]
+],
+"answer": 3,
+"chapter": 13,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8877,7 +9783,10 @@
 "NaCl",
 "NaBr",
 "NaI"
-]
+],
+"answer": 3,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8891,7 +9800,10 @@
 "Propagation",
 "Substitution",
 "Termination"
-]
+],
+"answer": 1,
+"chapter": 16,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8905,7 +9817,10 @@
 "CH3-CH2-ONa",
 "CH3-CHO",
 "CH2=CH-Br"
-]
+],
+"answer": 0,
+"chapter": 17,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8919,7 +9834,10 @@
 "K2Cr2O7",
 "LiAlH4",
 "H2/Pt"
-]
+],
+"answer": 2,
+"chapter": 18,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8933,7 +9851,10 @@
 "Ethanal",
 "Propanal",
 "Propanone"
-]
+],
+"answer": 1,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8947,7 +9868,10 @@
 "1-Propanol and 2-propanol",
 "Ethanal and ethanol",
 "Ethyl chloride and ethyl bromide"
-]
+],
+"answer": 2,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8961,7 +9885,10 @@
 "t1/2 = [A°]/2k",
 "t1/2 = 1/k[A°]",
 "t1/2 = 0.023[A°]/k"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -8975,7 +9902,10 @@
 "CH3-COOH",
 "CH3CH2CHO",
 "CH3-CH2-Cl"
-]
+],
+"answer": 2,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9313,7 +10243,10 @@
 "e=29, p=27, n=36",
 "e=29, p=29, n=34",
 "e=34, p=29, n=63"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9327,7 +10260,10 @@
 "Trigonal planar",
 "Bent",
 "Tetrahedral"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9341,7 +10277,10 @@
 "0.98 g",
 "22.4 g",
 "48.6 g"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9355,7 +10294,10 @@
 "n-Pentane",
 "Isobutane",
 "Isopentane"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9369,7 +10311,10 @@
 "G = H x TS",
 "G = H - TS",
 "G = H/TS"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9383,7 +10328,10 @@
 "Rate = k[H2]",
 "Rate = k[Cl2]",
 "Rate = k"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9397,7 +10345,10 @@
 "CO + 2H2 ⇌ CH3OH",
 "N2 + O2 ⇌ 2NO",
 "N2 + 3H2 ⇌ 2NH3"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9411,7 +10362,10 @@
 "2 x 10^-4",
 "4 x 10^-4",
 "8 x 10^-4"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9425,7 +10379,10 @@
 "Ionization potential",
 "Electron affinity",
 "Electronegativity"
-]
+],
+"answer": 0,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9439,7 +10396,10 @@
 "Al",
 "Mg",
 "Ca"
-]
+],
+"answer": 0,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9453,7 +10413,10 @@
 "CuSO4",
 "Na2SO4",
 "BaSO4"
-]
+],
+"answer": 0,
+"chapter": 11,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9467,7 +10430,10 @@
 "x=H2SO4, y=LiAlH4",
 "x=H2SO4/H2O, y=Al2O3",
 "x=NaBH4, y=H2SO4"
-]
+],
+"answer": 2,
+"chapter": 18,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9481,7 +10447,10 @@
 "CH3-CH2-Cl",
 "CH3-CH2-Br",
 "CH3-CH2-I"
-]
+],
+"answer": 2,
+"chapter": 17,
+"conf": "low"
 },
 {
 "year": 2025,
@@ -9495,7 +10464,10 @@
 "CH3-CHO",
 "CH3-COOH",
 "HO-CH2-CH2-OH"
-]
+],
+"answer": 3,
+"chapter": 16,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9509,7 +10481,10 @@
 "CH3-CH2-COOH",
 "CH3-CH2-NH2",
 "CH3-COOH"
-]
+],
+"answer": 1,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9523,7 +10498,10 @@
 "2-Butanol",
 "Butanal",
 "Butanoic acid"
-]
+],
+"answer": 1,
+"chapter": 18,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9537,7 +10515,10 @@
 "C6H5-NH2",
 "C6H5-OH",
 "C6H5-Cl"
-]
+],
+"answer": 1,
+"chapter": 20,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9875,7 +10856,10 @@
 "50%",
 "25%",
 "35%"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9889,7 +10873,10 @@
 "K+, Cl-",
 "Na+, Mg+",
 "Na+, F-"
-]
+],
+"answer": 3,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9903,7 +10890,10 @@
 "HBr",
 "SO2",
 "NH3"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9917,7 +10907,10 @@
 "Linear geometry",
 "V-shaped geometry",
 "Tetrahedral geometry"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9931,7 +10924,10 @@
 "45.46 dm3",
 "61.64 dm3",
 "3.89 dm3"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9945,7 +10941,10 @@
 "Electrons, ions and neutral atoms",
 "Electrons and neutral atoms",
 "Ions and neutral atoms"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9959,7 +10958,10 @@
 "NH4+ > NH3 > H2O",
 "NH3 > H2O > CH4",
 "CH4 > H2O > NH3"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9973,7 +10975,10 @@
 "Molecules of HF",
 "Molecules of solid iodine",
 "Molecules of ammonium chloride"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -9987,7 +10992,10 @@
 "Three hydrogen atoms",
 "Two hydrogen atoms",
 "Five hydrogen atoms"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "medium"
 },
 {
 "year": 2025,
@@ -10001,7 +11009,10 @@
 "More H2 will be formed",
 "More N2 will be formed",
 "More NH3 will be formed"
-]
+],
+"answer": 3,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10015,7 +11026,10 @@
 "5.32",
 "3.76 x 10^5",
 "2.34 x 10^5"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10029,7 +11043,10 @@
 "CuSO4",
 "Na2CO3",
 "NH4Cl"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10043,7 +11060,10 @@
 "Slowest step",
 "Order of reaction",
 "Molecularity of all steps"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10057,7 +11077,10 @@
 "Number of solute particles",
 "Nature of solvent",
 "Number of solvent particles"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10071,7 +11094,10 @@
 "Neutralization",
 "Combustion",
 "Atomization"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10085,7 +11111,10 @@
 "Bond energy",
 "Heat of sublimation",
 "Internal energy change"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10099,7 +11128,10 @@
 "+0.42 V",
 "-1.10 V",
 "+1.10 V"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10437,7 +11469,10 @@
 "Metallic force",
 "Dipole-dipole forces",
 "Hydrogen bonding"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10451,7 +11486,10 @@
 "By-product",
 "Catalyst",
 "Limiting reactant"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10465,7 +11503,10 @@
 "3",
 "2",
 "4"
-]
+],
+"answer": 2,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10479,7 +11520,10 @@
 "High surface tension",
 "High vapour pressure",
 "Low viscosity"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10493,7 +11537,10 @@
 "Heat of combustion",
 "Heat of atomization",
 "Heat of neutralization"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10507,7 +11554,10 @@
 "CO2",
 "Fe2O3",
 "O3"
-]
+],
+"answer": null,
+"chapter": 6,
+"conf": "none"
 },
 {
 "year": 2025,
@@ -10521,7 +11571,10 @@
 "Decreasing temperature",
 "Changing equilibrium constant",
 "Lowering activation energy"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10535,7 +11588,10 @@
 "2",
 "3",
 "5"
-]
+],
+"answer": 0,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10549,7 +11605,10 @@
 "One electron",
 "One proton",
 "One molecule"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10563,7 +11622,10 @@
 "Density",
 "Group number",
 "Isotopic composition"
-]
+],
+"answer": 2,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10577,7 +11639,10 @@
 "Propane",
 "Butanol",
 "Acetic acid"
-]
+],
+"answer": 1,
+"chapter": 15,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10591,7 +11656,10 @@
 "Free radical substitution",
 "Nucleophilic substitution",
 "Elimination"
-]
+],
+"answer": 1,
+"chapter": 16,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10605,7 +11673,10 @@
 "Hydrogen bonding",
 "Inductive effect of alkyl groups",
 "Dispersion forces"
-]
+],
+"answer": 2,
+"chapter": 16,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10619,7 +11690,10 @@
 "Lindlar catalyst",
 "Tollens' reagent",
 "Haber reagent"
-]
+],
+"answer": 2,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10633,7 +11707,10 @@
 "Ketones",
 "Alcohols",
 "Esters"
-]
+],
+"answer": 0,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10647,7 +11724,10 @@
 "d",
 "p",
 "s"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10661,7 +11741,10 @@
 "Cl2",
 "Br2",
 "F2"
-]
+],
+"answer": 0,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -10999,7 +12082,10 @@
 "Limiting reactant",
 "Catalyst",
 "Solvent"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11013,7 +12099,10 @@
 "Quantum theory",
 "Bohr's model",
 "Thomson's model"
-]
+],
+"answer": 2,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11027,7 +12116,10 @@
 "109.5°",
 "120°",
 "180°"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11041,7 +12133,10 @@
 "Pi bond",
 "Metallic bond",
 "Ionic bond"
-]
+],
+"answer": 0,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11055,7 +12150,10 @@
 "-273.15 °C",
 "0 °C",
 "-459 °C"
-]
+],
+"answer": 1,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11069,7 +12167,10 @@
 "Attraction between molecules",
 "Collisions of molecules with container walls",
 "Movement of electrons"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11083,7 +12184,10 @@
 "Dipole-dipole",
 "Hydrogen bonding",
 "Van der Waals"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11097,7 +12201,10 @@
 "Ionic bonding",
 "Hydrogen bonding",
 "Metallic bonding"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11111,7 +12218,10 @@
 "Diamond",
 "Graphite",
 "Glass"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11125,7 +12235,10 @@
 "Rate of reaction",
 "Limiting reagent",
 "Electrolysis"
-]
+],
+"answer": 0,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11139,7 +12252,10 @@
 "Proton acceptor",
 "Electron donor",
 "Electron acceptor"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11153,7 +12269,10 @@
 "7",
 "14",
 "1"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11167,7 +12286,10 @@
 "Concentration",
 "Catalyst",
 "Colour of reactants"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11181,7 +12303,10 @@
 "Number of solute particles",
 "Molar mass of solvent",
 "Volume of solvent"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11195,7 +12320,10 @@
 "Calorie",
 "eV",
 "atm"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11209,7 +12337,10 @@
 "Hess's law",
 "Boyle's law",
 "Graham's law"
-]
+],
+"answer": 1,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11223,7 +12354,10 @@
 "Electrolyte",
 "Salt bridge",
 "Cathode"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2025,
@@ -11561,7 +12695,10 @@
 "1.204 x 10^24",
 "6.02 x 10^21",
 "1.204 x 10^23"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11575,7 +12712,10 @@
 "Pressure",
 "Total number of molecules",
 "Activation energy"
-]
+],
+"answer": 2,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11589,7 +12729,10 @@
 "Concentration",
 "Catalyst",
 "Colour of reactants"
-]
+],
+"answer": 3,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11603,7 +12746,10 @@
 "Atomic size",
 "Nuclear charge",
 "Density"
-]
+],
+"answer": 2,
+"chapter": 10,
+"conf": "low"
 },
 {
 "year": 2026,
@@ -11617,7 +12763,10 @@
 "Zero",
 "Negative",
 "Infinite"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11631,7 +12780,10 @@
 "Liquids",
 "Solids",
 "Plasma"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11645,7 +12797,10 @@
 "Propyne",
 "1-bromopropane",
 "Propane"
-]
+],
+"answer": 0,
+"chapter": 16,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11659,7 +12814,10 @@
 "Propanone",
 "Propanoic acid",
 "Ethanal"
-]
+],
+"answer": 3,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11673,7 +12831,10 @@
 "Alcohol",
 "Alkane",
 "Carboxylic acid"
-]
+],
+"answer": 2,
+"chapter": 16,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11687,7 +12848,10 @@
 "Planar",
 "Tetrahedral",
 "Bent"
-]
+],
+"answer": 2,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11701,7 +12865,10 @@
 "Cl2 + 2KF → F2 + 2KCl",
 "F2 + 2KBr → 2KF + Br2",
 "I2 + 2KBr → Br2 + 2KI"
-]
+],
+"answer": 2,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11715,7 +12882,10 @@
 "pH < 7",
 "pH = 7",
 "pH is undefined"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11729,7 +12899,10 @@
 "Neutral",
 "Metallic",
 "Basic"
-]
+],
+"answer": 3,
+"chapter": 20,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11743,7 +12916,10 @@
 "Oxidation",
 "Condensation",
 "Reduction"
-]
+],
+"answer": 1,
+"chapter": 18,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11757,7 +12933,10 @@
 "2-propanol",
 "Propanoic acid",
 "Propanal"
-]
+],
+"answer": 1,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11771,7 +12950,10 @@
 "Only ionic",
 "Covalent",
 "Only non-polar"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -11785,7 +12967,10 @@
 "CH2I2",
 "CH3I",
 "CHI3"
-]
+],
+"answer": 3,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12105,7 +13290,10 @@
 "1.204 x 10^23",
 "2.4 x 10^22",
 "2.4 x 10^23"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12119,7 +13307,10 @@
 "Stay same",
 "Gain kinetic energy",
 "Stop moving"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12133,7 +13324,10 @@
 "rate = k[A][B]",
 "rate = k[C]",
 "rate = k[A][B]^2"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12147,7 +13341,10 @@
 "Mg",
 "Al",
 "Cl"
-]
+],
+"answer": 3,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12161,7 +13358,10 @@
 "Neutral",
 "Endothermic",
 "Reversible"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12175,7 +13375,10 @@
 "22.4 dm3",
 "44.8 dm3",
 "2 dm3"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12189,7 +13392,10 @@
 "Proton acceptor",
 "Proton donor",
 "Electron pair acceptor"
-]
+],
+"answer": 3,
+"chapter": 15,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12203,7 +13409,10 @@
 "Methanal",
 "Propanone",
 "Propanal"
-]
+],
+"answer": 2,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12217,7 +13426,10 @@
 "High temperature",
 "UV radiations",
 "Absence of light"
-]
+],
+"answer": 2,
+"chapter": 16,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12231,7 +13443,10 @@
 "109.5°",
 "120°",
 "180°"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12245,7 +13460,10 @@
 "Cl2 + 2KF → F2 + 2KCl",
 "F2 + 2KBr → 2KF + Br2",
 "I2 + 2KBr → Br2 + 2KI"
-]
+],
+"answer": 2,
+"chapter": 12,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12259,7 +13477,10 @@
 "pH < 7",
 "pH = 7",
 "pH is undefined"
-]
+],
+"answer": 1,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12273,7 +13494,10 @@
 "Dimethyl amine",
 "Methyl ethyl amine",
 "Diethyl amine"
-]
+],
+"answer": 0,
+"chapter": 20,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12287,7 +13511,10 @@
 "C6H12",
 "C6H10",
 "C6H6"
-]
+],
+"answer": 0,
+"chapter": 16,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12301,7 +13528,10 @@
 "Ethanol",
 "Ethanoic acid",
 "Ethane"
-]
+],
+"answer": 1,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12315,7 +13545,10 @@
 "Non-metallic",
 "Metallic",
 "Polar"
-]
+],
+"answer": 3,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12329,7 +13562,10 @@
 "Red ppt",
 "Blue ppt",
 "Green ppt"
-]
+],
+"answer": 0,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12649,7 +13885,10 @@
 "N2H4",
 "NH4OH",
 "NO"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12663,7 +13902,10 @@
 "3.01 x 10^23",
 "1.2 x 10^23",
 "1.2 x 10^24"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12677,7 +13919,10 @@
 "2 g",
 "3 g",
 "4 g"
-]
+],
+"answer": 3,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12691,7 +13936,10 @@
 "3p",
 "4p",
 "5d"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12705,7 +13953,10 @@
 "Lyman",
 "Paschen",
 "Brackett"
-]
+],
+"answer": 0,
+"chapter": 2,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12719,7 +13970,10 @@
 "1:√4",
 "4:1",
 "1:16"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12733,7 +13987,10 @@
 "2",
 "3",
 "6"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12747,7 +14004,10 @@
 "Ionic product < Ksp",
 "Ionic product = Ksp",
 "Kc = Ksp"
-]
+],
+"answer": 0,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12761,7 +14021,10 @@
 "Cl2 is increased",
 "PCl5 is increased",
 "PCl5 is decreased"
-]
+],
+"answer": 2,
+"chapter": 8,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12775,7 +14038,10 @@
 "Foam",
 "Gel",
 "Solution"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12789,7 +14055,10 @@
 "CS2",
 "SO2",
 "H2S"
-]
+],
+"answer": 1,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12803,7 +14072,10 @@
 "+1",
 "+5",
 "+7"
-]
+],
+"answer": 3,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12817,7 +14089,10 @@
 "Heat is uniformly distributed",
 "A large flame is used",
 "Vapour pressure of liquid reduces"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12831,7 +14106,10 @@
 "Covalent",
 "Ionic",
 "Molecular"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12845,7 +14123,10 @@
 "Potassium nitrate",
 "Sodium",
 "Fructose"
-]
+],
+"answer": 1,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12859,7 +14140,10 @@
 "1.59 V",
 "1.33 V",
 "1.10 V"
-]
+],
+"answer": 0,
+"chapter": 0,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -12873,7 +14157,10 @@
 "Covalent",
 "Molecular",
 "Metallic"
-]
+],
+"answer": 2,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13211,7 +14498,10 @@
 "π2py",
 "π2pz",
 "σ2px"
-]
+],
+"answer": 3,
+"chapter": 3,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13225,7 +14515,10 @@
 "22.414 dm3",
 "22.414 cm3",
 "56.035 cm3"
-]
+],
+"answer": 0,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13239,7 +14532,10 @@
 "2.4 x 10^23",
 "1.204 x 10^23",
 "0.12 x 10^23"
-]
+],
+"answer": 1,
+"chapter": 4,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13253,7 +14549,10 @@
 "700 mmHg",
 "670 mmHg",
 "870 mmHg"
-]
+],
+"answer": 0,
+"chapter": 5,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13267,7 +14566,10 @@
 "4.18 kJ",
 "0.418 J",
 "0.418 kJ"
-]
+],
+"answer": 0,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13281,7 +14583,10 @@
 "KF",
 "NaF",
 "CsF"
-]
+],
+"answer": 2,
+"chapter": 6,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13295,7 +14600,10 @@
 "2nd order",
 "3rd order",
 "Zero order"
-]
+],
+"answer": 1,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13309,7 +14617,10 @@
 "Increases",
 "Remains constant",
 "First decreases then increases"
-]
+],
+"answer": 0,
+"chapter": 7,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13323,7 +14634,10 @@
 "10^+2",
 "2.0",
 "1.0"
-]
+],
+"answer": 2,
+"chapter": 9,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13337,7 +14651,10 @@
 "Al",
 "C",
 "N"
-]
+],
+"answer": 1,
+"chapter": 10,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13351,7 +14668,10 @@
 "Positional",
 "Functional group",
 "Metamers"
-]
+],
+"answer": 2,
+"chapter": 15,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13365,7 +14685,10 @@
 "CH2Cl2",
 "CHCl3",
 "CCl4"
-]
+],
+"answer": 3,
+"chapter": 16,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13379,7 +14702,10 @@
 "H2C=CH2",
 "HC≡CH",
 "All are equally reactive"
-]
+],
+"answer": 1,
+"chapter": 16,
+"conf": "low"
 },
 {
 "year": 2026,
@@ -13393,7 +14719,10 @@
 "Primary alcohol",
 "Secondary alcohol",
 "Tertiary alcohol"
-]
+],
+"answer": 2,
+"chapter": 18,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13407,7 +14736,10 @@
 "C2H5-CO-CH3",
 "CH3-CO-CH3",
 "C2H5-CO-C2H5"
-]
+],
+"answer": 3,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13421,7 +14753,10 @@
 "CH4",
 "CO",
 "CO2"
-]
+],
+"answer": 3,
+"chapter": 19,
+"conf": "high"
 },
 {
 "year": 2026,
@@ -13435,7 +14770,10 @@
 "Zn",
 "Ni",
 "Al"
-]
+],
+"answer": 2,
+"chapter": 20,
+"conf": "high"
 },
 {
 "year": 2026,
