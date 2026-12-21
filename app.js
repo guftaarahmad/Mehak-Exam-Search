@@ -281,7 +281,6 @@
     if (subject !== "biology") url.searchParams.set("subject", subject); else url.searchParams.delete("subject");
     history.replaceState(null, "", url);
 
-    els.topbar.hidden = !query;
     if (!query) {
       els.results.innerHTML = "";
       els.toolbar.hidden = true; els.empty.hidden = true; els.intro.hidden = false;
@@ -303,13 +302,6 @@
     render();
   }
 
-  $("homeBtn").addEventListener("click", () => {
-    els.q.value = ""; typeFilter = "all";
-    document.querySelectorAll(".filter").forEach((x) => x.classList.toggle("active", x.dataset.type === "all"));
-    search("");
-    window.scrollTo({ top: 0, behavior: "smooth" });
-    els.q.focus({ preventScroll: true });
-  });
   els.form.addEventListener("submit", (e) => { e.preventDefault(); search(els.q.value); els.q.blur(); });
   let t;
   els.q.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => search(els.q.value), 220); });
@@ -343,7 +335,10 @@
       b.setAttribute("aria-checked", String(on));
     });
     document.querySelectorAll(".subj-name").forEach((el) => { el.textContent = cfg.name; });
-    $("testLink").href = name === "biology" ? "test.html" : `test.html?subject=${name}`;
+    const sq = name === "biology" ? "" : `?subject=${name}`;
+    $("testLink").href = `test.html${sq}`;
+    $("topTestLink").href = `test.html${sq}`;
+    $("homeBtn").href = `./${sq}`;
     els.q.placeholder = cfg.placeholder;
     els.chips.innerHTML = cfg.topics.map((t) => `<button type="button" class="chip">${esc(t)}</button>`).join("");
     DATA = [];

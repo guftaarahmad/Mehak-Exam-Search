@@ -4,7 +4,9 @@ Pick a subject (Biology, Chemistry or Physics), type a topic and see every FBISE
 
 Live site: https://guftaarahmad.github.io/Mehak-Exam-Search/
 
-- `index.html`, `style.css`, `app.js`: the static search page (no build step). The subject menu switches data files; `?subject=chemistry` or `?subject=physics` opens that subject directly.
+- `index.html`: home page with a subject menu and two main buttons, Exam Question Finder and Take an MCQ Test. Old links with `?q=` are forwarded to the search page.
+- `search.html`, `app.js`: the topic search page (no build step). The subject menu switches data files; `?subject=chemistry` or `?subject=physics` opens that subject directly.
+- `style.css`: shared styles for all pages.
 - `data/questions.json`: all Biology questions, generated from per-paper files.
 - `data/chemistry.json`: all Chemistry questions, generated the same way.
 - `data/physics.json`: all Physics questions, generated the same way.
@@ -19,7 +21,7 @@ No HSSC-I exam was held in 2020 and no 2021 paper was found.
 
 ## MCQ test
 
-`test.html` + `test.js` (linked from the search page) let a student pick a subject, choose all MCQs or one or more chapters, set the number of questions and take a test. Questions and options are shuffled every time. On submit the page shows the score, a per-chapter score and every question with the correct answer; mistakes are highlighted.
+`test.html` + `test.js` (linked from the home page and the search page) let a student pick a subject, choose all MCQs or one or more chapters, set the number of questions and take a test. Questions and options are shuffled every time. On submit the page shows the score, a per-chapter score and every question with the correct answer; mistakes are highlighted.
 
 - Chapters follow the newest NBF 11th class books (National Curriculum 2022-23, examined by FBISE from 2025): Biology 15 chapters, Chemistry 22, Physics 14. MCQs on topics that are not in the new 11th book are grouped as "Older syllabus topics" (chapter 0).
 - Answers, chapters and confidence live in `keys/<subject>.json` (key: `paper|number`). After rebuilding a data file with `build.py`, run `python3 tools/add_keys.py data/<file>.json keys/<subject>.json` to add `answer` (0-3 or null), `chapter` and `conf` to each MCQ.
