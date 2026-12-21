@@ -48,7 +48,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-19"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-002",
@@ -69,7 +77,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-19"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-003",
@@ -90,7 +106,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-19"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-004",
@@ -111,7 +135,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-19"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-005",
@@ -132,7 +164,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-19"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-006",
@@ -153,7 +193,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-19"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-007",
@@ -174,7 +222,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-008",
@@ -195,7 +251,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-009",
@@ -216,7 +280,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-010",
@@ -237,7 +309,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-011",
@@ -258,7 +338,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-012",
@@ -279,7 +367,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-013",
@@ -300,7 +396,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-014",
@@ -321,7 +425,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-015",
@@ -342,7 +454,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-016",
@@ -363,7 +483,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-017",
@@ -384,7 +512,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-018",
@@ -405,7 +541,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-019",
@@ -426,7 +570,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-020",
@@ -447,7 +599,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-021",
@@ -468,7 +628,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-022",
@@ -489,7 +657,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-023",
@@ -510,7 +686,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-024",
@@ -531,7 +715,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-025",
@@ -552,7 +744,15 @@
    "confidence": "medium",
    "confidence_note": "Book OCR spells it \"Toredo\"; the standard name is Teredo.",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-026",
@@ -573,7 +773,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-027",
@@ -594,7 +802,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-028",
@@ -615,7 +831,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-029",
@@ -636,7 +860,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-030",
@@ -657,7 +889,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-031",
@@ -678,7 +918,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-032",
@@ -699,7 +947,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-033",
@@ -720,7 +976,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-034",
@@ -741,7 +1005,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-20"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-035",
@@ -762,7 +1034,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-19"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-036",
@@ -783,7 +1063,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-21"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-037",
@@ -804,7 +1092,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-21"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-038",
@@ -825,7 +1121,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-21"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-039",
@@ -846,7 +1150,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-21"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-040",
@@ -867,7 +1179,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-21"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-041",
@@ -888,7 +1208,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-21"
+   ],
+   "af_status": "summative",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "",
+   "practical": false
   },
   {
    "id": "GEN-BIO11-CH10-042",
@@ -909,7 +1237,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-22"
+   ],
+   "af_status": "summative-practical-only",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "Summative for practical (PBA) only",
+   "practical": true
   },
   {
    "id": "GEN-BIO11-CH10-043",
@@ -930,7 +1266,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-22"
+   ],
+   "af_status": "summative-practical-only",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "Summative for practical (PBA) only",
+   "practical": true
   },
   {
    "id": "GEN-BIO11-CH10-044",
@@ -951,7 +1295,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-22"
+   ],
+   "af_status": "summative-practical-only",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "Summative for practical (PBA) only",
+   "practical": true
   },
   {
    "id": "GEN-BIO11-CH10-045",
@@ -972,7 +1324,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-22"
+   ],
+   "af_status": "summative-practical-only",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "Summative for practical (PBA) only",
+   "practical": true
   },
   {
    "id": "GEN-BIO11-CH10-046",
@@ -993,7 +1353,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-22"
+   ],
+   "af_status": "summative-practical-only",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "Summative for practical (PBA) only",
+   "practical": true
   },
   {
    "id": "GEN-BIO11-CH10-047",
@@ -1014,7 +1382,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-22"
+   ],
+   "af_status": "summative-practical-only",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "Summative for practical (PBA) only",
+   "practical": true
   },
   {
    "id": "GEN-BIO11-CH10-048",
@@ -1035,7 +1411,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-22"
+   ],
+   "af_status": "summative-practical-only",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "Summative for practical (PBA) only",
+   "practical": true
   },
   {
    "id": "GEN-BIO11-CH10-049",
@@ -1056,7 +1440,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-22"
+   ],
+   "af_status": "summative-practical-only",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "Summative for practical (PBA) only",
+   "practical": true
   },
   {
    "id": "GEN-BIO11-CH10-050",
@@ -1077,7 +1469,15 @@
    "confidence": "high",
    "confidence_note": "",
    "origin": "generated-practice",
-   "is_past_paper": false
+   "is_past_paper": false,
+   "af_slo": [
+    "B-11-B-22"
+   ],
+   "af_status": "summative-practical-only",
+   "formative": false,
+   "af_ambiguous": false,
+   "af_note": "Summative for practical (PBA) only",
+   "practical": true
   }
  ]
 }

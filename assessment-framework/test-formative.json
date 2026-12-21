@@ -1,0 +1,157 @@
+{
+ "2025 2nd Annual (Old curriculum)|1(i)": {
+  "slo": "B-11-D-13",
+  "ambiguous": false,
+  "note": "Resolution of the naked eye: microscopes"
+ },
+ "2019 (NBF, ON)|1(ii)": {
+  "slo": "B-11-C-08",
+  "ambiguous": false,
+  "note": "Epimers: isomers/stereoisomers of glucose"
+ },
+ "2019 (PTB)|1(vi)": {
+  "slo": "B-11-C-04",
+  "ambiguous": false,
+  "note": "Hydrolysis of polysaccharides"
+ },
+ "2016 (NBF)|1(ii)": {
+  "slo": "B-11-F-10",
+  "ambiguous": true,
+  "note": "Naming a non-competitive inhibitor (could also be F-11)"
+ },
+ "2017 (PTB, ON)|1(iv)": {
+  "slo": "B-11-F-10",
+  "ambiguous": false,
+  "note": "Which one is NOT an inhibitor"
+ },
+ "2018 (NBF, L)|1(viii)": {
+  "slo": "B-11-F-10",
+  "ambiguous": true,
+  "note": "Cyanide as an inhibitor (could also be F-11)"
+ },
+ "2025 1st Annual (New, B)|1(viii)": {
+  "slo": "B-11-F-10",
+  "ambiguous": true,
+  "note": "Malonate as a competitive inhibitor (could also be F-11)"
+ },
+ "2016 (NBF)|1(viii)": {
+  "slo": "B-11-F-31",
+  "ambiguous": false,
+  "note": "Photorespiration"
+ },
+ "2026 1st Annual (Old 2006)|1(vii)": {
+  "slo": "B-11-F-35",
+  "ambiguous": false,
+  "note": "Calvin cycle in C4 plants"
+ },
+ "2016 (PTB, L)|1(ii)": {
+  "slo": "B-11-P-02",
+  "ambiguous": false,
+  "note": "History of viruses: Jenner and vaccination"
+ },
+ "2016 (PTB, ON)|1(viii)": {
+  "slo": "B-11-P-05",
+  "ambiguous": false,
+  "note": "Virus is an obligate intracellular parasite"
+ },
+ "2017 (PTB, L)|1(vii)": {
+  "slo": "B-11-P-17",
+  "ambiguous": true,
+  "note": "Serum hepatitis (hepatitis B); disease list in P-17 names hepatitis C"
+ },
+ "2019 (NBF, ON)|1(ix)": {
+  "slo": "B-11-P-17",
+  "ambiguous": false,
+  "note": "Cause of hepatitis C"
+ },
+ "2022 (Hard Area)|1(xiv)": {
+  "slo": "B-11-P-17",
+  "ambiguous": false,
+  "note": "Cause of cotton leaf curl disease"
+ },
+ "2023 Second Session|1(ix)": {
+  "slo": "B-11-P-18",
+  "ambiguous": false,
+  "note": "Transmission of hepatitis A"
+ },
+ "2018 (NBF, ON)|1(viii)": {
+  "slo": "B-11-O-02",
+  "ambiguous": true,
+  "note": "Archaeal rRNA sequence (phylogenetic position of prokaryotes)"
+ },
+ "2018 (NBF, L)|1(x)": {
+  "slo": "B-11-O-21",
+  "ambiguous": false,
+  "note": "Symptoms of pneumonia"
+ },
+ "2018 (NBF, L)|1(xii)": {
+  "slo": "B-11-O-01",
+  "ambiguous": false,
+  "note": "Kingdom Monera"
+ },
+ "2024 (Local)|1(7)": {
+  "slo": "B-11-O-21",
+  "ambiguous": false,
+  "note": "Identify a bacterial disease"
+ },
+ "2016 (PTB, L)|1(ix)": {
+  "slo": "B-11-O-28",
+  "ambiguous": true,
+  "note": "Irish potato famine, Phytophthora (importance of protists)"
+ },
+ "2016 (PTB, ON)|1(x)": {
+  "slo": "B-11-O-28",
+  "ambiguous": false,
+  "note": "Chlorella as research organism and food"
+ },
+ "2017 (PTB, ON)|1(xi)": {
+  "slo": "B-11-O-33",
+  "ambiguous": true,
+  "note": "Fungal products incl. antibiotics (mismatched pair)"
+ },
+ "2018 (PTB)|1(ix)": {
+  "slo": "B-11-O-28",
+  "ambiguous": false,
+  "note": "Radiolarians/diatoms and limestone (importance of protists)"
+ },
+ "2023 (Hard Area)|1(vi)": {
+  "slo": "B-11-O-28",
+  "ambiguous": true,
+  "note": "Red algae building coral reefs (importance of protists)"
+ },
+ "2017 (PTB, ON)|1(xv)": {
+  "slo": "B-11-B-18",
+  "ambiguous": false,
+  "note": "Botanical name of oats (Poaceae)"
+ },
+ "2018 (PTB)|1(xiii)": {
+  "slo": "B-11-B-18",
+  "ambiguous": false,
+  "note": "Common name of Oryza sativa (Poaceae)"
+ },
+ "2019 (NBF, L)|1(xv)": {
+  "slo": "B-11-B-17",
+  "ambiguous": false,
+  "note": "Female gametophyte of angiosperms"
+ },
+ "2022 (Hard Area)|1(iv)": {
+  "slo": "B-11-B-17",
+  "ambiguous": false,
+  "note": "Cells of the embryo sac"
+ },
+ "2025 2nd Annual (Old curriculum)|1(xvii)": {
+  "slo": "B-11-Q-01",
+  "ambiguous": false,
+  "note": "Macronutrients of plants"
+ },
+ "2024 (Hard Area)|1(10)": {
+  "slo": "B-11-Q-06",
+  "ambiguous": false,
+  "note": "Water potential calculation"
+ },
+ "2026 1st Annual (Old 2006)|1(xvii)": {
+  "slo": "B-11-B-17",
+  "ambiguous": false,
+  "note": "Double fertilization in angiosperms"
+ }
+}

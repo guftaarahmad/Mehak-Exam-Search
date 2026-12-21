@@ -35,3 +35,15 @@ No HSSC-I exam was held in 2020 and no 2021 paper was found.
 - After submitting, each answer shows the book page/section and a one-line reason. Items marked `medium` confidence (unclear book wording, or the book differs from other references) carry a note, and the setup page can leave them out.
 - Source files: `practice-src/biology/chNN-*.json` (one per chapter). Rebuild the page data with `python3 tools/make_practice.py practice-src/biology data/practice-biology.json`.
 - The past paper search and MCQ test do not use these files.
+
+## Formative topics are not examined (Biology)
+
+FBISE's Assessment Framework for Biology Grade XI (National Curriculum 2022-23, pages 1-32) marks every SLO as **Summative** (examined) or **Formative** (taught, but not in the annual examination). MCQs on formative topics are flagged, not deleted, and the Practice MCQs page and the MCQ test skip them.
+
+- `assessment-framework/biology-slos.json`: the SLO list with Summative/Formative (and "practical only") from the framework.
+- `assessment-framework/practice-topic-map.json`: practice-MCQ topic -> SLO(s), plus per-question decisions for topics that mix both kinds.
+- `assessment-framework/test-formative.json`: past paper MCQs on formative SLOs (found by reading the question text; 31 so far).
+- `python3 tools/apply_formative.py` writes the flags (`formative`, `af_slo`, `af_status`, `af_ambiguous`, `af_note`) into `practice-src/biology/*.json` and `keys/biology.json`; then rebuild with `tools/make_practice.py` and `tools/add_keys.py`.
+- To bring the questions back, set `EXCLUDE_FORMATIVE = false` at the top of `practice.js` and `test.js`.
+- Questions on SLOs that are "summative for practical only" (PBA) are flagged `practical: true` (list in `assessment-framework/test-practical.json` for past papers) and also skipped (`EXCLUDE_PRACTICAL`); they are kept for class 12.
+- `af_ambiguous: true` means the question could belong to a formative or a summative SLO; see `af_note`. 
