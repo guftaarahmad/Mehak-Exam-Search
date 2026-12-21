@@ -9,7 +9,7 @@ Live site: https://guftaarahmad.github.io/Mehak-Exam-Search/
 - `data/chemistry.json`: all Chemistry questions, generated the same way.
 - `data/physics.json`: all Physics questions, generated the same way.
 
-Biology papers: 2016 to 2019 (National Book Foundation and Punjab Textbook Board versions) and 2022 to 2026 (Local, Hard Area, new and old curriculum sets).
+Biology papers: 2016 to 2019 (National Book Foundation and Punjab Textbook Board versions) and 2022 to 2026 (Local, Hard Area, new and old curriculum sets). The 2024 MCQs (versions B and D) come from FBISE's combined HSSC-I 2024 file; three 2024 MCQs that rely on diagrams were left out.
 
 Chemistry papers: 2016 to 2019 (Revised and Old syllabus versions, paper codes L and ON) and 2022 to 2026 (Local, Hard Area, SP and Second Session for 2023, versions B and D for 2024, new and old curriculum sets for 2025 and 2026). The 2024 MCQs come from FBISE's combined HSSC-I 2024 file (the per-subject 2024 files have none). A few MCQs from 2016 and 2022 that could not be read clearly from the scans were left out.
 

@@ -171,7 +171,7 @@
 
   const SUBJECTS = {
     biology: {
-      name: "Biology", data: "data/questions.json?v=3", synonyms: BIO_SYNONYMS,
+      name: "Biology", data: "data/questions.json?v=4", synonyms: BIO_SYNONYMS,
       placeholder: "Try photosynthesis, enzymes, mitosis…",
       topics: ["Enzymes", "Cell membrane", "Photosynthesis", "Mitosis", "Viruses", "Carbohydrates", "Kingdom Fungi", "Respiration"],
     },
