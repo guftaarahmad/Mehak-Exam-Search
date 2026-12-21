@@ -91,7 +91,7 @@
 },
 "2016 (PTB, L)|1(ii)": {
 "answer": 2,
-"chapter": 0,
+"chapter": 5,
 "conf": "high"
 },
 "2016 (PTB, L)|1(iii)": {
@@ -156,7 +156,7 @@
 },
 "2016 (PTB, L)|1(xv)": {
 "answer": 1,
-"chapter": 0,
+"chapter": 10,
 "conf": "high"
 },
 "2016 (PTB, L)|1(xvi)": {
@@ -241,12 +241,12 @@
 },
 "2016 (PTB, ON)|1(xv)": {
 "answer": 3,
-"chapter": 0,
+"chapter": 10,
 "conf": "high"
 },
 "2016 (PTB, ON)|1(xvi)": {
 "answer": 0,
-"chapter": 0,
+"chapter": 10,
 "conf": "high"
 },
 "2016 (PTB, ON)|1(xvii)": {
@@ -941,7 +941,7 @@
 },
 "2019 (PTB)|1(ii)": {
 "answer": 2,
-"chapter": 0,
+"chapter": 10,
 "conf": "high"
 },
 "2019 (PTB)|1(iii)": {

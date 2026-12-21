@@ -171,17 +171,17 @@
 
   const SUBJECTS = {
     biology: {
-      name: "Biology", data: "data/questions.json?v=5", synonyms: BIO_SYNONYMS,
+      name: "Biology", data: "data/questions.json?v=6", synonyms: BIO_SYNONYMS,
       placeholder: "Try photosynthesis, enzymes, mitosis…",
       topics: ["Enzymes", "Cell membrane", "Photosynthesis", "Mitosis", "Viruses", "Carbohydrates", "Kingdom Fungi", "Respiration"],
     },
     chemistry: {
-      name: "Chemistry", data: "data/chemistry.json?v=3", synonyms: CHEM_SYNONYMS,
+      name: "Chemistry", data: "data/chemistry.json?v=4", synonyms: CHEM_SYNONYMS,
       placeholder: "Try hybridization, buffer, Hess's law…",
       topics: ["Hybridization", "Buffer", "Hess's law", "Limiting reactant", "VSEPR", "Equilibrium", "Rate of reaction", "Alcohol"],
     },
     physics: {
-      name: "Physics", data: "data/physics.json?v=2", synonyms: PHYS_SYNONYMS,
+      name: "Physics", data: "data/physics.json?v=3", synonyms: PHYS_SYNONYMS,
       placeholder: "Try projectile, Bernoulli, Doppler effect…",
       topics: ["Projectile", "Vectors", "Bernoulli", "SHM", "Doppler", "Carnot", "Interference", "Escape velocity"],
     },

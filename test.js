@@ -2,31 +2,28 @@
   "use strict";
 
   // Chapters of the NBF 11th class books for the National Curriculum 2022-23
-  // (FBISE HSSC-I exams from 2025). Chapter 0 = topics from the older syllabus
-  // that are not in the new 11th book.
+  // (FBISE HSSC-I exams from 2025). MCQs marked chapter 0 are on older-syllabus
+  // topics that are not in the new 11th book, so they are left out of tests.
   const SUBJECTS = {
     biology: {
-      name: "Biology", data: "data/questions.json?v=5",
+      name: "Biology", data: "data/questions.json?v=6",
       chapters: ["Cells and Sub-Cellular Organelles", "Molecular Biology", "Enzymes", "Bioenergetics", "Acellular Life",
         "Prokaryotes", "Protista and Fungi", "Kingdom Plantae", "Diversity in Plant Functions", "Animalia",
         "Reproduction", "Inheritance", "Chromosome and DNA", "Evolution", "Ecology"],
-      older: "Older syllabus topics (human digestion, circulation, immunity and more)",
     },
     chemistry: {
-      name: "Chemistry", data: "data/chemistry.json?v=3",
+      name: "Chemistry", data: "data/chemistry.json?v=4",
       chapters: ["History of Chemistry", "Atomic Structure", "Chemical Bonding", "Stoichiometry", "States and Phases of Matter",
         "Energetics", "Chemical Kinetics", "Chemical Equilibrium", "Acids-Bases Chemistry", "Periodic Table",
         "Nitrogen and Sulphur", "Halogens", "Environmental Chemistry: Air", "Environmental Chemistry: Water", "Organic Chemistry",
         "Hydrocarbons", "Halogenoalkanes", "Alcohol", "Carbonyl Compounds", "Nitrogen Compounds: Amines",
         "Organic Synthesis", "Energy"],
-      older: "Older syllabus topics (solutions and colloids, electrochemistry, redox, lab techniques)",
     },
     physics: {
-      name: "Physics", data: "data/physics.json?v=2",
+      name: "Physics", data: "data/physics.json?v=3",
       chapters: ["Physical Quantities and Measurements", "Vectors", "Translatory Motion", "Rotational and Circular Motion",
         "Work and Kinetic Energy", "Fluid Mechanics", "Deformation of Solids", "Heat and Thermodynamics", "Waves",
         "Electrostatics", "Electricity", "Magnetism", "Relativity", "Particle Physics"],
-      older: "Older syllabus topics (oscillations and SHM, optical instruments)",
     },
   };
   const CONF_LABEL = {
@@ -50,13 +47,13 @@
   function load(name) {
     if (!cache[name]) {
       cache[name] = fetch(SUBJECTS[name].data).then((r) => r.json())
-        .then((j) => j.questions.filter((q) => q.type === "MCQ" && Number.isInteger(q.answer) && q.options && q.options.length === 4));
+        .then((j) => j.questions.filter((q) => q.type === "MCQ" && q.chapter > 0 && Number.isInteger(q.answer) && q.options && q.options.length === 4));
     }
     return cache[name];
   }
 
   function chapterName(n) {
-    return n === 0 ? SUBJECTS[subject].older : `${n}. ${SUBJECTS[subject].chapters[n - 1]}`;
+    return `${n}. ${SUBJECTS[subject].chapters[n - 1]}`;
   }
 
   function show(section) {
@@ -77,7 +74,7 @@
 
   function renderChapters() {
     const cfg = SUBJECTS[subject];
-    const nums = [...cfg.chapters.keys()].map((i) => i + 1).concat(0);
+    const nums = [...cfg.chapters.keys()].map((i) => i + 1);
     $("chapters").innerHTML = nums.map((n) => {
       const c = pool.filter((q) => q.chapter === n).length;
       return `<label class="chap${c ? "" : " empty"}"><input type="checkbox" value="${n}" ${c ? "" : "disabled"}>
@@ -131,7 +128,7 @@
   function qHead(q, i) {
     return `<div class="q-meta"><span class="qno">Q${i + 1}</span>
       <span>${esc(q.paper)} · Q ${esc(q.number)}</span>
-      <span class="chap-tag">${esc(q.chapter === 0 ? "Older syllabus" : `Ch ${q.chapter}`)}</span></div>
+      <span class="chap-tag">${esc(`Ch ${q.chapter}`)}</span></div>
       <p class="q-text">${esc(q.text)}</p>`;
   }
 

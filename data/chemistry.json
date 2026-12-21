@@ -668,7 +668,7 @@
 "+7"
 ],
 "answer": 3,
-"chapter": 0,
+"chapter": 10,
 "conf": "high"
 },
 {
@@ -804,7 +804,7 @@
 "Vacuum distillation"
 ],
 "answer": 3,
-"chapter": 0,
+"chapter": 5,
 "conf": "high"
 },
 {
@@ -3988,7 +3988,7 @@
 "+4"
 ],
 "answer": 1,
-"chapter": 0,
+"chapter": 11,
 "conf": "high"
 },
 {
@@ -4847,7 +4847,7 @@
 "+2"
 ],
 "answer": 2,
-"chapter": 0,
+"chapter": 10,
 "conf": "high"
 },
 {
@@ -7900,7 +7900,7 @@
 "0 to -2"
 ],
 "answer": 1,
-"chapter": 0,
+"chapter": 12,
 "conf": "high"
 },
 {
@@ -7917,7 +7917,7 @@
 "Mg is oxidizing agent"
 ],
 "answer": 0,
-"chapter": 0,
+"chapter": 12,
 "conf": "high"
 },
 {
@@ -8019,7 +8019,7 @@
 "Measure its boiling point"
 ],
 "answer": 3,
-"chapter": 0,
+"chapter": 5,
 "conf": "high"
 },
 {
@@ -8406,7 +8406,7 @@
 "Burning it completely"
 ],
 "answer": 1,
-"chapter": 0,
+"chapter": 5,
 "conf": "high"
 },
 {
@@ -14074,7 +14074,7 @@
 "+7"
 ],
 "answer": 3,
-"chapter": 0,
+"chapter": 10,
 "conf": "high"
 },
 {
