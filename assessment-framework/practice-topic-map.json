@@ -1,0 +1,1683 @@
+{
+ "topics": {
+  "1|Cell as the basic unit of life": {
+   "status": "F",
+   "slos": [
+    "D-01"
+   ],
+   "note": ""
+  },
+  "1|Cell theory": {
+   "status": "F",
+   "slos": [
+    "D-12"
+   ],
+   "note": ""
+  },
+  "1|Light and electron microscopy": {
+   "status": "F",
+   "slos": [
+    "D-13"
+   ],
+   "note": ""
+  },
+  "1|Cell wall": {
+   "status": "S",
+   "slos": [
+    "D-03"
+   ],
+   "note": ""
+  },
+  "1|Plasma membrane": {
+   "status": "M",
+   "slos": [
+    "D-09",
+    "D-03"
+   ],
+   "note": "D-09 (membrane structure + techniques) is formative but D-03 lists the cell membrane among summative organelles"
+  },
+  "1|Cell signaling": {
+   "status": "S",
+   "slos": [
+    "D-04",
+    "D-05"
+   ],
+   "note": ""
+  },
+  "1|Membrane transport": {
+   "status": "M",
+   "slos": [
+    "D-10",
+    "D-16"
+   ],
+   "note": "D-10 (4 transport mechanisms) summative; D-16 (compare simple vs facilitated diffusion) formative"
+  },
+  "1|Cytoplasm and endomembrane organelles": {
+   "status": "S",
+   "slos": [
+    "D-03"
+   ],
+   "note": ""
+  },
+  "1|Microbodies, vacuoles, mitochondria, plastids, centrioles, nucleus": {
+   "status": "S",
+   "slos": [
+    "D-03"
+   ],
+   "note": ""
+  },
+  "1|Prokaryotic vs eukaryotic cells": {
+   "status": "S",
+   "slos": [
+    "D-11"
+   ],
+   "note": ""
+  },
+  "1|Stem cells": {
+   "status": "S",
+   "slos": [
+    "D-06",
+    "D-07",
+    "D-08"
+   ],
+   "note": ""
+  },
+  "1|Endocytosis and exocytosis": {
+   "status": "S",
+   "slos": [
+    "D-15"
+   ],
+   "note": ""
+  },
+  "1|Cell cycle, mitosis and meiosis": {
+   "status": "F",
+   "slos": [
+    "D-17"
+   ],
+   "note": ""
+  },
+  "2|Biochemistry and bonds in biomolecules": {
+   "status": "M",
+   "slos": [
+    "C-01",
+    "C-02"
+   ],
+   "note": "C-01 summative, C-02 (bonds) formative"
+  },
+  "2|Protoplasm and fundamental biomolecules": {
+   "status": "S",
+   "slos": [
+    "C-03"
+   ],
+   "note": ""
+  },
+  "2|Condensation and hydrolysis": {
+   "status": "F",
+   "slos": [
+    "C-04"
+   ],
+   "note": ""
+  },
+  "2|Water as medium of life": {
+   "status": "S",
+   "slos": [
+    "C-05"
+   ],
+   "note": ""
+  },
+  "2|Carbohydrates and monosaccharides": {
+   "status": "S",
+   "slos": [
+    "C-06",
+    "C-07"
+   ],
+   "note": ""
+  },
+  "2|Isomers and stereoisomers of glucose": {
+   "status": "F",
+   "slos": [
+    "C-08"
+   ],
+   "note": ""
+  },
+  "2|Disaccharides and glycosidic bonds": {
+   "status": "S",
+   "slos": [
+    "C-09",
+    "C-10"
+   ],
+   "note": ""
+  },
+  "2|Polysaccharides": {
+   "status": "S",
+   "slos": [
+    "C-11"
+   ],
+   "note": ""
+  },
+  "2|Proteins and amino acids": {
+   "status": "S",
+   "slos": [
+    "C-12"
+   ],
+   "note": ""
+  },
+  "2|Peptide bonds and protein structure": {
+   "status": "S",
+   "slos": [
+    "C-13"
+   ],
+   "note": ""
+  },
+  "2|Sickle cell haemoglobin": {
+   "status": "S",
+   "slos": [
+    "C-14"
+   ],
+   "note": ""
+  },
+  "2|Globular, fibrous, structural and functional proteins": {
+   "status": "S",
+   "slos": [
+    "C-15",
+    "C-16"
+   ],
+   "note": ""
+  },
+  "2|Lipids: acylglycerols, waxes, phospholipids, terpenes": {
+   "status": "S",
+   "slos": [
+    "C-17",
+    "C-18",
+    "C-19"
+   ],
+   "note": ""
+  },
+  "2|Steroids and prostaglandins": {
+   "status": "S",
+   "slos": [
+    "C-20"
+   ],
+   "note": ""
+  },
+  "2|Nucleic acids and nucleotides": {
+   "status": "M",
+   "slos": [
+    "C-21",
+    "C-22",
+    "C-23"
+   ],
+   "note": "C-23 (ATP/NAD examples) formative; C-21/C-22 summative"
+  },
+  "2|DNA double helix": {
+   "status": "S",
+   "slos": [
+    "C-25"
+   ],
+   "note": ""
+  },
+  "2|Types of RNA and central dogma": {
+   "status": "M",
+   "slos": [
+    "C-27",
+    "C-28"
+   ],
+   "note": "C-27 summative, C-28 (central dogma) formative"
+  },
+  "2|Conjugated molecules": {
+   "status": "S",
+   "slos": [
+    "C-29"
+   ],
+   "note": ""
+  },
+  "3|Enzyme structure and active site": {
+   "status": "S",
+   "slos": [
+    "F-01"
+   ],
+   "note": ""
+  },
+  "3|Cofactors": {
+   "status": "S",
+   "slos": [
+    "F-02"
+   ],
+   "note": ""
+  },
+  "3|Mechanism of enzyme action": {
+   "status": "S",
+   "slos": [
+    "F-03"
+   ],
+   "note": ""
+  },
+  "3|Temperature and enzyme activity": {
+   "status": "S",
+   "slos": [
+    "F-06"
+   ],
+   "note": ""
+  },
+  "3|Feedback inhibition": {
+   "status": "S",
+   "slos": [
+    "F-12"
+   ],
+   "note": ""
+  },
+  "3|Classification by reaction type": {
+   "status": "S",
+   "slos": [
+    "F-13"
+   ],
+   "note": ""
+  },
+  "3|Classification by substrate": {
+   "status": "S",
+   "slos": [
+    "F-14"
+   ],
+   "note": ""
+  },
+  "3|pH and enzyme activity": {
+   "status": "S",
+   "slos": [
+    "F-07"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "3|Enzyme concentration": {
+   "status": "S",
+   "slos": [
+    "F-08"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "3|Enzyme inhibition and inhibitors": {
+   "status": "M",
+   "slos": [
+    "F-09",
+    "F-10",
+    "F-11"
+   ],
+   "note": "F-10 (name inhibitor molecules) formative; F-09/F-11 summative"
+  },
+  "3|Diagnostic and other uses of enzymes": {
+   "status": "U",
+   "slos": [],
+   "note": "No matching SLO (book side note)"
+  },
+  "4|Photosynthesis as a redox process": {
+   "status": "S",
+   "slos": [
+    "F-15"
+   ],
+   "note": ""
+  },
+  "4|Photosynthetic pigments": {
+   "status": "M",
+   "slos": [
+    "F-16",
+    "F-17",
+    "F-18"
+   ],
+   "note": "F-16 (two kinds of pigments) formative; F-17/F-18 summative"
+  },
+  "4|Photosystems": {
+   "status": "F",
+   "slos": [
+    "F-19"
+   ],
+   "note": ""
+  },
+  "4|Light reactions and photophosphorylation": {
+   "status": "S",
+   "slos": [
+    "F-20"
+   ],
+   "note": ""
+  },
+  "4|Calvin cycle": {
+   "status": "S",
+   "slos": [
+    "F-21"
+   ],
+   "note": ""
+  },
+  "4|Anaerobic respiration": {
+   "status": "S",
+   "slos": [
+    "F-22"
+   ],
+   "note": ""
+  },
+  "4|Glycolysis": {
+   "status": "S",
+   "slos": [
+    "F-22"
+   ],
+   "note": ""
+  },
+  "4|Krebs cycle": {
+   "status": "S",
+   "slos": [
+    "F-24"
+   ],
+   "note": ""
+  },
+  "4|Electron transport chain": {
+   "status": "S",
+   "slos": [
+    "F-25"
+   ],
+   "note": ""
+  },
+  "4|Chemiosmosis and substrate level phosphorylation": {
+   "status": "S",
+   "slos": [
+    "F-26",
+    "F-27"
+   ],
+   "note": ""
+  },
+  "4|Importance of G3P; respiration of fats and proteins": {
+   "status": "F",
+   "slos": [
+    "F-28",
+    "F-29",
+    "F-30"
+   ],
+   "note": ""
+  },
+  "4|Photorespiration": {
+   "status": "F",
+   "slos": [
+    "F-31",
+    "F-32",
+    "F-33",
+    "F-34"
+   ],
+   "note": ""
+  },
+  "4|C4 photosynthesis": {
+   "status": "F",
+   "slos": [
+    "F-35"
+   ],
+   "note": ""
+  },
+  "5|Status of viruses: living or non-living": {
+   "status": "F",
+   "slos": [
+    "P-01"
+   ],
+   "note": ""
+  },
+  "5|History of viruses": {
+   "status": "F",
+   "slos": [
+    "P-02"
+   ],
+   "note": ""
+  },
+  "5|General structure of a virus": {
+   "status": "U",
+   "slos": [],
+   "note": "No explicit SLO for general virus structure (P-04 covers model bacteriophage and HIV only); kept"
+  },
+  "5|Classification of viruses": {
+   "status": "S",
+   "slos": [
+    "P-03"
+   ],
+   "note": ""
+  },
+  "5|Parasitic nature and survival of viruses": {
+   "status": "M",
+   "slos": [
+    "P-05",
+    "P-06",
+    "P-07"
+   ],
+   "note": "P-05/P-06 formative; P-07 (survival without a host) summative"
+  },
+  "5|Bacteriophage structure": {
+   "status": "S",
+   "slos": [
+    "P-04"
+   ],
+   "note": ""
+  },
+  "5|Lytic and lysogenic cycles": {
+   "status": "S",
+   "slos": [
+    "P-08"
+   ],
+   "note": ""
+  },
+  "5|Bacteriophage in genetic engineering": {
+   "status": "F",
+   "slos": [
+    "P-09"
+   ],
+   "note": ""
+  },
+  "5|Structure of HIV": {
+   "status": "S",
+   "slos": [
+    "P-04"
+   ],
+   "note": ""
+  },
+  "5|Life cycle of HIV and host specificity": {
+   "status": "S",
+   "slos": [
+    "P-10",
+    "P-12"
+   ],
+   "note": ""
+  },
+  "5|HIV naming, AIDS symptoms and opportunistic diseases": {
+   "status": "S",
+   "slos": [
+    "P-11",
+    "P-13",
+    "P-14"
+   ],
+   "note": ""
+  },
+  "5|Treatment and control of HIV": {
+   "status": "S",
+   "slos": [
+    "P-15",
+    "P-16"
+   ],
+   "note": ""
+  },
+  "5|Hepatitis, herpes, polio and cotton leaf curl": {
+   "status": "F",
+   "slos": [
+    "P-17",
+    "P-18"
+   ],
+   "note": ""
+  },
+  "5|Economic loss and flu vaccine limits": {
+   "status": "F",
+   "slos": [
+    "P-21",
+    "P-22"
+   ],
+   "note": ""
+  },
+  "5|Prions and viroids": {
+   "status": "S",
+   "slos": [
+    "P-19",
+    "P-20"
+   ],
+   "note": ""
+  },
+  "6|Taxonomic and phylogenetic position of prokaryotes": {
+   "status": "F",
+   "slos": [
+    "O-01",
+    "O-02"
+   ],
+   "note": ""
+  },
+  "6|Archaea": {
+   "status": "F",
+   "slos": [
+    "O-01"
+   ],
+   "note": "Ambiguous: no SLO on Archaea features; closest is O-01 (domains Archaea and Bacteria) which is formative"
+  },
+  "6|Bacteria: discovery and habitats": {
+   "status": "S",
+   "slos": [
+    "O-03"
+   ],
+   "note": ""
+  },
+  "6|Cyanobacteria": {
+   "status": "S",
+   "slos": [
+    "O-05"
+   ],
+   "note": ""
+  },
+  "6|Bacterial cell wall and coverings": {
+   "status": "S",
+   "slos": [
+    "O-06"
+   ],
+   "note": ""
+  },
+  "6|Gram-positive vs Gram-negative walls": {
+   "status": "F",
+   "slos": [
+    "O-07"
+   ],
+   "note": ""
+  },
+  "6|Shapes and sizes of bacteria": {
+   "status": "S",
+   "slos": [
+    "O-08"
+   ],
+   "note": ""
+  },
+  "6|Endospores": {
+   "status": "S",
+   "slos": [
+    "O-09"
+   ],
+   "note": ""
+  },
+  "6|Motility and flagellum": {
+   "status": "S",
+   "slos": [
+    "O-10",
+    "O-11"
+   ],
+   "note": ""
+  },
+  "6|Genomic organization": {
+   "status": "S",
+   "slos": [
+    "O-12"
+   ],
+   "note": ""
+  },
+  "6|Modes of nutrition": {
+   "status": "S",
+   "slos": [
+    "O-13"
+   ],
+   "note": ""
+  },
+  "6|Photosynthesis in cyanobacteria vs other bacteria": {
+   "status": "S",
+   "slos": [
+    "O-14"
+   ],
+   "note": ""
+  },
+  "6|Growth phases and reproduction": {
+   "status": "S",
+   "slos": [
+    "O-15",
+    "O-16"
+   ],
+   "note": ""
+  },
+  "6|Importance of bacteria": {
+   "status": "M",
+   "slos": [
+    "O-19",
+    "O-20"
+   ],
+   "note": "O-19 (recyclers) summative; O-20 (use in research and technology) formative"
+  },
+  "6|Bacterial diseases in man": {
+   "status": "F",
+   "slos": [
+    "O-21"
+   ],
+   "note": ""
+  },
+  "6|Bacterial diseases in plants": {
+   "status": "F",
+   "slos": [
+    "O-22"
+   ],
+   "note": ""
+  },
+  "6|Control of harmful bacteria": {
+   "status": "S",
+   "slos": [
+    "O-25"
+   ],
+   "note": ""
+  },
+  "7|Protists: diverse, polyphyletic eukaryotes": {
+   "status": "S",
+   "slos": [
+    "O-26"
+   ],
+   "note": ""
+  },
+  "7|Protozoa": {
+   "status": "S",
+   "slos": [
+    "O-27"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "7|Algae": {
+   "status": "S",
+   "slos": [
+    "O-27"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "7|Slime molds and water molds": {
+   "status": "S",
+   "slos": [
+    "O-27"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "7|Importance of protists": {
+   "status": "F",
+   "slos": [
+    "O-28"
+   ],
+   "note": ""
+  },
+  "7|General characteristics of fungi": {
+   "status": "U",
+   "slos": [],
+   "note": "No matching SLO in the framework (O-29/O-30 are absent); kept"
+  },
+  "7|Classification of fungi": {
+   "status": "S",
+   "slos": [
+    "O-31"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "7|Yeast": {
+   "status": "F",
+   "slos": [
+    "O-32"
+   ],
+   "note": ""
+  },
+  "7|Antibiotics from fungi": {
+   "status": "F",
+   "slos": [
+    "O-33"
+   ],
+   "note": ""
+  },
+  "7|Lichens and mycorrhizae": {
+   "status": "S",
+   "slos": [
+    "O-34"
+   ],
+   "note": ""
+  },
+  "7|Edible and poisonous fungi": {
+   "status": "S",
+   "slos": [
+    "O-35"
+   ],
+   "note": ""
+  },
+  "7|Ecological and pathogenic role of fungi": {
+   "status": "S",
+   "slos": [
+    "O-36",
+    "O-37"
+   ],
+   "note": ""
+  },
+  "8|Overview of kingdom Plantae": {
+   "status": "S",
+   "slos": [
+    "B-08",
+    "B-10",
+    "B-11"
+   ],
+   "note": ""
+  },
+  "8|Bryophytes": {
+   "status": "S",
+   "slos": [
+    "B-08"
+   ],
+   "note": ""
+  },
+  "8|Life cycle of Polytrichum": {
+   "status": "F",
+   "slos": [
+    "B-09"
+   ],
+   "note": ""
+  },
+  "8|Tracheophytes": {
+   "status": "S",
+   "slos": [
+    "B-10",
+    "B-11"
+   ],
+   "note": ""
+  },
+  "8|Pteridophytes: Psilopsida, Lycopsida, Sphenopsida": {
+   "status": "S",
+   "slos": [
+    "B-12"
+   ],
+   "note": ""
+  },
+  "8|Ferns and their life cycle": {
+   "status": "S",
+   "slos": [
+    "B-13"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "8|Gymnosperms": {
+   "status": "F",
+   "slos": [
+    "B-14"
+   ],
+   "note": ""
+  },
+  "8|Life cycle of Pinus": {
+   "status": "S",
+   "slos": [
+    "B-15"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "8|Angiosperms and their life cycle": {
+   "status": "M",
+   "slos": [
+    "B-16",
+    "B-17"
+   ],
+   "note": "B-16 summative; B-17 (angiosperm life cycle) formative"
+  },
+  "8|Dicots and monocots": {
+   "status": "S",
+   "slos": [
+    "B-16"
+   ],
+   "note": ""
+  },
+  "8|Family Brassicaceae": {
+   "status": "F",
+   "slos": [
+    "B-18"
+   ],
+   "note": ""
+  },
+  "8|Family Solanaceae": {
+   "status": "F",
+   "slos": [
+    "B-18"
+   ],
+   "note": ""
+  },
+  "8|Family Poaceae": {
+   "status": "F",
+   "slos": [
+    "B-18"
+   ],
+   "note": ""
+  },
+  "9|Macro and micronutrients": {
+   "status": "F",
+   "slos": [
+    "Q-01"
+   ],
+   "note": ""
+  },
+  "9|Carnivorous plants": {
+   "status": "S",
+   "slos": [
+    "Q-02"
+   ],
+   "note": ""
+  },
+  "9|Gas exchange: stomata, palisade, transpiration": {
+   "status": "S",
+   "slos": [
+    "Q-03",
+    "Q-04"
+   ],
+   "note": ""
+  },
+  "9|Water potential and water movement": {
+   "status": "F",
+   "slos": [
+    "Q-06"
+   ],
+   "note": ""
+  },
+  "9|Pathways of water through roots": {
+   "status": "S",
+   "slos": [
+    "Q-07"
+   ],
+   "note": ""
+  },
+  "9|Xylem and phloem structure": {
+   "status": "S",
+   "slos": [
+    "Q-05"
+   ],
+   "note": ""
+  },
+  "9|Ascent of sap: TACT": {
+   "status": "S",
+   "slos": [
+    "Q-08"
+   ],
+   "note": ""
+  },
+  "9|Opening and closing of stomata": {
+   "status": "S",
+   "slos": [
+    "Q-09"
+   ],
+   "note": ""
+  },
+  "9|Translocation of sugars": {
+   "status": "S",
+   "slos": [
+    "Q-10"
+   ],
+   "note": ""
+  },
+  "9|Osmotic adjustment": {
+   "status": "S",
+   "slos": [
+    "Q-11",
+    "Q-12",
+    "Q-13"
+   ],
+   "note": ""
+  },
+  "9|Low and high temperature adaptations": {
+   "status": "S",
+   "slos": [
+    "Q-14"
+   ],
+   "note": ""
+  },
+  "9|Turgor and supporting tissues": {
+   "status": "S",
+   "slos": [
+    "Q-15",
+    "Q-16"
+   ],
+   "note": ""
+  },
+  "9|Growth: meristems, primary and secondary growth, annual rings": {
+   "status": "S",
+   "slos": [
+    "Q-17",
+    "Q-18"
+   ],
+   "note": ""
+  },
+  "9|Apical dominance": {
+   "status": "S",
+   "slos": [
+    "Q-19"
+   ],
+   "note": ""
+  },
+  "9|Plant growth regulators": {
+   "status": "F",
+   "slos": [
+    "Q-20"
+   ],
+   "note": ""
+  },
+  "9|Plant movements (tropisms)": {
+   "status": "S",
+   "slos": [
+    "Q-21"
+   ],
+   "note": ""
+  },
+  "9|Photoperiodism and phytochromes": {
+   "status": "S",
+   "slos": [
+    "Q-22",
+    "Q-23"
+   ],
+   "note": ""
+  },
+  "9|Vernalization": {
+   "status": "S",
+   "slos": [
+    "Q-23"
+   ],
+   "note": "Ambiguous: closest SLO is Q-23/photoperiodism; kept"
+  },
+  "10|Criteria for classification": {
+   "status": "S",
+   "slos": [
+    "B-19"
+   ],
+   "note": ""
+  },
+  "10|Porifera": {
+   "status": "S",
+   "slos": [
+    "B-20"
+   ],
+   "note": ""
+  },
+  "10|Cnidaria": {
+   "status": "S",
+   "slos": [
+    "B-20"
+   ],
+   "note": ""
+  },
+  "10|Platyhelminthes": {
+   "status": "S",
+   "slos": [
+    "B-20"
+   ],
+   "note": ""
+  },
+  "10|Aschelminthes": {
+   "status": "S",
+   "slos": [
+    "B-20"
+   ],
+   "note": ""
+  },
+  "10|Mollusca": {
+   "status": "S",
+   "slos": [
+    "B-20"
+   ],
+   "note": ""
+  },
+  "10|Annelida": {
+   "status": "S",
+   "slos": [
+    "B-20"
+   ],
+   "note": ""
+  },
+  "10|Arthropoda": {
+   "status": "S",
+   "slos": [
+    "B-20"
+   ],
+   "note": ""
+  },
+  "10|Echinodermata": {
+   "status": "S",
+   "slos": [
+    "B-20"
+   ],
+   "note": ""
+  },
+  "10|Hemichordata": {
+   "status": "S",
+   "slos": [
+    "B-19"
+   ],
+   "note": ""
+  },
+  "10|Chordata and protochordates": {
+   "status": "S",
+   "slos": [
+    "B-21"
+   ],
+   "note": ""
+  },
+  "10|Fishes": {
+   "status": "S",
+   "slos": [
+    "B-21"
+   ],
+   "note": ""
+  },
+  "10|Amphibia": {
+   "status": "S",
+   "slos": [
+    "B-22"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "10|Reptilia": {
+   "status": "S",
+   "slos": [
+    "B-22"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "10|Aves": {
+   "status": "S",
+   "slos": [
+    "B-22"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "10|Mammalia": {
+   "status": "S",
+   "slos": [
+    "B-22"
+   ],
+   "note": "Summative for practical (PBA) only"
+  },
+  "11|Structure of male reproductive system": {
+   "status": "S",
+   "slos": [
+    "H-01"
+   ],
+   "note": ""
+  },
+  "11|Male reproductive hormones": {
+   "status": "S",
+   "slos": [
+    "H-02"
+   ],
+   "note": ""
+  },
+  "11|Structure of female reproductive system": {
+   "status": "S",
+   "slos": [
+    "H-03"
+   ],
+   "note": ""
+  },
+  "11|Menstrual cycle and hormones": {
+   "status": "S",
+   "slos": [
+    "H-04"
+   ],
+   "note": ""
+  },
+  "11|Oogenesis": {
+   "status": "S",
+   "slos": [
+    "H-03"
+   ],
+   "note": "Ambiguous: no oogenesis SLO; mapped to H-03; kept"
+  },
+  "12|Gene": {
+   "status": "S",
+   "slos": [
+    "H-05"
+   ],
+   "note": ""
+  },
+  "12|Mendel's laws": {
+   "status": "F",
+   "slos": [
+    "H-06"
+   ],
+   "note": ""
+  },
+  "12|Independent assortment and meiosis": {
+   "status": "F",
+   "slos": [
+    "H-07"
+   ],
+   "note": ""
+  },
+  "12|Incomplete dominance and co-dominance": {
+   "status": "S",
+   "slos": [
+    "H-12",
+    "H-13"
+   ],
+   "note": ""
+  },
+  "12|Alleles and multiple alleles": {
+   "status": "S",
+   "slos": [
+    "H-14"
+   ],
+   "note": ""
+  },
+  "12|ABO blood group": {
+   "status": "S",
+   "slos": [
+    "H-15"
+   ],
+   "note": ""
+  },
+  "12|Other blood group systems": {
+   "status": "F",
+   "slos": [
+    "H-19"
+   ],
+   "note": ""
+  },
+  "12|Universal donor and recipient": {
+   "status": "S",
+   "slos": [
+    "H-18"
+   ],
+   "note": ""
+  },
+  "12|Rh system and erythroblastosis foetalis": {
+   "status": "M",
+   "slos": [
+    "H-20",
+    "H-21",
+    "H-22",
+    "H-23"
+   ],
+   "note": "H-20 (Rh +/-) summative; H-21/22/23 formative"
+  },
+  "12|Polygenic inheritance": {
+   "status": "S",
+   "slos": [
+    "H-24",
+    "H-25",
+    "H-26"
+   ],
+   "note": ""
+  },
+  "12|Epistasis": {
+   "status": "S",
+   "slos": [
+    "H-27"
+   ],
+   "note": ""
+  },
+  "12|Gene linkage and crossing over": {
+   "status": "S",
+   "slos": [
+    "H-28"
+   ],
+   "note": "H-29/H-30 (linkage counters assortment; large progeny) are formative; check items"
+  },
+  "12|Sex determination": {
+   "status": "S",
+   "slos": [
+    "H-31",
+    "H-32",
+    "H-33"
+   ],
+   "note": ""
+  },
+  "12|Sex linkage": {
+   "status": "M",
+   "slos": [
+    "H-34",
+    "H-35",
+    "H-36",
+    "H-37"
+   ],
+   "note": "H-35 (Drosophila eye colour) formative; H-34/36/37 summative"
+  },
+  "12|Embryonic screening": {
+   "status": "F",
+   "slos": [
+    "H-39"
+   ],
+   "note": ""
+  },
+  "13|Structure of chromosome": {
+   "status": "S",
+   "slos": [
+    "H-40"
+   ],
+   "note": ""
+  },
+  "13|DNA as hereditary material": {
+   "status": "S",
+   "slos": [
+    "H-41"
+   ],
+   "note": ""
+  },
+  "13|Models of DNA replication": {
+   "status": "S",
+   "slos": [
+    "H-42",
+    "H-43"
+   ],
+   "note": ""
+  },
+  "13|Mechanism of DNA replication": {
+   "status": "S",
+   "slos": [
+    "H-44"
+   ],
+   "note": ""
+  },
+  "13|Transcription": {
+   "status": "S",
+   "slos": [
+    "H-48"
+   ],
+   "note": ""
+  },
+  "13|Post-transcriptional modification": {
+   "status": "S",
+   "slos": [
+    "H-49"
+   ],
+   "note": ""
+  },
+  "13|Genetic code": {
+   "status": "S",
+   "slos": [
+    "H-46",
+    "H-47"
+   ],
+   "note": ""
+  },
+  "13|Translation": {
+   "status": "S",
+   "slos": [
+    "H-50"
+   ],
+   "note": ""
+  },
+  "13|Prokaryotic vs eukaryotic protein synthesis": {
+   "status": "F",
+   "slos": [
+    "H-51"
+   ],
+   "note": ""
+  },
+  "13|Regulation of gene expression": {
+   "status": "M",
+   "slos": [
+    "H-52",
+    "H-53",
+    "H-54",
+    "H-55"
+   ],
+   "note": "H-52/H-53 summative; H-54/H-55 (negative/positive control) formative"
+  },
+  "13|Mutation and mutagens": {
+   "status": "S",
+   "slos": [
+    "H-56",
+    "H-57"
+   ],
+   "note": ""
+  },
+  "13|Chromosomal mutations": {
+   "status": "S",
+   "slos": [
+    "H-60",
+    "H-61"
+   ],
+   "note": ""
+  },
+  "13|Gene mutations": {
+   "status": "S",
+   "slos": [
+    "H-60",
+    "H-61"
+   ],
+   "note": ""
+  },
+  "14|Origin and early evolution": {
+   "status": "S",
+   "slos": [
+    "B-01"
+   ],
+   "note": ""
+  },
+  "14|Darwin's voyage and observations": {
+   "status": "S",
+   "slos": [
+    "B-01"
+   ],
+   "note": ""
+  },
+  "14|Development of Darwin's theory": {
+   "status": "S",
+   "slos": [
+    "B-01"
+   ],
+   "note": ""
+  },
+  "14|Natural selection": {
+   "status": "S",
+   "slos": [
+    "B-01"
+   ],
+   "note": ""
+  },
+  "14|Endosymbiotic theory": {
+   "status": "S",
+   "slos": [
+    "B-05"
+   ],
+   "note": ""
+  },
+  "14|Lamarckism": {
+   "status": "S",
+   "slos": [
+    "B-06"
+   ],
+   "note": ""
+  },
+  "14|Drawbacks of Lamarckism": {
+   "status": "S",
+   "slos": [
+    "B-07"
+   ],
+   "note": ""
+  },
+  "14|Biogeography": {
+   "status": "S",
+   "slos": [
+    "B-02"
+   ],
+   "note": ""
+  },
+  "14|Molecular biology evidence": {
+   "status": "S",
+   "slos": [
+    "B-03"
+   ],
+   "note": ""
+  },
+  "14|Homologous and analogous structures": {
+   "status": "S",
+   "slos": [
+    "B-04"
+   ],
+   "note": ""
+  },
+  "15|Levels of organization": {
+   "status": "S",
+   "slos": [
+    "N-01"
+   ],
+   "note": ""
+  },
+  "15|Components and modes of nutrition": {
+   "status": "M",
+   "slos": [
+    "N-02",
+    "N-03"
+   ],
+   "note": "N-02 summative; N-03 (plants as producers) formative"
+  },
+  "15|Food chain, food web and trophic levels": {
+   "status": "S",
+   "slos": [
+    "N-04"
+   ],
+   "note": ""
+  },
+  "15|Productivity": {
+   "status": "F",
+   "slos": [
+    "N-13"
+   ],
+   "note": ""
+  },
+  "15|Energy flow and loss": {
+   "status": "S",
+   "slos": [
+    "N-05"
+   ],
+   "note": ""
+  },
+  "15|Ecological pyramids": {
+   "status": "F",
+   "slos": [
+    "N-14"
+   ],
+   "note": ""
+  },
+  "15|Biogeochemical cycles and reservoirs": {
+   "status": "S",
+   "slos": [
+    "N-09"
+   ],
+   "note": ""
+  },
+  "15|Water cycle": {
+   "status": "M",
+   "slos": [
+    "N-10",
+    "N-11"
+   ],
+   "note": "N-10 (water cycle) formative; N-11 (aquifers, water table) summative"
+  },
+  "15|Nitrogen cycle": {
+   "status": "S",
+   "slos": [
+    "N-12"
+   ],
+   "note": ""
+  },
+  "15|Ecological succession": {
+   "status": "S",
+   "slos": [
+    "N-15",
+    "N-16"
+   ],
+   "note": ""
+  },
+  "15|Xerarch succession": {
+   "status": "S",
+   "slos": [
+    "N-18"
+   ],
+   "note": ""
+  },
+  "15|Population characteristics": {
+   "status": "F",
+   "slos": [
+    "N-19"
+   ],
+   "note": ""
+  },
+  "15|Greenhouse effect": {
+   "status": "S",
+   "slos": [
+    "N-06",
+    "N-07"
+   ],
+   "note": ""
+  },
+  "15|Coral reefs and ocean acidification": {
+   "status": "F",
+   "slos": [
+    "N-08"
+   ],
+   "note": ""
+  },
+  "15|Ecosystems of Pakistan": {
+   "status": "F",
+   "slos": [
+    "N-21"
+   ],
+   "note": ""
+  }
+ },
+ "overrides": {
+  "GEN-BIO11-CH01-017": {
+   "formative": true,
+   "ambiguous": false,
+   "note": "Techniques to study the membrane: D-09 (formative)"
+  },
+  "GEN-BIO11-CH01-022": {
+   "formative": true,
+   "ambiguous": true,
+   "note": "Compares facilitated and simple diffusion: D-16 (formative); D-10 also covers facilitated diffusion"
+  },
+  "GEN-BIO11-CH02-001": {
+   "formative": true,
+   "ambiguous": false,
+   "note": "Types of bonds: C-02 (formative)"
+  },
+  "GEN-BIO11-CH02-002": {
+   "formative": true,
+   "ambiguous": false,
+   "note": "Hydrophobic interactions: C-02 (formative)"
+  },
+  "GEN-BIO11-CH02-048": {
+   "formative": true,
+   "ambiguous": false,
+   "note": "Central dogma: C-28 (formative)"
+  },
+  "GEN-BIO11-CH03-035": {
+   "formative": true,
+   "ambiguous": false,
+   "note": "Cyanide as an inhibitor: F-10 (formative)"
+  },
+  "GEN-BIO11-CH03-036": {
+   "formative": true,
+   "ambiguous": false,
+   "note": "Heavy-metal inhibitors: F-10 (formative)"
+  },
+  "GEN-BIO11-CH03-030": {
+   "formative": true,
+   "ambiguous": true,
+   "note": "Naming inhibitor molecules (F-10, formative); could also be read as F-11 categorisation"
+  },
+  "GEN-BIO11-CH03-033": {
+   "formative": true,
+   "ambiguous": true,
+   "note": "Naming inhibitor molecules (F-10, formative); could also be read as F-11 categorisation"
+  },
+  "GEN-BIO11-CH03-037": {
+   "formative": true,
+   "ambiguous": true,
+   "note": "Naming an inhibitor (DFP): F-10; could also be read as F-11 categorisation"
+  },
+  "GEN-BIO11-CH04-007": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH04-008": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH04-010": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH04-009": {
+   "formative": true,
+   "ambiguous": true,
+   "note": "Chlorosis is outside the SLO list; closest SLO is F-16 (formative)"
+  },
+  "GEN-BIO11-CH05-013": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH05-014": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH05-015": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH05-016": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH06-038": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH06-039": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH06-040": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH06-037": {
+   "formative": true,
+   "ambiguous": true,
+   "note": "Antibiotic sources: closest SLO O-20 (formative)"
+  },
+  "GEN-BIO11-CH08-037": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH08-038": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH08-039": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH08-040": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH12-028": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH12-029": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH12-030": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH12-031": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH13-040": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH13-041": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH13-042": {
+   "formative": true,
+   "ambiguous": true,
+   "note": "lac operon structure: part of negative control (H-54, formative) but could be H-53; excluded"
+  },
+  "GEN-BIO11-CH15-020": {
+   "formative": true,
+   "ambiguous": false
+  },
+  "GEN-BIO11-CH15-004": {
+   "formative": true,
+   "ambiguous": true,
+   "note": "Producers of aquatic ecosystems: N-03 (formative); N-02 (summative) also possible"
+  },
+  "GEN-BIO11-CH01-015": {
+   "formative": false,
+   "ambiguous": true,
+   "note": "Membrane composition: D-09 formative, but D-03 lists cell membrane among summative organelles; kept"
+  },
+  "GEN-BIO11-CH01-016": {
+   "formative": false,
+   "ambiguous": true,
+   "note": "Membrane composition: D-09 formative, but D-03 lists cell membrane among summative organelles; kept"
+  },
+  "GEN-BIO11-CH08-036": {
+   "formative": false,
+   "ambiguous": true,
+   "note": "Flower whorls: no exact SLO (B-16 angiosperm characteristics, summative); kept"
+  },
+  "GEN-BIO11-CH12-039": {
+   "formative": false,
+   "ambiguous": true,
+   "note": "Map units: H-28 summative; H-29/H-30 formative; kept"
+  },
+  "GEN-BIO11-CH12-040": {
+   "formative": false,
+   "ambiguous": true,
+   "note": "Morgan's linkage experiment: H-28 summative; H-29 formative; kept"
+  },
+  "GEN-BIO11-CH06-036": {
+   "formative": false,
+   "ambiguous": true,
+   "note": "Nitrification as recycling: O-19 (summative); kept"
+  }
+ }
+}

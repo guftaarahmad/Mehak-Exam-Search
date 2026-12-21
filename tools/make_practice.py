@@ -34,6 +34,12 @@ def main(src, out):
                 "source": q["source"],
                 "conf": q["confidence"],
                 "note": q.get("confidence_note", ""),
+                # FBISE Assessment Framework flags (tools/apply_formative.py); pages skip formative ones.
+                "formative": q.get("formative", False),
+                "af_status": q.get("af_status", ""),
+                "af_slo": q.get("af_slo", []),
+                "af_ambiguous": q.get("af_ambiguous", False),
+                "af_note": q.get("af_note", ""),
             })
     with open(out, "w", encoding="utf-8") as f:
         json.dump({"label": label, "origin": "generated-practice", "questions": questions},

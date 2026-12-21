@@ -4,9 +4,13 @@
   // Chapters of the NBF 11th class books for the National Curriculum 2022-23
   // (FBISE HSSC-I exams from 2025). MCQs marked chapter 0 are on older-syllabus
   // topics that are not in the new 11th book, so they are left out of tests.
+  // FBISE's Assessment Framework marks some SLOs "formative": taught but NOT examined.
+  // Biology MCQs on those topics stay in the data (flag "formative") but are left out of tests.
+  // Set to false to bring them back.
+  const EXCLUDE_FORMATIVE = true;
   const SUBJECTS = {
     biology: {
-      name: "Biology", data: "data/questions.json?v=6",
+      name: "Biology", data: "data/questions.json?v=7",
       chapters: ["Cells and Sub-Cellular Organelles", "Molecular Biology", "Enzymes", "Bioenergetics", "Acellular Life",
         "Prokaryotes", "Protista and Fungi", "Kingdom Plantae", "Diversity in Plant Functions", "Animalia",
         "Reproduction", "Inheritance", "Chromosome and DNA", "Evolution", "Ecology"],
@@ -47,7 +51,7 @@
   function load(name) {
     if (!cache[name]) {
       cache[name] = fetch(SUBJECTS[name].data).then((r) => r.json())
-        .then((j) => j.questions.filter((q) => q.type === "MCQ" && q.chapter > 0 && Number.isInteger(q.answer) && q.options && q.options.length === 4));
+        .then((j) => j.questions.filter((q) => q.type === "MCQ" && q.chapter > 0 && Number.isInteger(q.answer) && q.options && q.options.length === 4 && !(EXCLUDE_FORMATIVE && q.formative)));
     }
     return cache[name];
   }

@@ -7,7 +7,11 @@
 "2016 (NBF)|1(ii)": {
 "answer": 0,
 "chapter": 3,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-F-10",
+"af_ambiguous": true,
+"af_note": "Naming a non-competitive inhibitor (could also be F-11)"
 },
 "2016 (NBF)|1(iii)": {
 "answer": 3,
@@ -37,7 +41,11 @@
 "2016 (NBF)|1(viii)": {
 "answer": 2,
 "chapter": 4,
-"conf": "medium"
+"conf": "medium",
+"formative": true,
+"af_slo": "B-11-F-31",
+"af_ambiguous": false,
+"af_note": "Photorespiration"
 },
 "2016 (NBF)|1(ix)": {
 "answer": 1,
@@ -92,7 +100,11 @@
 "2016 (PTB, L)|1(ii)": {
 "answer": 2,
 "chapter": 5,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-P-02",
+"af_ambiguous": false,
+"af_note": "History of viruses: Jenner and vaccination"
 },
 "2016 (PTB, L)|1(iii)": {
 "answer": 3,
@@ -127,7 +139,11 @@
 "2016 (PTB, L)|1(ix)": {
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-O-28",
+"af_ambiguous": true,
+"af_note": "Irish potato famine, Phytophthora (importance of protists)"
 },
 "2016 (PTB, L)|1(x)": {
 "answer": 3,
@@ -207,7 +223,11 @@
 "2016 (PTB, ON)|1(viii)": {
 "answer": 3,
 "chapter": 5,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-P-05",
+"af_ambiguous": false,
+"af_note": "Virus is an obligate intracellular parasite"
 },
 "2016 (PTB, ON)|1(ix)": {
 "answer": 3,
@@ -217,7 +237,11 @@
 "2016 (PTB, ON)|1(x)": {
 "answer": 0,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-O-28",
+"af_ambiguous": false,
+"af_note": "Chlorella as research organism and food"
 },
 "2016 (PTB, ON)|1(xi)": {
 "answer": 1,
@@ -372,7 +396,11 @@
 "2017 (PTB, L)|1(vii)": {
 "answer": 3,
 "chapter": 5,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-P-17",
+"af_ambiguous": true,
+"af_note": "Serum hepatitis (hepatitis B); disease list in P-17 names hepatitis C"
 },
 "2017 (PTB, L)|1(viii)": {
 "answer": 3,
@@ -442,7 +470,11 @@
 "2017 (PTB, ON)|1(iv)": {
 "answer": 3,
 "chapter": 3,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-F-10",
+"af_ambiguous": false,
+"af_note": "Which one is NOT an inhibitor"
 },
 "2017 (PTB, ON)|1(v)": {
 "answer": 0,
@@ -477,7 +509,11 @@
 "2017 (PTB, ON)|1(xi)": {
 "answer": 3,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-O-33",
+"af_ambiguous": true,
+"af_note": "Fungal products incl. antibiotics (mismatched pair)"
 },
 "2017 (PTB, ON)|1(xii)": {
 "answer": 3,
@@ -497,7 +533,11 @@
 "2017 (PTB, ON)|1(xv)": {
 "answer": 2,
 "chapter": 8,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-B-18",
+"af_ambiguous": false,
+"af_note": "Botanical name of oats (Poaceae)"
 },
 "2017 (PTB, ON)|1(xvi)": {
 "answer": 2,
@@ -547,7 +587,11 @@
 "2018 (NBF, ON)|1(viii)": {
 "answer": 1,
 "chapter": 6,
-"conf": "low"
+"conf": "low",
+"formative": true,
+"af_slo": "B-11-O-02",
+"af_ambiguous": true,
+"af_note": "Archaeal rRNA sequence (phylogenetic position of prokaryotes)"
 },
 "2018 (NBF, ON)|1(ix)": {
 "answer": 3,
@@ -632,7 +676,11 @@
 "2018 (NBF, L)|1(viii)": {
 "answer": 1,
 "chapter": 3,
-"conf": "low"
+"conf": "low",
+"formative": true,
+"af_slo": "B-11-F-10",
+"af_ambiguous": true,
+"af_note": "Cyanide as an inhibitor (could also be F-11)"
 },
 "2018 (NBF, L)|1(ix)": {
 "answer": 0,
@@ -642,7 +690,11 @@
 "2018 (NBF, L)|1(x)": {
 "answer": 3,
 "chapter": 6,
-"conf": "medium"
+"conf": "medium",
+"formative": true,
+"af_slo": "B-11-O-21",
+"af_ambiguous": false,
+"af_note": "Symptoms of pneumonia"
 },
 "2018 (NBF, L)|1(xi)": {
 "answer": 2,
@@ -652,7 +704,11 @@
 "2018 (NBF, L)|1(xii)": {
 "answer": 3,
 "chapter": 6,
-"conf": "medium"
+"conf": "medium",
+"formative": true,
+"af_slo": "B-11-O-01",
+"af_ambiguous": false,
+"af_note": "Kingdom Monera"
 },
 "2018 (NBF, L)|1(xiii)": {
 "answer": 1,
@@ -722,7 +778,11 @@
 "2018 (PTB)|1(ix)": {
 "answer": 3,
 "chapter": 7,
-"conf": "medium"
+"conf": "medium",
+"formative": true,
+"af_slo": "B-11-O-28",
+"af_ambiguous": false,
+"af_note": "Radiolarians/diatoms and limestone (importance of protists)"
 },
 "2018 (PTB)|1(x)": {
 "answer": 1,
@@ -742,7 +802,11 @@
 "2018 (PTB)|1(xiii)": {
 "answer": 2,
 "chapter": 8,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-B-18",
+"af_ambiguous": false,
+"af_note": "Common name of Oryza sativa (Poaceae)"
 },
 "2018 (PTB)|1(xiv)": {
 "answer": 0,
@@ -837,7 +901,11 @@
 "2019 (NBF, L)|1(xv)": {
 "answer": 2,
 "chapter": 8,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-B-17",
+"af_ambiguous": false,
+"af_note": "Female gametophyte of angiosperms"
 },
 "2019 (NBF, L)|1(xvi)": {
 "answer": 1,
@@ -857,7 +925,11 @@
 "2019 (NBF, ON)|1(ii)": {
 "answer": 2,
 "chapter": 2,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-C-08",
+"af_ambiguous": false,
+"af_note": "Epimers: isomers/stereoisomers of glucose"
 },
 "2019 (NBF, ON)|1(iii)": {
 "answer": 2,
@@ -892,7 +964,11 @@
 "2019 (NBF, ON)|1(ix)": {
 "answer": 2,
 "chapter": 5,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-P-17",
+"af_ambiguous": false,
+"af_note": "Cause of hepatitis C"
 },
 "2019 (NBF, ON)|1(x)": {
 "answer": 1,
@@ -962,7 +1038,11 @@
 "2019 (PTB)|1(vi)": {
 "answer": 1,
 "chapter": 2,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-C-04",
+"af_ambiguous": false,
+"af_note": "Hydrolysis of polysaccharides"
 },
 "2019 (PTB)|1(vii)": {
 "answer": 2,
@@ -1037,7 +1117,11 @@
 "2022 (Hard Area)|1(iv)": {
 "answer": 0,
 "chapter": 8,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-B-17",
+"af_ambiguous": false,
+"af_note": "Cells of the embryo sac"
 },
 "2022 (Hard Area)|1(v)": {
 "answer": 3,
@@ -1087,7 +1171,11 @@
 "2022 (Hard Area)|1(xiv)": {
 "answer": 0,
 "chapter": 5,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-P-17",
+"af_ambiguous": false,
+"af_note": "Cause of cotton leaf curl disease"
 },
 "2022 (Hard Area)|1(xv)": {
 "answer": 0,
@@ -1217,7 +1305,11 @@
 "2023 (Hard Area)|1(vi)": {
 "answer": 1,
 "chapter": 7,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-O-28",
+"af_ambiguous": true,
+"af_note": "Red algae building coral reefs (importance of protists)"
 },
 "2023 (Hard Area)|1(vii)": {
 "answer": null,
@@ -1387,7 +1479,11 @@
 "2023 Second Session|1(ix)": {
 "answer": 2,
 "chapter": 5,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-P-18",
+"af_ambiguous": false,
+"af_note": "Transmission of hepatitis A"
 },
 "2023 Second Session|1(x)": {
 "answer": 3,
@@ -1457,7 +1553,11 @@
 "2024 (Hard Area)|1(10)": {
 "answer": 3,
 "chapter": 9,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-Q-06",
+"af_ambiguous": false,
+"af_note": "Water potential calculation"
 },
 "2024 (Hard Area)|1(11)": {
 "answer": 2,
@@ -1527,7 +1627,11 @@
 "2024 (Local)|1(7)": {
 "answer": 3,
 "chapter": 6,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-O-21",
+"af_ambiguous": false,
+"af_note": "Identify a bacterial disease"
 },
 "2024 (Local)|1(8)": {
 "answer": 1,
@@ -1602,7 +1706,11 @@
 "2025 1st Annual (New, B)|1(viii)": {
 "answer": 1,
 "chapter": 3,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-F-10",
+"af_ambiguous": true,
+"af_note": "Malonate as a competitive inhibitor (could also be F-11)"
 },
 "2025 1st Annual (New, B)|1(ix)": {
 "answer": 1,
@@ -1832,7 +1940,11 @@
 "2025 2nd Annual (Old curriculum)|1(i)": {
 "answer": 0,
 "chapter": 1,
-"conf": "low"
+"conf": "low",
+"formative": true,
+"af_slo": "B-11-D-13",
+"af_ambiguous": false,
+"af_note": "Resolution of the naked eye: microscopes"
 },
 "2025 2nd Annual (Old curriculum)|1(ii)": {
 "answer": 1,
@@ -1912,7 +2024,11 @@
 "2025 2nd Annual (Old curriculum)|1(xvii)": {
 "answer": 2,
 "chapter": 9,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-Q-01",
+"af_ambiguous": false,
+"af_note": "Macronutrients of plants"
 },
 "2026 1st Annual (New, B)|1(i)": {
 "answer": 1,
@@ -2107,7 +2223,11 @@
 "2026 1st Annual (Old 2006)|1(vii)": {
 "answer": 1,
 "chapter": 4,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-F-35",
+"af_ambiguous": false,
+"af_note": "Calvin cycle in C4 plants"
 },
 "2026 1st Annual (Old 2006)|1(viii)": {
 "answer": 1,
@@ -2132,7 +2252,11 @@
 "2026 1st Annual (Old 2006)|1(xvii)": {
 "answer": 1,
 "chapter": 11,
-"conf": "high"
+"conf": "high",
+"formative": true,
+"af_slo": "B-11-B-17",
+"af_ambiguous": false,
+"af_note": "Double fertilization in angiosperms"
 },
 "2026 1st Annual (Old 2022)|1(i)": {
 "answer": 2,

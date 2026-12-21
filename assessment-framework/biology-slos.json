@@ -1,0 +1,1583 @@
+{
+ "source": "FBISE Assessment Framework and Model Question Paper, Biology Grade XI, National Curriculum 2022-23 (pages 1-32: 'Details of Content Areas/SLOs'). 'Formative' SLOs are taught but NOT assessed in the annual examination. 'pba' = summative for the practical (PBA) only.",
+ "slos": [
+  {
+   "id": "B-11-B-01",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that evolution happens due to variation in organisms and the selection pressures that organisms face"
+  },
+  {
+   "id": "B-11-B-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Discuss the evidence that is provided by biogeography"
+  },
+  {
+   "id": "B-11-B-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Analyse the evidence of evolution that comes from molecular biology."
+  },
+  {
+   "id": "B-11-B-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between convergent and divergent evolution on the basis of inheritance of the homologous and analogous structures."
+  },
+  {
+   "id": "B-11-B-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the Endosymbiotic theory about the mechanism of evolution of eukaryotes from prokaryotes"
+  },
+  {
+   "id": "B-11-B-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the theory of inheritance of acquired characters, as proposed by Lamarck with example of giraffe neck"
+  },
+  {
+   "id": "B-11-B-07",
+   "form": "summative",
+   "pba": false,
+   "text": "State the drawbacks in Lamarckism."
+  },
+  {
+   "id": "B-11-B-08",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe non vascular plants (Bryophytes,)"
+  },
+  {
+   "id": "B-11-B-09",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the life cycle of polytrichome"
+  },
+  {
+   "id": "B-11-B-10",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the general features of vascular plants"
+  },
+  {
+   "id": "B-11-B-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Identify the division between vascular plants (pteridophytes, gymnosperms, angiosperms)"
+  },
+  {
+   "id": "B-11-B-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the general characteristics pteridophytes"
+  },
+  {
+   "id": "B-11-B-13",
+   "form": "summative",
+   "pba": true,
+   "text": "Explain the life cycle of ferns for Bas"
+  },
+  {
+   "id": "B-11-B-14",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the general characteristic of gymnosperms and classify them"
+  },
+  {
+   "id": "B-11-B-15",
+   "form": "summative",
+   "pba": true,
+   "text": "Describe the life cycle of pinus"
+  },
+  {
+   "id": "B-11-B-16",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the general characteristic of angiosperms and classify them"
+  },
+  {
+   "id": "B-11-B-17",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the life cycle of angiosperms"
+  },
+  {
+   "id": "B-11-B-18",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe general characteristics and economic importance of the following angiospermic families Brassicacaeae SolanaceaePoaceae"
+  },
+  {
+   "id": "B-11-B-19",
+   "form": "summative",
+   "pba": false,
+   "text": "Identify that animals are divided into two major groups as invertebrate and vertebrate"
+  },
+  {
+   "id": "B-11-B-20",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the general characteristics, importance and example of sponges cnidarians, Platyhelminthes, Aschelminthes (nematodes), molluscs, annelid, arthropods and echinoderms"
+  },
+  {
+   "id": "B-11-B-21",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the general characteristics of chordates and vertebrates."
+  },
+  {
+   "id": "B-11-B-22",
+   "form": "summative",
+   "pba": true,
+   "text": "Describe the general characteristics of amphibians, reptiles, birds and mammals."
+  },
+  {
+   "id": "B-11-C-01",
+   "form": "summative",
+   "pba": false,
+   "text": "Define biochemistry/molecular biology"
+  },
+  {
+   "id": "B-11-C-02",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe Briefly the different types of bonds found in biology (hydrogen bonds, covalent bonds, interactions, ionic, hydrophobic and hydrophilic interactions etc.)"
+  },
+  {
+   "id": "B-11-C-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Distinguish carbohydrates, proteins, lipids and nucleic acids as the four fundamental kinds of biological molecules."
+  },
+  {
+   "id": "B-11-C-04",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe and draw sketches of the condensation - synthesis and hydrolysis reactions for the making and breaking of macromolecule polymers."
+  },
+  {
+   "id": "B-11-C-05",
+   "form": "summative",
+   "pba": false,
+   "text": "State the properties of water (high polarity, hydrogen bonding, high specific heat, high heat of vaporization, cohesion, hydrophobic exclusion, ionization and lower density"
+  },
+  {
+   "id": "B-11-C-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Define carbohydrates and classify them."
+  },
+  {
+   "id": "B-11-C-07",
+   "form": "summative",
+   "pba": false,
+   "text": "Compare and contrast the properties and roles of monosaccharides and write their formula"
+  },
+  {
+   "id": "B-11-C-08",
+   "form": "formative",
+   "pba": false,
+   "text": "Compare the isomers and stereoisomers of glucose."
+  },
+  {
+   "id": "B-11-C-09",
+   "form": "summative",
+   "pba": false,
+   "text": "Distinguish the properties and roles of disaccharides"
+  },
+  {
+   "id": "B-11-C-10",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe glycosidic bonds in disaccharides."
+  },
+  {
+   "id": "B-11-C-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the structure properties and roles of polysaccharides starch, glycogen, cellulose and chitin."
+  },
+  {
+   "id": "B-11-C-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Define protein, amino acid and recognized essential amino acid and structural formula of amino acid."
+  },
+  {
+   "id": "B-11-C-13",
+   "form": "summative",
+   "pba": false,
+   "text": "Outline the synthesis and breakage of peptide linkages."
+  },
+  {
+   "id": "B-11-C-14",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify the significance of the sequence of amino acids through the example of sickle cell haemoglobin."
+  },
+  {
+   "id": "B-11-C-15",
+   "form": "summative",
+   "pba": false,
+   "text": "Classify proteins as globular and fibrous proteins."
+  },
+  {
+   "id": "B-11-C-16",
+   "form": "summative",
+   "pba": false,
+   "text": "List the roles of structural proteins and functional proteins with 3 examples"
+  },
+  {
+   "id": "B-11-C-17",
+   "form": "summative",
+   "pba": false,
+   "text": "Define lipids"
+  },
+  {
+   "id": "B-11-C-18",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the properties and roles of acylglycerols, phospholipids, terpenes and waxes."
+  },
+  {
+   "id": "B-11-C-19",
+   "form": "summative",
+   "pba": false,
+   "text": "Illustrate the molecular structure (making and breaking) of an acylglycerol, a phospholipid and a terpene"
+  },
+  {
+   "id": "B-11-C-20",
+   "form": "summative",
+   "pba": false,
+   "text": "Evaluate steroids and prostaglandins as important groups of lipids"
+  },
+  {
+   "id": "B-11-C-21",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe nucleic acids and molecular structure of nucleotides."
+  },
+  {
+   "id": "B-11-C-22",
+   "form": "summative",
+   "pba": false,
+   "text": "Distinguish among the nitrogenous bases found in the nucleotides of nucleic acids."
+  },
+  {
+   "id": "B-11-C-23",
+   "form": "formative",
+   "pba": false,
+   "text": "Outline the examples of a mononucleotide (ATP) and a dinucleotide (NAD)."
+  },
+  {
+   "id": "B-11-C-24",
+   "form": "summative",
+   "pba": false,
+   "text": "Illustrate the formation of phosphodiester bond."
+  },
+  {
+   "id": "B-11-C-25",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the double helical structure of DNA as proposed by Watson and Crick."
+  },
+  {
+   "id": "B-11-C-26",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the general structure of RNA."
+  },
+  {
+   "id": "B-11-C-27",
+   "form": "summative",
+   "pba": false,
+   "text": "Distinguish in terms of functions and roles, the three types of RNA"
+  },
+  {
+   "id": "B-11-C-28",
+   "form": "formative",
+   "pba": false,
+   "text": "Discuss the Central Dogma."
+  },
+  {
+   "id": "B-11-C-29",
+   "form": "summative",
+   "pba": false,
+   "text": "Define conjugated molecules and describe the roles of common conjugated molecules i.e. glycolipids, glycoproteins, lipoproteins and nucleoproteins."
+  },
+  {
+   "id": "B-11-D-01",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe that cells are the basic unit of life with respect to 7 properties of Life. (Movement, Respiration, Homeostasis, Growth, Reproduction, Excretion, Nutrition)"
+  },
+  {
+   "id": "B-11-D-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Identify the ultrastructure of animal and plant cells."
+  },
+  {
+   "id": "B-11-D-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the structure and functions of subcellular organelles. (mitochondria, nucleus -cell membrane, chloroplast, lysosomes, cell wall, centrioles, - Golgi apparatus, smooth endoplasmic reticulum, rough endoplasmic reticulum, vesicles, peroxisome, vacuoles, ribosomes"
+  },
+  {
+   "id": "B-11-D-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Define cell signalling."
+  },
+  {
+   "id": "B-11-D-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Discuss the pathway of a signal from outside the cell to the inside. (Protein signal and steroid signal)"
+  },
+  {
+   "id": "B-11-D-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Define Stem cells and advantages of using stem cells"
+  },
+  {
+   "id": "B-11-D-07",
+   "form": "summative",
+   "pba": false,
+   "text": "Categorize different types of stem cells"
+  },
+  {
+   "id": "B-11-D-08",
+   "form": "summative",
+   "pba": false,
+   "text": "Evaluate the advantages and disadvantages of using induced Pluripotent Stem Cells."
+  },
+  {
+   "id": "B-11-D-09",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the structure of the cell membrane and the techniques that can be used to study it."
+  },
+  {
+   "id": "B-11-D-10",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the 4 membrane transport mechanisms with diagrams: (simple diffusion, Facilitated diffusion, Osmosis, Active transport)."
+  },
+  {
+   "id": "B-11-D-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between prokaryotic and eukaryotic cells with diagrams."
+  },
+  {
+   "id": "B-11-D-12",
+   "form": "formative",
+   "pba": false,
+   "text": "State cell theory (including how to validate it and exceptions to it.)"
+  },
+  {
+   "id": "B-11-D-13",
+   "form": "formative",
+   "pba": false,
+   "text": "Compare and contrast the workings of a light microscope and electron microscope with focus on resolution and magnification and live vs dead samples."
+  },
+  {
+   "id": "B-11-D-14",
+   "form": "summative",
+   "pba": false,
+   "text": "Write the chemical structure of a single phospholipid (Glycerol as a three carbon molecule, phosphate group, one unsaturated fatty acid tail and one saturated fatty acid tail)."
+  },
+  {
+   "id": "B-11-D-15",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe endocytosis and exocytosis with diagrams."
+  },
+  {
+   "id": "B-11-D-16",
+   "form": "formative",
+   "pba": false,
+   "text": "Compare and contrast simple and facilitated diffusion."
+  },
+  {
+   "id": "B-11-D-17",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the steps of mitosis and meiosis with diagrams."
+  },
+  {
+   "id": "B-11-F-01",
+   "form": "summative",
+   "pba": false,
+   "text": "Identify the role and component parts of the active site of an enzyme."
+  },
+  {
+   "id": "B-11-F-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate among the three types of cofactors i.e. in organic ions, prosthetic group and coenzymes, with examples."
+  },
+  {
+   "id": "B-11-F-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the mechanism of enzyme action through the Induced Fit Model, including comparing it with Lock and Key Model."
+  },
+  {
+   "id": "B-11-F-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain enzyme catalysis with example of specific reactions"
+  },
+  {
+   "id": "B-11-F-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Define energy of activation and discuss through graph how an enzyme speeds up a reaction by lowering the energy of activation."
+  },
+  {
+   "id": "B-11-F-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the effect of temperature on the rate of enzyme action with example of human and thermophilic bacteria"
+  },
+  {
+   "id": "B-11-F-07",
+   "form": "summative",
+   "pba": true,
+   "text": "Investigate the effect of pH on enzyme activity Compare the optimum pH of different enzymes like trypsin, f pepsin, papain."
+  },
+  {
+   "id": "B-11-F-08",
+   "form": "summative",
+   "pba": true,
+   "text": "Demonstrate that the concentration of enzyme affects the rate of enzyme action f"
+  },
+  {
+   "id": "B-11-F-09",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe enzymatic inhibition, its types and its significance with examples."
+  },
+  {
+   "id": "B-11-F-10",
+   "form": "formative",
+   "pba": false,
+   "text": "Name the molecules which act as inhibitors."
+  },
+  {
+   "id": "B-11-F-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Categorize inhibitors into competitive and non-competitive inhibitors."
+  },
+  {
+   "id": "B-11-F-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain feedback inhibition."
+  },
+  {
+   "id": "B-11-F-13",
+   "form": "summative",
+   "pba": false,
+   "text": "Classify enzymes on the basis of the reactions catalysed (oxido-reductases, transferases, hydrolases, isomerases, and ligases)."
+  },
+  {
+   "id": "B-11-F-14",
+   "form": "summative",
+   "pba": false,
+   "text": "Classify enzymes on the basis of the substrates they use (lipases, diastase, amylase, proteases etc.)"
+  },
+  {
+   "id": "B-11-F-15",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the role of light, carbon dioxide and water in photosynthesis"
+  },
+  {
+   "id": "B-11-F-16",
+   "form": "formative",
+   "pba": false,
+   "text": "Identify the two general kinds of photosynthetic pigments (carotenoids and chlorophylls)"
+  },
+  {
+   "id": "B-11-F-17",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the roles of photosynthetic pigments in the absorption and conversion of light energy"
+  },
+  {
+   "id": "B-11-F-18",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between the absorption spectra of chlorophyll „a‟ and „b‟"
+  },
+  {
+   "id": "B-11-F-19",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the arrangement of photosynthetic pigments in the form of Photosystem-I and II."
+  },
+  {
+   "id": "B-11-F-20",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the events of non-cyclic photophosphorylation and cyclic photophosphorylation."
+  },
+  {
+   "id": "B-11-F-21",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the Calvin cycle (the regeneration of RuBP should be understood in outline only.)"
+  },
+  {
+   "id": "B-11-F-22",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the process of anaerobic respiration in terms of glycolysis and conversion of pyruvate into lactic acid or"
+  },
+  {
+   "id": "B-11-F-23",
+   "form": "summative",
+   "pba": false,
+   "text": "Illustrate the links reaction as conversion of pyruvate to acetyl CoA."
+  },
+  {
+   "id": "B-11-F-24",
+   "form": "summative",
+   "pba": false,
+   "text": "Outline the steps of Krebs cycle."
+  },
+  {
+   "id": "B-11-F-25",
+   "form": "summative",
+   "pba": false,
+   "text": "Trace the passage of electrons through the electron transport chain."
+  },
+  {
+   "id": "B-11-F-26",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe chemiosmosis and Relate it with electron transport chain."
+  },
+  {
+   "id": "B-11-F-27",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the substrate level phosphorylation during which exergonic reactions are coupled with the synthesis of ATP."
+  },
+  {
+   "id": "B-11-F-28",
+   "form": "formative",
+   "pba": false,
+   "text": "Justify the importance of G3P in photosynthesis"
+  },
+  {
+   "id": "B-11-F-29",
+   "form": "formative",
+   "pba": false,
+   "text": "Outline the formation of acetyl CoA from fats"
+  },
+  {
+   "id": "B-11-F-30",
+   "form": "formative",
+   "pba": false,
+   "text": "Compare and contrast respiration of fats and glucose."
+  },
+  {
+   "id": "B-11-F-31",
+   "form": "formative",
+   "pba": false,
+   "text": "Define photorespiration"
+  },
+  {
+   "id": "B-11-F-32",
+   "form": "formative",
+   "pba": false,
+   "text": "Outline the events occurring through photorespiration."
+  },
+  {
+   "id": "B-11-F-33",
+   "form": "formative",
+   "pba": false,
+   "text": "Rationalize how the disadvantageous process of photorespiration evolved."
+  },
+  {
+   "id": "B-11-F-34",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the effect of temperature on the oxidative activity of RuBP carboxylase."
+  },
+  {
+   "id": "B-11-F-35",
+   "form": "formative",
+   "pba": false,
+   "text": "Outline the process of C 4 photosynthesis as an adaptation evolved in some plants to deal with the problem of photorespiration."
+  },
+  {
+   "id": "B-11-H-01",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the structures of the male reproductive system and identify their functions"
+  },
+  {
+   "id": "B-11-H-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Define male reproductive hormones and explain their functions"
+  },
+  {
+   "id": "B-11-H-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the structures of female reproductive system and describe their functions"
+  },
+  {
+   "id": "B-11-H-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the menstrual cycle and the hormones involved."
+  },
+  {
+   "id": "B-11-H-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Define gene (as a sequence of nucleotides as part of DNA, which codes for the formation of a polypeptide.)"
+  },
+  {
+   "id": "B-11-H-06",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the law of segregation and independent assortment, using a suitable example related to the"
+  },
+  {
+   "id": "B-11-H-07",
+   "form": "formative",
+   "pba": false,
+   "text": "Relate the Law of independent assortment to random orientation of chromosomes during Meiosis."
+  },
+  {
+   "id": "B-11-H-08",
+   "form": "formative",
+   "pba": false,
+   "text": "Express limitations of independent assortment and its usefulness."
+  },
+  {
+   "id": "B-11-H-09",
+   "form": "formative",
+   "pba": false,
+   "text": "Show that independent assortment leads to variation in the gametes."
+  },
+  {
+   "id": "B-11-H-10",
+   "form": "formative",
+   "pba": false,
+   "text": "Evaluate that inheritance of genes and their mixing during fertilization is based on mathematical probabilities."
+  },
+  {
+   "id": "B-11-H-11",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the exceptions to the Mendel‟s laws of inheritance."
+  },
+  {
+   "id": "B-11-H-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain incomplete dominance and exemplify it through the inheritance of flower colour in 4 0‟ clock plant"
+  },
+  {
+   "id": "B-11-H-13",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between incomplete dominance and codominance."
+  },
+  {
+   "id": "B-11-H-14",
+   "form": "summative",
+   "pba": false,
+   "text": "Define alleles and multiple alleles"
+  },
+  {
+   "id": "B-11-H-15",
+   "form": "summative",
+   "pba": false,
+   "text": "State the alleles responsible for the trait of ABO blood groups."
+  },
+  {
+   "id": "B-11-H-16",
+   "form": "summative",
+   "pba": true,
+   "text": "Explain the case where two alleles have equal dominance through the genetics of human blood group AB. f"
+  },
+  {
+   "id": "B-11-H-17",
+   "form": "formative",
+   "pba": false,
+   "text": "Name the various human blood group systems."
+  },
+  {
+   "id": "B-11-H-18",
+   "form": "summative",
+   "pba": false,
+   "text": "Investigate the reasons for O -ve individual as the Universal donor and AB +ve as the Universal recipient."
+  },
+  {
+   "id": "B-11-H-19",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the occurrence of some other blood group systems."
+  },
+  {
+   "id": "B-11-H-20",
+   "form": "summative",
+   "pba": false,
+   "text": "Associate the positive and negative blood groups with the presence and absence of Rh factor."
+  },
+  {
+   "id": "B-11-H-21",
+   "form": "formative",
+   "pba": false,
+   "text": "Justify why Rh incompatibility could be a danger to the developing foetus and mother."
+  },
+  {
+   "id": "B-11-H-22",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain Erythroblastosisfetalis in the light of antigen-antibody reaction."
+  },
+  {
+   "id": "B-11-H-23",
+   "form": "formative",
+   "pba": false,
+   "text": "Suggest measures to counter the problem of Erythroblastosisfetalis before it occurs."
+  },
+  {
+   "id": "B-11-H-24",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and relate the terms; polygenic and epistasis."
+  },
+  {
+   "id": "B-11-H-25",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe polygenic inheritance using suitable examples from plants (grain colour in wheat) and animals (skin colour in man)."
+  },
+  {
+   "id": "B-11-H-26",
+   "form": "summative",
+   "pba": false,
+   "text": "List at least five polygenic traits discovered in humans."
+  },
+  {
+   "id": "B-11-H-27",
+   "form": "summative",
+   "pba": false,
+   "text": "Give one example of epistasis from mammals (coat colour inheritance in Labrador retrievers) and one from plants (pigment phenotype in foxgloves) and justify modified Mendelian ratios."
+  },
+  {
+   "id": "B-11-H-28",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the terms gene linkage and crossing over."
+  },
+  {
+   "id": "B-11-H-29",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain that gene linkage counters independent assortment and crossing-over modifies the progeny."
+  },
+  {
+   "id": "B-11-H-30",
+   "form": "formative",
+   "pba": false,
+   "text": "Suggest that linkage can be observed / evaluated only if the number of progeny is quite large."
+  },
+  {
+   "id": "B-11-H-31",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the XX-XY mechanism of sex determination in mammals."
+  },
+  {
+   "id": "B-11-H-32",
+   "form": "summative",
+   "pba": false,
+   "text": "Identify male and female individuals from the karyotype of man."
+  },
+  {
+   "id": "B-11-H-33",
+   "form": "summative",
+   "pba": false,
+   "text": "Solve the genetics problems related to XX- XY, sex determination."
+  },
+  {
+   "id": "B-11-H-34",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the concept of sex linkage."
+  },
+  {
+   "id": "B-11-H-35",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the inheritance of sex linked traits (eye colour) in Drosophila."
+  },
+  {
+   "id": "B-11-H-36",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the sex linked inheritance of male characters due to Y-chromosome and the effect of Hollandric genes."
+  },
+  {
+   "id": "B-11-H-37",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the X linked disorders with reference to the patterns of inheritance."
+  },
+  {
+   "id": "B-11-H-38",
+   "form": "summative",
+   "pba": false,
+   "text": "Name some of the sex-linked disorders of man (Red green colour blindness, Haemophilia) ."
+  },
+  {
+   "id": "B-11-H-39",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the techniques employed for embryonic screening e.g., Amniocentesis and Chorionic Villus Sampling"
+  },
+  {
+   "id": "B-11-H-40",
+   "form": "summative",
+   "pba": false,
+   "text": "Annotate the detailed structure of a chromosome."
+  },
+  {
+   "id": "B-11-H-41",
+   "form": "summative",
+   "pba": false,
+   "text": "Narrate the experimental work of Griffith and Hershey Chase, which proved that DNA is the hereditary material."
+  },
+  {
+   "id": "B-11-H-42",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the three models proposed about the mechanism of DNA replication."
+  },
+  {
+   "id": "B-11-H-43",
+   "form": "summative",
+   "pba": false,
+   "text": "Narrate the work of Meselson and Stahl to justify the semiconservative replication as the correct method of"
+  },
+  {
+   "id": "B-11-H-44",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the events of the process of DNA replication."
+  },
+  {
+   "id": "B-11-H-45",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe DNA stability and variability as two characters of the replicating DNA molecule."
+  },
+  {
+   "id": "B-11-H-46",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the characteristics of genetic code (universal, triplet, non-overlapping, degenerate, has no punctuation)."
+  },
+  {
+   "id": "B-11-H-47",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between the terms genetic code and codon."
+  },
+  {
+   "id": "B-11-H-48",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the mechanism of transcription."
+  },
+  {
+   "id": "B-11-H-49",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain why the length of transcribed mRNA molecule (in Eukaryotes) shortens as it enters the cytoplasm for translation."
+  },
+  {
+   "id": "B-11-H-50",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the mechanism of protein synthesis."
+  },
+  {
+   "id": "B-11-H-51",
+   "form": "formative",
+   "pba": false,
+   "text": "State the difference between protein synthesis in prokaryotes and eukaryotes."
+  },
+  {
+   "id": "B-11-H-52",
+   "form": "summative",
+   "pba": false,
+   "text": "Suggest possible ways in which the synthesized protein can be used within or outside a cell that synthesized it."
+  },
+  {
+   "id": "B-11-H-53",
+   "form": "summative",
+   "pba": false,
+   "text": "State the importance of the regulation of gene expression."
+  },
+  {
+   "id": "B-11-H-54",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the negative control of gene"
+  },
+  {
+   "id": "B-11-H-55",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the positive control of gene expression by activator proteins."
+  },
+  {
+   "id": "B-11-H-56",
+   "form": "summative",
+   "pba": false,
+   "text": "Define mutation and identify various sources of mutation."
+  },
+  {
+   "id": "B-11-H-57",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between natural and induced mutations and mutagens."
+  },
+  {
+   "id": "B-11-H-58",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify most mutations are harmful."
+  },
+  {
+   "id": "B-11-H-59",
+   "form": "summative",
+   "pba": false,
+   "text": "Rationalize that mutations might be a contributing factor towards evolution."
+  },
+  {
+   "id": "B-11-H-60",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the symptoms, causes and possible available treatments of some of the chromosomal mutations. (Down‟s, Klinefelter‟s and Turner‟s syndrome)"
+  },
+  {
+   "id": "B-11-H-61",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the symptoms, causes and possible available treatments of some of the gene mutations."
+  },
+  {
+   "id": "B-11-N-01",
+   "form": "summative",
+   "pba": false,
+   "text": "Define species, population, community and ecosystem."
+  },
+  {
+   "id": "B-11-N-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Distinguish between the various modes of nutrition different species possess."
+  },
+  {
+   "id": "B-11-N-03",
+   "form": "formative",
+   "pba": false,
+   "text": "Identify plants as producers for converting light energy to chemical energy"
+  },
+  {
+   "id": "B-11-N-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Define trophic levels."
+  },
+  {
+   "id": "B-11-N-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Discuss the loss of energy between trophic levels."
+  },
+  {
+   "id": "B-11-N-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the greenhouse effect with examples of gases that exhibit this behaviour."
+  },
+  {
+   "id": "B-11-N-07",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the harmful effects of greenhouse gases on the environment."
+  },
+  {
+   "id": "B-11-N-08",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain with regards to ocean acidification coral reefs are used as a barometer for the health of an aquatic ecosystem."
+  },
+  {
+   "id": "B-11-N-09",
+   "form": "summative",
+   "pba": false,
+   "text": "Define biogeochemical cycles and locate the primary reservoirs of the chemicals in these cycles."
+  },
+  {
+   "id": "B-11-N-10",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the water cycle in detail."
+  },
+  {
+   "id": "B-11-N-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Define the terms aquifers and water table."
+  },
+  {
+   "id": "B-11-N-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Discuss nitrogen cycle in detail."
+  },
+  {
+   "id": "B-11-N-13",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe productivity in terms of gross primary productivity and net primary productivity."
+  },
+  {
+   "id": "B-11-N-14",
+   "form": "formative",
+   "pba": false,
+   "text": "Interpret the pyramids of number, biomass and energy."
+  },
+  {
+   "id": "B-11-N-15",
+   "form": "summative",
+   "pba": false,
+   "text": "Define ecological succession as the process through which ecosystems change from simple to complex."
+  },
+  {
+   "id": "B-11-N-16",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe primary and secondary succession."
+  },
+  {
+   "id": "B-11-N-17",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between xerarch and hydrarch succession."
+  },
+  {
+   "id": "B-11-N-18",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the xerarch succession on a bare rock starting from the small pockets of lichens to the vegetations of flowering plants."
+  },
+  {
+   "id": "B-11-N-19",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe characteristics of a population, such as growth, density, distribution, carrying capacity, minimum/viable size."
+  },
+  {
+   "id": "B-11-N-20",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the effect of growth of human population on the ecosystem."
+  },
+  {
+   "id": "B-11-N-21",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the 4 important ecosystems of Pakistan"
+  },
+  {
+   "id": "B-11-O-01",
+   "form": "formative",
+   "pba": false,
+   "text": "Outline the taxonomic position of prokaryotes in terms of domains archaea and bacteria and in terms of kingdom monera."
+  },
+  {
+   "id": "B-11-O-02",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the phylogenetic position of prokaryotes."
+  },
+  {
+   "id": "B-11-O-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify the occurrence of bacteria in the widest range of habitats."
+  },
+  {
+   "id": "B-11-O-04",
+   "form": "formative",
+   "pba": false,
+   "text": "Draw an annotated diagram of a generalized bacterial cell."
+  },
+  {
+   "id": "B-11-O-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify cyanobacteria are considered as the most prominent of the photosynthetic bacteria"
+  },
+  {
+   "id": "B-11-O-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe detailed structure and chemical composition of bacterial cell wall and other coverings."
+  },
+  {
+   "id": "B-11-O-07",
+   "form": "formative",
+   "pba": false,
+   "text": "Compare cell wall differences in Gram- positive and Gram negative bacteria."
+  },
+  {
+   "id": "B-11-O-08",
+   "form": "summative",
+   "pba": false,
+   "text": "Illustrate with diagrams the great diversity of shapes and sizes found in bacteria."
+  },
+  {
+   "id": "B-11-O-09",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify the endospore formation in bacteria as a mechanism of survival to withstand unfavourable conditions."
+  },
+  {
+   "id": "B-11-O-10",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain motility in bacteria."
+  },
+  {
+   "id": "B-11-O-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe with diagram structure of bacterial flagellum."
+  },
+  {
+   "id": "B-11-O-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe genomic organization of bacteria with respect to circular DNA and plasmids."
+  },
+  {
+   "id": "B-11-O-13",
+   "form": "summative",
+   "pba": false,
+   "text": "Classify bacteria on the basis of methods of obtaining energy and carbon."
+  },
+  {
+   "id": "B-11-O-14",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between the photosynthesis mechanisms in cyanobacteria and other photosynthetic bacteria."
+  },
+  {
+   "id": "B-11-O-15",
+   "form": "summative",
+   "pba": false,
+   "text": "List the phases in the growth of bacteria."
+  },
+  {
+   "id": "B-11-O-16",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe different methods of reproduction in bacteria."
+  },
+  {
+   "id": "B-11-O-19",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe bacteria as recyclers of nature. Outline the ecological and economic importance of bacteria."
+  },
+  {
+   "id": "B-11-O-20",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the use of bacteria in research and technology."
+  },
+  {
+   "id": "B-11-O-21",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe important bacterial diseases in man e.g. cholera, typhoid, tuberculosis, and pneumonia; emphasizing their symptoms, causative bacteria, treatments, and preventative measures."
+  },
+  {
+   "id": "B-11-O-22",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe important bacterial diseases in plants in terms of spots, blights, soft rots, wilts, and galls; emphasizing their symptoms, causative bacteria, and preventative measures."
+  },
+  {
+   "id": "B-11-O-23",
+   "form": "summative",
+   "pba": false,
+   "text": "Define the term normal flora."
+  },
+  {
+   "id": "B-11-O-24",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the benefits of the bacterial flora of humans."
+  },
+  {
+   "id": "B-11-O-25",
+   "form": "summative",
+   "pba": false,
+   "text": "List the chemical and physical methods used to control harmful bacteria."
+  },
+  {
+   "id": "B-11-O-26",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain protists as a diverse group of eukaryotes that has polyphyletic origin and defined only by exclusion from other groups."
+  },
+  {
+   "id": "B-11-O-27",
+   "form": "summative",
+   "pba": true,
+   "text": "Describe the salient features with examples of protozoa, algae, myxomycota and oomycota as the major groups of protists."
+  },
+  {
+   "id": "B-11-O-28",
+   "form": "formative",
+   "pba": false,
+   "text": "Justify how protists are important for humans."
+  },
+  {
+   "id": "B-11-O-31",
+   "form": "summative",
+   "pba": true,
+   "text": "Classify fungi into zygomycota, ascomycota, deutromycota and basidiomycota and give the diagnostic f features of each group."
+  },
+  {
+   "id": "B-11-O-32",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain yeast as unicellular fungi that are used for baking and brewing and are also becoming very important for genetic research."
+  },
+  {
+   "id": "B-11-O-33",
+   "form": "formative",
+   "pba": false,
+   "text": "Name a few fungi from which antibiotics are obtained."
+  },
+  {
+   "id": "B-11-O-34",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the mutualism established in mycorrhizae and lichen associations."
+  },
+  {
+   "id": "B-11-O-35",
+   "form": "summative",
+   "pba": false,
+   "text": "Give examples of edible fungi."
+  },
+  {
+   "id": "B-11-O-36",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the ecological impact of fungi causing decomposition of recycling of materials."
+  },
+  {
+   "id": "B-11-O-37",
+   "form": "summative",
+   "pba": false,
+   "text": "Discuss the pathogenic role of fungi"
+  },
+  {
+   "id": "B-11-P-01",
+   "form": "formative",
+   "pba": false,
+   "text": "Justify the status of viruses among living and non-living things."
+  },
+  {
+   "id": "B-11-P-02",
+   "form": "formative",
+   "pba": false,
+   "text": "Trace the history of viruses since their discovery."
+  },
+  {
+   "id": "B-11-P-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Classify viruses on the bases of their hosts and structure."
+  },
+  {
+   "id": "B-11-P-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the structure of a model bacteriophage, and HIV"
+  },
+  {
+   "id": "B-11-P-05",
+   "form": "formative",
+   "pba": false,
+   "text": "Justify that a virus must have a host cell to parasitize in order to complete its life cycle."
+  },
+  {
+   "id": "B-11-P-06",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain a virus survives inside a host cell, protected from the immune system."
+  },
+  {
+   "id": "B-11-P-07",
+   "form": "summative",
+   "pba": false,
+   "text": "Determine the method a virus employs to survive/ pass over unfavourable conditions when it does not have a host to complete the life cycle."
+  },
+  {
+   "id": "B-11-P-08",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the Lytic and Lysogenic life cycles of a virus."
+  },
+  {
+   "id": "B-11-P-09",
+   "form": "formative",
+   "pba": false,
+   "text": "Outline the usage of bacteriophage in genetic engineering."
+  },
+  {
+   "id": "B-11-P-10",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the life cycle of HIV."
+  },
+  {
+   "id": "B-11-P-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify the name of the virus i.e., “Human"
+  },
+  {
+   "id": "B-11-P-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Reason out the specificity of HIV on its host cells."
+  },
+  {
+   "id": "B-11-P-13",
+   "form": "summative",
+   "pba": false,
+   "text": "List the symptoms of AIDS."
+  },
+  {
+   "id": "B-11-P-14",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain opportunistic diseases that may attack an AIDS victim."
+  },
+  {
+   "id": "B-11-P-15",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the treatments available for AIDS."
+  },
+  {
+   "id": "B-11-P-16",
+   "form": "summative",
+   "pba": false,
+   "text": "List some common control measures against the transmission of HIV."
+  },
+  {
+   "id": "B-11-P-17",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the causative agent, symptoms, treatment and prevention of the following viral diseases: hepatitis C, herpes, polio and leaf curl virus disease of cotton."
+  },
+  {
+   "id": "B-11-P-18",
+   "form": "formative",
+   "pba": false,
+   "text": "List the sources of transmission for each of the above-mentioned diseases."
+  },
+  {
+   "id": "B-11-P-19",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the structure of prions and viroids."
+  },
+  {
+   "id": "B-11-P-20",
+   "form": "summative",
+   "pba": false,
+   "text": "List the diseases caused by prions and viroids."
+  },
+  {
+   "id": "B-11-P-21",
+   "form": "formative",
+   "pba": false,
+   "text": "Interpret how viral infections cause global economic loss."
+  },
+  {
+   "id": "B-11-P-22",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the limitations of the vaccine for the"
+  },
+  {
+   "id": "B-11-Q-01",
+   "form": "formative",
+   "pba": false,
+   "text": "List the macro and micronutrients of plants highlighting the role of each nutrient"
+  },
+  {
+   "id": "B-11-Q-02",
+   "form": "summative",
+   "pba": false,
+   "text": "State the examples of carnivorous plant."
+  },
+  {
+   "id": "B-11-Q-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the role of stomata and palisade tissue in the exchange of gasses in plants."
+  },
+  {
+   "id": "B-11-Q-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Relate transpiration with gas exchange in plants."
+  },
+  {
+   "id": "B-11-Q-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Assess the structure of xylem vessel elements, sieve tube elements, companion cells, tracheids and relate their structures with functions."
+  },
+  {
+   "id": "B-11-Q-06",
+   "form": "formative",
+   "pba": false,
+   "text": "Discuss the movement of water between plant cells, and between the cells and their environment in terms of water potential."
+  },
+  {
+   "id": "B-11-Q-07",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the movement of water through roots in terms of symplast, apoplast and vacuolar pathways."
+  },
+  {
+   "id": "B-11-Q-08",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the movement of water in xylem through TACT mechanism."
+  },
+  {
+   "id": "B-11-Q-09",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the mechanisms involved in the opening and closing of stomata."
+  },
+  {
+   "id": "B-11-Q-10",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the movement of sugars within plants."
+  },
+  {
+   "id": "B-11-Q-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Define osmotic adjustment."
+  },
+  {
+   "id": "B-11-Q-12",
+   "form": "summative",
+   "pba": false,
+   "text": "- State movement of water into or out of the cell in isotonic, hypotonic, and hypertonic conditions."
+  },
+  {
+   "id": "B-11-Q-13",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the osmotic adjustments in hydrophytic (marine and freshwater), xerophytic and mesophytic plants and plants in saline soil."
+  },
+  {
+   "id": "B-11-Q-14",
+   "form": "summative",
+   "pba": false,
+   "text": "List the adaptations in plants to cope with low and high temperatures"
+  },
+  {
+   "id": "B-11-Q-15",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe Explain the turgor pressure and its significance in providing support to herbaceous plants."
+  },
+  {
+   "id": "B-11-Q-16",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the structure of supporting tissues in plants."
+  },
+  {
+   "id": "B-11-Q-17",
+   "form": "summative",
+   "pba": false,
+   "text": "Define growth and explain primary and secondary growth in plants."
+  },
+  {
+   "id": "B-11-Q-18",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify the formation of annual rings"
+  },
+  {
+   "id": "B-11-Q-19",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain influence of apical meristem on the growth of lateral shoots."
+  },
+  {
+   "id": "B-11-Q-20",
+   "form": "formative",
+   "pba": false,
+   "text": "Outline the role of important plant growth regulators."
+  },
+  {
+   "id": "B-11-Q-21",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the types of movement in plants in response to light, force of gravity, touch and chemicals."
+  },
+  {
+   "id": "B-11-Q-22",
+   "form": "summative",
+   "pba": false,
+   "text": "Define photoperiodism."
+  },
+  {
+   "id": "B-11-Q-23",
+   "form": "summative",
+   "pba": false,
+   "text": "Classify with examples plants on the basis of photoperiodism and Describe the mechanism of photoperiodism with reference to the mode of action of phytochromes."
+  }
+ ]
+}
