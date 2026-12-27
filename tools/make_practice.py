@@ -4,6 +4,7 @@ Reads the generated practice MCQ files (one JSON per chapter, as written by
 the practice-MCQ build script) and writes one compact file for practice.js.
 
 Usage: python3 tools/make_practice.py practice-src/biology data/practice-biology.json
+       python3 tools/make_practice.py practice-src/chemistry data/practice-chemistry.json
        python3 tools/make_practice.py practice-src/physics data/practice-physics.json
 """
 import glob
