@@ -1,0 +1,29 @@
+/* Installed app only. Pages load this file with media="(display-mode: standalone)",
+   so nothing here changes the website. Short app labels sit in the pages as
+   elements with class "app-label" and the hidden attribute; this file shows them
+   and hides the website's longer headings, descriptions and notes. */
+
+body .app-label[hidden] { display: block; }
+
+/* All pages */
+body .eyebrow, body h1:not(.app-label), body .lede, body .practice-badge,
+body .foot, body .topbar-title, body .top-link { display: none; }
+body h1.app-label { font-size: 1.9rem; margin-bottom: 1.1rem; }
+
+/* Home */
+body.home-page { background: var(--deep-2); }
+body .home-hero { min-height: 100vh; min-height: 100svh; padding: 2rem 0; }
+body.home-page h1.app-label { font-size: 2.2rem; margin-bottom: .2rem; }
+body p.app-label { margin: 0 0 1.5rem; color: #cfd8d3; }
+body .choice { align-items: center; padding: 1.1rem; }
+body .choice-body strong:not(.app-label), body .choice-body span { display: none; }
+body .choice-body strong { font-size: 1.15rem; }
+
+/* Topic search */
+body .test-cta, body .intro, body .toolbar[hidden] { display: none; }
+
+/* Test setup */
+body .hero:not(.home-hero) { padding: 1.75rem 0 1.5rem; }
+body .hero .subjects { margin-bottom: 0; }
+body .hero .subjects + .search, body .hero .subjects + .choices { margin-top: 1.25rem; }
+body .panel-note, body .legend, body #setup .check { display: none; }
