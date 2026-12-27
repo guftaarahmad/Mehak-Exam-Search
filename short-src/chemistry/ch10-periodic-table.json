@@ -1,0 +1,1375 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH10-001",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Arrangement of elements",
+  "slo_id": "C-11-C-01",
+  "slo": "Explain the arrangement of elements in the periodic table",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How are elements arranged in the modern periodic table? State the periodic law. Why do the properties of the elements repeat after certain intervals?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Elements are arranged in order of increasing atomic number, in 7 periods (rows) and 18 groups (columns).",
+      "marks": 1
+     },
+     {
+      "text": "Periodic law: when elements are arranged in order of increasing atomic number, their properties repeat periodically.",
+      "marks": 1
+     },
+     {
+      "text": "The chemical properties depend on the electronic configuration of the valence shell.",
+      "marks": 1
+     },
+     {
+      "text": "The same type of valence shell configuration comes again after certain intervals.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Elements are arranged in order of increasing atomic number, in 7 periods (rows) and 18 groups (columns).",
+   "Periodic law: when elements are arranged in order of increasing atomic number, their properties repeat periodically.",
+   "The chemical properties depend on the electronic configuration of the valence shell.",
+   "The same type of valence shell configuration comes again after certain intervals."
+  ],
+  "pages": [
+   213
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.213",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-002",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Blocks of elements",
+  "slo_id": "C-11-C-02",
+  "slo": "Explain that the periodic table is arranged into four blocks associated with the four sublevels—s, p, d, and f",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "On what basis is the periodic table divided into blocks? Name the blocks and the groups that belong to s-, p- and d-block. Why is helium not included with the p-block elements in terms of its configuration?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is based on the valence sub-shell that is being filled: s, p, d or f, so there are four blocks.",
+      "marks": 1
+     },
+     {
+      "text": "s-block: Groups 1 and 2; p-block: Groups 13 to 18.",
+      "marks": 1
+     },
+     {
+      "text": "d-block: Groups 3 to 12 (the f-block is the two rows at the bottom, the lanthanides and actinides).",
+      "marks": 1
+     },
+     {
+      "text": "Helium is 1s², so it has no p electrons, although it is placed in Group 18.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is based on the valence sub-shell that is being filled: s, p, d or f, so there are four blocks.",
+   "s-block: Groups 1 and 2; p-block: Groups 13 to 18.",
+   "d-block: Groups 3 to 12 (the f-block is the two rows at the bottom, the lanthanides and actinides).",
+   "Helium is 1s², so it has no p electrons, although it is placed in Group 18."
+  ],
+  "pages": [
+   215
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.215",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-003",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Blocks of elements",
+  "slo_id": "C-11-C-02",
+  "slo": "Explain that the periodic table is arranged into four blocks associated with the four sublevels—s, p, d, and f",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the block of each element from its configuration: (i) [Ar]4s² (ii) [Ne]3s²3p³ (iii) [Ar]3d⁵4s² (iv) [Xe]4f³6s².",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) s-block",
+      "marks": 1
+     },
+     {
+      "text": "(ii) p-block",
+      "marks": 1
+     },
+     {
+      "text": "(iii) d-block",
+      "marks": 1
+     },
+     {
+      "text": "(iv) f-block",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) s-block",
+   "(ii) p-block",
+   "(iii) d-block",
+   "(iv) f-block"
+  ],
+  "pages": [
+   215,
+   216
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.215, 216",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-004",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Period number and valence shell",
+  "slo_id": "C-11-C-03",
+  "slo": "Recognize that the period number (n) is the outer energy level that is occupied by electrons",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What does the period number tell us about the electrons of an atom? Give the period of the elements with the valence shell configurations (i) 4s²4p⁵ and (ii) 6s¹.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The period number is equal to the principal quantum number n of the outermost (valence) shell.",
+      "marks": 1
+     },
+     {
+      "text": "Therefore all elements of one period have the same valence shell.",
+      "marks": 1
+     },
+     {
+      "text": "(i) Period 4",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Period 6",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The period number is equal to the principal quantum number n of the outermost (valence) shell.",
+   "Therefore all elements of one period have the same valence shell.",
+   "(i) Period 4",
+   "(ii) Period 6"
+  ],
+  "pages": [
+   215,
+   216
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.215, 216",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-005",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Position and valence electrons",
+  "slo_id": "C-11-C-04",
+  "slo": "State that the number of the principal energy level and the number of the valence electrons in an atom can be deduced from its position on the periodic table",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "An element is in the third period and Group 16. Deduce (i) the number of its principal energy level (ii) its number of valence electrons (iii) its valence shell configuration. Name the element.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) n = 3",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 16 - 10 = 6 valence electrons",
+      "marks": 1
+     },
+     {
+      "text": "(iii) 3s²3p⁴",
+      "marks": 1
+     },
+     {
+      "text": "Sulphur",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) n = 3",
+   "(ii) 16 - 10 = 6 valence electrons",
+   "(iii) 3s²3p⁴",
+   "Sulphur"
+  ],
+  "pages": [
+   215,
+   216,
+   217
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.215, 216, 217",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-006",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Metals, non-metals and metalloids",
+  "slo_id": "C-11-C-05",
+  "slo": "Identify the positions of metals, nonmetals and metalloids in the periodic table",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Describe the positions of metals, non-metals and metalloids in the periodic table. Give one property of metalloids and name two of them.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Metals are on the left side and in the middle; non-metals are on the right side (hydrogen is an exception).",
+      "marks": 1
+     },
+     {
+      "text": "Metalloids lie along the leader line that separates metals from non-metals.",
+      "marks": 1
+     },
+     {
+      "text": "Metalloids have properties of both metals and non-metals.",
+      "marks": 1
+     },
+     {
+      "text": "Silicon and germanium.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Metals are on the left side and in the middle; non-metals are on the right side (hydrogen is an exception).",
+   "Metalloids lie along the leader line that separates metals from non-metals.",
+   "Metalloids have properties of both metals and non-metals.",
+   "Silicon and germanium."
+  ],
+  "pages": [
+   218,
+   219
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.218, 219",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-007",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Trends in the periodic table",
+  "slo_id": "C-11-C-06",
+  "slo": "Explain that vertical and horizontal trends in the periodic table exist for atomic radius, ionic radius, ionization energy, electron affinity and electronegativity",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How do atomic radius and electron affinity change (i) from left to right in a period and (ii) from top to bottom in a group? Give the reason for each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Atomic radius decreases and electron affinity increases (becomes more negative).",
+      "marks": 1
+     },
+     {
+      "text": "The nuclear charge increases but the shielding stays almost the same.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Atomic radius increases and electron affinity decreases.",
+      "marks": 1
+     },
+     {
+      "text": "New shells are added, so the shielding and the distance from the nucleus increase.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Atomic radius decreases and electron affinity increases (becomes more negative).",
+   "The nuclear charge increases but the shielding stays almost the same.",
+   "(ii) Atomic radius increases and electron affinity decreases.",
+   "New shells are added, so the shielding and the distance from the nucleus increase."
+  ],
+  "pages": [
+   216,
+   217,
+   219,
+   220
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.216, 217, 219, 220",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-008",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Trends in the periodic table",
+  "slo_id": "C-11-C-06",
+  "slo": "Explain that vertical and horizontal trends in the periodic table exist for atomic radius, ionic radius, ionization energy, electron affinity and electronegativity",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Arrange (i) N, F and Li in order of increasing ionization energy and (ii) S²⁻, Cl⁻ and K⁺ in order of increasing ionic radius. Give the reason in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Li < N < F.",
+      "marks": 1
+     },
+     {
+      "text": "They are in one period; the nuclear charge increases and the size decreases, so the electrons are held more strongly.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) K⁺ < Cl⁻ < S²⁻.",
+      "marks": 1
+     },
+     {
+      "text": "All three have 18 electrons, and the ion with the greater nuclear charge is smaller.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Li < N < F.",
+   "They are in one period; the nuclear charge increases and the size decreases, so the electrons are held more strongly.",
+   "(ii) K⁺ < Cl⁻ < S²⁻.",
+   "All three have 18 electrons, and the ion with the greater nuclear charge is smaller."
+  ],
+  "pages": [
+   216,
+   217,
+   219,
+   220
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.216, 217, 219, 220",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-009",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Metallic and non-metallic behaviour",
+  "slo_id": "C-11-C-07",
+  "slo": "Recognize that trends in metallic and non-metallic behavior are due to the trends in valence electrons",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How is metallic or non-metallic behaviour related to the valence electrons? Explain why Group 14 begins with a non-metal and ends with metals.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Metals usually have 1 to 3 valence electrons and lose them easily to form cations.",
+      "marks": 1
+     },
+     {
+      "text": "Non-metals usually have 5 to 7 valence electrons and gain or share electrons.",
+      "marks": 1
+     },
+     {
+      "text": "Down Group 14 the atomic radius increases, so the valence electrons are lost more easily.",
+      "marks": 1
+     },
+     {
+      "text": "So carbon is a non-metal, silicon and germanium are metalloids, and tin and lead are metals.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Metals usually have 1 to 3 valence electrons and lose them easily to form cations.",
+   "Non-metals usually have 5 to 7 valence electrons and gain or share electrons.",
+   "Down Group 14 the atomic radius increases, so the valence electrons are lost more easily.",
+   "So carbon is a non-metal, silicon and germanium are metalloids, and tin and lead are metals."
+  ],
+  "pages": [
+   220,
+   221
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.220, 221",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-010",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Configuration and position",
+  "slo_id": "C-11-C-08",
+  "slo": "Deduce the electron configuration of an atom from the element’s position on the periodic table, and vice versa (based on s,p,d and f subshells)",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "(i) Find the period, group and block of the element with atomic number 34. (ii) Write the full electronic configuration of the element in Period 4 and Group 2.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Configuration [Ar]3d¹⁰4s²4p⁴, so it is in Period 4.",
+      "marks": 1
+     },
+     {
+      "text": "Group 6 + 10 = 16, p-block.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Its valence shell is 4s².",
+      "marks": 1
+     },
+     {
+      "text": "1s²2s²2p⁶3s²3p⁶4s² (calcium, Z = 20)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Configuration [Ar]3d¹⁰4s²4p⁴, so it is in Period 4.",
+   "Group 6 + 10 = 16, p-block.",
+   "(ii) Its valence shell is 4s².",
+   "1s²2s²2p⁶3s²3p⁶4s² (calcium, Z = 20)"
+  ],
+  "pages": [
+   215,
+   216,
+   217,
+   218
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.215, 216, 217, 218",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-011",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Reactions of Na and Mg",
+  "slo_id": "C-11-C-09",
+  "slo": "Write equations for, the reactions of Na and Mg with oxygen, chlorine and water",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write balanced equations for the reaction of (i) sodium with excess oxygen (ii) magnesium with oxygen (iii) sodium with chlorine (iv) magnesium with steam.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) 2Na + O₂ → Na₂O₂",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 2Mg + O₂ → 2MgO",
+      "marks": 1
+     },
+     {
+      "text": "(iii) 2Na + Cl₂ → 2NaCl",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Mg + H₂O → MgO + H₂",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) 2Na + O₂ → Na₂O₂",
+   "(ii) 2Mg + O₂ → 2MgO",
+   "(iii) 2Na + Cl₂ → 2NaCl",
+   "(iv) Mg + H₂O → MgO + H₂"
+  ],
+  "pages": [
+   222
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.222",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-012",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Reactions of Na and Mg with water",
+  "slo_id": "C-11-C-09",
+  "slo": "Write equations for, the reactions of Na and Mg with oxygen, chlorine and water",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Compare the reactions of sodium and magnesium with cold water. Write one equation for each. Why does the reaction of magnesium soon stop?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Sodium reacts violently, and hydrogen is given off rapidly; magnesium reacts very slowly.",
+      "marks": 1
+     },
+     {
+      "text": "2Na + 2H₂O → 2NaOH + H₂",
+      "marks": 1
+     },
+     {
+      "text": "Mg + 2H₂O → Mg(OH)₂ + H₂",
+      "marks": 1
+     },
+     {
+      "text": "A thin layer of Mg(OH)₂ covers the magnesium and protects it from further reaction.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sodium reacts violently, and hydrogen is given off rapidly; magnesium reacts very slowly.",
+   "2Na + 2H₂O → 2NaOH + H₂",
+   "Mg + 2H₂O → Mg(OH)₂ + H₂",
+   "A thin layer of Mg(OH)₂ covers the magnesium and protects it from further reaction."
+  ],
+  "pages": [
+   222
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.222",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-013",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Oxidation numbers in oxides and chlorides",
+  "slo_id": "C-11-C-10",
+  "slo": "Variation in the oxidation number of oxides and chlorides in terms of valence electrons",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does the maximum oxidation number of the Period 3 elements change in their oxides from Na to Cl? Explain with valence electrons. Why is it always positive?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It increases from +1 in Na₂O, through +2 in MgO, +3 in Al₂O₃, +4 in SiO₂, +5 in P₄O₁₀ and +6 in SO₃, to +7 in Cl₂O₇.",
+      "marks": 1
+     },
+     {
+      "text": "It is equal to the total number of valence electrons used for bonding.",
+      "marks": 1
+     },
+     {
+      "text": "Oxygen is more electronegative than these elements.",
+      "marks": 1
+     },
+     {
+      "text": "The shared electrons are therefore counted with oxygen.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It increases from +1 in Na₂O, through +2 in MgO, +3 in Al₂O₃, +4 in SiO₂, +5 in P₄O₁₀ and +6 in SO₃, to +7 in Cl₂O₇.",
+   "It is equal to the total number of valence electrons used for bonding.",
+   "Oxygen is more electronegative than these elements.",
+   "The shared electrons are therefore counted with oxygen."
+  ],
+  "pages": [
+   222
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.222",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-014",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Oxidation numbers in oxides and chlorides",
+  "slo_id": "C-11-C-10",
+  "slo": "Variation in the oxidation number of oxides and chlorides in terms of valence electrons",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Find the oxidation number of phosphorus in PCl₃ and PCl₅. Why does phosphorus show both values, while magnesium shows only +2 in its chloride?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "PCl₃: +3",
+      "marks": 1
+     },
+     {
+      "text": "PCl₅: +5",
+      "marks": 1
+     },
+     {
+      "text": "Phosphorus has 5 valence electrons and can use 3 or all 5 of them, because it can expand its octet.",
+      "marks": 1
+     },
+     {
+      "text": "Magnesium has only two valence electrons (3s²), and both are used.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "PCl₃: +3",
+   "PCl₅: +5",
+   "Phosphorus has 5 valence electrons and can use 3 or all 5 of them, because it can expand its octet.",
+   "Magnesium has only two valence electrons (3s²), and both are used."
+  ],
+  "pages": [
+   222
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.222",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-015",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Oxides with water",
+  "slo_id": "C-11-C-11",
+  "slo": "Describe (including writing equations for ) the reactions, if any, of the oxides (acidic and basic ) with water (including the likely pHs of the solutions obtained)",
+  "level": "Understanding",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Write balanced equations for the reactions of Na₂O, SO₃ and P₄O₁₀ with water. State the likely pH (above or below 7) of each solution.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Na₂O + H₂O → 2NaOH",
+      "marks": 1
+     },
+     {
+      "text": "SO₃ + H₂O → H₂SO₄",
+      "marks": 1
+     },
+     {
+      "text": "P₄O₁₀ + 6H₂O → 4H₃PO₄",
+      "marks": 1
+     },
+     {
+      "text": "The NaOH solution has a pH above 7; the solutions of H₂SO₄ and H₃PO₄ have a pH below 7.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Na₂O + H₂O → 2NaOH",
+   "SO₃ + H₂O → H₂SO₄",
+   "P₄O₁₀ + 6H₂O → 4H₃PO₄",
+   "The NaOH solution has a pH above 7; the solutions of H₂SO₄ and H₃PO₄ have a pH below 7."
+  ],
+  "pages": [
+   222,
+   223
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.222, 223",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-016",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Amphoteric oxide",
+  "slo_id": "C-11-C-12",
+  "slo": "Explain with equations the acid/base behaviour of the oxides and the hydroxides NaOH and Mg(OH)2, including amphoteric behaviour",
+  "level": "Application",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Aluminium oxide is amphoteric. Explain this statement with two balanced equations. How does magnesium hydroxide differ from it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "An amphoteric oxide reacts with both acids and bases.",
+      "marks": 1
+     },
+     {
+      "text": "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O",
+      "marks": 1
+     },
+     {
+      "text": "Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄",
+      "marks": 1
+     },
+     {
+      "text": "Mg(OH)₂ is only basic; it reacts with acids but not with NaOH.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "An amphoteric oxide reacts with both acids and bases.",
+   "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O",
+   "Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄",
+   "Mg(OH)₂ is only basic; it reacts with acids but not with NaOH."
+  ],
+  "pages": [
+   223
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.223",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-017",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Acid-base behaviour of oxides and hydroxides",
+  "slo_id": "C-11-C-12",
+  "slo": "Explain with equations the acid/base behaviour of the oxides and the hydroxides NaOH and Mg(OH)2, including amphoteric behaviour",
+  "level": "Understanding",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write balanced equations for the reaction of (i) NaOH with HCl and (ii) Mg(OH)₂ with H₂SO₄. Describe how the nature of the oxides changes across Period 3.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) NaOH + HCl → NaCl + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Mg(OH)₂ + H₂SO₄ → MgSO₄ + 2H₂O",
+      "marks": 1
+     },
+     {
+      "text": "The oxides change from strongly basic (Na₂O) and basic (MgO) to amphoteric (Al₂O₃).",
+      "marks": 1
+     },
+     {
+      "text": "Then they become weakly acidic (SiO₂) and strongly acidic (SO₃, Cl₂O₇).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) NaOH + HCl → NaCl + H₂O",
+   "(ii) Mg(OH)₂ + H₂SO₄ → MgSO₄ + 2H₂O",
+   "The oxides change from strongly basic (Na₂O) and basic (MgO) to amphoteric (Al₂O₃).",
+   "Then they become weakly acidic (SiO₂) and strongly acidic (SO₃, Cl₂O₇)."
+  ],
+  "pages": [
+   223
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.223",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-018",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Chlorides with water",
+  "slo_id": "C-11-C-13",
+  "slo": "Explain with equations for, the reactions of the chlorides with water including the likely pHs of the solutions obtained",
+  "level": "Understanding",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain what happens when NaCl and SiCl₄ are added separately to water. State the likely pH of each mixture and write one equation.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "NaCl is ionic; it only dissolves and gives a neutral solution.",
+      "marks": 1
+     },
+     {
+      "text": "Its pH is 7.",
+      "marks": 1
+     },
+     {
+      "text": "SiCl₄ is covalent and reacts vigorously: SiCl₄ + 4H₂O → Si(OH)₄ + 4HCl",
+      "marks": 1
+     },
+     {
+      "text": "HCl makes the mixture strongly acidic, with a pH near 0.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "NaCl is ionic; it only dissolves and gives a neutral solution.",
+   "Its pH is 7.",
+   "SiCl₄ is covalent and reacts vigorously: SiCl₄ + 4H₂O → Si(OH)₄ + 4HCl",
+   "HCl makes the mixture strongly acidic, with a pH near 0."
+  ],
+  "pages": [
+   224
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.224",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-019",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Chlorides with water",
+  "slo_id": "C-11-C-13",
+  "slo": "Explain with equations for, the reactions of the chlorides with water including the likely pHs of the solutions obtained",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write balanced equations for the reaction of (i) PCl₅ and (ii) AlCl₃ with excess water. Which acid makes both solutions acidic, and which of the two has the lower pH?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) PCl₅ + 4H₂O → H₃PO₄ + 5HCl",
+      "marks": 1
+     },
+     {
+      "text": "(ii) AlCl₃ + 3H₂O → Al(OH)₃ + 3HCl",
+      "marks": 1
+     },
+     {
+      "text": "Hydrochloric acid, HCl.",
+      "marks": 1
+     },
+     {
+      "text": "The solution from PCl₅ (pH about 0); that from AlCl₃ has a pH of about 3.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) PCl₅ + 4H₂O → H₃PO₄ + 5HCl",
+   "(ii) AlCl₃ + 3H₂O → Al(OH)₃ + 3HCl",
+   "Hydrochloric acid, HCl.",
+   "The solution from PCl₅ (pH about 0); that from AlCl₃ has a pH of about 3."
+  ],
+  "pages": [
+   224
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.224",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-020",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Bonding and electronegativity",
+  "slo_id": "C-11-C-14",
+  "slo": "Explain the variations and trends in terms of bonding and electronegativity",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain, using electronegativity differences, why the bonding in the oxides changes from ionic to covalent across Period 3. Electronegativities: Na 0.93, S 2.58, O 3.44.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The electronegativity of the elements increases across the period, so the difference with oxygen decreases.",
+      "marks": 1
+     },
+     {
+      "text": "Na-O: 3.44 - 0.93 = 2.51, which is greater than 1.8, so Na₂O is ionic.",
+      "marks": 1
+     },
+     {
+      "text": "S-O: 3.44 - 2.58 = 0.86, which is between 0.4 and 1.8, so the bonds are polar covalent.",
+      "marks": 1
+     },
+     {
+      "text": "As the ionic character falls, the oxides change from basic to acidic.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The electronegativity of the elements increases across the period, so the difference with oxygen decreases.",
+   "Na-O: 3.44 - 0.93 = 2.51, which is greater than 1.8, so Na₂O is ionic.",
+   "S-O: 3.44 - 2.58 = 0.86, which is between 0.4 and 1.8, so the bonds are polar covalent.",
+   "As the ionic character falls, the oxides change from basic to acidic."
+  ],
+  "pages": [
+   221,
+   223
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.221, 223",
+  "confidence": "medium",
+  "confidence_note": "The electronegativity of sulphur (2.58) is a standard value; the page gives the rule and the other values.",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-021",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Type of bonding from properties",
+  "slo_id": "C-11-C-15",
+  "slo": "Suggest the types of chemical bonding present in the chlorides and oxides from observations of their chemical and physical properties",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Substances X and Y are chlorides. Suggest the type of bonding in each and support it with two observations. Which one gives fumes of HCl with water?",
+  "table": [
+   [
+    "Property",
+    "X",
+    "Y"
+   ],
+   [
+    "Melting point / °C",
+    "714",
+    "-70"
+   ],
+   [
+    "Conducts when molten",
+    "yes",
+    "no"
+   ],
+   [
+    "With water",
+    "dissolves, neutral",
+    "violent reaction, acidic"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "X is ionic and Y is covalent.",
+      "marks": 1
+     },
+     {
+      "text": "X has a high melting point, because of strong forces between ions, while Y has a very low one.",
+      "marks": 1
+     },
+     {
+      "text": "X conducts when molten because its ions can move; Y has no ions.",
+      "marks": 1
+     },
+     {
+      "text": "Y gives fumes of HCl.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "X is ionic and Y is covalent.",
+   "X has a high melting point, because of strong forces between ions, while Y has a very low one.",
+   "X conducts when molten because its ions can move; Y has no ions.",
+   "Y gives fumes of HCl."
+  ],
+  "pages": [
+   223,
+   224
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.223, 224",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-022",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Predicting properties in a group",
+  "slo_id": "C-11-C-16",
+  "slo": "Predict the characteristic properties of an element in a given group by using knowledge of chemical periodicity",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Rubidium is below potassium in Group 1. Predict (i) its valence shell configuration (ii) the formula of its chloride (iii) its reaction with water compared with that of potassium (iv) the nature of its hydroxide.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) 5s¹",
+      "marks": 1
+     },
+     {
+      "text": "(ii) RbCl",
+      "marks": 1
+     },
+     {
+      "text": "(iii) More violent, because its ionization energy is lower; hydrogen is given off.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) RbOH is a strong base.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) 5s¹",
+   "(ii) RbCl",
+   "(iii) More violent, because its ionization energy is lower; hydrogen is given off.",
+   "(iv) RbOH is a strong base."
+  ],
+  "pages": [
+   216,
+   217,
+   221,
+   222
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.216, 217, 221, 222",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-023",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Identification of unknown elements",
+  "slo_id": "C-11-C-17",
+  "slo": "Deduce the nature, possible position in the Periodic Table and identity of unknown elements from given information about physical and chemical properties",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "An element E of Period 3 is a solid that burns with an intense white flame to give a white solid EO. It reacts slowly with cold water but readily with steam. Deduce (i) the group (ii) the valence configuration (iii) the identity of E (iv) the nature of EO, with a reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Group 2, because the formula EO shows an oxidation number of +2.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 3s²",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Magnesium",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Basic, because it is the ionic oxide of a metal and gives a hydroxide with water.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Group 2, because the formula EO shows an oxidation number of +2.",
+   "(ii) 3s²",
+   "(iii) Magnesium",
+   "(iv) Basic, because it is the ionic oxide of a metal and gives a hydroxide with water."
+  ],
+  "pages": [
+   222,
+   223,
+   224,
+   225
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.222, 223, 224, 225",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-024",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Identification of unknown elements",
+  "slo_id": "C-11-C-17",
+  "slo": "Deduce the nature, possible position in the Periodic Table and identity of unknown elements from given information about physical and chemical properties",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "An element Q exists as diatomic molecules, forms a salt NaQ with sodium and is a reddish brown liquid. Deduce its group, its number of valence electrons and its name. Write the formula of its compound with hydrogen.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Group 17, because it forms NaQ and diatomic molecules.",
+      "marks": 1
+     },
+     {
+      "text": "7 valence electrons",
+      "marks": 1
+     },
+     {
+      "text": "Bromine",
+      "marks": 1
+     },
+     {
+      "text": "HBr",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Group 17, because it forms NaQ and diatomic molecules.",
+   "7 valence electrons",
+   "Bromine",
+   "HBr"
+  ],
+  "pages": [
+   221,
+   223,
+   224,
+   225
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.221, 223, 224, 225",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH10-025",
+  "chapter": 10,
+  "chapter_title": "Periodic Table",
+  "topic": "Trends in Groups 1 and 17",
+  "slo_id": "C-11-C-18",
+  "slo": "Explain the trends in the ionization energies and electron affinities of the Group 1 and Group 17 elements",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How do the ionization energy of Group 1 and the electron affinity of Group 17 change down the group? Explain. Why is the electron affinity of fluorine less than that of chlorine?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Both decrease down the group.",
+      "marks": 1
+     },
+     {
+      "text": "The atomic radius and the shielding effect increase, so the attraction of the nucleus for the valence or incoming electron becomes weaker.",
+      "marks": 1
+     },
+     {
+      "text": "The fluorine atom is very small.",
+      "marks": 1
+     },
+     {
+      "text": "The incoming electron is therefore repelled by the electrons already present.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Both decrease down the group.",
+   "The atomic radius and the shielding effect increase, so the attraction of the nucleus for the valence or incoming electron becomes weaker.",
+   "The fluorine atom is very small.",
+   "The incoming electron is therefore repelled by the electrons already present."
+  ],
+  "pages": [
+   224
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.224",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

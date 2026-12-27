@@ -1,0 +1,914 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH18-001",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Preparation of alcohols",
+  "slo_id": "C-11-E-34",
+  "slo": "Reactions, reagents and conditions by which alcohols are produced (hydration, cold KMnO₄ to diol, NaOH(aq), NaBH₄/LiAlH₄, ester hydrolysis); combustion",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State the reagent and conditions to make an alcohol from (i) ethene by hydration (ii) bromoethane (iii) ethanal (iv) ethyl ethanoate.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Steam with H₃PO₄ catalyst at 300 °C and 60-70 atm.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Heating with aqueous NaOH.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Reduction with NaBH₄ (or LiAlH₄).",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Heating with dilute acid or dilute alkali (hydrolysis).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Steam with H₃PO₄ catalyst at 300 °C and 60-70 atm.",
+   "(ii) Heating with aqueous NaOH.",
+   "(iii) Reduction with NaBH₄ (or LiAlH₄).",
+   "(iv) Heating with dilute acid or dilute alkali (hydrolysis)."
+  ],
+  "pages": [
+   350,
+   351
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.350, 351",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-002",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Preparation of alcohols",
+  "slo_id": "C-11-E-34",
+  "slo": "Reactions, reagents and conditions by which alcohols are produced (hydration, cold KMnO₄ to diol, NaOH(aq), NaBH₄/LiAlH₄, ester hydrolysis); combustion",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "(i) What forms when propene reacts with cold dilute KMnO₄? Give the structure, the name and the colour change. (ii) Why must LiAlH₄, and not NaBH₄, be used to reduce propanoic acid? Name the product.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) CH₃CH(OH)CH₂OH, propane-1,2-diol.",
+      "marks": 1
+     },
+     {
+      "text": "The purple colour of KMnO₄ disappears.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Carboxylic acids are not easily reduced, and LiAlH₄ is a stronger reducing agent than NaBH₄.",
+      "marks": 1
+     },
+     {
+      "text": "Propan-1-ol.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) CH₃CH(OH)CH₂OH, propane-1,2-diol.",
+   "The purple colour of KMnO₄ disappears.",
+   "(ii) Carboxylic acids are not easily reduced, and LiAlH₄ is a stronger reducing agent than NaBH₄.",
+   "Propan-1-ol."
+  ],
+  "pages": [
+   350,
+   351
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.350, 351",
+  "confidence": "medium",
+  "confidence_note": "On p.351 the book lists NaBH₄ too for acids, but p.369 says that only LiAlH₄ can reduce them; the second statement is followed.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-003",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Combustion of alcohols",
+  "slo_id": "C-11-E-34",
+  "slo": "Reactions, reagents and conditions by which alcohols are produced (hydration, cold KMnO₄ to diol, NaOH(aq), NaBH₄/LiAlH₄, ester hydrolysis); combustion",
+  "level": "Understanding",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write balanced equations for the complete combustion of ethanol and propan-1-ol. Why can alcohols be used as fuels? Name one advantage of ethanol as a fuel.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O",
+      "marks": 1
+     },
+     {
+      "text": "2C₃H₇OH + 9O₂ → 6CO₂ + 8H₂O",
+      "marks": 1
+     },
+     {
+      "text": "Their combustion gives out much heat, and they burn easily.",
+      "marks": 1
+     },
+     {
+      "text": "It reduces dependence on fossil fuels (or air pollution).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O",
+   "2C₃H₇OH + 9O₂ → 6CO₂ + 8H₂O",
+   "Their combustion gives out much heat, and they burn easily.",
+   "It reduces dependence on fossil fuels (or air pollution)."
+  ],
+  "pages": [
+   352
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.352",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-004",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Alcohols to halogenoalkanes",
+  "slo_id": "C-11-E-35",
+  "slo": "Describe substitution to halogenoalkanes, e.g. by reaction with HX or KBr with H2SO4 or H3PO4 ; or with PCl3 and heat; or with PCl5 ; or with SOCl2",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write equations for the conversion of ethanol into a halogenoalkane by (i) SOCl₂ (ii) PCl₃ (iii) HBr. (iv) Why is SOCl₂ preferred for a pure product?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) C₂H₅OH + SOCl₂ → C₂H₅Cl + SO₂ + HCl",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 3C₂H₅OH + PCl₃ → 3C₂H₅Cl + H₃PO₃",
+      "marks": 1
+     },
+     {
+      "text": "(iii) C₂H₅OH + HBr → C₂H₅Br + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "(iv) The other products, SO₂ and HCl, are gases and escape.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) C₂H₅OH + SOCl₂ → C₂H₅Cl + SO₂ + HCl",
+   "(ii) 3C₂H₅OH + PCl₃ → 3C₂H₅Cl + H₃PO₃",
+   "(iii) C₂H₅OH + HBr → C₂H₅Br + H₂O",
+   "(iv) The other products, SO₂ and HCl, are gases and escape."
+  ],
+  "pages": [
+   352,
+   353
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.352, 353",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-005",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Alcohols to halogenoalkanes",
+  "slo_id": "C-11-E-35",
+  "slo": "Describe substitution to halogenoalkanes, e.g. by reaction with HX or KBr with H2SO4 or H3PO4 ; or with PCl3 and heat; or with PCl5 ; or with SOCl2",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How can butan-1-ol be changed into 1-bromobutane with KBr? Give the reagents and the equation. What type of reaction is it, and which group is replaced?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "KBr is heated with concentrated H₂SO₄ (or H₃PO₄) and the alcohol; HBr forms in the mixture.",
+      "marks": 1
+     },
+     {
+      "text": "C₄H₉OH + KBr + H₂SO₄ → C₄H₉Br + KHSO₄ + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "Nucleophilic substitution.",
+      "marks": 1
+     },
+     {
+      "text": "The -OH group is replaced by Br.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "KBr is heated with concentrated H₂SO₄ (or H₃PO₄) and the alcohol; HBr forms in the mixture.",
+   "C₄H₉OH + KBr + H₂SO₄ → C₄H₉Br + KHSO₄ + H₂O",
+   "Nucleophilic substitution.",
+   "The -OH group is replaced by Br."
+  ],
+  "pages": [
+   341,
+   353
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.341, 353",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-006",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Reaction with sodium",
+  "slo_id": "C-11-E-36",
+  "slo": "Describe the reaction of hydroxy organic compounds with Na(s)",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is seen when a small piece of sodium is added to ethanol? Write the equation and name the organic product. How would the reaction of sodium with water differ?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Bubbles of a colourless gas (hydrogen) are given off and the sodium slowly disappears.",
+      "marks": 1
+     },
+     {
+      "text": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂",
+      "marks": 1
+     },
+     {
+      "text": "Sodium ethoxide.",
+      "marks": 1
+     },
+     {
+      "text": "With water the reaction is much more violent.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Bubbles of a colourless gas (hydrogen) are given off and the sodium slowly disappears.",
+   "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂",
+   "Sodium ethoxide.",
+   "With water the reaction is much more violent."
+  ],
+  "pages": [
+   352
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.352",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-007",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Oxidation of primary alcohols",
+  "slo_id": "C-11-E-37",
+  "slo": "Oxidation of alcohols with K₂Cr₂O₇ or KMnO₄: distil to carbonyl, reflux to acid; tertiary not oxidised",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Propan-1-ol is oxidized with acidified K₂Cr₂O₇. How should the experiment be carried out to get (i) propanal and (ii) propanoic acid? What change of colour is seen?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) The aldehyde is distilled off as soon as it is formed; it has a lower boiling point than the alcohol.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) The mixture is heated under reflux with excess oxidizing agent.",
+      "marks": 1
+     },
+     {
+      "text": "The solution changes from orange to green.",
+      "marks": 1
+     },
+     {
+      "text": "Cr₂O₇²⁻ ions are reduced to Cr³⁺ ions.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) The aldehyde is distilled off as soon as it is formed; it has a lower boiling point than the alcohol.",
+   "(ii) The mixture is heated under reflux with excess oxidizing agent.",
+   "The solution changes from orange to green.",
+   "Cr₂O₇²⁻ ions are reduced to Cr³⁺ ions."
+  ],
+  "pages": [
+   354,
+   360
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.354, 360",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-008",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Oxidation of alcohols",
+  "slo_id": "C-11-E-37",
+  "slo": "Oxidation of alcohols with K₂Cr₂O₇ or KMnO₄: distil to carbonyl, reflux to acid; tertiary not oxidised",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Predict the organic product, if any, when acidified K₂Cr₂O₇ is warmed with (i) butan-2-ol (ii) 2-methylpropan-2-ol. Explain the difference.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Butanone, CH₃COCH₂CH₃.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) No oxidation; the solution stays orange.",
+      "marks": 1
+     },
+     {
+      "text": "In a secondary alcohol the carbon with -OH has one hydrogen atom, which can be removed.",
+      "marks": 1
+     },
+     {
+      "text": "In a tertiary alcohol this carbon has no hydrogen atom.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Butanone, CH₃COCH₂CH₃.",
+   "(ii) No oxidation; the solution stays orange.",
+   "In a secondary alcohol the carbon with -OH has one hydrogen atom, which can be removed.",
+   "In a tertiary alcohol this carbon has no hydrogen atom."
+  ],
+  "pages": [
+   354,
+   355
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.354, 355",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-009",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Dehydration of alcohols",
+  "slo_id": "C-11-E-38",
+  "slo": "Describe the dehydration of alcohols to alkenes by using a heated catalyst, e.g. Al2O3 or a concentrated acid",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the equation and conditions for the dehydration of ethanol to (i) ethene and (ii) diethyl ether. Name a solid catalyst that can be used for (i). What type of reaction is (i)?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) C₂H₅OH → CH₂=CH₂ + H₂O (concentrated H₂SO₄, 180 °C)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 2C₂H₅OH → C₂H₅OC₂H₅ + H₂O (concentrated H₂SO₄, 140 °C)",
+      "marks": 1
+     },
+     {
+      "text": "Heated aluminium oxide, Al₂O₃.",
+      "marks": 1
+     },
+     {
+      "text": "Elimination.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) C₂H₅OH → CH₂=CH₂ + H₂O (concentrated H₂SO₄, 180 °C)",
+   "(ii) 2C₂H₅OH → C₂H₅OC₂H₅ + H₂O (concentrated H₂SO₄, 140 °C)",
+   "Heated aluminium oxide, Al₂O₃.",
+   "Elimination."
+  ],
+  "pages": [
+   353,
+   354
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.353, 354",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-010",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Dehydration of alcohols",
+  "slo_id": "C-11-E-38",
+  "slo": "Describe the dehydration of alcohols to alkenes by using a heated catalyst, e.g. Al2O3 or a concentrated acid",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Propan-2-ol vapour is passed over hot Al₂O₃. What must be heated, and how can the gas be collected? Write the equation and give a test for the product.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Al₂O₃ is heated strongly and the vapour of the alcohol passes over it.",
+      "marks": 1
+     },
+     {
+      "text": "The gas is collected over water.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CH(OH)CH₃ → CH₃CH=CH₂ + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "The gas decolourizes bromine water.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Al₂O₃ is heated strongly and the vapour of the alcohol passes over it.",
+   "The gas is collected over water.",
+   "CH₃CH(OH)CH₃ → CH₃CH=CH₂ + H₂O",
+   "The gas decolourizes bromine water."
+  ],
+  "pages": [
+   324,
+   353,
+   354
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.324, 353, 354",
+  "confidence": "medium",
+  "confidence_note": "The way of collecting the gas is standard laboratory practice; the cited pages give only the reaction.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-011",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Formation of esters",
+  "slo_id": "C-11-E-39",
+  "slo": "Describe the formation of esters by reaction with carboxylic acids and concentrated H2SO4 or H3PO4 as catalyst as exemplified by ethanol",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the equation for the reaction of ethanol with propanoic acid. Name the ester and the catalyst. Why is a reversible arrow used?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃CH₂COOH + C₂H₅OH ⇌ CH₃CH₂COOC₂H₅ + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "Ethyl propanoate.",
+      "marks": 1
+     },
+     {
+      "text": "Concentrated H₂SO₄ (or H₃PO₄).",
+      "marks": 1
+     },
+     {
+      "text": "The water that forms can hydrolyse the ester back to the acid and the alcohol.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃CH₂COOH + C₂H₅OH ⇌ CH₃CH₂COOC₂H₅ + H₂O",
+   "Ethyl propanoate.",
+   "Concentrated H₂SO₄ (or H₃PO₄).",
+   "The water that forms can hydrolyse the ester back to the acid and the alcohol."
+  ],
+  "pages": [
+   306,
+   354
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.306, 354",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-012",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Classification of alcohols",
+  "slo_id": "C-11-E-40",
+  "slo": "Classify alcohols as primary, secondary and tertiary alcohols, to include examples with more than one alcohol group",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Classify as primary, secondary or tertiary: (i) CH₃CH₂CH(OH)CH₂CH₃ (ii) (CH₃)₂CHCH₂OH (iii) 2-methylbutan-2-ol. (iv) How are the -OH groups of propane-1,2-diol classified?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Secondary",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Primary",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Tertiary",
+      "marks": 1
+     },
+     {
+      "text": "(iv) One -OH is primary (on carbon 1) and the other is secondary (on carbon 2).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Secondary",
+   "(ii) Primary",
+   "(iii) Tertiary",
+   "(iv) One -OH is primary (on carbon 1) and the other is secondary (on carbon 2)."
+  ],
+  "pages": [
+   350
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.350",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-013",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Classification of alcohols",
+  "slo_id": "C-11-E-40",
+  "slo": "Classify alcohols as primary, secondary and tertiary alcohols, to include examples with more than one alcohol group",
+  "level": "Knowledge",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between monohydric and polyhydric alcohols with one example of each. How does a primary alcohol differ from a secondary one?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Monohydric: one -OH group in the molecule, e.g. ethanol.",
+      "marks": 1
+     },
+     {
+      "text": "Polyhydric: two or more -OH groups, e.g. ethane-1,2-diol or propane-1,2,3-triol.",
+      "marks": 1
+     },
+     {
+      "text": "Primary: the carbon with -OH is attached to only one alkyl group (or none).",
+      "marks": 1
+     },
+     {
+      "text": "Secondary: the carbon with -OH is attached to two alkyl groups.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Monohydric: one -OH group in the molecule, e.g. ethanol.",
+   "Polyhydric: two or more -OH groups, e.g. ethane-1,2-diol or propane-1,2,3-triol.",
+   "Primary: the carbon with -OH is attached to only one alkyl group (or none).",
+   "Secondary: the carbon with -OH is attached to two alkyl groups."
+  ],
+  "pages": [
+   350
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.350",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-014",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Tests to distinguish alcohols",
+  "slo_id": "C-11-E-41",
+  "slo": "State characteristic distinguishing reactions, e.g. mild oxidation with acidified K2Cr2O7 , colour change from orange to green",
+  "level": "Application",
+  "task": "test",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Describe how acidified K₂Cr₂O₇ can separate a tertiary alcohol from a primary one. How can the products then show whether an alcohol was primary or secondary?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The primary alcohol changes the orange solution to green on warming.",
+      "marks": 1
+     },
+     {
+      "text": "The tertiary alcohol gives no change of colour.",
+      "marks": 1
+     },
+     {
+      "text": "The product is distilled off and warmed with Fehling's solution (or Tollens' reagent).",
+      "marks": 1
+     },
+     {
+      "text": "An aldehyde (from a primary alcohol) gives a red precipitate (or silver mirror); a ketone (from a secondary alcohol) does not.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The primary alcohol changes the orange solution to green on warming.",
+   "The tertiary alcohol gives no change of colour.",
+   "The product is distilled off and warmed with Fehling's solution (or Tollens' reagent).",
+   "An aldehyde (from a primary alcohol) gives a red precipitate (or silver mirror); a ketone (from a secondary alcohol) does not."
+  ],
+  "pages": [
+   354,
+   355
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.354, 355",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-015",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Iodoform reaction",
+  "slo_id": "C-11-E-42",
+  "slo": "Deduce the presence of a CH3CH(OH)- group in an alcohol from its reaction with alkaline I2(aq) to form a yellow precipitate of tri-iodomethane and an ion, RCO2-",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Which structural group in an alcohol is shown by the iodoform test? State the reagents and the observation. Which of these give the test: methanol, propan-2-ol, propan-1-ol, butan-2-ol?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The CH₃CH(OH)- group.",
+      "marks": 1
+     },
+     {
+      "text": "Iodine with NaOH solution and warming; a yellow precipitate of CHI₃.",
+      "marks": 1
+     },
+     {
+      "text": "Propan-2-ol and butan-2-ol give the test.",
+      "marks": 1
+     },
+     {
+      "text": "Methanol and propan-1-ol do not, because they lack this group.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The CH₃CH(OH)- group.",
+   "Iodine with NaOH solution and warming; a yellow precipitate of CHI₃.",
+   "Propan-2-ol and butan-2-ol give the test.",
+   "Methanol and propan-1-ol do not, because they lack this group."
+  ],
+  "pages": [
+   355
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.355",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-016",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Iodoform reaction",
+  "slo_id": "C-11-E-42",
+  "slo": "Deduce the presence of a CH3CH(OH)- group in an alcohol from its reaction with alkaline I2(aq) to form a yellow precipitate of tri-iodomethane and an ion, RCO2-",
+  "level": "Application",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Butan-2-ol is warmed with iodine and NaOH. Write the balanced equation and name both carbon-containing products. Why does the yellow solid have one carbon atom less than expected for the chain?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃CH(OH)C₂H₅ + 4I₂ + 6NaOH → CHI₃ + C₂H₅COONa + 5NaI + 5H₂O",
+      "marks": 1
+     },
+     {
+      "text": "Tri-iodomethane (iodoform) and sodium propanoate.",
+      "marks": 1
+     },
+     {
+      "text": "The CH₃ group next to the C-OH carbon is separated from the chain as CHI₃.",
+      "marks": 1
+     },
+     {
+      "text": "The other three carbon atoms remain in the carboxylate ion.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃CH(OH)C₂H₅ + 4I₂ + 6NaOH → CHI₃ + C₂H₅COONa + 5NaI + 5H₂O",
+   "Tri-iodomethane (iodoform) and sodium propanoate.",
+   "The CH₃ group next to the C-OH carbon is separated from the chain as CHI₃.",
+   "The other three carbon atoms remain in the carboxylate ion."
+  ],
+  "pages": [
+   355
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.355",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH18-017",
+  "chapter": 18,
+  "chapter_title": "Alcohols",
+  "topic": "Acidity of alcohols",
+  "slo_id": "C-11-E-43",
+  "slo": "Explain the acidity of alcohols compared with water",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why is ethanol a weaker acid than water? What does the reaction with sodium show about ethanol? How would another alkyl group on the same carbon change the acidity?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The alkyl group releases electrons, so the O-H bond in ethanol is less polar than in water and H⁺ is lost less easily.",
+      "marks": 1
+     },
+     {
+      "text": "The C₂H₅O⁻ ion is also less stable because its negative charge is increased.",
+      "marks": 1
+     },
+     {
+      "text": "It shows that ethanol is a (very weak) acid, because sodium replaces its hydrogen and H₂ is given off.",
+      "marks": 1
+     },
+     {
+      "text": "The acidity would decrease further.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The alkyl group releases electrons, so the O-H bond in ethanol is less polar than in water and H⁺ is lost less easily.",
+   "The C₂H₅O⁻ ion is also less stable because its negative charge is increased.",
+   "It shows that ethanol is a (very weak) acid, because sodium replaces its hydrogen and H₂ is given off.",
+   "The acidity would decrease further."
+  ],
+  "pages": [
+   352
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.352",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

@@ -1,0 +1,1243 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH06-001",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Archimedes' principle",
+  "slo_id": "P-11-B-33",
+  "slo": "Justify and use Archimedes' principle of flotation",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A solid cylinder of height h and cross-sectional area A is fully dipped in a liquid of density ρ. Use the pressures on its two ends to show that the upthrust is equal to the weight of the liquid displaced.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "If the top and bottom are at depths h₁ and h₂, the pressures are P₁ = ρgh₁ and P₂ = ρgh₂.",
+      "marks": 1
+     },
+     {
+      "text": "The forces are F₁ = ρgh₁A downward and F₂ = ρgh₂A upward.",
+      "marks": 1
+     },
+     {
+      "text": "Upthrust = F₂ - F₁ = ρgA(h₂ - h₁) = ρgAh = ρgV.",
+      "marks": 1
+     },
+     {
+      "text": "V is the volume of the liquid displaced, so ρgV is the weight of the displaced liquid.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "If the top and bottom are at depths h₁ and h₂, the pressures are P₁ = ρgh₁ and P₂ = ρgh₂.",
+   "The forces are F₁ = ρgh₁A downward and F₂ = ρgh₂A upward.",
+   "Upthrust = F₂ - F₁ = ρgA(h₂ - h₁) = ρgAh = ρgV.",
+   "V is the volume of the liquid displaced, so ρgV is the weight of the displaced liquid."
+  ],
+  "pages": [
+   90
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.90",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-002",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Archimedes' principle",
+  "slo_id": "P-11-B-33",
+  "slo": "Justify and use Archimedes' principle of flotation",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A stone weighs 30 N in air and 20 N when fully dipped in water. Find the upthrust and the volume of the stone. Why does it sink? (density of water = 1000 kg m⁻³, g = 9.8 m s⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Upthrust = loss of weight = 30 - 20 = 10 N.",
+      "marks": 1
+     },
+     {
+      "text": "Upthrust = ρgV, so V = 10/(1000 × 9.8).",
+      "marks": 1
+     },
+     {
+      "text": "V = 1.02 × 10⁻³ m³.",
+      "marks": 1
+     },
+     {
+      "text": "It sinks because its weight (30 N) is greater than the upthrust (10 N).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Upthrust = loss of weight = 30 - 20 = 10 N.",
+   "Upthrust = ρgV, so V = 10/(1000 × 9.8).",
+   "V = 1.02 × 10⁻³ m³.",
+   "It sinks because its weight (30 N) is greater than the upthrust (10 N)."
+  ],
+  "pages": [
+   90,
+   91
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.90, 91",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-003",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Flotation",
+  "slo_id": "P-11-B-33",
+  "slo": "Justify and use Archimedes' principle of flotation",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A raft of mass 300 kg floats on fresh water. What volume of it is under water? What extra load will make the under-water volume 0.50 m³? (density of water = 1000 kg m⁻³)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For floating, upthrust = weight: ρgV = mg, so V = m/ρ = 300/1000.",
+      "marks": 1
+     },
+     {
+      "text": "V = 0.30 m³.",
+      "marks": 1
+     },
+     {
+      "text": "With 0.50 m³ under water, the total mass supported = 1000 × 0.50 = 500 kg.",
+      "marks": 1
+     },
+     {
+      "text": "Extra load = 500 - 300 = 200 kg.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For floating, upthrust = weight: ρgV = mg, so V = m/ρ = 300/1000.",
+   "V = 0.30 m³.",
+   "With 0.50 m³ under water, the total mass supported = 1000 × 0.50 = 500 kg.",
+   "Extra load = 500 - 300 = 200 kg."
+  ],
+  "pages": [
+   90,
+   91
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.90, 91",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-004",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Floating of ships",
+  "slo_id": "P-11-B-34",
+  "slo": "Justify how ships are engineered to float in the sea",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An iron nail sinks, but a ship made of steel floats. Explain. Describe one feature that keeps a ship from overturning.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The nail displaces only a small volume of water, whose weight is less than the weight of the nail, so it sinks.",
+      "marks": 1
+     },
+     {
+      "text": "The hull of a ship is hollow and wide, so it displaces a weight of water equal to the ship's own weight: ρgV = W.",
+      "marks": 1
+     },
+     {
+      "text": "Stability: the weight is kept low in the ship.",
+      "marks": 1
+     },
+     {
+      "text": "This is done with ballast tanks (or a stable hull shape), which resist overturning.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The nail displaces only a small volume of water, whose weight is less than the weight of the nail, so it sinks.",
+   "The hull of a ship is hollow and wide, so it displaces a weight of water equal to the ship's own weight: ρgV = W.",
+   "Stability: the weight is kept low in the ship.",
+   "This is done with ballast tanks (or a stable hull shape), which resist overturning."
+  ],
+  "pages": [
+   90,
+   91
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.90, 91",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-005",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Floating of ships",
+  "slo_id": "P-11-B-34",
+  "slo": "Justify how ships are engineered to float in the sea",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A ship is loaded with cargo at a port. What happens to the depth of its hull under water, and why? How does a submarine use the same principle to sink and to rise?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The hull goes deeper into the water.",
+      "marks": 1
+     },
+     {
+      "text": "The total weight has increased, so more water must be displaced until the upthrust again equals the weight.",
+      "marks": 1
+     },
+     {
+      "text": "A submarine sinks when its tanks are filled with sea water, because its weight becomes greater than the upthrust.",
+      "marks": 1
+     },
+     {
+      "text": "It rises when the water is pushed out of the tanks, because its weight becomes less than the upthrust.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The hull goes deeper into the water.",
+   "The total weight has increased, so more water must be displaced until the upthrust again equals the weight.",
+   "A submarine sinks when its tanks are filled with sea water, because its weight becomes greater than the upthrust.",
+   "It rises when the water is pushed out of the tanks, because its weight becomes less than the upthrust."
+  ],
+  "pages": [
+   90,
+   91
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.90, 91",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-006",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Ideal fluid",
+  "slo_id": "P-11-B-35",
+  "slo": "Define and apply steady, incompressible and non-viscous flow for an ideal fluid",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain the terms steady (laminar) flow, incompressible flow, and non-viscous flow. How does a real fluid differ from an ideal one?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Steady or laminar flow: every particle passing a point follows the same smooth path (streamline) with the same velocity as the particle before it.",
+      "marks": 1
+     },
+     {
+      "text": "Incompressible flow: the density of the fluid stays constant.",
+      "marks": 1
+     },
+     {
+      "text": "Non-viscous flow: there is no internal friction between the layers of the fluid.",
+      "marks": 1
+     },
+     {
+      "text": "A real fluid always has some viscosity, so it faces friction as it flows; an ideal fluid has zero viscosity.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Steady or laminar flow: every particle passing a point follows the same smooth path (streamline) with the same velocity as the particle before it.",
+   "Incompressible flow: the density of the fluid stays constant.",
+   "Non-viscous flow: there is no internal friction between the layers of the fluid.",
+   "A real fluid always has some viscosity, so it faces friction as it flows; an ideal fluid has zero viscosity."
+  ],
+  "pages": [
+   95,
+   96
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.95, 96",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-007",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Streamline and turbulent flow",
+  "slo_id": "P-11-B-35",
+  "slo": "Define and apply steady, incompressible and non-viscous flow for an ideal fluid",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Smoke from an incense stick rises first in a smooth thread and then breaks into curls. Name the two types of flow, and compare them on two points. What causes the change?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The smooth part is streamline (laminar) flow and the curled part is turbulent flow.",
+      "marks": 1
+     },
+     {
+      "text": "In streamline flow, particles follow the same smooth path and streamlines do not cross. In turbulent flow, the motion is irregular with small whirlpools.",
+      "marks": 1
+     },
+     {
+      "text": "In streamline flow the velocity at a point stays the same. In turbulent flow it changes unpredictably.",
+      "marks": 1
+     },
+     {
+      "text": "The flow becomes turbulent when the speed rises above a certain critical speed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The smooth part is streamline (laminar) flow and the curled part is turbulent flow.",
+   "In streamline flow, particles follow the same smooth path and streamlines do not cross. In turbulent flow, the motion is irregular with small whirlpools.",
+   "In streamline flow the velocity at a point stays the same. In turbulent flow it changes unpredictably.",
+   "The flow becomes turbulent when the speed rises above a certain critical speed."
+  ],
+  "pages": [
+   95
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.95",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-008",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Equation of continuity",
+  "slo_id": "P-11-B-36",
+  "slo": "Use the equation of continuity to solve problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Water flows at 1.5 m s⁻¹ in a pipe of radius 2.0 cm. The pipe narrows to a radius of 1.0 cm. Find the speed of water in the narrow part and the volume flowing per second.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Equation of continuity: A₁v₁ = A₂v₂, so r₁²v₁ = r₂²v₂.",
+      "marks": 1
+     },
+     {
+      "text": "v₂ = (2.0/1.0)² × 1.5 = 6.0 m s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Flow rate = A₁v₁ = π(0.020)² × 1.5.",
+      "marks": 1
+     },
+     {
+      "text": "Flow rate = 1.9 × 10⁻³ m³ s⁻¹.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Equation of continuity: A₁v₁ = A₂v₂, so r₁²v₁ = r₂²v₂.",
+   "v₂ = (2.0/1.0)² × 1.5 = 6.0 m s⁻¹.",
+   "Flow rate = A₁v₁ = π(0.020)² × 1.5.",
+   "Flow rate = 1.9 × 10⁻³ m³ s⁻¹."
+  ],
+  "pages": [
+   97,
+   98
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.97, 98",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-009",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Equation of continuity",
+  "slo_id": "P-11-B-36",
+  "slo": "Use the equation of continuity to solve problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A main pipe of cross-sectional area 60 cm² carries water at 0.80 m s⁻¹ and branches into 4 equal pipes of area 10 cm² each. Calculate the speed in each branch. Is it more or less than in the main pipe, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The flow rate in the main pipe equals the total in the branches: A₁v₁ = 4A₂v₂.",
+      "marks": 1
+     },
+     {
+      "text": "60 × 0.80 = 4 × 10 × v₂.",
+      "marks": 1
+     },
+     {
+      "text": "v₂ = 1.2 m s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "It is more, because the total area of the branches (40 cm²) is less than the area of the main pipe.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The flow rate in the main pipe equals the total in the branches: A₁v₁ = 4A₂v₂.",
+   "60 × 0.80 = 4 × 10 × v₂.",
+   "v₂ = 1.2 m s⁻¹.",
+   "It is more, because the total area of the branches (40 cm²) is less than the area of the main pipe."
+  ],
+  "pages": [
+   97,
+   98
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.97, 98",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-010",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Squeezing a rubber pipe",
+  "slo_id": "P-11-B-37",
+  "slo": "Explain that squeezing the end of a rubber pipe increases the flow velocity",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A gardener squeezes the end of a rubber pipe to throw water farther. Explain why this works. If the area of the opening becomes one third, how does the speed change?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Water is incompressible, so the same volume must pass every second through each section: Av = constant.",
+      "marks": 1
+     },
+     {
+      "text": "Squeezing makes the area smaller, so the water comes out faster and travels farther.",
+      "marks": 1
+     },
+     {
+      "text": "v is inversely proportional to A.",
+      "marks": 1
+     },
+     {
+      "text": "So with one third of the area the speed becomes three times.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Water is incompressible, so the same volume must pass every second through each section: Av = constant.",
+   "Squeezing makes the area smaller, so the water comes out faster and travels farther.",
+   "v is inversely proportional to A.",
+   "So with one third of the area the speed becomes three times."
+  ],
+  "pages": [
+   98
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.98",
+  "confidence": "medium",
+  "confidence_note": "The factor three assumes that the flow rate stays the same, as the equation of continuity does.",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-011",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Continuity and conservation of mass",
+  "slo_id": "P-11-B-38",
+  "slo": "Justify that continuity is a form of conservation of mass",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Show that the equation of continuity A₁v₁ = A₂v₂ is a form of the law of conservation of mass.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Mass entering in time Δt at the first end: Δm₁ = ρ₁A₁v₁Δt.",
+      "marks": 1
+     },
+     {
+      "text": "Mass leaving in the same time at the second end: Δm₂ = ρ₂A₂v₂Δt.",
+      "marks": 1
+     },
+     {
+      "text": "No fluid is added or lost in steady flow, so by conservation of mass Δm₁ = Δm₂, that is ρ₁A₁v₁ = ρ₂A₂v₂.",
+      "marks": 1
+     },
+     {
+      "text": "For an incompressible fluid ρ₁ = ρ₂, so A₁v₁ = A₂v₂.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Mass entering in time Δt at the first end: Δm₁ = ρ₁A₁v₁Δt.",
+   "Mass leaving in the same time at the second end: Δm₂ = ρ₂A₂v₂Δt.",
+   "No fluid is added or lost in steady flow, so by conservation of mass Δm₁ = Δm₂, that is ρ₁A₁v₁ = ρ₂A₂v₂.",
+   "For an incompressible fluid ρ₁ = ρ₂, so A₁v₁ = A₂v₂."
+  ],
+  "pages": [
+   96,
+   97
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.96, 97",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-012",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Bernoulli's equation",
+  "slo_id": "P-11-B-40",
+  "slo": "Explain and apply Bernoulli's equation for horizontal and vertical fluid flow",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Water flows in a horizontal pipe. At a wide section the pressure is 1.50 × 10⁵ Pa and the speed is 2.0 m s⁻¹. Find the pressure at a narrow section where the speed is 6.0 m s⁻¹. (density of water = 1000 kg m⁻³)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For a horizontal pipe, P₁ + ½ρv₁² = P₂ + ½ρv₂².",
+      "marks": 1
+     },
+     {
+      "text": "P₂ = P₁ - ½ρ(v₂² - v₁²) = 1.50 × 10⁵ - ½(1000)(36 - 4).",
+      "marks": 1
+     },
+     {
+      "text": "P₂ = 1.50 × 10⁵ - 1.6 × 10⁴.",
+      "marks": 1
+     },
+     {
+      "text": "P₂ = 1.34 × 10⁵ Pa. The pressure is lower where the speed is higher.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For a horizontal pipe, P₁ + ½ρv₁² = P₂ + ½ρv₂².",
+   "P₂ = P₁ - ½ρ(v₂² - v₁²) = 1.50 × 10⁵ - ½(1000)(36 - 4).",
+   "P₂ = 1.50 × 10⁵ - 1.6 × 10⁴.",
+   "P₂ = 1.34 × 10⁵ Pa. The pressure is lower where the speed is higher."
+  ],
+  "pages": [
+   100,
+   101,
+   105
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.100, 101, 105",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-013",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Bernoulli's equation",
+  "slo_id": "P-11-B-40",
+  "slo": "Explain and apply Bernoulli's equation for horizontal and vertical fluid flow",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A small hole is made in the side of an open tank, 5.0 m below the water surface. Use Bernoulli's equation to find the speed of the water coming out. (g = 9.8 m s⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Bernoulli's equation between the surface and the hole: P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂.",
+      "marks": 1
+     },
+     {
+      "text": "Both points are at atmospheric pressure (P₁ = P₂), and the surface speed v₁ is almost zero.",
+      "marks": 1
+     },
+     {
+      "text": "So v₂ = √(2g(h₁ - h₂)) = √(2 × 9.8 × 5.0).",
+      "marks": 1
+     },
+     {
+      "text": "v₂ = 9.9 m s⁻¹.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Bernoulli's equation between the surface and the hole: P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂.",
+   "Both points are at atmospheric pressure (P₁ = P₂), and the surface speed v₁ is almost zero.",
+   "So v₂ = √(2g(h₁ - h₂)) = √(2 × 9.8 × 5.0).",
+   "v₂ = 9.9 m s⁻¹."
+  ],
+  "pages": [
+   100,
+   101,
+   102
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.100, 101, 102",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-014",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Bernoulli's equation",
+  "slo_id": "P-11-B-40",
+  "slo": "Explain and apply Bernoulli's equation for horizontal and vertical fluid flow",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State Bernoulli's equation in words and in symbols. What happens to the pressure when water flows up through a vertical pipe of uniform width? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For steady flow of an ideal fluid, the sum of the pressure, the kinetic energy per unit volume and the potential energy per unit volume is constant.",
+      "marks": 1
+     },
+     {
+      "text": "P + ½ρv² + ρgh = constant.",
+      "marks": 1
+     },
+     {
+      "text": "In a uniform pipe the speed is the same everywhere, by the equation of continuity, so ½ρv² does not change.",
+      "marks": 1
+     },
+     {
+      "text": "As the height h increases, ρgh increases, so the pressure P decreases by the same amount.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For steady flow of an ideal fluid, the sum of the pressure, the kinetic energy per unit volume and the potential energy per unit volume is constant.",
+   "P + ½ρv² + ρgh = constant.",
+   "In a uniform pipe the speed is the same everywhere, by the equation of continuity, so ½ρv² does not change.",
+   "As the height h increases, ρgh increases, so the pressure P decreases by the same amount."
+  ],
+  "pages": [
+   99,
+   100,
+   101
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.99, 100, 101",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-015",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Viscosity of real fluids",
+  "slo_id": "P-11-B-41",
+  "slo": "Explain why real fluids are viscous fluids",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is viscosity? Why are all real fluids called viscous fluids?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Viscosity is the resistance that the layers of a fluid offer to its flow.",
+      "marks": 1
+     },
+     {
+      "text": "Its size is given by the coefficient of viscosity η, in N s m⁻² (Pa s).",
+      "marks": 1
+     },
+     {
+      "text": "In every real fluid there is internal friction between neighbouring layers moving at different speeds.",
+      "marks": 1
+     },
+     {
+      "text": "So some opposing force always acts: small in water and air, large in honey. Only the ideal fluid has zero viscosity.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Viscosity is the resistance that the layers of a fluid offer to its flow.",
+   "Its size is given by the coefficient of viscosity η, in N s m⁻² (Pa s).",
+   "In every real fluid there is internal friction between neighbouring layers moving at different speeds.",
+   "So some opposing force always acts: small in water and air, large in honey. Only the ideal fluid has zero viscosity."
+  ],
+  "pages": [
+   91,
+   92,
+   96
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.91, 92, 96",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-016",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Viscosity of real fluids",
+  "slo_id": "P-11-B-41",
+  "slo": "Explain why real fluids are viscous fluids",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Honey drains from a cup much more slowly than water. Why? What happens to the viscosity of a liquid and of a gas when it is heated?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Honey has a much larger coefficient of viscosity than water.",
+      "marks": 1
+     },
+     {
+      "text": "Its layers offer more resistance to sliding over each other, so it flows slowly.",
+      "marks": 1
+     },
+     {
+      "text": "In most liquids the viscosity decreases when the temperature rises.",
+      "marks": 1
+     },
+     {
+      "text": "In most gases the viscosity increases when the temperature rises.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Honey has a much larger coefficient of viscosity than water.",
+   "Its layers offer more resistance to sliding over each other, so it flows slowly.",
+   "In most liquids the viscosity decreases when the temperature rises.",
+   "In most gases the viscosity increases when the temperature rises."
+  ],
+  "pages": [
+   91,
+   92
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.91, 92",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-017",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Drag and terminal velocity",
+  "slo_id": "P-11-B-42",
+  "slo": "Describe how viscous forces cause a retarding force on an object moving through a fluid",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A small ball is dropped into a tall jar of oil. Describe how the viscous force changes its motion until it falls with constant velocity.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At the start only the weight acts strongly (drag is zero at zero speed), so the ball accelerates downward.",
+      "marks": 1
+     },
+     {
+      "text": "As its speed increases, the viscous drag, which acts upward, also increases: F = 6πηrv.",
+      "marks": 1
+     },
+     {
+      "text": "So the net force (weight minus drag) and the acceleration decrease.",
+      "marks": 1
+     },
+     {
+      "text": "When the drag equals the weight, the net force is zero and the ball falls with constant (terminal) velocity.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At the start only the weight acts strongly (drag is zero at zero speed), so the ball accelerates downward.",
+   "As its speed increases, the viscous drag, which acts upward, also increases: F = 6πηrv.",
+   "So the net force (weight minus drag) and the acceleration decrease.",
+   "When the drag equals the weight, the net force is zero and the ball falls with constant (terminal) velocity."
+  ],
+  "pages": [
+   93
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.93",
+  "confidence": "medium",
+  "confidence_note": "The upthrust of the oil is neglected, as in the book's account of a raindrop.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-018",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Stokes' law",
+  "slo_id": "P-11-B-42",
+  "slo": "Describe how viscous forces cause a retarding force on an object moving through a fluid",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A ball bearing of radius 1.0 mm falls through glycerine of viscosity 0.80 kg m⁻¹ s⁻¹ at 0.020 m s⁻¹. Find the viscous drag on it. What would the drag be at twice the speed?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Stokes' law: F = 6πηrv.",
+      "marks": 1
+     },
+     {
+      "text": "F = 6(3.14)(0.80)(1.0 × 10⁻³)(0.020).",
+      "marks": 1
+     },
+     {
+      "text": "F = 3.0 × 10⁻⁴ N.",
+      "marks": 1
+     },
+     {
+      "text": "F is proportional to v, so at twice the speed the drag is 6.0 × 10⁻⁴ N.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Stokes' law: F = 6πηrv.",
+   "F = 6(3.14)(0.80)(1.0 × 10⁻³)(0.020).",
+   "F = 3.0 × 10⁻⁴ N.",
+   "F is proportional to v, so at twice the speed the drag is 6.0 × 10⁻⁴ N."
+  ],
+  "pages": [
+   92,
+   93,
+   94
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.92, 93, 94",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-019",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Drag and terminal velocity",
+  "slo_id": "P-11-B-42",
+  "slo": "Describe how viscous forces cause a retarding force on an object moving through a fluid",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why does a paratrooper slow down on opening the parachute, and why does the paratrooper then come down at a small steady speed?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The open parachute has a large surface area, so the drag force becomes greater than the weight.",
+      "marks": 1
+     },
+     {
+      "text": "The net force is upward, opposite to the motion, so the paratrooper decelerates.",
+      "marks": 1
+     },
+     {
+      "text": "As the speed falls, the drag also becomes smaller.",
+      "marks": 1
+     },
+     {
+      "text": "When the drag is again equal to the weight, the net force is zero and the paratrooper falls at a new, much smaller terminal speed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The open parachute has a large surface area, so the drag force becomes greater than the weight.",
+   "The net force is upward, opposite to the motion, so the paratrooper decelerates.",
+   "As the speed falls, the drag also becomes smaller.",
+   "When the drag is again equal to the weight, the net force is zero and the paratrooper falls at a new, much smaller terminal speed."
+  ],
+  "pages": [
+   92,
+   94
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.92, 94",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-020",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Superfluidity",
+  "slo_id": "P-11-B-43",
+  "slo": "Describe superfluidity and its implications",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A superfluid is stirred in a cup and then left. How does its behaviour differ from that of water? What does it do at the walls of the cup? Give the reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The vortices in the superfluid keep spinning indefinitely, while those in water soon stop.",
+      "marks": 1
+     },
+     {
+      "text": "A superfluid has zero viscosity, so no kinetic energy is lost in friction.",
+      "marks": 1
+     },
+     {
+      "text": "It creeps up and over the walls and can empty the cup by itself.",
+      "marks": 1
+     },
+     {
+      "text": "Helium shows this behaviour at temperatures near absolute zero (helium-4 below 2.17 K).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The vortices in the superfluid keep spinning indefinitely, while those in water soon stop.",
+   "A superfluid has zero viscosity, so no kinetic energy is lost in friction.",
+   "It creeps up and over the walls and can empty the cup by itself.",
+   "Helium shows this behaviour at temperatures near absolute zero (helium-4 below 2.17 K)."
+  ],
+  "pages": [
+   106
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.106",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-021",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Venturi meter",
+  "slo_id": "P-11-B-44",
+  "slo": "Analyse real-world applications of the Bernoulli effect",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "What is a venturi meter used for? Explain how the change in its width produces a pressure difference.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is used to measure the speed of flow of a liquid through a pipe.",
+      "marks": 1
+     },
+     {
+      "text": "It has a wide section and a narrow throat; by the equation of continuity the liquid moves faster in the throat.",
+      "marks": 1
+     },
+     {
+      "text": "By Bernoulli's equation, P + ½ρv² = constant at the same level, so the pressure in the throat is lower.",
+      "marks": 1
+     },
+     {
+      "text": "The pressure difference is read as a height difference h, and the flow speed is calculated from it.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is used to measure the speed of flow of a liquid through a pipe.",
+   "It has a wide section and a narrow throat; by the equation of continuity the liquid moves faster in the throat.",
+   "By Bernoulli's equation, P + ½ρv² = constant at the same level, so the pressure in the throat is lower.",
+   "The pressure difference is read as a height difference h, and the flow speed is calculated from it."
+  ],
+  "pages": [
+   103
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.103",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-022",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Filter pump",
+  "slo_id": "P-11-B-44",
+  "slo": "Analyse real-world applications of the Bernoulli effect",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A filter pump has a narrow jet through which tap water passes. Explain how it draws air out of a vessel.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The water speeds up as it passes through the narrow jet (equation of continuity).",
+      "marks": 1
+     },
+     {
+      "text": "By Bernoulli's effect, the pressure near the jet falls below the pressure in the vessel.",
+      "marks": 1
+     },
+     {
+      "text": "Air from the vessel at higher pressure flows in through the side tube towards the jet.",
+      "marks": 1
+     },
+     {
+      "text": "The air and water are carried down together, so air is removed from the vessel.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The water speeds up as it passes through the narrow jet (equation of continuity).",
+   "By Bernoulli's effect, the pressure near the jet falls below the pressure in the vessel.",
+   "Air from the vessel at higher pressure flows in through the side tube towards the jet.",
+   "The air and water are carried down together, so air is removed from the vessel."
+  ],
+  "pages": [
+   101,
+   102
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.101, 102",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH06-023",
+  "chapter": 6,
+  "chapter_title": "Fluid Mechanics",
+  "topic": "Lift on a wing",
+  "slo_id": "P-11-B-44",
+  "slo": "Analyse real-world applications of the Bernoulli effect",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Air flows at 70 m s⁻¹ over the top and at 60 m s⁻¹ under a glider's wing of area 12 m². Calculate the pressure difference and the lift. (density of air = 1.29 kg m⁻³)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Neglecting the thickness of the wing, ΔP = ½ρ(v₁² - v₂²).",
+      "marks": 1
+     },
+     {
+      "text": "ΔP = ½(1.29)(70² - 60²).",
+      "marks": 1
+     },
+     {
+      "text": "ΔP = 839 Pa, with the higher pressure below the wing.",
+      "marks": 1
+     },
+     {
+      "text": "Lift = ΔP × A = 839 × 12 = 1.0 × 10⁴ N.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Neglecting the thickness of the wing, ΔP = ½ρ(v₁² - v₂²).",
+   "ΔP = ½(1.29)(70² - 60²).",
+   "ΔP = 839 Pa, with the higher pressure below the wing.",
+   "Lift = ΔP × A = 839 × 12 = 1.0 × 10⁴ N."
+  ],
+  "pages": [
+   104,
+   105
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.104, 105",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

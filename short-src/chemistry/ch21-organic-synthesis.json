@@ -1,0 +1,616 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH21-001",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Functional group interconversion",
+  "slo_id": "C-11-E-58",
+  "slo": "Organic synthesis and functional group interconversions",
+  "level": "Understanding",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the reagent and conditions for each change: (i) propene to propane (ii) propan-2-ol to propanone (iii) ethanoic acid to ethanol (iv) nitrobenzene to phenylamine.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) H₂ with a nickel catalyst and heat",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Acidified K₂Cr₂O₇ (or KMnO₄), warm",
+      "marks": 1
+     },
+     {
+      "text": "(iii) LiAlH₄ in dry ether",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Tin and concentrated HCl",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) H₂ with a nickel catalyst and heat",
+   "(ii) Acidified K₂Cr₂O₇ (or KMnO₄), warm",
+   "(iii) LiAlH₄ in dry ether",
+   "(iv) Tin and concentrated HCl"
+  ],
+  "pages": [
+   326,
+   387,
+   388
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.326, 387, 388",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH21-002",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Reagents used in synthesis",
+  "slo_id": "C-11-E-58",
+  "slo": "Organic synthesis and functional group interconversions",
+  "level": "Knowledge",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State the use of each reagent in organic synthesis and give one example of the change: (i) KCN in ethanol (ii) NaBH₄ (iii) Al₂O₃ (iv) AlCl₃ with a halogenoalkane.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Adds one carbon atom: RBr to RCN.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Reduces a carbonyl group: an aldehyde to a primary alcohol (or a ketone to a secondary alcohol).",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Dehydrating agent: ethanol to ethene.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Catalyst that joins an alkyl group to a benzene ring (Friedel-Crafts): benzene to ethylbenzene.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Adds one carbon atom: RBr to RCN.",
+   "(ii) Reduces a carbonyl group: an aldehyde to a primary alcohol (or a ketone to a secondary alcohol).",
+   "(iii) Dehydrating agent: ethanol to ethene.",
+   "(iv) Catalyst that joins an alkyl group to a benzene ring (Friedel-Crafts): benzene to ethylbenzene."
+  ],
+  "pages": [
+   381,
+   382,
+   387,
+   388
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.381, 382, 387, 388",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH21-003",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Identification of functional groups",
+  "slo_id": "C-11-E-59",
+  "slo": "Identify organic functional groups using the reactions in this progression grid",
+  "level": "Application",
+  "task": "test",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Four bottles contain hexene, propanal, propanone and propanoic acid. Give one test with the observation that identifies each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Hexene: decolourizes bromine water at once.",
+      "marks": 1
+     },
+     {
+      "text": "Propanoic acid: gives effervescence of CO₂ with Na₂CO₃.",
+      "marks": 1
+     },
+     {
+      "text": "Propanal: gives a silver mirror with Tollens' reagent (or a red precipitate with Fehling's solution).",
+      "marks": 1
+     },
+     {
+      "text": "Propanone: gives an orange precipitate with 2,4-DNPH but no silver mirror with Tollens' reagent.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Hexene: decolourizes bromine water at once.",
+   "Propanoic acid: gives effervescence of CO₂ with Na₂CO₃.",
+   "Propanal: gives a silver mirror with Tollens' reagent (or a red precipitate with Fehling's solution).",
+   "Propanone: gives an orange precipitate with 2,4-DNPH but no silver mirror with Tollens' reagent."
+  ],
+  "pages": [
+   383,
+   384,
+   385
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.383, 384, 385",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH21-004",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Identification of functional groups",
+  "slo_id": "C-11-E-59",
+  "slo": "Identify organic functional groups using the reactions in this progression grid",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A compound C₃H₈O turns acidified K₂Cr₂O₇ green. Its oxidation product gives an orange precipitate with 2,4-DNPH but no reaction with Fehling's solution. Identify the compound and its product, and explain. Will the compound give the iodoform test?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is an alcohol that can be oxidized, so it is primary or secondary.",
+      "marks": 1
+     },
+     {
+      "text": "The product has a C=O group but is not an aldehyde, so it is a ketone: propanone.",
+      "marks": 1
+     },
+     {
+      "text": "The compound is propan-2-ol, CH₃CH(OH)CH₃.",
+      "marks": 1
+     },
+     {
+      "text": "Yes, because it has the CH₃CH(OH)- group.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is an alcohol that can be oxidized, so it is primary or secondary.",
+   "The product has a C=O group but is not an aldehyde, so it is a ketone: propanone.",
+   "The compound is propan-2-ol, CH₃CH(OH)CH₃.",
+   "Yes, because it has the CH₃CH(OH)- group."
+  ],
+  "pages": [
+   383,
+   384,
+   385
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.383, 384, 385",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH21-005",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Predicting reactions from functional groups",
+  "slo_id": "C-11-E-60",
+  "slo": "Predict properties and reactions of organic molecules based on functional group presence",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A molecule has the structure CH₂=CHCH₂COOH. Predict what happens when it is treated with (i) bromine water (ii) Na₂CO₃ (iii) ethanol and concentrated H₂SO₄ (iv) H₂ and nickel.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) The colour of bromine disappears, as Br₂ adds to the C=C bond.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Effervescence of CO₂ and a sodium salt, because of the -COOH group.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) The ester CH₂=CHCH₂COOC₂H₅ and water form.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) The C=C bond is hydrogenated: CH₃CH₂CH₂COOH.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) The colour of bromine disappears, as Br₂ adds to the C=C bond.",
+   "(ii) Effervescence of CO₂ and a sodium salt, because of the -COOH group.",
+   "(iii) The ester CH₂=CHCH₂COOC₂H₅ and water form.",
+   "(iv) The C=C bond is hydrogenated: CH₃CH₂CH₂COOH."
+  ],
+  "pages": [
+   367,
+   383,
+   384,
+   385,
+   386,
+   387
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.367, 383, 384, 385, 386, 387",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH21-006",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Predicting reactions from functional groups",
+  "slo_id": "C-11-E-60",
+  "slo": "Predict properties and reactions of organic molecules based on functional group presence",
+  "level": "Understanding",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Compound CH₃CH(OH)CHO has two functional groups. Name them and state how each can be oxidized. Predict the product with (i) NaBH₄ and (ii) Tollens' reagent.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A hydroxyl (alcohol) group and an aldehyde group.",
+      "marks": 1
+     },
+     {
+      "text": "The -OH is secondary, so it can be oxidized to a ketone, while the -CHO can be oxidized to -COOH.",
+      "marks": 1
+     },
+     {
+      "text": "(i) CH₃CH(OH)CH₂OH: the aldehyde group is reduced.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CH₃CH(OH)COO⁻ with a silver mirror: only the aldehyde group is oxidized.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A hydroxyl (alcohol) group and an aldehyde group.",
+   "The -OH is secondary, so it can be oxidized to a ketone, while the -CHO can be oxidized to -COOH.",
+   "(i) CH₃CH(OH)CH₂OH: the aldehyde group is reduced.",
+   "(ii) CH₃CH(OH)COO⁻ with a silver mirror: only the aldehyde group is oxidized."
+  ],
+  "pages": [
+   384,
+   385,
+   387
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.384, 385, 387",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH21-007",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Multi-step synthesis",
+  "slo_id": "C-11-E-61",
+  "slo": "Devise multi-step synthetic routes for preparing organic molecules",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Devise a route from ethene to ethyl ethanoate that uses ethene as the only organic starting material. Give the reagents and equations.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₂=CH₂ + H₂O → CH₃CH₂OH (steam, H₃PO₄, 300 °C, 60-70 atm)",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CH₂OH + 2[O] → CH₃COOH + H₂O (reflux part of the ethanol with acidified K₂Cr₂O₇)",
+      "marks": 1
+     },
+     {
+      "text": "CH₃COOH + CH₃CH₂OH ⇌ CH₃COOC₂H₅ + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "The last step needs concentrated H₂SO₄ and heat.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₂=CH₂ + H₂O → CH₃CH₂OH (steam, H₃PO₄, 300 °C, 60-70 atm)",
+   "CH₃CH₂OH + 2[O] → CH₃COOH + H₂O (reflux part of the ethanol with acidified K₂Cr₂O₇)",
+   "CH₃COOH + CH₃CH₂OH ⇌ CH₃COOC₂H₅ + H₂O",
+   "The last step needs concentrated H₂SO₄ and heat."
+  ],
+  "pages": [
+   326,
+   344,
+   350,
+   381,
+   387
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.326, 344, 350, 381, 387",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH21-008",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Multi-step synthesis",
+  "slo_id": "C-11-E-61",
+  "slo": "Devise multi-step synthetic routes for preparing organic molecules",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Show how propanoic acid can be made from ethene in three steps. Give the reagent and the product of each step. In which step does the carbon chain grow?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Step 1: HBr: CH₂=CH₂ → CH₃CH₂Br",
+      "marks": 1
+     },
+     {
+      "text": "Step 2: KCN in ethanol, heat: CH₃CH₂Br → CH₃CH₂CN",
+      "marks": 1
+     },
+     {
+      "text": "Step 3: dilute HCl, reflux: CH₃CH₂CN → CH₃CH₂COOH",
+      "marks": 1
+     },
+     {
+      "text": "In step 2, from two carbon atoms to three.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Step 1: HBr: CH₂=CH₂ → CH₃CH₂Br",
+   "Step 2: KCN in ethanol, heat: CH₃CH₂Br → CH₃CH₂CN",
+   "Step 3: dilute HCl, reflux: CH₃CH₂CN → CH₃CH₂COOH",
+   "In step 2, from two carbon atoms to three."
+  ],
+  "pages": [
+   326,
+   344,
+   366,
+   381,
+   382
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.326, 344, 366, 381, 382",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH21-009",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Multi-step synthesis",
+  "slo_id": "C-11-E-61",
+  "slo": "Devise multi-step synthetic routes for preparing organic molecules",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Devise a two-step route to change 1-bromopropane into 2-bromopropane. Give the reagents. Which rule explains the final product?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Step 1: hot NaOH (or KOH) in ethanol: CH₃CH₂CH₂Br + NaOH → CH₃CH=CH₂ + NaBr + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "Step 2: HBr: CH₃CH=CH₂ + HBr → CH₃CH(Br)CH₃",
+      "marks": 1
+     },
+     {
+      "text": "Markovnikov's rule.",
+      "marks": 1
+     },
+     {
+      "text": "The hydrogen goes to the CH₂ carbon, because the secondary carbocation is more stable.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Step 1: hot NaOH (or KOH) in ethanol: CH₃CH₂CH₂Br + NaOH → CH₃CH=CH₂ + NaBr + H₂O",
+   "Step 2: HBr: CH₃CH=CH₂ + HBr → CH₃CH(Br)CH₃",
+   "Markovnikov's rule.",
+   "The hydrogen goes to the CH₂ carbon, because the secondary carbocation is more stable."
+  ],
+  "pages": [
+   324,
+   326,
+   344,
+   352
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.324, 326, 344, 352",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH21-010",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Analysis of a synthetic route",
+  "slo_id": "C-11-E-62",
+  "slo": "Analyze a given synthetic route in terms of type of reaction and reagents used for each step of it, and possible by products",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Study the route: C₂H₆ → C₂H₅Cl → C₂H₅OH → CH₃CHO. For each step name the type of reaction and the reagent. Which step gives unwanted by-products, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Step 1: free radical substitution, Cl₂ in ultraviolet light.",
+      "marks": 1
+     },
+     {
+      "text": "Step 2: nucleophilic substitution, NaOH(aq) and heat.",
+      "marks": 1
+     },
+     {
+      "text": "Step 3: oxidation, acidified K₂Cr₂O₇ with distillation.",
+      "marks": 1
+     },
+     {
+      "text": "Step 1, because more hydrogen atoms are replaced and di- and trichloroethanes form.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Step 1: free radical substitution, Cl₂ in ultraviolet light.",
+   "Step 2: nucleophilic substitution, NaOH(aq) and heat.",
+   "Step 3: oxidation, acidified K₂Cr₂O₇ with distillation.",
+   "Step 1, because more hydrogen atoms are replaced and di- and trichloroethanes form."
+  ],
+  "pages": [
+   382,
+   386,
+   387
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.382, 386, 387",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH21-011",
+  "chapter": 21,
+  "chapter_title": "Organic Synthesis",
+  "topic": "Analysis of a synthetic route",
+  "slo_id": "C-11-E-62",
+  "slo": "Analyze a given synthetic route in terms of type of reaction and reagents used for each step of it, and possible by products",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "In the route CH₃Cl → CH₃CN → CH₃CH₂NH₂, give (i) the type of reaction in step 1 (ii) the by-product of step 1 with KCN (iii) the type of reaction in step 2 (iv) the reagent for step 2.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Nucleophilic substitution",
+      "marks": 1
+     },
+     {
+      "text": "(ii) KCl",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Reduction",
+      "marks": 1
+     },
+     {
+      "text": "(iv) LiAlH₄ in dry ether (or H₂ with a catalyst)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Nucleophilic substitution",
+   "(ii) KCl",
+   "(iii) Reduction",
+   "(iv) LiAlH₄ in dry ether (or H₂ with a catalyst)"
+  ],
+  "pages": [
+   375,
+   382,
+   387
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.375, 382, 387",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

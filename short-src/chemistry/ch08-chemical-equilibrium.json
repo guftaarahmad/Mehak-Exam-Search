@@ -1,0 +1,1142 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH08-001",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Dynamic equilibrium",
+  "slo_id": "C-11-B-116",
+  "slo": "Reversible reaction and dynamic equilibrium: equal rates and constant concentrations",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Steam and carbon monoxide are mixed in a closed vessel: H₂O(g) + CO(g) ⇌ H₂(g) + CO₂(g). Describe how the rates of the forward and reverse reactions change with time. When is equilibrium reached?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The forward rate is maximum at the start and falls as H₂O and CO are used up.",
+      "marks": 1
+     },
+     {
+      "text": "The reverse rate is zero at the start and increases as H₂ and CO₂ form.",
+      "marks": 1
+     },
+     {
+      "text": "Equilibrium is reached when the two rates become equal.",
+      "marks": 1
+     },
+     {
+      "text": "The concentrations of all the substances then stay constant.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The forward rate is maximum at the start and falls as H₂O and CO are used up.",
+   "The reverse rate is zero at the start and increases as H₂ and CO₂ form.",
+   "Equilibrium is reached when the two rates become equal.",
+   "The concentrations of all the substances then stay constant."
+  ],
+  "pages": [
+   167,
+   168
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.167, 168",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-002",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Dynamic equilibrium",
+  "slo_id": "C-11-B-116",
+  "slo": "Reversible reaction and dynamic equilibrium: equal rates and constant concentrations",
+  "level": "Understanding",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Sketch a graph of concentration against time for a reversible reaction that starts with reactants only. Mark the point where equilibrium is reached. Why does equal rate not mean equal concentration?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The reactant curve falls and the product curve rises from zero.",
+      "marks": 1
+     },
+     {
+      "text": "Both curves become horizontal (parallel to the time axis) at the same time, and this point is marked as equilibrium.",
+      "marks": 1
+     },
+     {
+      "text": "At equilibrium the rates are equal, so the concentrations are constant.",
+      "marks": 1
+     },
+     {
+      "text": "The values of the concentrations depend on K_c, and they are usually not equal.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The reactant curve falls and the product curve rises from zero.",
+   "Both curves become horizontal (parallel to the time axis) at the same time, and this point is marked as equilibrium.",
+   "At equilibrium the rates are equal, so the concentrations are constant.",
+   "The values of the concentrations depend on K_c, and they are usually not equal."
+  ],
+  "pages": [
+   168
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.168",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-003",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Equilibrium between physical states",
+  "slo_id": "C-11-B-117",
+  "slo": "Define dynamic equilibrium between two physical states",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define dynamic equilibrium between two physical states. Explain it for water and its vapour in a closed bottle. What happens if the bottle is opened?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the state in which two opposite physical changes take place at the same rate, so the amount of each state stays constant.",
+      "marks": 1
+     },
+     {
+      "text": "In a closed bottle: H₂O(l) ⇌ H₂O(g), and the rate of evaporation equals the rate of condensation.",
+      "marks": 1
+     },
+     {
+      "text": "The vapour pressure is then constant.",
+      "marks": 1
+     },
+     {
+      "text": "When it is opened the vapour escapes, condensation is slower than evaporation, and equilibrium is lost.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the state in which two opposite physical changes take place at the same rate, so the amount of each state stays constant.",
+   "In a closed bottle: H₂O(l) ⇌ H₂O(g), and the rate of evaporation equals the rate of condensation.",
+   "The vapour pressure is then constant.",
+   "When it is opened the vapour escapes, condensation is slower than evaporation, and equilibrium is lost."
+  ],
+  "pages": [
+   99,
+   167,
+   168
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.99, 167, 168",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-004",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Conditions for equilibrium",
+  "slo_id": "C-11-B-118",
+  "slo": "State the necessary conditions for equilibrium and the ways that equilibrium can be recognized",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Limestone is heated (i) in an open dish and (ii) in a sealed vessel: CaCO₃(s) ⇌ CaO(s) + CO₂(g). In which one can equilibrium be reached, and why? How would you recognize it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In the sealed vessel.",
+      "marks": 1
+     },
+     {
+      "text": "Equilibrium needs a closed system at constant temperature; in the open dish CO₂ escapes, so the reverse reaction cannot take place.",
+      "marks": 1
+     },
+     {
+      "text": "At equilibrium the macroscopic properties and the concentrations do not change with time.",
+      "marks": 1
+     },
+     {
+      "text": "Here the pressure of CO₂ becomes constant.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In the sealed vessel.",
+   "Equilibrium needs a closed system at constant temperature; in the open dish CO₂ escapes, so the reverse reaction cannot take place.",
+   "At equilibrium the macroscopic properties and the concentrations do not change with time.",
+   "Here the pressure of CO₂ becomes constant."
+  ],
+  "pages": [
+   167,
+   168,
+   174
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.167, 168, 174",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-005",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Ways to recognize equilibrium",
+  "slo_id": "C-11-B-118",
+  "slo": "State the necessary conditions for equilibrium and the ways that equilibrium can be recognized",
+  "level": "Application",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Describe how you would find out that equilibrium has been reached in (i) N₂O₄(g) ⇌ 2NO₂(g) by a physical method and (ii) CH₃COOH(l) + C₂H₅OH(l) ⇌ CH₃COOC₂H₅(l) + H₂O(l) by a chemical method.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) NO₂ is reddish brown and N₂O₄ is colourless, so the absorbance is measured with a spectrometer at regular intervals.",
+      "marks": 1
+     },
+     {
+      "text": "At equilibrium the absorbance becomes constant.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Small portions are withdrawn at intervals and titrated against standard NaOH with phenolphthalein.",
+      "marks": 1
+     },
+     {
+      "text": "At equilibrium the concentration of acetic acid becomes constant.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) NO₂ is reddish brown and N₂O₄ is colourless, so the absorbance is measured with a spectrometer at regular intervals.",
+   "At equilibrium the absorbance becomes constant.",
+   "(ii) Small portions are withdrawn at intervals and titrated against standard NaOH with phenolphthalein.",
+   "At equilibrium the concentration of acetic acid becomes constant."
+  ],
+  "pages": [
+   175,
+   176
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.175, 176",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-006",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Microscopic events at equilibrium",
+  "slo_id": "C-11-B-119",
+  "slo": "Describe the microscopic events when a chemical system is in equilibrium",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A sealed tube of N₂O₄ and NO₂ at equilibrium shows no change of colour. What is happening at the microscopic level? Name one microscopic and one macroscopic event in general.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "N₂O₄ molecules continue to break up into NO₂, and NO₂ molecules continue to combine to form N₂O₄.",
+      "marks": 1
+     },
+     {
+      "text": "Both changes take place at the same rate, so the colour does not change.",
+      "marks": 1
+     },
+     {
+      "text": "Microscopic event: collision of molecules, or the breaking and forming of bonds.",
+      "marks": 1
+     },
+     {
+      "text": "Macroscopic event: a change of colour, or the formation of a precipitate.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "N₂O₄ molecules continue to break up into NO₂, and NO₂ molecules continue to combine to form N₂O₄.",
+   "Both changes take place at the same rate, so the colour does not change.",
+   "Microscopic event: collision of molecules, or the breaking and forming of bonds.",
+   "Macroscopic event: a change of colour, or the formation of a precipitate."
+  ],
+  "pages": [
+   167,
+   168
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.167, 168",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-007",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Kc expression",
+  "slo_id": "C-11-B-120",
+  "slo": "Deduce the equilibrium constant expression Kc from an equation for homogeneous reaction",
+  "level": "Understanding",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the K_c expression for (i) 4NH₃(g) + 5O₂(g) ⇌ 4NO(g) + 6H₂O(g) and (ii) 2SO₂(g) + O₂(g) ⇌ 2SO₃(g). For (ii), find the unit of K_c when concentrations are in mol dm⁻³.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) K_c = [NO]⁴[H₂O]⁶ / ([NH₃]⁴[O₂]⁵)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) K_c = [SO₃]² / ([SO₂]²[O₂])",
+      "marks": 1
+     },
+     {
+      "text": "Unit = (mol dm⁻³)² / (mol dm⁻³)³",
+      "marks": 1
+     },
+     {
+      "text": "= mol⁻¹ dm³",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) K_c = [NO]⁴[H₂O]⁶ / ([NH₃]⁴[O₂]⁵)",
+   "(ii) K_c = [SO₃]² / ([SO₂]²[O₂])",
+   "Unit = (mol dm⁻³)² / (mol dm⁻³)³",
+   "= mol⁻¹ dm³"
+  ],
+  "pages": [
+   169,
+   170
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.169, 170",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-008",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Calculation of Kc",
+  "slo_id": "C-11-B-120",
+  "slo": "Deduce the equilibrium constant expression Kc from an equation for homogeneous reaction",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "At a certain temperature the equilibrium mixture for H₂(g) + I₂(g) ⇌ 2HI(g) contains 0.15 M H₂, 0.15 M I₂ and 1.05 M HI. Calculate K_c. Does the equilibrium lie on the side of the reactants or the products?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "K_c = [HI]²/([H₂][I₂])",
+      "marks": 1
+     },
+     {
+      "text": "= (1.05)²/(0.15 × 0.15)",
+      "marks": 1
+     },
+     {
+      "text": "K_c = 49 (no unit)",
+      "marks": 1
+     },
+     {
+      "text": "K_c is greater than 1, so the equilibrium lies towards the products.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "K_c = [HI]²/([H₂][I₂])",
+   "= (1.05)²/(0.15 × 0.15)",
+   "K_c = 49 (no unit)",
+   "K_c is greater than 1, so the equilibrium lies towards the products."
+  ],
+  "pages": [
+   170,
+   171
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.170, 171",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-009",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Calculation of Kc",
+  "slo_id": "C-11-B-120",
+  "slo": "Deduce the equilibrium constant expression Kc from an equation for homogeneous reaction",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "2.0 moles of PCl₅ are heated in a 4.0 dm³ flask: PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). At equilibrium 0.80 mole of Cl₂ is present. Calculate K_c. What does its size tell you about the equilibrium?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At equilibrium: PCl₅ 2.0 - 0.80 = 1.20 mol, PCl₃ 0.80 mol, Cl₂ 0.80 mol.",
+      "marks": 1
+     },
+     {
+      "text": "Concentrations: 0.30 M, 0.20 M and 0.20 M.",
+      "marks": 1
+     },
+     {
+      "text": "K_c = (0.20 × 0.20)/0.30 = 0.133 mol dm⁻³.",
+      "marks": 1
+     },
+     {
+      "text": "It is less than 1, so the equilibrium lies towards the reactant, PCl₅.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At equilibrium: PCl₅ 2.0 - 0.80 = 1.20 mol, PCl₃ 0.80 mol, Cl₂ 0.80 mol.",
+   "Concentrations: 0.30 M, 0.20 M and 0.20 M.",
+   "K_c = (0.20 × 0.20)/0.30 = 0.133 mol dm⁻³.",
+   "It is less than 1, so the equilibrium lies towards the reactant, PCl₅."
+  ],
+  "pages": [
+   169,
+   170,
+   171
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.169, 170, 171",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-010",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Forms of the equilibrium constant",
+  "slo_id": "C-11-B-122",
+  "slo": "Write the equilibrium expression for a given chemical reaction in terms of concentration, Kc, partial pressure, number of moles and mole fraction",
+  "level": "Understanding",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), write the equilibrium constant expression in terms of (i) concentration (ii) partial pressure (iii) number of moles (iv) mole fraction.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) K_c = [NH₃]²/([N₂][H₂]³)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) K_p = [P(NH₃)]²/(P(N₂) × [P(H₂)]³)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) K_n = [n(NH₃)]²/(n(N₂) × [n(H₂)]³)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) K_x = [X(NH₃)]²/(X(N₂) × [X(H₂)]³)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) K_c = [NH₃]²/([N₂][H₂]³)",
+   "(ii) K_p = [P(NH₃)]²/(P(N₂) × [P(H₂)]³)",
+   "(iii) K_n = [n(NH₃)]²/(n(N₂) × [n(H₂)]³)",
+   "(iv) K_x = [X(NH₃)]²/(X(N₂) × [X(H₂)]³)"
+  ],
+  "pages": [
+   171,
+   172
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.171, 172",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-011",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Kp and Kc",
+  "slo_id": "C-11-B-122",
+  "slo": "Write the equilibrium expression for a given chemical reaction in terms of concentration, Kc, partial pressure, number of moles and mole fraction",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "For N₂O₄(g) ⇌ 2NO₂(g) at 350 K, K_p = 4.02 atm. Calculate K_c (R = 0.0821 dm³ atm K⁻¹ mol⁻¹). For which type of reaction is K_p equal to K_c?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Δn = 2 - 1 = 1 and K_p = K_c(RT)^Δn.",
+      "marks": 1
+     },
+     {
+      "text": "K_c = 4.02/(0.0821 × 350) = 4.02/28.7.",
+      "marks": 1
+     },
+     {
+      "text": "K_c = 0.140 mol dm⁻³.",
+      "marks": 1
+     },
+     {
+      "text": "When Δn = 0, that is, when the moles of gaseous reactants and products are equal.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Δn = 2 - 1 = 1 and K_p = K_c(RT)^Δn.",
+   "K_c = 4.02/(0.0821 × 350) = 4.02/28.7.",
+   "K_c = 0.140 mol dm⁻³.",
+   "When Δn = 0, that is, when the moles of gaseous reactants and products are equal."
+  ],
+  "pages": [
+   172,
+   173
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.172, 173",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-012",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Heterogeneous equilibria",
+  "slo_id": "C-11-B-122",
+  "slo": "Write the equilibrium expression for a given chemical reaction in terms of concentration, Kc, partial pressure, number of moles and mole fraction",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write K_c for (i) CaCO₃(s) ⇌ CaO(s) + CO₂(g) and (ii) 3Fe(s) + 4H₂O(g) ⇌ Fe₃O₄(s) + 4H₂(g). Why are some of the substances left out?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) K_c = [CO₂]",
+      "marks": 1
+     },
+     {
+      "text": "(ii) K_c = [H₂]⁴/[H₂O]⁴",
+      "marks": 1
+     },
+     {
+      "text": "CaCO₃, CaO, Fe and Fe₃O₄ are pure solids.",
+      "marks": 1
+     },
+     {
+      "text": "Their concentrations are constant, so a change in their amount has no effect on the equilibrium.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) K_c = [CO₂]",
+   "(ii) K_c = [H₂]⁴/[H₂O]⁴",
+   "CaCO₃, CaO, Fe and Fe₃O₄ are pure solids.",
+   "Their concentrations are constant, so a change in their amount has no effect on the equilibrium."
+  ],
+  "pages": [
+   174
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.174",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-013",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Temperature and equilibrium constant",
+  "slo_id": "C-11-B-125",
+  "slo": "Determine if the equilibrium constant will increase or decrease when temperature is changed, given the equation for the reaction",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does K_c change when the temperature is increased in (i) CO(g) + 2H₂(g) ⇌ CH₃OH(g), ΔH = -91 kJ and (ii) N₂(g) + O₂(g) ⇌ 2NO(g), ΔH = +180 kJ? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) K_c decreases.",
+      "marks": 1
+     },
+     {
+      "text": "The forward reaction is exothermic, so heating shifts the equilibrium to the left and [CH₃OH] falls.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) K_c increases.",
+      "marks": 1
+     },
+     {
+      "text": "The forward reaction is endothermic, so heating shifts the equilibrium to the right and [NO] rises.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) K_c decreases.",
+   "The forward reaction is exothermic, so heating shifts the equilibrium to the left and [CH₃OH] falls.",
+   "(ii) K_c increases.",
+   "The forward reaction is endothermic, so heating shifts the equilibrium to the right and [NO] rises."
+  ],
+  "pages": [
+   179,
+   180
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.179, 180",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-014",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Temperature and equilibrium constant",
+  "slo_id": "C-11-B-125",
+  "slo": "Determine if the equilibrium constant will increase or decrease when temperature is changed, given the equation for the reaction",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "K_c of a reaction is 6.0 × 10⁵ at 298 K and 0.65 at 700 K. Is the forward reaction exothermic or endothermic? Explain. At which of the two temperatures is the yield of products greater?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "K_c decreases when the temperature is increased.",
+      "marks": 1
+     },
+     {
+      "text": "Heating has therefore favoured the reverse reaction, so the reverse reaction is endothermic.",
+      "marks": 1
+     },
+     {
+      "text": "The forward reaction is exothermic.",
+      "marks": 1
+     },
+     {
+      "text": "The yield is greater at 298 K, because K_c is much larger.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "K_c decreases when the temperature is increased.",
+   "Heating has therefore favoured the reverse reaction, so the reverse reaction is endothermic.",
+   "The forward reaction is exothermic.",
+   "The yield is greater at 298 K, because K_c is much larger."
+  ],
+  "pages": [
+   179,
+   180
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.179, 180",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-015",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Le Chatelier's principle",
+  "slo_id": "C-11-B-126",
+  "slo": "State Le Chatelier's Principle and be able to apply it to systems in equilibrium with changes in concentration, pressure, temperature, or the addition of catalyst",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "The equilibrium 2NO(g) + Cl₂(g) ⇌ 2NOCl(g), ΔH = -77 kJ, is disturbed. State with a reason how the position changes when (i) Cl₂ is added (ii) the pressure is lowered (iii) the mixture is heated (iv) a catalyst is added.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) To the right, to use up the added Cl₂.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) To the left, where there are more gas molecules (3 instead of 2).",
+      "marks": 1
+     },
+     {
+      "text": "(iii) To the left, because the reverse reaction absorbs heat.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) No change, because the catalyst speeds up both reactions equally.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) To the right, to use up the added Cl₂.",
+   "(ii) To the left, where there are more gas molecules (3 instead of 2).",
+   "(iii) To the left, because the reverse reaction absorbs heat.",
+   "(iv) No change, because the catalyst speeds up both reactions equally."
+  ],
+  "pages": [
+   176,
+   177,
+   178,
+   179,
+   180
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.176, 177, 178, 179, 180",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-016",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Le Chatelier's principle",
+  "slo_id": "C-11-B-126",
+  "slo": "State Le Chatelier's Principle and be able to apply it to systems in equilibrium with changes in concentration, pressure, temperature, or the addition of catalyst",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State Le Chatelier's principle. Explain why an increase of pressure does not affect H₂(g) + I₂(g) ⇌ 2HI(g), but does affect N₂O₄(g) ⇌ 2NO₂(g).",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "If a change is imposed on a system at equilibrium, the position of equilibrium shifts in the direction that tends to reduce that change.",
+      "marks": 1
+     },
+     {
+      "text": "In the HI system there are 2 moles of gas on each side, so no shift can reduce the pressure.",
+      "marks": 1
+     },
+     {
+      "text": "In the second system there are 1 and 2 moles of gas.",
+      "marks": 1
+     },
+     {
+      "text": "Higher pressure shifts it to the left, towards the smaller number of molecules.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "If a change is imposed on a system at equilibrium, the position of equilibrium shifts in the direction that tends to reduce that change.",
+   "In the HI system there are 2 moles of gas on each side, so no shift can reduce the pressure.",
+   "In the second system there are 1 and 2 moles of gas.",
+   "Higher pressure shifts it to the left, towards the smaller number of molecules."
+  ],
+  "pages": [
+   176,
+   179
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.176, 179",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-017",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Effect of concentration",
+  "slo_id": "C-11-B-126",
+  "slo": "State Le Chatelier's Principle and be able to apply it to systems in equilibrium with changes in concentration, pressure, temperature, or the addition of catalyst",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In CO₂(g) + H₂(g) ⇌ CO(g) + H₂O(g) more H₂ is added at constant temperature. Explain, in terms of collisions, what happens to the rates and to the concentrations of CO₂ and CO. Does K_c change?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "There are more effective collisions between CO₂ and H₂, so the forward rate becomes greater than the reverse rate.",
+      "marks": 1
+     },
+     {
+      "text": "[CO₂] decreases and [CO] increases.",
+      "marks": 1
+     },
+     {
+      "text": "The reverse rate then increases until the two rates are equal again.",
+      "marks": 1
+     },
+     {
+      "text": "K_c does not change, because the temperature is constant.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "There are more effective collisions between CO₂ and H₂, so the forward rate becomes greater than the reverse rate.",
+   "[CO₂] decreases and [CO] increases.",
+   "The reverse rate then increases until the two rates are equal again.",
+   "K_c does not change, because the temperature is constant."
+  ],
+  "pages": [
+   176,
+   177
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.176, 177",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-018",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Haber's process",
+  "slo_id": "C-11-B-127",
+  "slo": "Explain industrial applications of Le Chatelier's Principle using Haber's process and the Contact Process as an example",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In Haber's process a temperature of 400 °C and a catalyst are used, although a lower temperature gives more ammonia. Explain why. What is the effect of removing ammonia continuously?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The reaction is exothermic, so a low temperature gives a high yield, but the rate is then too slow to be economical.",
+      "marks": 1
+     },
+     {
+      "text": "400 °C is a compromise, and the iron catalyst makes the equilibrium be reached faster.",
+      "marks": 1
+     },
+     {
+      "text": "Removing NH₃ lowers its concentration, so the equilibrium shifts to the right.",
+      "marks": 1
+     },
+     {
+      "text": "More N₂ and H₂ change into NH₃, and nearly all of them can be converted.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The reaction is exothermic, so a low temperature gives a high yield, but the rate is then too slow to be economical.",
+   "400 °C is a compromise, and the iron catalyst makes the equilibrium be reached faster.",
+   "Removing NH₃ lowers its concentration, so the equilibrium shifts to the right.",
+   "More N₂ and H₂ change into NH₃, and nearly all of them can be converted."
+  ],
+  "pages": [
+   181
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.181",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-019",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Contact process",
+  "slo_id": "C-11-B-127",
+  "slo": "Explain industrial applications of Le Chatelier's Principle using Haber's process and the Contact Process as an example",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The main step of the Contact process is 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = -198 kJ. Explain the effect on the yield of SO₃ of (i) high pressure and (ii) excess oxygen. Name the catalyst. Why is a very large excess of oxygen avoided?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) The yield increases, because three gas molecules change into two.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) The yield increases, because the equilibrium shifts to the right to use up O₂.",
+      "marks": 1
+     },
+     {
+      "text": "Vanadium(V) oxide, V₂O₅.",
+      "marks": 1
+     },
+     {
+      "text": "Too much O₂ lowers the concentration of SO₂, which slows the reaction.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) The yield increases, because three gas molecules change into two.",
+   "(ii) The yield increases, because the equilibrium shifts to the right to use up O₂.",
+   "Vanadium(V) oxide, V₂O₅.",
+   "Too much O₂ lowers the concentration of SO₂, which slows the reaction."
+  ],
+  "pages": [
+   178,
+   181,
+   182
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.178, 181, 182",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-020",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Industrial applications of equilibria",
+  "slo_id": "C-11-B-128",
+  "slo": "Industrial applications of chemical equilibria: maximise yield, minimise waste",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Give two ways in which the principles of equilibrium help an industry to get a high yield and two ways in which they reduce waste. Use the manufacture of ammonia as the example.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "High pressure is used, because the product side has fewer molecules.",
+      "marks": 1
+     },
+     {
+      "text": "The temperature is chosen as a compromise between yield and rate.",
+      "marks": 1
+     },
+     {
+      "text": "Ammonia is liquefied and removed, so that the reaction does not stop at the equilibrium yield.",
+      "marks": 1
+     },
+     {
+      "text": "Unreacted N₂ and H₂ are recycled into the reaction chamber and not thrown away.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "High pressure is used, because the product side has fewer molecules.",
+   "The temperature is chosen as a compromise between yield and rate.",
+   "Ammonia is liquefied and removed, so that the reaction does not stop at the equilibrium yield.",
+   "Unreacted N₂ and H₂ are recycled into the reaction chamber and not thrown away."
+  ],
+  "pages": [
+   180,
+   181,
+   182
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.180, 181, 182",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH08-021",
+  "chapter": 8,
+  "chapter_title": "Chemical Equilibrium",
+  "topic": "Industrial applications of equilibria",
+  "slo_id": "C-11-B-128",
+  "slo": "Industrial applications of chemical equilibria: maximise yield, minimise waste",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Methanol is made by CO(g) + 2H₂(g) ⇌ CH₃OH(g), an exothermic reaction. Suggest the pressure and temperature that favour a high yield. What will be the use of a catalyst, and what should be done with the unreacted gases?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "High pressure, because three molecules change into one.",
+      "marks": 1
+     },
+     {
+      "text": "Low temperature, because the forward reaction is exothermic (in practice a moderate one, to keep a good rate).",
+      "marks": 1
+     },
+     {
+      "text": "The catalyst makes the equilibrium be reached sooner; it does not change the yield at equilibrium.",
+      "marks": 1
+     },
+     {
+      "text": "They should be separated from the methanol and recycled.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "High pressure, because three molecules change into one.",
+   "Low temperature, because the forward reaction is exothermic (in practice a moderate one, to keep a good rate).",
+   "The catalyst makes the equilibrium be reached sooner; it does not change the yield at equilibrium.",
+   "They should be separated from the methanol and recycled."
+  ],
+  "pages": [
+   178,
+   179,
+   180
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.178, 179, 180",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

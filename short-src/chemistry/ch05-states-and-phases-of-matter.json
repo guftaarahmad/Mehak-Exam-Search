@@ -1,0 +1,1031 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH05-001",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Types of intermolecular forces",
+  "slo_id": "C-11-B-62",
+  "slo": "Describe types of intermolecular forces",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Name the three types of intermolecular forces and give one substance in which each is the main force. Which type is present in every substance made of molecules?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Hydrogen bonding, for example in H₂O (also NH₃, HF).",
+      "marks": 1
+     },
+     {
+      "text": "Permanent dipole-dipole forces, for example in HCl.",
+      "marks": 1
+     },
+     {
+      "text": "Instantaneous dipole-induced dipole (London) forces, for example in CH₄ (also Cl₂, noble gases).",
+      "marks": 1
+     },
+     {
+      "text": "London forces are present in every molecular substance, polar or non-polar.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Hydrogen bonding, for example in H₂O (also NH₃, HF).",
+   "Permanent dipole-dipole forces, for example in HCl.",
+   "Instantaneous dipole-induced dipole (London) forces, for example in CH₄ (also Cl₂, noble gases).",
+   "London forces are present in every molecular substance, polar or non-polar."
+  ],
+  "pages": [
+   63,
+   64
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.63, 64",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-002",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Types of intermolecular forces",
+  "slo_id": "C-11-B-62",
+  "slo": "Describe types of intermolecular forces",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Identify the strongest intermolecular force in each liquid: (i) CH₃OH (ii) CHCl₃ (iii) C₆H₁₄ (iv) liquid argon. Give the reason for (i) and (ii).",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃OH: hydrogen bonding, because H is bonded to the highly electronegative O.",
+      "marks": 1
+     },
+     {
+      "text": "CHCl₃: permanent dipole-dipole forces, because the molecule is polar and has no H bonded to N, O or F.",
+      "marks": 1
+     },
+     {
+      "text": "C₆H₁₄: London (instantaneous dipole-induced dipole) forces.",
+      "marks": 1
+     },
+     {
+      "text": "Argon: London forces.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃OH: hydrogen bonding, because H is bonded to the highly electronegative O.",
+   "CHCl₃: permanent dipole-dipole forces, because the molecule is polar and has no H bonded to N, O or F.",
+   "C₆H₁₄: London (instantaneous dipole-induced dipole) forces.",
+   "Argon: London forces."
+  ],
+  "pages": [
+   63,
+   64
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.63, 64",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-003",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Strength of intermolecular forces",
+  "slo_id": "C-11-B-63",
+  "slo": "Explain the strength and applications of dipole-dipole forces, hydrogen bonding and London forces",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Arrange CH₃CH₂CH₃, CH₃CHO and CH₃CH₂OH in order of increasing boiling point. Their molar masses are nearly equal. Explain the order.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃CH₂CH₃ < CH₃CHO < CH₃CH₂OH.",
+      "marks": 1
+     },
+     {
+      "text": "Propane is non-polar and has only London forces.",
+      "marks": 1
+     },
+     {
+      "text": "Ethanal is polar, so it also has dipole-dipole forces.",
+      "marks": 1
+     },
+     {
+      "text": "Ethanol molecules form hydrogen bonds, the strongest of the three.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃CH₂CH₃ < CH₃CHO < CH₃CH₂OH.",
+   "Propane is non-polar and has only London forces.",
+   "Ethanal is polar, so it also has dipole-dipole forces.",
+   "Ethanol molecules form hydrogen bonds, the strongest of the three."
+  ],
+  "pages": [
+   64,
+   65
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.64, 65",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-004",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Strength of intermolecular forces",
+  "slo_id": "C-11-B-63",
+  "slo": "Explain the strength and applications of dipole-dipole forces, hydrogen bonding and London forces",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Down the group from F₂ to I₂ the state at room temperature changes from gas to solid. Explain in terms of London forces. Which has the stronger London forces, pentane or butane, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The number of electrons and the size of the molecule increase from F₂ to I₂.",
+      "marks": 1
+     },
+     {
+      "text": "The electron cloud is distorted more easily, so London forces become stronger and more energy is needed to separate the molecules.",
+      "marks": 1
+     },
+     {
+      "text": "Pentane has the stronger London forces.",
+      "marks": 1
+     },
+     {
+      "text": "It has a larger molecule with more electrons and a greater area of contact.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The number of electrons and the size of the molecule increase from F₂ to I₂.",
+   "The electron cloud is distorted more easily, so London forces become stronger and more energy is needed to separate the molecules.",
+   "Pentane has the stronger London forces.",
+   "It has a larger molecule with more electrons and a greater area of contact."
+  ],
+  "pages": [
+   64,
+   66
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.64, 66",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-005",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Uses of intermolecular forces",
+  "slo_id": "C-11-B-63",
+  "slo": "Explain the strength and applications of dipole-dipole forces, hydrogen bonding and London forces",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Sugar and ethanol dissolve in water, but petrol does not. Explain with the help of intermolecular forces.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Sugar and ethanol molecules have O-H groups.",
+      "marks": 1
+     },
+     {
+      "text": "They form hydrogen bonds with water molecules, so they mix with water.",
+      "marks": 1
+     },
+     {
+      "text": "Petrol consists of non-polar hydrocarbon molecules with only London forces.",
+      "marks": 1
+     },
+     {
+      "text": "They cannot form hydrogen bonds, so they cannot break the strong hydrogen bonds between water molecules.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sugar and ethanol molecules have O-H groups.",
+   "They form hydrogen bonds with water molecules, so they mix with water.",
+   "Petrol consists of non-polar hydrocarbon molecules with only London forces.",
+   "They cannot form hydrogen bonds, so they cannot break the strong hydrogen bonds between water molecules."
+  ],
+  "pages": [
+   63,
+   64
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.63, 64",
+  "confidence": "medium",
+  "confidence_note": "Sugar and petrol are everyday examples; the book page uses the solubility of ammonia.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-006",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Vapour pressure",
+  "slo_id": "C-11-B-64",
+  "slo": "Describe physical properties of liquids such as evaporation, vapor pressure, boiling point, viscosity and surface tension",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is the vapour pressure of a liquid? At 20 °C the vapour pressure of glycerol is about 0.0002 torr and that of isopentane 580 torr. What does this show about the forces in the two liquids?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the pressure exerted by the vapour in equilibrium with its liquid at a given temperature.",
+      "marks": 1
+     },
+     {
+      "text": "At equilibrium the rate of evaporation is equal to the rate of condensation.",
+      "marks": 1
+     },
+     {
+      "text": "Glycerol has strong hydrogen bonds, so very few molecules escape.",
+      "marks": 1
+     },
+     {
+      "text": "Isopentane has only weak London forces, so many molecules escape at the same temperature.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the pressure exerted by the vapour in equilibrium with its liquid at a given temperature.",
+   "At equilibrium the rate of evaporation is equal to the rate of condensation.",
+   "Glycerol has strong hydrogen bonds, so very few molecules escape.",
+   "Isopentane has only weak London forces, so many molecules escape at the same temperature."
+  ],
+  "pages": [
+   99,
+   100
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.99, 100",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-007",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Boiling point and external pressure",
+  "slo_id": "C-11-B-64",
+  "slo": "Describe physical properties of liquids such as evaporation, vapor pressure, boiling point, viscosity and surface tension",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Water boils at 98 °C in Murree and at 120 °C in a pressure cooker. Explain. In which of them is food cooked faster, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A liquid boils when its vapour pressure becomes equal to the external pressure.",
+      "marks": 1
+     },
+     {
+      "text": "In Murree the external pressure is lower (700 torr), so water boils at a lower temperature; in the cooker the pressure is higher, so it boils at a higher temperature.",
+      "marks": 1
+     },
+     {
+      "text": "Food is cooked faster in the pressure cooker.",
+      "marks": 1
+     },
+     {
+      "text": "The water is hotter there, so the food receives heat at a higher temperature.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A liquid boils when its vapour pressure becomes equal to the external pressure.",
+   "In Murree the external pressure is lower (700 torr), so water boils at a lower temperature; in the cooker the pressure is higher, so it boils at a higher temperature.",
+   "Food is cooked faster in the pressure cooker.",
+   "The water is hotter there, so the food receives heat at a higher temperature."
+  ],
+  "pages": [
+   100,
+   101
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.100, 101",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-008",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Viscosity",
+  "slo_id": "C-11-B-64",
+  "slo": "Describe physical properties of liquids such as evaporation, vapor pressure, boiling point, viscosity and surface tension",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is meant by viscosity? Give reasons why honey is more viscous than water and why it flows more easily when it is warmed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Viscosity is the resistance of a liquid to flow.",
+      "marks": 1
+     },
+     {
+      "text": "Honey has large molecules that form many hydrogen bonds and tangle with each other, so the layers do not slide easily.",
+      "marks": 1
+     },
+     {
+      "text": "When it is warmed the kinetic energy of the molecules increases.",
+      "marks": 1
+     },
+     {
+      "text": "They overcome the intermolecular forces more easily, so the viscosity decreases.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Viscosity is the resistance of a liquid to flow.",
+   "Honey has large molecules that form many hydrogen bonds and tangle with each other, so the layers do not slide easily.",
+   "When it is warmed the kinetic energy of the molecules increases.",
+   "They overcome the intermolecular forces more easily, so the viscosity decreases."
+  ],
+  "pages": [
+   101
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.101",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-009",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Surface tension",
+  "slo_id": "C-11-B-64",
+  "slo": "Describe physical properties of liquids such as evaporation, vapor pressure, boiling point, viscosity and surface tension",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does surface tension arise in a liquid? Why does it decrease when the liquid is heated?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A molecule inside the liquid is attracted equally in all directions.",
+      "marks": 1
+     },
+     {
+      "text": "A molecule at the surface has no liquid molecules above it, so it is pulled inwards and the surface behaves like a stretched membrane.",
+      "marks": 1
+     },
+     {
+      "text": "Heating increases the kinetic energy of the molecules.",
+      "marks": 1
+     },
+     {
+      "text": "The effect of the intermolecular forces becomes weaker, so the inward pull and the surface tension decrease.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A molecule inside the liquid is attracted equally in all directions.",
+   "A molecule at the surface has no liquid molecules above it, so it is pulled inwards and the surface behaves like a stretched membrane.",
+   "Heating increases the kinetic energy of the molecules.",
+   "The effect of the intermolecular forces becomes weaker, so the inward pull and the surface tension decrease."
+  ],
+  "pages": [
+   102
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.102",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-010",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Evaporation",
+  "slo_id": "C-11-B-64",
+  "slo": "Describe physical properties of liquids such as evaporation, vapor pressure, boiling point, viscosity and surface tension",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why does a wet cloth feel cold when it dries in the wind? State two factors, other than wind, that make a liquid evaporate faster.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "The molecules with the highest kinetic energy leave the surface.",
+      "marks": 1
+     },
+     {
+      "text": "The average kinetic energy of the rest falls, so the temperature of the cloth falls and it takes heat from the skin.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "A higher temperature.",
+      "marks": 1
+     },
+     {
+      "text": "A larger surface area.",
+      "marks": 1
+     },
+     {
+      "text": "Weaker intermolecular forces in the liquid.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The molecules with the highest kinetic energy leave the surface.",
+   "The average kinetic energy of the rest falls, so the temperature of the cloth falls and it takes heat from the skin.",
+   "A higher temperature.",
+   "A larger surface area."
+  ],
+  "pages": [
+   98,
+   99
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.98, 99",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-011",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Hydrogen bonding in water",
+  "slo_id": "C-11-B-65",
+  "slo": "Apply the concept of hydrogen bonding to explain the properties of water (surface tension, specific heat, vapour pressure, heat of vaporization, boiling point)",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Water has a much higher heat of vaporization (about 41 kJ mol⁻¹) than most liquids of similar molar mass. Explain. How does this property help the human body in hot weather?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Water molecules are held together by strong hydrogen bonds.",
+      "marks": 1
+     },
+     {
+      "text": "Much energy is needed to overcome them, so the heat of vaporization is high.",
+      "marks": 1
+     },
+     {
+      "text": "Sweat takes this large amount of heat from the skin when it evaporates.",
+      "marks": 1
+     },
+     {
+      "text": "So the evaporation of a little sweat cools the body well.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Water molecules are held together by strong hydrogen bonds.",
+   "Much energy is needed to overcome them, so the heat of vaporization is high.",
+   "Sweat takes this large amount of heat from the skin when it evaporates.",
+   "So the evaporation of a little sweat cools the body well."
+  ],
+  "pages": [
+   102,
+   103
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.102, 103",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-012",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Hydrogen bonding in water",
+  "slo_id": "C-11-B-65",
+  "slo": "Apply the concept of hydrogen bonding to explain the properties of water (surface tension, specific heat, vapour pressure, heat of vaporization, boiling point)",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain, by hydrogen bonding, why water has (i) a low vapour pressure and (ii) a high specific heat compared with other small molecules.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Hydrogen bonds hold the molecules in the liquid.",
+      "marks": 1
+     },
+     {
+      "text": "Fewer molecules have enough energy to escape, so the vapour pressure is low.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) When water is heated, much of the energy is used to weaken or break hydrogen bonds.",
+      "marks": 1
+     },
+     {
+      "text": "Less energy is left to raise the kinetic energy, so the temperature rises slowly.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Hydrogen bonds hold the molecules in the liquid.",
+   "Fewer molecules have enough energy to escape, so the vapour pressure is low.",
+   "(ii) When water is heated, much of the energy is used to weaken or break hydrogen bonds.",
+   "Less energy is left to raise the kinetic energy, so the temperature rises slowly."
+  ],
+  "pages": [
+   102,
+   103
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.102, 103",
+  "confidence": "medium",
+  "confidence_note": "The explanation of specific heat goes beyond the cited book pages, although the SLO names it.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-013",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Heat of fusion and of vaporization",
+  "slo_id": "C-11-B-67",
+  "slo": "Describe how heat of fusion and heat of vaporization affect the particles that make up matter",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The heat of fusion of ice is 6.02 kJ mol⁻¹ and the heat of vaporization of water is 40.7 kJ mol⁻¹. Describe what happens to the particles in each change. Why is the second value so much larger?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In fusion the molecules leave their fixed positions and can move past one another, but they stay close together.",
+      "marks": 1
+     },
+     {
+      "text": "In vaporization the molecules separate completely and move far apart.",
+      "marks": 1
+     },
+     {
+      "text": "Fusion overcomes only a part of the intermolecular forces.",
+      "marks": 1
+     },
+     {
+      "text": "Vaporization overcomes nearly all of them, with a large increase in distance and potential energy.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In fusion the molecules leave their fixed positions and can move past one another, but they stay close together.",
+   "In vaporization the molecules separate completely and move far apart.",
+   "Fusion overcomes only a part of the intermolecular forces.",
+   "Vaporization overcomes nearly all of them, with a large increase in distance and potential energy."
+  ],
+  "pages": [
+   103
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.103",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-014",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Heat of fusion and of vaporization",
+  "slo_id": "C-11-B-67",
+  "slo": "Describe how heat of fusion and heat of vaporization affect the particles that make up matter",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Calculate the heat needed to change 36.0 g of ice at 0 °C into water at 0 °C, and then the heat to change the same mass of water at 100 °C into steam. (ΔH_f = 6.02 kJ mol⁻¹, ΔH_v = 40.7 kJ mol⁻¹.) Why does the temperature not rise during either change?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles of water = 36.0/18 = 2.00 mol.",
+      "marks": 1
+     },
+     {
+      "text": "Melting: 2.00 × 6.02 = 12.0 kJ.",
+      "marks": 1
+     },
+     {
+      "text": "Vaporizing: 2.00 × 40.7 = 81.4 kJ.",
+      "marks": 1
+     },
+     {
+      "text": "The heat is used to overcome the forces between the molecules, not to increase their kinetic energy.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles of water = 36.0/18 = 2.00 mol.",
+   "Melting: 2.00 × 6.02 = 12.0 kJ.",
+   "Vaporizing: 2.00 × 40.7 = 81.4 kJ.",
+   "The heat is used to overcome the forces between the molecules, not to increase their kinetic energy."
+  ],
+  "pages": [
+   103
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.103",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-015",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Heat of fusion and glaciers",
+  "slo_id": "C-11-B-68",
+  "slo": "Outline the importance of heat of fusion in the study of glaciers and ice sheets (particularly while studying polar ice caps)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why does the ice of a glacier not melt at once when the air temperature rises a little above 0 °C? How do scientists use the heat of fusion in the study of polar ice sheets?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Ice needs a large amount of heat, its heat of fusion, to melt at 0 °C.",
+      "marks": 1
+     },
+     {
+      "text": "The temperature stays at 0 °C until enough heat has been absorbed, so a thick glacier melts slowly.",
+      "marks": 1
+     },
+     {
+      "text": "From the heat of fusion they calculate how much ice melts for a given amount of heat absorbed.",
+      "marks": 1
+     },
+     {
+      "text": "They use this to predict the effect of global warming on the ice sheets and the rise in sea level.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Ice needs a large amount of heat, its heat of fusion, to melt at 0 °C.",
+   "The temperature stays at 0 °C until enough heat has been absorbed, so a thick glacier melts slowly.",
+   "From the heat of fusion they calculate how much ice melts for a given amount of heat absorbed.",
+   "They use this to predict the effect of global warming on the ice sheets and the rise in sea level."
+  ],
+  "pages": [
+   105
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.105",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-016",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Amorphous and crystalline solids",
+  "slo_id": "C-11-B-73",
+  "slo": "Differentiate between amorphous and crystalline solids",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Compare sodium chloride and glass in terms of the arrangement of particles, the melting behaviour and the way of breaking. Why does glass soften slowly?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "NaCl (crystalline): ions in a regular repeating arrangement. Glass (amorphous): no regular arrangement.",
+      "marks": 1
+     },
+     {
+      "text": "NaCl: sharp melting point. Glass: softens over a range of temperature.",
+      "marks": 1
+     },
+     {
+      "text": "NaCl: breaks along definite planes. Glass: breaks into irregular pieces.",
+      "marks": 1
+     },
+     {
+      "text": "The particles of glass are held by forces of different strength, which are overcome at different temperatures.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "NaCl (crystalline): ions in a regular repeating arrangement. Glass (amorphous): no regular arrangement.",
+   "NaCl: sharp melting point. Glass: softens over a range of temperature.",
+   "NaCl: breaks along definite planes. Glass: breaks into irregular pieces.",
+   "The particles of glass are held by forces of different strength, which are overcome at different temperatures."
+  ],
+  "pages": [
+   108
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.108",
+  "confidence": "medium",
+  "confidence_note": "The reason for the softening of glass is an inference from the irregular arrangement.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-017",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Amorphous and crystalline solids",
+  "slo_id": "C-11-B-73",
+  "slo": "Differentiate between amorphous and crystalline solids",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Solid A melts sharply at 801 °C and breaks into small cubes. Solid B softens slowly from 600 °C and breaks into irregular pieces. Classify A and B with reasons, and suggest one substance for each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A is crystalline: it has a sharp melting point and breaks along definite planes.",
+      "marks": 1
+     },
+     {
+      "text": "B is amorphous: it has no sharp melting point and no cleavage planes.",
+      "marks": 1
+     },
+     {
+      "text": "A may be sodium chloride.",
+      "marks": 1
+     },
+     {
+      "text": "B may be glass.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A is crystalline: it has a sharp melting point and breaks along definite planes.",
+   "B is amorphous: it has no sharp melting point and no cleavage planes.",
+   "A may be sodium chloride.",
+   "B may be glass."
+  ],
+  "pages": [
+   108
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.108",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-018",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Properties of crystalline solids",
+  "slo_id": "C-11-B-74",
+  "slo": "Describe properties of crystalline solids like geometrical shape, melting point, cleavage planes, habit of a crystal, crystal growth",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Explain the terms cleavage plane, habit of a crystal, crystal growth and geometrical shape for crystalline solids.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Cleavage plane: the plane along which a crystal breaks easily into smaller crystals of the same shape.",
+      "marks": 1
+     },
+     {
+      "text": "Habit: the shape in which a crystal usually grows, such as the cube of sodium chloride.",
+      "marks": 1
+     },
+     {
+      "text": "Crystal growth: a crystal grows as particles are added to its faces in the same regular order, from a melt or a solution.",
+      "marks": 1
+     },
+     {
+      "text": "Geometrical shape: the faces meet at definite angles, because the particles have a regular three-dimensional arrangement.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Cleavage plane: the plane along which a crystal breaks easily into smaller crystals of the same shape.",
+   "Habit: the shape in which a crystal usually grows, such as the cube of sodium chloride.",
+   "Crystal growth: a crystal grows as particles are added to its faces in the same regular order, from a melt or a solution.",
+   "Geometrical shape: the faces meet at definite angles, because the particles have a regular three-dimensional arrangement."
+  ],
+  "pages": [
+   108,
+   109
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.108, 109",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH05-019",
+  "chapter": 5,
+  "chapter_title": "States and Phases of Matter",
+  "topic": "Properties of crystalline solids",
+  "slo_id": "C-11-B-74",
+  "slo": "Describe properties of crystalline solids like geometrical shape, melting point, cleavage planes, habit of a crystal, crystal growth",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why does a crystal of sodium chloride have a sharp melting point? Why does it split into small cubes when it is struck in the right direction?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "All the particles are arranged regularly and are held by the same forces throughout the crystal.",
+      "marks": 1
+     },
+     {
+      "text": "So all these forces are overcome at the same temperature.",
+      "marks": 1
+     },
+     {
+      "text": "The crystal has planes of ions along which it breaks easily (cleavage planes).",
+      "marks": 1
+     },
+     {
+      "text": "A blow along such a plane separates the layers, and the pieces keep the angles and shape of the original crystal.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "All the particles are arranged regularly and are held by the same forces throughout the crystal.",
+   "So all these forces are overcome at the same temperature.",
+   "The crystal has planes of ions along which it breaks easily (cleavage planes).",
+   "A blow along such a plane separates the layers, and the pieces keep the angles and shape of the original crystal."
+  ],
+  "pages": [
+   108,
+   109
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.108, 109",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

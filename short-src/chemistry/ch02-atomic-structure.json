@@ -1,0 +1,2037 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH02-001",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Degenerate orbitals",
+  "slo_id": "C-11-B-01",
+  "slo": "Each shell and subshell is divided into degenerate orbitals of the same energy",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What are degenerate orbitals? How many degenerate orbitals are there in the 3p and 3d subshells, and how are they labelled?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Degenerate orbitals are orbitals of the same subshell that have equal energy.",
+      "marks": 1
+     },
+     {
+      "text": "They differ only in their orientation in space, that is in the value of the magnetic quantum number m.",
+      "marks": 1
+     },
+     {
+      "text": "3p has three degenerate orbitals: 3pₓ, 3p_y and 3p_z.",
+      "marks": 1
+     },
+     {
+      "text": "3d has five: d_xy, d_yz, d_xz, d_x²-y² and d_z².",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Degenerate orbitals are orbitals of the same subshell that have equal energy.",
+   "They differ only in their orientation in space, that is in the value of the magnetic quantum number m.",
+   "3p has three degenerate orbitals: 3pₓ, 3p_y and 3p_z.",
+   "3d has five: d_xy, d_yz, d_xz, d_x²-y² and d_z²."
+  ],
+  "pages": [
+   21
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.21",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-002",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Sub-atomic particles",
+  "slo_id": "C-11-B-02",
+  "slo": "Describe protons, neutrons and electrons in terms of their relative charges and relative masses",
+  "level": "Knowledge",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Compare the proton, the neutron and the electron in relative charge and relative mass. Which two of them have nearly the same mass?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Proton: relative charge +1, relative mass 1.",
+      "marks": 1
+     },
+     {
+      "text": "Neutron: relative charge 0, relative mass 1.",
+      "marks": 1
+     },
+     {
+      "text": "Electron: relative charge -1, relative mass about 1/1836 of a proton.",
+      "marks": 1
+     },
+     {
+      "text": "The proton and the neutron have nearly the same mass (the neutron is very slightly heavier).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Proton: relative charge +1, relative mass 1.",
+   "Neutron: relative charge 0, relative mass 1.",
+   "Electron: relative charge -1, relative mass about 1/1836 of a proton.",
+   "The proton and the neutron have nearly the same mass (the neutron is very slightly heavier)."
+  ],
+  "pages": [
+   16
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.16",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-003",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Sub-atomic particles",
+  "slo_id": "C-11-B-02",
+  "slo": "Describe protons, neutrons and electrons in terms of their relative charges and relative masses",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The mass of a proton is 1.6727 × 10⁻²⁷ kg and that of an electron is 9.1095 × 10⁻³¹ kg. How many times is a proton heavier than an electron? What does this show about where the mass of an atom lies?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Ratio = (1.6727 × 10⁻²⁷)/(9.1095 × 10⁻³¹).",
+      "marks": 1
+     },
+     {
+      "text": "Ratio = 1836.",
+      "marks": 1
+     },
+     {
+      "text": "The electrons add almost nothing to the mass of the atom.",
+      "marks": 1
+     },
+     {
+      "text": "Nearly all the mass lies in the nucleus, in its protons and neutrons.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Ratio = (1.6727 × 10⁻²⁷)/(9.1095 × 10⁻³¹).",
+   "Ratio = 1836.",
+   "The electrons add almost nothing to the mass of the atom.",
+   "Nearly all the mass lies in the nucleus, in its protons and neutrons."
+  ],
+  "pages": [
+   16
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.16",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-004",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Atomic number",
+  "slo_id": "C-11-B-03",
+  "slo": "Recognize that the terms atomic and proton number represent the same concept",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain why the atomic number is also called the proton number. Why can it be used to identify an element, although the number of electrons cannot?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The atomic number Z is defined as the number of protons in the nucleus, so both names mean the same quantity.",
+      "marks": 1
+     },
+     {
+      "text": "In a neutral atom it is also equal to the number of electrons.",
+      "marks": 1
+     },
+     {
+      "text": "Every atom of an element has the same number of protons, and no two elements have the same Z.",
+      "marks": 1
+     },
+     {
+      "text": "The number of electrons changes when the atom forms an ion, but the number of protons does not.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The atomic number Z is defined as the number of protons in the nucleus, so both names mean the same quantity.",
+   "In a neutral atom it is also equal to the number of electrons.",
+   "Every atom of an element has the same number of protons, and no two elements have the same Z.",
+   "The number of electrons changes when the atom forms an ion, but the number of protons does not."
+  ],
+  "pages": [
+   17
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.17",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-005",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Mass number",
+  "slo_id": "C-11-B-04",
+  "slo": "Recognize the terms mass and nucleon number represent the same concept",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is meant by the nucleon number of an atom? An atom has nucleon number 56 and proton number 26. Find its number of neutrons and write its symbol with both numbers.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Nucleons are the particles in the nucleus, the protons and the neutrons.",
+      "marks": 1
+     },
+     {
+      "text": "The nucleon number is the total number of protons and neutrons, so it is the same as the mass number A.",
+      "marks": 1
+     },
+     {
+      "text": "Neutrons = A - Z = 56 - 26 = 30.",
+      "marks": 1
+     },
+     {
+      "text": "The atom is iron: ⁵⁶₂₆Fe.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Nucleons are the particles in the nucleus, the protons and the neutrons.",
+   "The nucleon number is the total number of protons and neutrons, so it is the same as the mass number A.",
+   "Neutrons = A - Z = 56 - 26 = 30.",
+   "The atom is iron: ⁵⁶₂₆Fe."
+  ],
+  "pages": [
+   17
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.17",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-006",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Particles in an electric field",
+  "slo_id": "C-11-B-05",
+  "slo": "Describe the behavior of beams of protons, neutrons and electrons moving at the same velocity in an electric field",
+  "level": "Understanding",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Beams of protons, neutrons and electrons moving with the same speed enter the space between two charged plates. Describe the path of each beam. Why is one charged beam bent much more than the other?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The proton beam bends towards the negative plate.",
+      "marks": 1
+     },
+     {
+      "text": "The electron beam bends towards the positive plate.",
+      "marks": 1
+     },
+     {
+      "text": "The neutron beam goes straight, because neutrons have no charge.",
+      "marks": 1
+     },
+     {
+      "text": "The electrons are bent much more, because their mass is far smaller while the size of the charge is the same.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The proton beam bends towards the negative plate.",
+   "The electron beam bends towards the positive plate.",
+   "The neutron beam goes straight, because neutrons have no charge.",
+   "The electrons are bent much more, because their mass is far smaller while the size of the charge is the same."
+  ],
+  "pages": [
+   16,
+   17
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.16, 17",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-007",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Particles in an electric field",
+  "slo_id": "C-11-B-05",
+  "slo": "Describe the behavior of beams of protons, neutrons and electrons moving at the same velocity in an electric field",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A beam in an electric field is bent slightly towards the negative plate. A second beam passes without bending. Identify the particles, giving a reason in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The first beam consists of protons, because only positive particles are attracted to the negative plate.",
+      "marks": 1
+     },
+     {
+      "text": "The bending is slight, because a proton is heavy.",
+      "marks": 1
+     },
+     {
+      "text": "The second beam consists of neutrons.",
+      "marks": 1
+     },
+     {
+      "text": "They carry no charge, so the field exerts no force on them.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The first beam consists of protons, because only positive particles are attracted to the negative plate.",
+   "The bending is slight, because a proton is heavy.",
+   "The second beam consists of neutrons.",
+   "They carry no charge, so the field exerts no force on them."
+  ],
+  "pages": [
+   16,
+   17
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.16, 17",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-008",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Particles in ions",
+  "slo_id": "C-11-B-06",
+  "slo": "Determine the numbers of protons, neutrons and electrons present in both atoms and ions given atomic or proton number, mass/or nucleon number and charge",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Find the numbers of protons, neutrons and electrons in ²⁷₁₃Al³⁺ and ³¹₁₅P³⁻.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Al³⁺ has 13 protons and 27 - 13 = 14 neutrons.",
+      "marks": 1
+     },
+     {
+      "text": "Al³⁺ has 13 - 3 = 10 electrons.",
+      "marks": 1
+     },
+     {
+      "text": "P³⁻ has 15 protons and 31 - 15 = 16 neutrons.",
+      "marks": 1
+     },
+     {
+      "text": "P³⁻ has 15 + 3 = 18 electrons.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Al³⁺ has 13 protons and 27 - 13 = 14 neutrons.",
+   "Al³⁺ has 13 - 3 = 10 electrons.",
+   "P³⁻ has 15 protons and 31 - 15 = 16 neutrons.",
+   "P³⁻ has 15 + 3 = 18 electrons."
+  ],
+  "pages": [
+   17
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.17",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-009",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Particles in ions",
+  "slo_id": "C-11-B-06",
+  "slo": "Determine the numbers of protons, neutrons and electrons present in both atoms and ions given atomic or proton number, mass/or nucleon number and charge",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An ion X²⁺ has 18 electrons and 20 neutrons. Find its proton number and mass number, and name the element. Which noble gas atom has the same number of electrons?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The ion has lost two electrons, so protons = 18 + 2 = 20.",
+      "marks": 1
+     },
+     {
+      "text": "Mass number = 20 + 20 = 40.",
+      "marks": 1
+     },
+     {
+      "text": "The element with Z = 20 is calcium.",
+      "marks": 1
+     },
+     {
+      "text": "Argon also has 18 electrons.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The ion has lost two electrons, so protons = 18 + 2 = 20.",
+   "Mass number = 20 + 20 = 40.",
+   "The element with Z = 20 is calcium.",
+   "Argon also has 18 electrons."
+  ],
+  "pages": [
+   17
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.17",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-010",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Atomic radius",
+  "slo_id": "C-11-B-07",
+  "slo": "Explain the change in atomic and ionic radius across a period and down a group",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain why the atomic radius decreases from sodium to chlorine but increases from lithium to potassium.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "From Na to Cl the nuclear charge increases while the number of shells and the shielding stay the same.",
+      "marks": 1
+     },
+     {
+      "text": "The electrons are pulled closer to the nucleus, so the radius decreases.",
+      "marks": 1
+     },
+     {
+      "text": "From Li to K a new shell is added at each step.",
+      "marks": 1
+     },
+     {
+      "text": "The shielding by the inner electrons also increases, so the outer electron is held farther away.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "From Na to Cl the nuclear charge increases while the number of shells and the shielding stay the same.",
+   "The electrons are pulled closer to the nucleus, so the radius decreases.",
+   "From Li to K a new shell is added at each step.",
+   "The shielding by the inner electrons also increases, so the outer electron is held farther away."
+  ],
+  "pages": [
+   18
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.18",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-011",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Ionic radius",
+  "slo_id": "C-11-B-07",
+  "slo": "Explain the change in atomic and ionic radius across a period and down a group",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Arrange Na⁺, Mg²⁺ and F⁻ in order of increasing radius and explain the order. Why is F⁻ larger than the F atom?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Mg²⁺ < Na⁺ < F⁻.",
+      "marks": 1
+     },
+     {
+      "text": "All three have 10 electrons, so the ion with more protons (12, 11, 9) pulls them closer.",
+      "marks": 1
+     },
+     {
+      "text": "F⁻ has one electron more than F, with the same nuclear charge.",
+      "marks": 1
+     },
+     {
+      "text": "The repulsion between the electrons is greater, so the electron cloud expands.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Mg²⁺ < Na⁺ < F⁻.",
+   "All three have 10 electrons, so the ion with more protons (12, 11, 9) pulls them closer.",
+   "F⁻ has one electron more than F, with the same nuclear charge.",
+   "The repulsion between the electrons is greater, so the electron cloud expands."
+  ],
+  "pages": [
+   18,
+   19
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.18, 19",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-012",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Valence electrons",
+  "slo_id": "C-11-B-08",
+  "slo": "Electronic configuration of elements and ions; properties governed by valence electrons",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the electronic configurations of lithium (Z = 3) and sodium (Z = 11). Use them to explain why the two metals have similar chemical properties.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Li: 1s² 2s¹.",
+      "marks": 1
+     },
+     {
+      "text": "Na: 1s² 2s² 2p⁶ 3s¹.",
+      "marks": 1
+     },
+     {
+      "text": "Both have one electron in the valence shell (ns¹).",
+      "marks": 1
+     },
+     {
+      "text": "Chemical properties depend on the valence electrons, so both lose one electron easily and form M⁺ ions.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Li: 1s² 2s¹.",
+   "Na: 1s² 2s² 2p⁶ 3s¹.",
+   "Both have one electron in the valence shell (ns¹).",
+   "Chemical properties depend on the valence electrons, so both lose one electron easily and form M⁺ ions."
+  ],
+  "pages": [
+   26,
+   27
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.26, 27",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-013",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Shells, subshells and ground state",
+  "slo_id": "C-11-B-09",
+  "slo": "Define terms related to electronic configuration (Some examples include shells, subshells, orbitals, principal quantum number (n), ground state)",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Distinguish between a shell and a subshell. What is meant by the ground state of an atom?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A shell is a main energy level shown by the principal quantum number n (1, 2, 3...).",
+      "marks": 1
+     },
+     {
+      "text": "A subshell is a part of a shell, shown by the azimuthal quantum number ℓ and named s, p, d or f.",
+      "marks": 1
+     },
+     {
+      "text": "In the ground state all the electrons are in the lowest energy orbitals available.",
+      "marks": 1
+     },
+     {
+      "text": "An atom that has absorbed energy, so that an electron is in a higher orbital, is in an excited state.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A shell is a main energy level shown by the principal quantum number n (1, 2, 3...).",
+   "A subshell is a part of a shell, shown by the azimuthal quantum number ℓ and named s, p, d or f.",
+   "In the ground state all the electrons are in the lowest energy orbitals available.",
+   "An atom that has absorbed energy, so that an electron is in a higher orbital, is in an excited state."
+  ],
+  "pages": [
+   20,
+   24
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.20, 24",
+  "confidence": "medium",
+  "confidence_note": "The book uses the term ground state on p.34-35 but gives no separate definition.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-014",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Quantum numbers",
+  "slo_id": "C-11-B-10",
+  "slo": "Relate Quantum Numbers to Electronic distribution of elements",
+  "level": "Understanding",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write all four quantum numbers for the two electrons in the 4s orbital. In which quantum number do they differ, and why must they?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For both electrons n = 4, ℓ = 0 and m = 0.",
+      "marks": 1
+     },
+     {
+      "text": "s = +½ for one electron and s = -½ for the other.",
+      "marks": 1
+     },
+     {
+      "text": "They differ in the spin quantum number.",
+      "marks": 1
+     },
+     {
+      "text": "By Pauli's principle no two electrons of an atom can have the same four quantum numbers.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For both electrons n = 4, ℓ = 0 and m = 0.",
+   "s = +½ for one electron and s = -½ for the other.",
+   "They differ in the spin quantum number.",
+   "By Pauli's principle no two electrons of an atom can have the same four quantum numbers."
+  ],
+  "pages": [
+   20,
+   21,
+   22
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.20, 21, 22",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-015",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Quantum numbers",
+  "slo_id": "C-11-B-10",
+  "slo": "Relate Quantum Numbers to Electronic distribution of elements",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State, with a reason, whether each set is allowed: (i) n = 2, ℓ = 2, m = 0 and (ii) n = 4, ℓ = 1, m = -1. Name the subshell of the allowed set.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Set (i) is not allowed.",
+      "marks": 1
+     },
+     {
+      "text": "For n = 2, ℓ can only be 0 or 1 (ℓ goes from 0 to n - 1).",
+      "marks": 1
+     },
+     {
+      "text": "Set (ii) is allowed: ℓ = 1 is less than n, and m = -1 lies between -ℓ and +ℓ.",
+      "marks": 1
+     },
+     {
+      "text": "It belongs to the 4p subshell.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Set (i) is not allowed.",
+   "For n = 2, ℓ can only be 0 or 1 (ℓ goes from 0 to n - 1).",
+   "Set (ii) is allowed: ℓ = 1 is less than n, and m = -1 lies between -ℓ and +ℓ.",
+   "It belongs to the 4p subshell."
+  ],
+  "pages": [
+   20,
+   21
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.20, 21",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-016",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Capacity of subshells",
+  "slo_id": "C-11-B-11",
+  "slo": "Describe the number of orbitals making up s, p d and f subshells, and the number of electrons that can fill s, p d and f subshells",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Give the number of orbitals and the maximum number of electrons in the s, p, d and f subshells. How many electrons can the shell n = 4 hold altogether?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The numbers of orbitals are s 1, p 3, d 5 and f 7.",
+      "marks": 1
+     },
+     {
+      "text": "Each orbital holds 2 electrons, so the maximum numbers are s 2, p 6, d 10 and f 14.",
+      "marks": 1
+     },
+     {
+      "text": "The shell n = 4 contains all four subshells 4s, 4p, 4d and 4f.",
+      "marks": 1
+     },
+     {
+      "text": "Total = 2 + 6 + 10 + 14 = 32 electrons (2n²).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The numbers of orbitals are s 1, p 3, d 5 and f 7.",
+   "Each orbital holds 2 electrons, so the maximum numbers are s 2, p 6, d 10 and f 14.",
+   "The shell n = 4 contains all four subshells 4s, 4p, 4d and 4f.",
+   "Total = 2 + 6 + 10 + 14 = 32 electrons (2n²)."
+  ],
+  "pages": [
+   21
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.21",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-017",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Hund's rule",
+  "slo_id": "C-11-B-12",
+  "slo": "Apply aufbau principle, pauli exclusion principle and hunds rule to write the electronic configuration of elements",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State Hund's rule. Draw the orbital diagrams of the 2p subshell in oxygen (Z = 8) and state the number of its unpaired electrons.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "When degenerate orbitals are available, electrons occupy them singly before they pair.",
+      "marks": 1
+     },
+     {
+      "text": "The single electrons have the same (parallel) spin.",
+      "marks": 1
+     },
+     {
+      "text": "2p⁴ in oxygen: [↑↓] [↑] [↑].",
+      "marks": 1
+     },
+     {
+      "text": "Oxygen has two unpaired electrons.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "When degenerate orbitals are available, electrons occupy them singly before they pair.",
+   "The single electrons have the same (parallel) spin.",
+   "2p⁴ in oxygen: [↑↓] [↑] [↑].",
+   "Oxygen has two unpaired electrons."
+  ],
+  "pages": [
+   24,
+   25
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.24, 25",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-018",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Filling of orbitals",
+  "slo_id": "C-11-B-12",
+  "slo": "Apply aufbau principle, pauli exclusion principle and hunds rule to write the electronic configuration of elements",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A student writes the configuration of nitrogen as 1s² 2s² 2pₓ² 2p_y¹. Which rule is broken, and what is the correct configuration? How many unpaired electrons does nitrogen have?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Hund's rule is broken.",
+      "marks": 1
+     },
+     {
+      "text": "Two electrons were paired in 2pₓ while the degenerate 2p_z orbital was empty.",
+      "marks": 1
+     },
+     {
+      "text": "Correct: 1s² 2s² 2pₓ¹ 2p_y¹ 2p_z¹.",
+      "marks": 1
+     },
+     {
+      "text": "Nitrogen has three unpaired electrons.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Hund's rule is broken.",
+   "Two electrons were paired in 2pₓ while the degenerate 2p_z orbital was empty.",
+   "Correct: 1s² 2s² 2pₓ¹ 2p_y¹ 2p_z¹.",
+   "Nitrogen has three unpaired electrons."
+  ],
+  "pages": [
+   24,
+   25
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.24, 25",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-019",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "The (n + ℓ) rule",
+  "slo_id": "C-11-B-13",
+  "slo": "Describe the order of increasing energy of the subshells (s,p,d and f)",
+  "level": "Understanding",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Use the (n + ℓ) rule to arrange 4p, 5s, 3d and 4s in order of increasing energy. Which of two subshells is filled first when their (n + ℓ) values are equal? Illustrate from your list.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The (n + ℓ) values are 4s = 4, 3d = 5, 4p = 5 and 5s = 5.",
+      "marks": 1
+     },
+     {
+      "text": "Order: 4s < 3d < 4p < 5s.",
+      "marks": 1
+     },
+     {
+      "text": "When the values are equal, the subshell with the lower n is filled first.",
+      "marks": 1
+     },
+     {
+      "text": "3d, 4p and 5s all have 5, so 3d (n = 3) fills first and 5s (n = 5) last.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The (n + ℓ) values are 4s = 4, 3d = 5, 4p = 5 and 5s = 5.",
+   "Order: 4s < 3d < 4p < 5s.",
+   "When the values are equal, the subshell with the lower n is filled first.",
+   "3d, 4p and 5s all have 5, so 3d (n = 3) fills first and 5s (n = 5) last."
+  ],
+  "pages": [
+   24
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.24",
+  "confidence": "medium",
+  "confidence_note": "The rule for equal (n + ℓ) values is not written out on the book page.",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-020",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Electrons in shells and orbitals",
+  "slo_id": "C-11-B-14",
+  "slo": "Describe the electronic configurations to include the number of electrons in each shell, subshell and orbital",
+  "level": "Understanding",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "For a sulphur atom (Z = 16) write the electronic configuration, and give the number of electrons in each shell. How many electrons are there in s orbitals and how many in p orbitals altogether?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "1s² 2s² 2p⁶ 3s² 3p⁴.",
+      "marks": 1
+     },
+     {
+      "text": "K shell 2, L shell 8 and M shell 6.",
+      "marks": 1
+     },
+     {
+      "text": "s orbitals: 2 + 2 + 2 = 6 electrons.",
+      "marks": 1
+     },
+     {
+      "text": "p orbitals: 6 + 4 = 10 electrons.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "1s² 2s² 2p⁶ 3s² 3p⁴.",
+   "K shell 2, L shell 8 and M shell 6.",
+   "s orbitals: 2 + 2 + 2 = 6 electrons.",
+   "p orbitals: 6 + 4 = 10 electrons."
+  ],
+  "pages": [
+   26,
+   27
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.26, 27",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-021",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Inter-electron repulsion",
+  "slo_id": "C-11-B-15",
+  "slo": "Explain the electronic configurations in terms of energy of the electrons and inter-electron repulsion",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why do two electrons in a 2p subshell occupy different orbitals instead of sharing one? Why does the 2p subshell have a higher energy than 2s?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Both electrons are negative and repel each other.",
+      "marks": 1
+     },
+     {
+      "text": "In separate orbitals they are farther apart, so the repulsion and the energy are lower.",
+      "marks": 1
+     },
+     {
+      "text": "An electron in 2s spends more time close to the nucleus and is attracted more strongly.",
+      "marks": 1
+     },
+     {
+      "text": "A 2p electron is on average less strongly held and is shielded more by the other electrons, so its energy is higher.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Both electrons are negative and repel each other.",
+   "In separate orbitals they are farther apart, so the repulsion and the energy are lower.",
+   "An electron in 2s spends more time close to the nucleus and is attracted more strongly.",
+   "A 2p electron is on average less strongly held and is shielded more by the other electrons, so its energy is higher."
+  ],
+  "pages": [
+   25,
+   26
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.25, 26",
+  "confidence": "medium",
+  "confidence_note": "The comparison of 2s and 2p by closeness to the nucleus goes a little beyond the book page.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-022",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Stable configurations",
+  "slo_id": "C-11-B-15",
+  "slo": "Explain the electronic configurations in terms of energy of the electrons and inter-electron repulsion",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The configuration of copper (Z = 29) is [Ar] 3d¹⁰ 4s¹ and not [Ar] 3d⁹ 4s². Explain why. Name another element of the same series that shows this effect and write its configuration.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A completely filled 3d subshell is more stable and has a lower energy.",
+      "marks": 1
+     },
+     {
+      "text": "One electron therefore goes from 4s to 3d, which gives 3d¹⁰ and a half-filled 4s¹.",
+      "marks": 1
+     },
+     {
+      "text": "Chromium (Z = 24) shows the same effect.",
+      "marks": 1
+     },
+     {
+      "text": "Cr: [Ar] 3d⁵ 4s¹, where 3d is half-filled.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A completely filled 3d subshell is more stable and has a lower energy.",
+   "One electron therefore goes from 4s to 3d, which gives 3d¹⁰ and a half-filled 4s¹.",
+   "Chromium (Z = 24) shows the same effect.",
+   "Cr: [Ar] 3d⁵ 4s¹, where 3d is half-filled."
+  ],
+  "pages": [
+   25
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.25",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-023",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Configuration of ions",
+  "slo_id": "C-11-B-16",
+  "slo": "Determine the electronic configuration of atoms and ions given the proton or electron number and charge,",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the electronic configurations of S²⁻ (Z = 16) and K⁺ (Z = 19). What do you notice, and what are such species called?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "S²⁻ has 18 electrons: 1s² 2s² 2p⁶ 3s² 3p⁶.",
+      "marks": 1
+     },
+     {
+      "text": "K⁺ has 18 electrons: 1s² 2s² 2p⁶ 3s² 3p⁶.",
+      "marks": 1
+     },
+     {
+      "text": "Both have the same configuration, that of argon.",
+      "marks": 1
+     },
+     {
+      "text": "Such species are called isoelectronic.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "S²⁻ has 18 electrons: 1s² 2s² 2p⁶ 3s² 3p⁶.",
+   "K⁺ has 18 electrons: 1s² 2s² 2p⁶ 3s² 3p⁶.",
+   "Both have the same configuration, that of argon.",
+   "Such species are called isoelectronic."
+  ],
+  "pages": [
+   25,
+   26
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.25, 26",
+  "confidence": "medium",
+  "confidence_note": "The word isoelectronic is not used on the book page.",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-024",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Configuration of ions",
+  "slo_id": "C-11-B-16",
+  "slo": "Determine the electronic configuration of atoms and ions given the proton or electron number and charge,",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the electronic configuration of iron (Z = 26) and of the Fe³⁺ ion. From which subshells are the electrons removed, and in what order?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Fe: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s².",
+      "marks": 1
+     },
+     {
+      "text": "Fe³⁺: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵.",
+      "marks": 1
+     },
+     {
+      "text": "The two 4s electrons are removed first, because they are in the outermost shell.",
+      "marks": 1
+     },
+     {
+      "text": "Then one 3d electron is removed, which leaves a stable half-filled 3d⁵.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Fe: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s².",
+   "Fe³⁺: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵.",
+   "The two 4s electrons are removed first, because they are in the outermost shell.",
+   "Then one 3d electron is removed, which leaves a stable half-filled 3d⁵."
+  ],
+  "pages": [
+   25,
+   26
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.25, 26",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-025",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Silicon semiconductors",
+  "slo_id": "C-11-B-17",
+  "slo": "Illustrate the importance of electronic configurations in the development of new materials for electronic devices, such as silicon semiconductors",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the electronic configuration of silicon (Z = 14) and explain why pure silicon can conduct a little electricity. How does adding a small amount of phosphorus increase its conductivity?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Si: 1s² 2s² 2p⁶ 3s² 3p², so it has four valence electrons.",
+      "marks": 1
+     },
+     {
+      "text": "The gap between the valence band and the conduction band is small, so some electrons can cross it.",
+      "marks": 1
+     },
+     {
+      "text": "Phosphorus has five valence electrons, one more than silicon needs for its bonds.",
+      "marks": 1
+     },
+     {
+      "text": "The extra electrons move freely in the conduction band, which gives an n-type semiconductor.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Si: 1s² 2s² 2p⁶ 3s² 3p², so it has four valence electrons.",
+   "The gap between the valence band and the conduction band is small, so some electrons can cross it.",
+   "Phosphorus has five valence electrons, one more than silicon needs for its bonds.",
+   "The extra electrons move freely in the conduction band, which gives an n-type semiconductor."
+  ],
+  "pages": [
+   34,
+   35
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.34, 35",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-026",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Doped semiconductors",
+  "slo_id": "C-11-B-17",
+  "slo": "Illustrate the importance of electronic configurations in the development of new materials for electronic devices, such as silicon semiconductors",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between n-type and p-type semiconductors with one doping element for each. What is a hole?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "n-type: silicon doped with an element of five valence electrons, such as phosphorus; the extra electrons carry the current.",
+      "marks": 1
+     },
+     {
+      "text": "p-type: silicon doped with an element of three valence electrons, such as boron; holes carry the current.",
+      "marks": 1
+     },
+     {
+      "text": "A hole is a place in the valence band where an electron is missing.",
+      "marks": 1
+     },
+     {
+      "text": "It can move through the crystal and behaves as a positive charge carrier.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "n-type: silicon doped with an element of five valence electrons, such as phosphorus; the extra electrons carry the current.",
+   "p-type: silicon doped with an element of three valence electrons, such as boron; holes carry the current.",
+   "A hole is a place in the valence band where an electron is missing.",
+   "It can move through the crystal and behaves as a positive charge carrier."
+  ],
+  "pages": [
+   35
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.35",
+  "confidence": "medium",
+  "confidence_note": "The book's sentence on donor and acceptor on p.35 has the two words exchanged, so they are not used here.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-027",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Shapes of orbitals",
+  "slo_id": "C-11-B-18",
+  "slo": "Describe the shapes of s, p and d orbitals",
+  "level": "Understanding",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Describe, with sketches, the shapes of the s, p and d orbitals. In what way do pₓ, p_y and p_z differ from one another?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "s orbital: spherical, the same in all directions.",
+      "marks": 1
+     },
+     {
+      "text": "p orbital: dumb-bell shaped, with two lobes on opposite sides of the nucleus.",
+      "marks": 1
+     },
+     {
+      "text": "d orbitals: cloverleaf shaped with four lobes, except d_z² which has two lobes and a ring.",
+      "marks": 1
+     },
+     {
+      "text": "The three p orbitals have the same shape and energy but lie along different axes (x, y and z).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "s orbital: spherical, the same in all directions.",
+   "p orbital: dumb-bell shaped, with two lobes on opposite sides of the nucleus.",
+   "d orbitals: cloverleaf shaped with four lobes, except d_z² which has two lobes and a ring.",
+   "The three p orbitals have the same shape and energy but lie along different axes (x, y and z)."
+  ],
+  "pages": [
+   27,
+   28
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.27, 28",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-028",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Free radicals",
+  "slo_id": "C-11-B-19",
+  "slo": "Describe a free radical as a species with one or more unpaired electrons",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is a free radical? Give two examples, and explain why free radicals are very reactive.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A free radical is an atom or group of atoms with one or more unpaired electrons.",
+      "marks": 1
+     },
+     {
+      "text": "Examples: Cl• and •CH₃ (also Br•).",
+      "marks": 1
+     },
+     {
+      "text": "The unpaired electron needs another electron to form a pair.",
+      "marks": 1
+     },
+     {
+      "text": "So the radical reacts at once with other molecules or radicals to form a bond.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A free radical is an atom or group of atoms with one or more unpaired electrons.",
+   "Examples: Cl• and •CH₃ (also Br•).",
+   "The unpaired electron needs another electron to form a pair.",
+   "So the radical reacts at once with other molecules or radicals to form a bond."
+  ],
+  "pages": [
+   28
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.28",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-029",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Ionization energy",
+  "slo_id": "C-11-B-20",
+  "slo": "Explain that ionization energies are due to the attraction between the nucleus and the outer electron",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define first ionization energy, with an equation for magnesium. Why must energy always be supplied to remove an electron?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the minimum energy needed to remove the outermost electron from an isolated gaseous atom (given per mole of atoms).",
+      "marks": 1
+     },
+     {
+      "text": "Mg(g) → Mg⁺(g) + e⁻",
+      "marks": 1
+     },
+     {
+      "text": "The positive nucleus attracts the negative outer electron.",
+      "marks": 1
+     },
+     {
+      "text": "Energy is needed to overcome this attraction, so ionization is always endothermic.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the minimum energy needed to remove the outermost electron from an isolated gaseous atom (given per mole of atoms).",
+   "Mg(g) → Mg⁺(g) + e⁻",
+   "The positive nucleus attracts the negative outer electron.",
+   "Energy is needed to overcome this attraction, so ionization is always endothermic."
+  ],
+  "pages": [
+   28
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.28",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-030",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Trends in ionization energy",
+  "slo_id": "C-11-B-21",
+  "slo": "Explain how ionization energy helps account for the trends across a period and down a group of the Periodic Table",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why does the first ionization energy generally increase from lithium to neon? Why does it decrease from lithium to caesium?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Across the period the nuclear charge increases and the atomic radius decreases.",
+      "marks": 1
+     },
+     {
+      "text": "Shielding stays nearly constant, so the outer electron is held more strongly.",
+      "marks": 1
+     },
+     {
+      "text": "Down the group the outer electron is in a shell farther from the nucleus.",
+      "marks": 1
+     },
+     {
+      "text": "Shielding by the inner shells increases, so the electron is easier to remove.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Across the period the nuclear charge increases and the atomic radius decreases.",
+   "Shielding stays nearly constant, so the outer electron is held more strongly.",
+   "Down the group the outer electron is in a shell farther from the nucleus.",
+   "Shielding by the inner shells increases, so the electron is easier to remove."
+  ],
+  "pages": [
+   29
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.29",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-031",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Successive ionization energies",
+  "slo_id": "C-11-B-22",
+  "slo": "Account for the variation in successive ionization energies of an element",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The second ionization energy of every element is greater than its first. Explain why. Why is the second ionization energy of sodium (4560 kJ mol⁻¹) so much greater than the first (495 kJ mol⁻¹)?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "After one electron is lost the same nuclear charge holds fewer electrons.",
+      "marks": 1
+     },
+     {
+      "text": "The positive ion attracts its electrons more strongly, so more energy is needed.",
+      "marks": 1
+     },
+     {
+      "text": "The first electron of sodium comes from 3s, the outer shell.",
+      "marks": 1
+     },
+     {
+      "text": "The second comes from 2p, an inner shell that is nearer to the nucleus and less shielded.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "After one electron is lost the same nuclear charge holds fewer electrons.",
+   "The positive ion attracts its electrons more strongly, so more energy is needed.",
+   "The first electron of sodium comes from 3s, the outer shell.",
+   "The second comes from 2p, an inner shell that is nearer to the nucleus and less shielded."
+  ],
+  "pages": [
+   31
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.31",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-032",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Factors affecting ionization energy",
+  "slo_id": "C-11-B-23",
+  "slo": "Explain the factors influencing ionization energies: nuclear charge, atomic/ionic radius, shielding by inner shells and subshells, and spin-pair repulsion",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Explain how nuclear charge, atomic radius, shielding and spin-pair repulsion affect the ionization energy.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Nuclear charge: a greater nuclear charge attracts the outer electron more, so the ionization energy rises.",
+      "marks": 1
+     },
+     {
+      "text": "Atomic radius: the farther the electron is from the nucleus, the lower the ionization energy.",
+      "marks": 1
+     },
+     {
+      "text": "Shielding: inner electrons reduce the attraction on the outer electron, so the ionization energy falls.",
+      "marks": 1
+     },
+     {
+      "text": "Spin-pair repulsion: a paired electron is repelled by its partner, so it is removed more easily.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Nuclear charge: a greater nuclear charge attracts the outer electron more, so the ionization energy rises.",
+   "Atomic radius: the farther the electron is from the nucleus, the lower the ionization energy.",
+   "Shielding: inner electrons reduce the attraction on the outer electron, so the ionization energy falls.",
+   "Spin-pair repulsion: a paired electron is repelled by its partner, so it is removed more easily."
+  ],
+  "pages": [
+   29,
+   30
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.29, 30",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-033",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Exceptions in ionization energy",
+  "slo_id": "C-11-B-23",
+  "slo": "Explain the factors influencing ionization energies: nuclear charge, atomic/ionic radius, shielding by inner shells and subshells, and spin-pair repulsion",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In period 2, boron has a lower first ionization energy than beryllium, and oxygen has a lower one than nitrogen. Explain both facts from the electronic configurations.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Be is 1s² 2s², but the outer electron of B (2s² 2p¹) is in 2p.",
+      "marks": 1
+     },
+     {
+      "text": "The 2p electron has a higher energy and is shielded by 2s, so it is easier to remove.",
+      "marks": 1
+     },
+     {
+      "text": "N (2p³) has a stable half-filled subshell with no paired 2p electrons.",
+      "marks": 1
+     },
+     {
+      "text": "O (2p⁴) has one pair in 2p; the repulsion in this pair makes an electron easier to remove.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Be is 1s² 2s², but the outer electron of B (2s² 2p¹) is in 2p.",
+   "The 2p electron has a higher energy and is shielded by 2s, so it is easier to remove.",
+   "N (2p³) has a stable half-filled subshell with no paired 2p electrons.",
+   "O (2p⁴) has one pair in 2p; the repulsion in this pair makes an electron easier to remove."
+  ],
+  "pages": [
+   29,
+   30
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.29, 30",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-034",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Configuration from ionization energies",
+  "slo_id": "C-11-B-24",
+  "slo": "Deduce the electronic configurations of elements using successive ionization energy data",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The first five ionization energies of an element of period 3 are 578, 1817, 2745, 11578 and 14831 kJ mol⁻¹. How many valence electrons does it have? Write its configuration and give your reasons.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "There is a very large jump between the third and the fourth values.",
+      "marks": 1
+     },
+     {
+      "text": "The fourth electron comes from an inner shell, so the atom has three valence electrons.",
+      "marks": 1
+     },
+     {
+      "text": "In period 3 the valence shell is n = 3, so its configuration is 3s² 3p¹.",
+      "marks": 1
+     },
+     {
+      "text": "Full configuration: 1s² 2s² 2p⁶ 3s² 3p¹ (aluminium).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "There is a very large jump between the third and the fourth values.",
+   "The fourth electron comes from an inner shell, so the atom has three valence electrons.",
+   "In period 3 the valence shell is n = 3, so its configuration is 3s² 3p¹.",
+   "Full configuration: 1s² 2s² 2p⁶ 3s² 3p¹ (aluminium)."
+  ],
+  "pages": [
+   31
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.31",
+  "confidence": "medium",
+  "confidence_note": "The data are standard values and are not printed in the book.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-035",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Position from ionization energies",
+  "slo_id": "C-11-B-25",
+  "slo": "Deduce the position of an element in the Periodic Table using successive ionization energy data",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Elements X and Y are both in period 3. The large jump is after the second ionization energy in X and after the first in Y. Give the group of each element. Which has the larger atomic radius, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "X loses two electrons easily, so it is in group 2 (IIA).",
+      "marks": 1
+     },
+     {
+      "text": "Y loses only one electron easily, so it is in group 1 (IA).",
+      "marks": 1
+     },
+     {
+      "text": "Y has the larger radius.",
+      "marks": 1
+     },
+     {
+      "text": "Both have three shells, but Y has the smaller nuclear charge, so its electrons are pulled in less.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "X loses two electrons easily, so it is in group 2 (IIA).",
+   "Y loses only one electron easily, so it is in group 1 (IA).",
+   "Y has the larger radius.",
+   "Both have three shells, but Y has the smaller nuclear charge, so its electrons are pulled in less."
+  ],
+  "pages": [
+   31
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.31",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-036",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Mass spectrometer",
+  "slo_id": "C-11-B-26",
+  "slo": "Explain how a mass spectrometer can be used to determine the relative atomic mass of an element from its isotopic composition",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Describe the main steps by which a mass spectrometer separates the isotopes of an element. What two facts about each isotope can be read from the mass spectrum?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Ionization: the sample is changed into positive ions, for example by high-energy electrons.",
+      "marks": 1
+     },
+     {
+      "text": "Separation: the ions are accelerated and separated by their mass-to-charge ratio (m/z).",
+      "marks": 1
+     },
+     {
+      "text": "Detection: a detector records the ions and a mass spectrum is drawn.",
+      "marks": 1
+     },
+     {
+      "text": "The position of a peak gives the mass (m/z) of the isotope and its height gives the relative abundance.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Ionization: the sample is changed into positive ions, for example by high-energy electrons.",
+   "Separation: the ions are accelerated and separated by their mass-to-charge ratio (m/z).",
+   "Detection: a detector records the ions and a mass spectrum is drawn.",
+   "The position of a peak gives the mass (m/z) of the isotope and its height gives the relative abundance."
+  ],
+  "pages": [
+   32,
+   33
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.32, 33",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-037",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Relative atomic mass",
+  "slo_id": "C-11-B-27",
+  "slo": "Perform calculations involving non-integer relative atomic masses and abundance of isotopes from given data, including mass spectra",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Boron consists of 19.9% ¹⁰B and 80.1% ¹¹B. Calculate its relative atomic mass. Why is the value closer to 11 than to 10?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A_r = [(10 × 19.9) + (11 × 80.1)]/100.",
+      "marks": 1
+     },
+     {
+      "text": "A_r = 10.80.",
+      "marks": 1
+     },
+     {
+      "text": "The relative atomic mass is a weighted average of the masses of the isotopes.",
+      "marks": 1
+     },
+     {
+      "text": "¹¹B is much more abundant, so it has the greater effect on the average.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A_r = [(10 × 19.9) + (11 × 80.1)]/100.",
+   "A_r = 10.80.",
+   "The relative atomic mass is a weighted average of the masses of the isotopes.",
+   "¹¹B is much more abundant, so it has the greater effect on the average."
+  ],
+  "pages": [
+   33,
+   34
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.33, 34",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH02-038",
+  "chapter": 2,
+  "chapter_title": "Atomic Structure",
+  "topic": "Relative atomic mass",
+  "slo_id": "C-11-B-27",
+  "slo": "Perform calculations involving non-integer relative atomic masses and abundance of isotopes from given data, including mass spectra",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "The mass spectrum of gallium shows two peaks, at m/z = 69 and 71. The relative atomic mass is 69.8. Calculate the percentage abundance of each isotope. Which peak is higher?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Let the abundance of ⁶⁹Ga be x%. Then 69x + 71(100 - x) = 69.8 × 100.",
+      "marks": 1
+     },
+     {
+      "text": "7100 - 2x = 6980, so x = 60.",
+      "marks": 1
+     },
+     {
+      "text": "⁶⁹Ga is 60% and ⁷¹Ga is 40%.",
+      "marks": 1
+     },
+     {
+      "text": "The peak at m/z = 69 is higher.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Let the abundance of ⁶⁹Ga be x%. Then 69x + 71(100 - x) = 69.8 × 100.",
+   "7100 - 2x = 6980, so x = 60.",
+   "⁶⁹Ga is 60% and ⁷¹Ga is 40%.",
+   "The peak at m/z = 69 is higher."
+  ],
+  "pages": [
+   33,
+   34
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.33, 34",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

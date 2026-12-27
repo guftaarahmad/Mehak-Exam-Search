@@ -1,0 +1,378 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH22-001",
+  "chapter": 22,
+  "chapter_title": "Energy",
+  "topic": "Formation of fossil fuels",
+  "slo_id": "C-11-F-07",
+  "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What are fossil fuels? Describe how petroleum and natural gas were formed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Energy-rich substances formed from the remains of organisms that lived long ago: coal, oil and natural gas.",
+      "marks": 1
+     },
+     {
+      "text": "Marine plants and animals died, and their remains were buried under layers of sand, rock and mud.",
+      "marks": 1
+     },
+     {
+      "text": "Over millions of years heat, pressure, bacteria and the lack of air changed them into petroleum.",
+      "marks": 1
+     },
+     {
+      "text": "The gas products that collected on top of the oil are natural gas.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Energy-rich substances formed from the remains of organisms that lived long ago: coal, oil and natural gas.",
+   "Marine plants and animals died, and their remains were buried under layers of sand, rock and mud.",
+   "Over millions of years heat, pressure, bacteria and the lack of air changed them into petroleum.",
+   "The gas products that collected on top of the oil are natural gas."
+  ],
+  "pages": [
+   397
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH22-002",
+  "chapter": 22,
+  "chapter_title": "Energy",
+  "topic": "Composition and properties of fossil fuels",
+  "slo_id": "C-11-F-07",
+  "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Compare petroleum and natural gas in terms of physical state and composition. How is petroleum taken out of the earth?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Petroleum is a thick, dark liquid that consists mainly of hydrocarbons.",
+      "marks": 1
+     },
+     {
+      "text": "Natural gas is a gas: mostly methane, with some ethane, propane and butane.",
+      "marks": 1
+     },
+     {
+      "text": "Holes are drilled in the crust; natural gas comes out first at high pressure.",
+      "marks": 1
+     },
+     {
+      "text": "When the pressure falls, the oil is taken out with pumps.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Petroleum is a thick, dark liquid that consists mainly of hydrocarbons.",
+   "Natural gas is a gas: mostly methane, with some ethane, propane and butane.",
+   "Holes are drilled in the crust; natural gas comes out first at high pressure.",
+   "When the pressure falls, the oil is taken out with pumps."
+  ],
+  "pages": [
+   397
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH22-003",
+  "chapter": 22,
+  "chapter_title": "Energy",
+  "topic": "Refining of petroleum",
+  "slo_id": "C-11-F-07",
+  "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain how petroleum is separated into fractions. Why does petrol collect near the top of the tower but lubricating oil lower down?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Crude oil is heated to about 400 °C and its vapours enter a fractionating tower.",
+      "marks": 1
+     },
+     {
+      "text": "The vapours rise, cool and condense at different levels according to their boiling points.",
+      "marks": 1
+     },
+     {
+      "text": "Petrol has small molecules and a low boiling point, so it condenses near the top.",
+      "marks": 1
+     },
+     {
+      "text": "Lubricating oil has large molecules and a high boiling point, so it condenses lower down.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Crude oil is heated to about 400 °C and its vapours enter a fractionating tower.",
+   "The vapours rise, cool and condense at different levels according to their boiling points.",
+   "Petrol has small molecules and a low boiling point, so it condenses near the top.",
+   "Lubricating oil has large molecules and a high boiling point, so it condenses lower down."
+  ],
+  "pages": [
+   397,
+   398
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397, 398",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH22-004",
+  "chapter": 22,
+  "chapter_title": "Energy",
+  "topic": "Cracking",
+  "slo_id": "C-11-F-07",
+  "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+  "level": "Understanding",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why are heavy fractions of petroleum cracked? Complete the equation C₁₂H₂₆ → C₁₀H₂₂ + ?. Compare thermal and catalytic cracking.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "To change large, less useful molecules into smaller ones such as petrol and alkenes for petrochemicals.",
+      "marks": 1
+     },
+     {
+      "text": "C₁₂H₂₆ → C₁₀H₂₂ + C₂H₄",
+      "marks": 1
+     },
+     {
+      "text": "Thermal cracking needs a high temperature (450-750 °C) and a high pressure (70 atm).",
+      "marks": 1
+     },
+     {
+      "text": "Catalytic cracking uses a zeolite catalyst and gives high-octane petrol.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "To change large, less useful molecules into smaller ones such as petrol and alkenes for petrochemicals.",
+   "C₁₂H₂₆ → C₁₀H₂₂ + C₂H₄",
+   "Thermal cracking needs a high temperature (450-750 °C) and a high pressure (70 atm).",
+   "Catalytic cracking uses a zeolite catalyst and gives high-octane petrol."
+  ],
+  "pages": [
+   399,
+   400
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.399, 400",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH22-005",
+  "chapter": 22,
+  "chapter_title": "Energy",
+  "topic": "Importance of fossil fuels",
+  "slo_id": "C-11-F-07",
+  "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Give two reasons why fossil fuels are important in the modern world and name four products made from petrochemicals.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Most of the energy for homes, transport and power stations comes from them.",
+      "marks": 1
+     },
+     {
+      "text": "They are the raw material for petrochemicals.",
+      "marks": 1
+     },
+     {
+      "text": "Plastics and synthetic fibres.",
+      "marks": 1
+     },
+     {
+      "text": "Dyes and detergents (also rubber, paints, pesticides).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Most of the energy for homes, transport and power stations comes from them.",
+   "They are the raw material for petrochemicals.",
+   "Plastics and synthetic fibres.",
+   "Dyes and detergents (also rubber, paints, pesticides)."
+  ],
+  "pages": [
+   397,
+   399
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397, 399",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH22-006",
+  "chapter": 22,
+  "chapter_title": "Energy",
+  "topic": "Fossil fuels and the environment",
+  "slo_id": "C-11-F-07",
+  "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why must the world reduce its use of fossil fuels, although they are so useful? Suggest two alternatives with one advantage of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Burning them releases CO₂ and oxides of nitrogen and sulphur, which cause global warming and air pollution.",
+      "marks": 1
+     },
+     {
+      "text": "They are not renewable, so their supply is limited.",
+      "marks": 1
+     },
+     {
+      "text": "Solar energy: it is renewable and produces no greenhouse gases in use.",
+      "marks": 1
+     },
+     {
+      "text": "Wind, hydro or nuclear energy: it produces electricity with very little CO₂.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Burning them releases CO₂ and oxides of nitrogen and sulphur, which cause global warming and air pollution.",
+   "They are not renewable, so their supply is limited.",
+   "Solar energy: it is renewable and produces no greenhouse gases in use.",
+   "Wind, hydro or nuclear energy: it produces electricity with very little CO₂."
+  ],
+  "pages": [
+   403,
+   404
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.403, 404",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH22-007",
+  "chapter": 22,
+  "chapter_title": "Energy",
+  "topic": "Energy from fuels",
+  "slo_id": "C-11-F-07",
+  "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The specific energy of coal is 24 MJ kg⁻¹ and that of natural gas is 55 MJ kg⁻¹. What mass of each fuel gives 1320 MJ of heat? Give one more reason to prefer natural gas.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Mass = energy/specific energy; coal: 1320/24 = 55 kg.",
+      "marks": 1
+     },
+     {
+      "text": "Natural gas: 1320/55 = 24 kg.",
+      "marks": 1
+     },
+     {
+      "text": "Natural gas gives more energy per kilogram, so less fuel is carried and burnt.",
+      "marks": 1
+     },
+     {
+      "text": "It burns more cleanly, with less smoke and SO₂ than coal.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Mass = energy/specific energy; coal: 1320/24 = 55 kg.",
+   "Natural gas: 1320/55 = 24 kg.",
+   "Natural gas gives more energy per kilogram, so less fuel is carried and burnt.",
+   "It burns more cleanly, with less smoke and SO₂ than coal."
+  ],
+  "pages": [
+   400,
+   401
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.400, 401",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

@@ -1,0 +1,589 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH05-001",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Kinetic energy",
+  "slo_id": "P-11-B-29",
+  "slo": "Derive the formula for kinetic energy using the equations of motion",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A constant force F acts on a body of mass m moving with initial velocity v_i and changes it to v_f over a distance d. Use Newton's second law and an equation of motion to show that the work done equals the change in kinetic energy.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Work done W = Fd, and by Newton's second law F = ma.",
+      "marks": 1
+     },
+     {
+      "text": "From the third equation of motion, d = (v_f² - v_i²)/2a.",
+      "marks": 1
+     },
+     {
+      "text": "W = ma × (v_f² - v_i²)/2a.",
+      "marks": 1
+     },
+     {
+      "text": "W = ½mv_f² - ½mv_i², which is the change in kinetic energy.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Work done W = Fd, and by Newton's second law F = ma.",
+   "From the third equation of motion, d = (v_f² - v_i²)/2a.",
+   "W = ma × (v_f² - v_i²)/2a.",
+   "W = ½mv_f² - ½mv_i², which is the change in kinetic energy."
+  ],
+  "pages": [
+   82
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.82",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH05-002",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Kinetic energy",
+  "slo_id": "P-11-B-29",
+  "slo": "Derive the formula for kinetic energy using the equations of motion",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A 1200 kg car speeds up from 10 m s⁻¹ to 20 m s⁻¹. Calculate the increase in its kinetic energy. If this takes place in 60 m, what is the average net force?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ΔK.E = ½m(v_f² - v_i²) = ½(1200)(20² - 10²).",
+      "marks": 1
+     },
+     {
+      "text": "ΔK.E = 1.8 × 10⁵ J.",
+      "marks": 1
+     },
+     {
+      "text": "Net work = change in kinetic energy, so F × 60 = 1.8 × 10⁵.",
+      "marks": 1
+     },
+     {
+      "text": "F = 3000 N.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ΔK.E = ½m(v_f² - v_i²) = ½(1200)(20² - 10²).",
+   "ΔK.E = 1.8 × 10⁵ J.",
+   "Net work = change in kinetic energy, so F × 60 = 1.8 × 10⁵.",
+   "F = 3000 N."
+  ],
+  "pages": [
+   82
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.82",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH05-003",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Kinetic energy",
+  "slo_id": "P-11-B-29",
+  "slo": "Derive the formula for kinetic energy using the equations of motion",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The speed of a van is doubled and its load is reduced so that its total mass becomes half. How does its kinetic energy change? Can kinetic energy be negative? Justify.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "K.E = ½mv². The new value is ½(m/2)(2v)² = 2 × ½mv².",
+      "marks": 1
+     },
+     {
+      "text": "So the kinetic energy becomes two times.",
+      "marks": 1
+     },
+     {
+      "text": "No, kinetic energy cannot be negative.",
+      "marks": 1
+     },
+     {
+      "text": "Mass is positive, and v² is never negative whatever the direction of motion.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "K.E = ½mv². The new value is ½(m/2)(2v)² = 2 × ½mv².",
+   "So the kinetic energy becomes two times.",
+   "No, kinetic energy cannot be negative.",
+   "Mass is positive, and v² is never negative whatever the direction of motion."
+  ],
+  "pages": [
+   82
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.82",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH05-004",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Work from a force-displacement graph",
+  "slo_id": "P-11-B-30",
+  "slo": "Deduce the work done from a force-displacement graph",
+  "level": "Application",
+  "task": "graph",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Sketch the force-displacement graph when a spring is stretched slowly, so that the force rises uniformly from zero to F. Show how the work done is found from it.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Graph: force on the y-axis and displacement on the x-axis.",
+      "marks": 1
+     },
+     {
+      "text": "Graph: a straight line through the origin, rising to F at displacement x.",
+      "marks": 1
+     },
+     {
+      "text": "The work done is equal to the area under the line, which is a triangle.",
+      "marks": 1
+     },
+     {
+      "text": "W = ½ × base × height = ½Fx.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Graph: force on the y-axis and displacement on the x-axis.",
+   "Graph: a straight line through the origin, rising to F at displacement x.",
+   "The work done is equal to the area under the line, which is a triangle.",
+   "W = ½ × base × height = ½Fx."
+  ],
+  "pages": [
+   79
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.79",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH05-005",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Work from a force-displacement graph",
+  "slo_id": "P-11-B-30",
+  "slo": "Deduce the work done from a force-displacement graph",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A force on a box stays at 20 N for the first 3.0 m and then decreases uniformly to zero over the next 2.0 m. Use the force-displacement graph to find the total work done.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Work done = area under the force-displacement graph.",
+      "marks": 1
+     },
+     {
+      "text": "First part (rectangle): 20 × 3.0 = 60 J.",
+      "marks": 1
+     },
+     {
+      "text": "Second part (triangle): ½ × 2.0 × 20 = 20 J.",
+      "marks": 1
+     },
+     {
+      "text": "Total work = 60 + 20 = 80 J.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Work done = area under the force-displacement graph.",
+   "First part (rectangle): 20 × 3.0 = 60 J.",
+   "Second part (triangle): ½ × 2.0 × 20 = 20 J.",
+   "Total work = 60 + 20 = 80 J."
+  ],
+  "pages": [
+   79,
+   80
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.79, 80",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH05-006",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Work done by a variable force",
+  "slo_id": "P-11-B-30",
+  "slo": "Deduce the work done from a force-displacement graph",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "The force on a rocket changes as it moves away from the Earth. Explain, with a graph, how the total work done by such a variable force is found.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Graph: F cos θ is plotted against displacement d as a curve, with the displacement divided into many small intervals Δd.",
+      "marks": 1
+     },
+     {
+      "text": "In each very small interval the force is almost constant, so the work is ΔW = F cos θ Δd, the area of one strip.",
+      "marks": 1
+     },
+     {
+      "text": "The total work is the sum of all strips: W = ΣF_i cos θ_i Δd_i.",
+      "marks": 1
+     },
+     {
+      "text": "So the total work is equal to the area under the F cos θ against d curve.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Graph: F cos θ is plotted against displacement d as a curve, with the displacement divided into many small intervals Δd.",
+   "In each very small interval the force is almost constant, so the work is ΔW = F cos θ Δd, the area of one strip.",
+   "The total work is the sum of all strips: W = ΣF_i cos θ_i Δd_i.",
+   "So the total work is equal to the area under the F cos θ against d curve."
+  ],
+  "pages": [
+   79,
+   80
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.79, 80",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH05-007",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Conservative and non-conservative forces",
+  "slo_id": "P-11-B-31",
+  "slo": "Differentiate between conservative and non-conservative forces",
+  "level": "Understanding",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Classify each of these forces as conservative or non-conservative: gravitational force, air resistance, electric force, viscous drag. State the test you used.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Test: a force is conservative if its work does not depend on the path, or if its work round a closed path is zero.",
+      "marks": 1
+     },
+     {
+      "text": "Gravitational force and electric force are conservative.",
+      "marks": 1
+     },
+     {
+      "text": "Air resistance and viscous drag are non-conservative.",
+      "marks": 1
+     },
+     {
+      "text": "Their work depends on the length of the path, and round a closed path it is not zero.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Test: a force is conservative if its work does not depend on the path, or if its work round a closed path is zero.",
+   "Gravitational force and electric force are conservative.",
+   "Air resistance and viscous drag are non-conservative.",
+   "Their work depends on the length of the path, and round a closed path it is not zero."
+  ],
+  "pages": [
+   81
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.81",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH05-008",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Conservative and non-conservative forces",
+  "slo_id": "P-11-B-31",
+  "slo": "Differentiate between conservative and non-conservative forces",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A trunk is carried up to a shelf and brought back to its place on the floor. Then it is pushed across a rough floor and back again. Compare the total work done by gravity in the first case and by friction in the second.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The work done by gravity is zero for the round trip.",
+      "marks": 1
+     },
+     {
+      "text": "Gravity does negative work on the way up and equal positive work on the way down, so it is a conservative force.",
+      "marks": 1
+     },
+     {
+      "text": "The work done by friction is not zero; it is negative for the whole trip.",
+      "marks": 1
+     },
+     {
+      "text": "Friction opposes the motion both ways, so its work adds up; it is a non-conservative force.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The work done by gravity is zero for the round trip.",
+   "Gravity does negative work on the way up and equal positive work on the way down, so it is a conservative force.",
+   "The work done by friction is not zero; it is negative for the whole trip.",
+   "Friction opposes the motion both ways, so its work adds up; it is a non-conservative force."
+  ],
+  "pages": [
+   81
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.81",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH05-009",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Work-energy theorem in a resistive medium",
+  "slo_id": "P-11-B-32",
+  "slo": "Use the work-energy theorem in a resistive medium to solve problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A 0.50 kg stone falls from rest through 20 m and has 80 J of kinetic energy just before it reaches the ground. Calculate the work done against air resistance and the average resistive force. (g = 9.8 m s⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Work done by gravity = mgh = (0.50)(9.8)(20) = 98 J.",
+      "marks": 1
+     },
+     {
+      "text": "W = ΔK.E + W_f, so 98 = 80 + W_f.",
+      "marks": 1
+     },
+     {
+      "text": "Work done against air resistance W_f = 18 J.",
+      "marks": 1
+     },
+     {
+      "text": "Average resistive force = 18/20 = 0.90 N.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Work done by gravity = mgh = (0.50)(9.8)(20) = 98 J.",
+   "W = ΔK.E + W_f, so 98 = 80 + W_f.",
+   "Work done against air resistance W_f = 18 J.",
+   "Average resistive force = 18/20 = 0.90 N."
+  ],
+  "pages": [
+   82,
+   83
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.82, 83",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH05-010",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Work-energy theorem in a resistive medium",
+  "slo_id": "P-11-B-32",
+  "slo": "Use the work-energy theorem in a resistive medium to solve problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A 40 kg crate at rest is pushed with 150 N along a level floor for 6.0 m against friction of 70 N. Find its kinetic energy at the end, using the work-energy theorem, and its speed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "W = ΔK.E + W_f, so ΔK.E = W - W_f.",
+      "marks": 1
+     },
+     {
+      "text": "W = 150 × 6.0 = 900 J and W_f = 70 × 6.0 = 420 J.",
+      "marks": 1
+     },
+     {
+      "text": "K.E = 900 - 420 = 480 J.",
+      "marks": 1
+     },
+     {
+      "text": "½(40)v² = 480, so v = 4.9 m s⁻¹.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "W = ΔK.E + W_f, so ΔK.E = W - W_f.",
+   "W = 150 × 6.0 = 900 J and W_f = 70 × 6.0 = 420 J.",
+   "K.E = 900 - 420 = 480 J.",
+   "½(40)v² = 480, so v = 4.9 m s⁻¹."
+  ],
+  "pages": [
+   82,
+   83
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.82, 83",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH05-011",
+  "chapter": 5,
+  "chapter_title": "Work and Energy",
+  "topic": "Work-energy theorem in a resistive medium",
+  "slo_id": "P-11-B-32",
+  "slo": "Use the work-energy theorem in a resistive medium to solve problems",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A skydiver falls at constant speed with an open parachute. Use the work-energy theorem for a resistive medium to explain what happens to the work done by gravity.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The theorem is W = ΔK.E + W_f, where W_f is the work done against the resistive force.",
+      "marks": 1
+     },
+     {
+      "text": "At constant speed ΔK.E = 0.",
+      "marks": 1
+     },
+     {
+      "text": "So all the work done by gravity goes into work against air resistance.",
+      "marks": 1
+     },
+     {
+      "text": "The lost potential energy appears as heat in the air and parachute, and not as kinetic energy.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The theorem is W = ΔK.E + W_f, where W_f is the work done against the resistive force.",
+   "At constant speed ΔK.E = 0.",
+   "So all the work done by gravity goes into work against air resistance.",
+   "The lost potential energy appears as heat in the air and parachute, and not as kinetic energy."
+  ],
+  "pages": [
+   83
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.83",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

@@ -1,0 +1,917 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH19-001",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Preparation of aldehydes and ketones",
+  "slo_id": "C-11-E-44",
+  "slo": "Produce aldehydes and ketones by oxidation of primary and secondary alcohols with distillation",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How are ethanal and propanone prepared from alcohols? Write the equations with [O]. Why is ethanal distilled off during its preparation?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃CH₂OH + [O] → CH₃CHO + H₂O (warm with acidified K₂Cr₂O₇)",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CH(OH)CH₃ + [O] → CH₃COCH₃ + H₂O (warm with acidified K₂Cr₂O₇)",
+      "marks": 1
+     },
+     {
+      "text": "Ethanal is easily oxidized further to ethanoic acid.",
+      "marks": 1
+     },
+     {
+      "text": "Its boiling point is lower than that of ethanol, so it can be removed as soon as it forms.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃CH₂OH + [O] → CH₃CHO + H₂O (warm with acidified K₂Cr₂O₇)",
+   "CH₃CH(OH)CH₃ + [O] → CH₃COCH₃ + H₂O (warm with acidified K₂Cr₂O₇)",
+   "Ethanal is easily oxidized further to ethanoic acid.",
+   "Its boiling point is lower than that of ethanol, so it can be removed as soon as it forms."
+  ],
+  "pages": [
+   359,
+   360
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.359, 360",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-002",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Preparation of aldehydes and ketones",
+  "slo_id": "C-11-E-44",
+  "slo": "Produce aldehydes and ketones by oxidation of primary and secondary alcohols with distillation",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Name the alcohol that must be oxidized to get (i) butanone (ii) 2-methylpropanal (iii) pentan-3-one. (iv) Which of the three products can be oxidized further under the same conditions?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Butan-2-ol",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 2-methylpropan-1-ol",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Pentan-3-ol",
+      "marks": 1
+     },
+     {
+      "text": "(iv) 2-methylpropanal, because it is an aldehyde.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Butan-2-ol",
+   "(ii) 2-methylpropan-1-ol",
+   "(iii) Pentan-3-ol",
+   "(iv) 2-methylpropanal, because it is an aldehyde."
+  ],
+  "pages": [
+   359,
+   360
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.359, 360",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-003",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Reduction of carbonyl compounds",
+  "slo_id": "C-11-E-45",
+  "slo": "Describe the reduction of aldehydes and ketones with NaBH4 or LiAlH4, and their reaction with HCN (KCN catalyst) to give hydroxynitriles",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write equations with [H] for the reduction of (i) propanal and (ii) butanone. Name a reducing agent and the class of alcohol that forms in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) CH₃CH₂CHO + 2[H] → CH₃CH₂CH₂OH",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CH₃COCH₂CH₃ + 2[H] → CH₃CH(OH)CH₂CH₃",
+      "marks": 1
+     },
+     {
+      "text": "NaBH₄ (or LiAlH₄).",
+      "marks": 1
+     },
+     {
+      "text": "(i) a primary alcohol; (ii) a secondary alcohol.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) CH₃CH₂CHO + 2[H] → CH₃CH₂CH₂OH",
+   "(ii) CH₃COCH₂CH₃ + 2[H] → CH₃CH(OH)CH₂CH₃",
+   "NaBH₄ (or LiAlH₄).",
+   "(i) a primary alcohol; (ii) a secondary alcohol."
+  ],
+  "pages": [
+   363
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.363",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-004",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Reaction with HCN",
+  "slo_id": "C-11-E-45",
+  "slo": "Describe the reduction of aldehydes and ketones with NaBH4 or LiAlH4, and their reaction with HCN (KCN catalyst) to give hydroxynitriles",
+  "level": "Application",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the equation for the reaction of propanone with HCN and name the class of the product. How is HCN produced in the mixture, and why is this reaction useful in synthesis?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃COCH₃ + HCN → (CH₃)₂C(OH)CN",
+      "marks": 1
+     },
+     {
+      "text": "A hydroxynitrile (cyanohydrin).",
+      "marks": 1
+     },
+     {
+      "text": "By the action of an acid (HCl) on NaCN or KCN; the CN⁻ ion is the nucleophile.",
+      "marks": 1
+     },
+     {
+      "text": "The product has one carbon atom more than the starting compound.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃COCH₃ + HCN → (CH₃)₂C(OH)CN",
+   "A hydroxynitrile (cyanohydrin).",
+   "By the action of an acid (HCl) on NaCN or KCN; the CN⁻ ion is the nucleophile.",
+   "The product has one carbon atom more than the starting compound."
+  ],
+  "pages": [
+   361,
+   364
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.361, 364",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-005",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Mechanism of nucleophilic addition",
+  "slo_id": "C-11-E-46",
+  "slo": "Describe the mechanism of the nucleophilic addition reactions of hydrogen cyanide with aldehydes and ketones",
+  "level": "Application",
+  "task": "mechanism",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Describe, with curly arrows, the mechanism of the addition of HCN to ethanal. Which species is the nucleophile?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "An arrow goes from the lone pair on the carbon of CN⁻ to the δ+ carbon of C=O, and another from the C=O pi bond to oxygen.",
+      "marks": 1
+     },
+     {
+      "text": "An intermediate with a negative charge on oxygen forms: CH₃CH(O⁻)CN.",
+      "marks": 1
+     },
+     {
+      "text": "The O⁻ takes a proton from HCN (or H⁺) and gives CH₃CH(OH)CN, and CN⁻ is formed again from HCN.",
+      "marks": 1
+     },
+     {
+      "text": "The cyanide ion, CN⁻.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "An arrow goes from the lone pair on the carbon of CN⁻ to the δ+ carbon of C=O, and another from the C=O pi bond to oxygen.",
+   "An intermediate with a negative charge on oxygen forms: CH₃CH(O⁻)CN.",
+   "The O⁻ takes a proton from HCN (or H⁺) and gives CH₃CH(OH)CN, and CN⁻ is formed again from HCN.",
+   "The cyanide ion, CN⁻."
+  ],
+  "pages": [
+   360,
+   361,
+   362,
+   364
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.360, 361, 362, 364",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-006",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Nucleophilic addition",
+  "slo_id": "C-11-E-46",
+  "slo": "Describe the mechanism of the nucleophilic addition reactions of hydrogen cyanide with aldehydes and ketones",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why do aldehydes and ketones show nucleophilic addition while alkenes show electrophilic addition? Why is KCN added when HCN reacts with a ketone?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In C=O the oxygen is more electronegative, so the carbon atom is δ+ and attracts nucleophiles.",
+      "marks": 1
+     },
+     {
+      "text": "In C=C there is no such polarity; the electron-rich pi bond attracts electrophiles.",
+      "marks": 1
+     },
+     {
+      "text": "HCN is a weak acid and gives very few CN⁻ ions.",
+      "marks": 1
+     },
+     {
+      "text": "KCN supplies more CN⁻ ions, which start the reaction, so it goes faster.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In C=O the oxygen is more electronegative, so the carbon atom is δ+ and attracts nucleophiles.",
+   "In C=C there is no such polarity; the electron-rich pi bond attracts electrophiles.",
+   "HCN is a weak acid and gives very few CN⁻ ions.",
+   "KCN supplies more CN⁻ ions, which start the reaction, so it goes faster."
+  ],
+  "pages": [
+   361,
+   364
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.361, 364",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-007",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "2,4-DNPH test",
+  "slo_id": "C-11-E-47",
+  "slo": "Describe the use of 2,4-dinitrophenylhydrazine (2,4-DNPH reagent) to detect the presence of carbonyl compounds",
+  "level": "Knowledge",
+  "task": "test",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is the 2,4-DNPH test used for? State the observation and the name of the product. Can this test alone tell an aldehyde from a ketone? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It detects the carbonyl group of aldehydes and ketones.",
+      "marks": 1
+     },
+     {
+      "text": "A yellow or orange precipitate of a 2,4-dinitrophenylhydrazone forms.",
+      "marks": 1
+     },
+     {
+      "text": "No.",
+      "marks": 1
+     },
+     {
+      "text": "Both aldehydes and ketones give the same type of precipitate, so Tollens' or Fehling's test is needed as well.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It detects the carbonyl group of aldehydes and ketones.",
+   "A yellow or orange precipitate of a 2,4-dinitrophenylhydrazone forms.",
+   "No.",
+   "Both aldehydes and ketones give the same type of precipitate, so Tollens' or Fehling's test is needed as well."
+  ],
+  "pages": [
+   363
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.363",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-008",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Tollens' and Fehling's tests",
+  "slo_id": "C-11-E-48",
+  "slo": "Deduce the nature (aldehyde or ketone) of an unknown carbonyl compound from the results of simple tests (Fehling’s and Tollens’ reagents; ease of oxidation)",
+  "level": "Understanding",
+  "task": "test",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Describe two chemical tests that distinguish propanal from propanone. State the reagent and the observation in each. Why does propanone not respond?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Tollens' reagent (ammoniacal silver nitrate), warm: propanal gives a silver mirror.",
+      "marks": 1
+     },
+     {
+      "text": "Fehling's solution, warm: propanal gives a red precipitate of Cu₂O.",
+      "marks": 1
+     },
+     {
+      "text": "Both reagents are mild oxidizing agents.",
+      "marks": 1
+     },
+     {
+      "text": "Propanone has no hydrogen on the carbonyl carbon, so it is not oxidized by them.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Tollens' reagent (ammoniacal silver nitrate), warm: propanal gives a silver mirror.",
+   "Fehling's solution, warm: propanal gives a red precipitate of Cu₂O.",
+   "Both reagents are mild oxidizing agents.",
+   "Propanone has no hydrogen on the carbonyl carbon, so it is not oxidized by them."
+  ],
+  "pages": [
+   365
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.365",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-009",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Tollens' and Fehling's tests",
+  "slo_id": "C-11-E-48",
+  "slo": "Deduce the nature (aldehyde or ketone) of an unknown carbonyl compound from the results of simple tests (Fehling’s and Tollens’ reagents; ease of oxidation)",
+  "level": "Application",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In Fehling's and Tollens' tests, which ion is reduced and to what? Write the ionic equation of Tollens' test with ethanal.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Fehling's: Cu²⁺ is reduced to Cu⁺, as Cu₂O.",
+      "marks": 1
+     },
+     {
+      "text": "Tollens': Ag⁺ in [Ag(NH₃)₂]⁺ is reduced to Ag metal.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ → CH₃COO⁻ + 2Ag + 4NH₃ + 2H₂O",
+      "marks": 1
+     },
+     {
+      "text": "Ethanal is oxidized to the ethanoate ion.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Fehling's: Cu²⁺ is reduced to Cu⁺, as Cu₂O.",
+   "Tollens': Ag⁺ in [Ag(NH₃)₂]⁺ is reduced to Ag metal.",
+   "CH₃CHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ → CH₃COO⁻ + 2Ag + 4NH₃ + 2H₂O",
+   "Ethanal is oxidized to the ethanoate ion."
+  ],
+  "pages": [
+   365
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.365",
+  "confidence": "medium",
+  "confidence_note": "The book writes the same reaction with NH₄⁺ on the right side; this form is balanced with OH⁻.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-010",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Iodoform test for carbonyl compounds",
+  "slo_id": "C-11-E-49",
+  "slo": "Deduce the presence of a CH3CO- group in an aldehyde or ketone from its reaction with alkaline I2(aq) to form a yellow precipitate of tri-iodomethane and an ion, RCO2-",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Which of these give a yellow precipitate with iodine and NaOH: ethanal, propanal, pentan-2-one, pentan-3-one? Explain. Write the equation for propanone.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Ethanal and pentan-2-one.",
+      "marks": 1
+     },
+     {
+      "text": "They have the CH₃CO- group; propanal and pentan-3-one do not.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃COCH₃ + 3I₂ + 4NaOH → CHI₃ + CH₃COONa + 3NaI + 3H₂O",
+      "marks": 1
+     },
+     {
+      "text": "The yellow precipitate is tri-iodomethane, CHI₃.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Ethanal and pentan-2-one.",
+   "They have the CH₃CO- group; propanal and pentan-3-one do not.",
+   "CH₃COCH₃ + 3I₂ + 4NaOH → CHI₃ + CH₃COONa + 3NaI + 3H₂O",
+   "The yellow precipitate is tri-iodomethane, CHI₃."
+  ],
+  "pages": [
+   362
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.362",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-011",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Preparation of carboxylic acids",
+  "slo_id": "C-11-E-50",
+  "slo": "Production of carboxylic acids: oxidation, hydrolysis of nitriles, hydrolysis of esters",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write equations for the preparation of ethanoic acid from (i) ethanol (use [O]) (ii) ethanenitrile (iii) methyl ethanoate. (iv) Which of these reactions are hydrolysis?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) CH₃CH₂OH + 2[O] → CH₃COOH + H₂O (reflux with acidified K₂Cr₂O₇)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CH₃CN + 2H₂O + H⁺ → CH₃COOH + NH₄⁺ (boil with dilute acid)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) CH₃COOCH₃ + H₂O ⇌ CH₃COOH + CH₃OH (dilute acid and heat)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Reactions (ii) and (iii).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) CH₃CH₂OH + 2[O] → CH₃COOH + H₂O (reflux with acidified K₂Cr₂O₇)",
+   "(ii) CH₃CN + 2H₂O + H⁺ → CH₃COOH + NH₄⁺ (boil with dilute acid)",
+   "(iii) CH₃COOCH₃ + H₂O ⇌ CH₃COOH + CH₃OH (dilute acid and heat)",
+   "(iv) Reactions (ii) and (iii)."
+  ],
+  "pages": [
+   364,
+   366
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.364, 366",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-012",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Preparation of carboxylic acids",
+  "slo_id": "C-11-E-50",
+  "slo": "Production of carboxylic acids: oxidation, hydrolysis of nitriles, hydrolysis of esters",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How would you make propanoic acid from bromoethane in two steps? Give the reagents. Why does the acid have one carbon atom more than the starting compound?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Step 1: heat with KCN in ethanol: C₂H₅Br + KCN → C₂H₅CN + KBr",
+      "marks": 1
+     },
+     {
+      "text": "Step 2: boil with dilute acid: C₂H₅CN + 2H₂O + H⁺ → C₂H₅COOH + NH₄⁺",
+      "marks": 1
+     },
+     {
+      "text": "The CN⁻ ion brings one carbon atom into the chain.",
+      "marks": 1
+     },
+     {
+      "text": "This carbon becomes the carbon of the -COOH group.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Step 1: heat with KCN in ethanol: C₂H₅Br + KCN → C₂H₅CN + KBr",
+   "Step 2: boil with dilute acid: C₂H₅CN + 2H₂O + H⁺ → C₂H₅COOH + NH₄⁺",
+   "The CN⁻ ion brings one carbon atom into the chain.",
+   "This carbon becomes the carbon of the -COOH group."
+  ],
+  "pages": [
+   344,
+   366
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.344, 366",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-013",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Reactions of carboxylic acids",
+  "slo_id": "C-11-E-51",
+  "slo": "Carboxylic acids with metals, alkalis, carbonates, alcohols and LiAlH₄",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write balanced equations for the reaction of ethanoic acid with (i) magnesium (ii) KOH (iii) K₂CO₃. (iv) What is seen in (iii)?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CH₃COOH + KOH → CH₃COOK + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "(iii) 2CH₃COOH + K₂CO₃ → 2CH₃COOK + CO₂ + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Effervescence, because CO₂ is given off.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂",
+   "(ii) CH₃COOH + KOH → CH₃COOK + H₂O",
+   "(iii) 2CH₃COOH + K₂CO₃ → 2CH₃COOK + CO₂ + H₂O",
+   "(iv) Effervescence, because CO₂ is given off."
+  ],
+  "pages": [
+   367,
+   368
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.367, 368",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-014",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Reactions of carboxylic acids",
+  "slo_id": "C-11-E-51",
+  "slo": "Carboxylic acids with metals, alkalis, carbonates, alcohols and LiAlH₄",
+  "level": "Application",
+  "task": "test",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A bottle contains either butanoic acid or butan-1-ol. Describe a simple test. How can butanoic acid be converted into butan-1-ol?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Sodium carbonate (or NaHCO₃) is added: butanoic acid gives effervescence of CO₂.",
+      "marks": 1
+     },
+     {
+      "text": "Butan-1-ol gives no reaction, because it is not acidic enough.",
+      "marks": 1
+     },
+     {
+      "text": "By reduction with LiAlH₄.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CH₂CH₂COOH + 4[H] → CH₃CH₂CH₂CH₂OH + H₂O",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sodium carbonate (or NaHCO₃) is added: butanoic acid gives effervescence of CO₂.",
+   "Butan-1-ol gives no reaction, because it is not acidic enough.",
+   "By reduction with LiAlH₄.",
+   "CH₃CH₂CH₂COOH + 4[H] → CH₃CH₂CH₂CH₂OH + H₂O"
+  ],
+  "pages": [
+   367,
+   369
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.367, 369",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-015",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Esterification",
+  "slo_id": "C-11-E-52",
+  "slo": "Recall the condensation reaction between an alcohol and a carboxylic acid with concentrated H2SO4 as catalyst by which esters are produced",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why is esterification called a condensation reaction? Write the equation for methanol and butanoic acid and name the ester. State the role of concentrated H₂SO₄.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Two molecules combine and a small molecule, water, is removed.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CH₂CH₂COOH + CH₃OH ⇌ CH₃CH₂CH₂COOCH₃ + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "Methyl butanoate.",
+      "marks": 1
+     },
+     {
+      "text": "It is the catalyst: it protonates the carbonyl oxygen and makes the carbon more electrophilic (it also removes water).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Two molecules combine and a small molecule, water, is removed.",
+   "CH₃CH₂CH₂COOH + CH₃OH ⇌ CH₃CH₂CH₂COOCH₃ + H₂O",
+   "Methyl butanoate.",
+   "It is the catalyst: it protonates the carbonyl oxygen and makes the carbon more electrophilic (it also removes water)."
+  ],
+  "pages": [
+   368
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.368",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-016",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Hydrolysis of esters",
+  "slo_id": "C-11-E-53",
+  "slo": "Describe the hydrolysis of esters by dilute acid and by dilute alkali and heat",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Compare the hydrolysis of ethyl ethanoate by dilute H₂SO₄ and by dilute NaOH. Write both equations. Which one is reversible, and what is the alkaline reaction called?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃COOC₂H₅ + H₂O ⇌ CH₃COOH + C₂H₅OH",
+      "marks": 1
+     },
+     {
+      "text": "CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH",
+      "marks": 1
+     },
+     {
+      "text": "The acid hydrolysis is reversible; the alkaline one goes to completion.",
+      "marks": 1
+     },
+     {
+      "text": "Saponification.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃COOC₂H₅ + H₂O ⇌ CH₃COOH + C₂H₅OH",
+   "CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH",
+   "The acid hydrolysis is reversible; the alkaline one goes to completion.",
+   "Saponification."
+  ],
+  "pages": [
+   368,
+   369
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.368, 369",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH19-017",
+  "chapter": 19,
+  "chapter_title": "Carbonyl Compounds",
+  "topic": "Hydrolysis of esters",
+  "slo_id": "C-11-E-53",
+  "slo": "Describe the hydrolysis of esters by dilute acid and by dilute alkali and heat",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An ester C₄H₈O₂ is heated with NaOH solution. The products are methanol and a salt. Name the ester and the salt, and write the equation. How can the free acid be obtained from the salt?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The ester is methyl propanoate, CH₃CH₂COOCH₃.",
+      "marks": 1
+     },
+     {
+      "text": "The salt is sodium propanoate.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CH₂COOCH₃ + NaOH → CH₃CH₂COONa + CH₃OH",
+      "marks": 1
+     },
+     {
+      "text": "By adding a dilute mineral acid such as HCl.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The ester is methyl propanoate, CH₃CH₂COOCH₃.",
+   "The salt is sodium propanoate.",
+   "CH₃CH₂COOCH₃ + NaOH → CH₃CH₂COONa + CH₃OH",
+   "By adding a dilute mineral acid such as HCl."
+  ],
+  "pages": [
+   306,
+   368,
+   369
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.306, 368, 369",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

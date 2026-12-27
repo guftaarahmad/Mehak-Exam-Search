@@ -1,0 +1,1962 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH08-001",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Thermal equilibrium",
+  "slo_id": "P-11-C-01",
+  "slo": "State that regions of equal temperature are in thermal equilibrium",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is meant by thermal equilibrium? A hot metal block is put on a cold one. Describe the heat flow until equilibrium is reached.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Two bodies are in thermal equilibrium when they are at the same temperature.",
+      "marks": 1
+     },
+     {
+      "text": "Then no net heat flows between them.",
+      "marks": 1
+     },
+     {
+      "text": "Heat first flows from the hot block (higher temperature) to the cold block (lower temperature).",
+      "marks": 1
+     },
+     {
+      "text": "The hot block cools and the cold block warms until their temperatures become equal; then the net heat flow stops.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Two bodies are in thermal equilibrium when they are at the same temperature.",
+   "Then no net heat flows between them.",
+   "Heat first flows from the hot block (higher temperature) to the cold block (lower temperature).",
+   "The hot block cools and the cold block warms until their temperatures become equal; then the net heat flow stops."
+  ],
+  "pages": [
+   128
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.128",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-002",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Temperature and internal energy",
+  "slo_id": "P-11-C-02",
+  "slo": "Relate a rise in temperature of an object to an increase in its internal energy",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define internal energy. Explain how the internal energy of an ideal gas changes when its temperature rises.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Internal energy is the sum of all the molecular energies (kinetic and potential) of a substance.",
+      "marks": 1
+     },
+     {
+      "text": "In an ideal gas there are no intermolecular attractive forces, so the internal energy is the kinetic energy of its molecules.",
+      "marks": 1
+     },
+     {
+      "text": "The average kinetic energy of the molecules is directly proportional to the absolute temperature.",
+      "marks": 1
+     },
+     {
+      "text": "So when the temperature rises, the internal energy increases and ΔU is positive.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Internal energy is the sum of all the molecular energies (kinetic and potential) of a substance.",
+   "In an ideal gas there are no intermolecular attractive forces, so the internal energy is the kinetic energy of its molecules.",
+   "The average kinetic energy of the molecules is directly proportional to the absolute temperature.",
+   "So when the temperature rises, the internal energy increases and ΔU is positive."
+  ],
+  "pages": [
+   129,
+   130
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.129, 130",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-003",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Temperature and internal energy",
+  "slo_id": "P-11-C-12",
+  "slo": "Relate a rise in temperature of a body to an increase in its internal energy",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Give two different ways to increase the internal energy of a metal spoon. How would you know that its internal energy has increased?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "By heating it, for example by placing it in hot water.",
+      "marks": 1
+     },
+     {
+      "text": "By doing mechanical work on it, for example by rubbing it against another object.",
+      "marks": 1
+     },
+     {
+      "text": "Its temperature rises.",
+      "marks": 1
+     },
+     {
+      "text": "A higher temperature means that its molecules have more average kinetic energy, so its internal energy is greater.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "By heating it, for example by placing it in hot water.",
+   "By doing mechanical work on it, for example by rubbing it against another object.",
+   "Its temperature rises.",
+   "A higher temperature means that its molecules have more average kinetic energy, so its internal energy is greater."
+  ],
+  "pages": [
+   129,
+   130
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.129, 130",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-004",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Internal energy as a state function",
+  "slo_id": "P-11-C-12",
+  "slo": "Relate a rise in temperature of a body to an increase in its internal energy",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A gas is taken from state 1 to state 2 by two different paths. Is the change in its internal energy the same for both? What is the change if the gas is brought back to state 1? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Yes, the change in internal energy is the same for both paths.",
+      "marks": 1
+     },
+     {
+      "text": "Internal energy is a function of state: it depends only on the initial and final states, not on the path.",
+      "marks": 1
+     },
+     {
+      "text": "The change is zero when the gas returns to state 1.",
+      "marks": 1
+     },
+     {
+      "text": "The initial and final states are then the same, so the temperature and internal energy are the same as before.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Yes, the change in internal energy is the same for both paths.",
+   "Internal energy is a function of state: it depends only on the initial and final states, not on the path.",
+   "The change is zero when the gas returns to state 1.",
+   "The initial and final states are then the same, so the temperature and internal energy are the same as before."
+  ],
+  "pages": [
+   129,
+   130
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.129, 130",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-005",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Ideal gas equation",
+  "slo_id": "P-11-C-03",
+  "slo": "Apply the equation of state for an ideal gas (pV = nRT, pV = NkT)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A cylinder of volume 0.050 m³ holds nitrogen gas at 27 °C and a pressure of 2.0 × 10⁵ Pa. Calculate the number of moles and the number of molecules of the gas. (R = 8.314 J mol⁻¹ K⁻¹, N_A = 6.02 × 10²³ mol⁻¹)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "T = 27 + 273 = 300 K.",
+      "marks": 1
+     },
+     {
+      "text": "PV = nRT, so n = PV/RT = (2.0 × 10⁵ × 0.050)/(8.314 × 300).",
+      "marks": 1
+     },
+     {
+      "text": "n = 4.0 mol.",
+      "marks": 1
+     },
+     {
+      "text": "N = nN_A = 4.0 × 6.02 × 10²³ = 2.4 × 10²⁴ molecules.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "T = 27 + 273 = 300 K.",
+   "PV = nRT, so n = PV/RT = (2.0 × 10⁵ × 0.050)/(8.314 × 300).",
+   "n = 4.0 mol.",
+   "N = nN_A = 4.0 × 6.02 × 10²³ = 2.4 × 10²⁴ molecules."
+  ],
+  "pages": [
+   130,
+   131
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.130, 131",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-006",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Ideal gas equation",
+  "slo_id": "P-11-C-03",
+  "slo": "Apply the equation of state for an ideal gas (pV = nRT, pV = NkT)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A gas in a sealed syringe has a volume of 60 cm³ at 1.0 × 10⁵ Pa and 300 K. It is squeezed to 25 cm³ and its temperature becomes 350 K. Find the new pressure.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The amount of gas is fixed, so PV/T = nR = constant: P₁V₁/T₁ = P₂V₂/T₂.",
+      "marks": 1
+     },
+     {
+      "text": "P₂ = P₁V₁T₂/(T₁V₂).",
+      "marks": 1
+     },
+     {
+      "text": "P₂ = (1.0 × 10⁵ × 60 × 350)/(300 × 25).",
+      "marks": 1
+     },
+     {
+      "text": "P₂ = 2.8 × 10⁵ Pa.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The amount of gas is fixed, so PV/T = nR = constant: P₁V₁/T₁ = P₂V₂/T₂.",
+   "P₂ = P₁V₁T₂/(T₁V₂).",
+   "P₂ = (1.0 × 10⁵ × 60 × 350)/(300 × 25).",
+   "P₂ = 2.8 × 10⁵ Pa."
+  ],
+  "pages": [
+   130,
+   134
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.130, 134",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-007",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Boltzmann constant",
+  "slo_id": "P-11-C-04",
+  "slo": "State that the Boltzmann constant k = R/NA",
+  "level": "Knowledge",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the relation between the Boltzmann constant k, the gas constant R and the Avogadro number N_A, and calculate k. How does it change PV = nRT into an equation in terms of the number of molecules N? (R = 8.314 J mol⁻¹ K⁻¹, N_A = 6.02 × 10²³ mol⁻¹)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "k = R/N_A.",
+      "marks": 1
+     },
+     {
+      "text": "k = 8.314/(6.02 × 10²³) = 1.38 × 10⁻²³ J K⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "The number of moles is n = N/N_A, so PV = (N/N_A)RT.",
+      "marks": 1
+     },
+     {
+      "text": "As R/N_A = k, this becomes PV = NkT.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "k = R/N_A.",
+   "k = 8.314/(6.02 × 10²³) = 1.38 × 10⁻²³ J K⁻¹.",
+   "The number of moles is n = N/N_A, so PV = (N/N_A)RT.",
+   "As R/N_A = k, this becomes PV = NkT."
+  ],
+  "pages": [
+   130
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.130",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-008",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Kinetic theory of gases",
+  "slo_id": "P-11-C-05",
+  "slo": "Describe the basic assumptions of the kinetic theory and when a real gas is nearly ideal",
+  "level": "Understanding",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write any four assumptions of the kinetic theory of gases.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": true,
+    "points": [
+     {
+      "text": "A finite volume of gas has a very large number of molecules.",
+      "marks": 1
+     },
+     {
+      "text": "The size of the molecules is much smaller than the distance between them.",
+      "marks": 1
+     },
+     {
+      "text": "The molecules are in random motion and may change direction after every collision.",
+      "marks": 1
+     },
+     {
+      "text": "Collisions between molecules and with the walls are perfectly elastic.",
+      "marks": 1
+     },
+     {
+      "text": "Molecules exert no force on each other except during a collision.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A finite volume of gas has a very large number of molecules.",
+   "The size of the molecules is much smaller than the distance between them.",
+   "The molecules are in random motion and may change direction after every collision.",
+   "Collisions between molecules and with the walls are perfectly elastic."
+  ],
+  "pages": [
+   131
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.131",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-009",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Real and ideal gases",
+  "slo_id": "P-11-C-05",
+  "slo": "Describe the basic assumptions of the kinetic theory and when a real gas is nearly ideal",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Under what conditions does a real gas behave nearly as an ideal gas? Explain with reference to its density and molecules.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At low pressure",
+      "marks": 1
+     },
+     {
+      "text": "and at high temperature.",
+      "marks": 1
+     },
+     {
+      "text": "From PM = ρRT, the density of the gas is then low, so its molecules are far apart.",
+      "marks": 1
+     },
+     {
+      "text": "The forces between the molecules become negligible, as assumed for an ideal gas.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At low pressure",
+   "and at high temperature.",
+   "From PM = ρRT, the density of the gas is then low, so its molecules are far apart.",
+   "The forces between the molecules become negligible, as assumed for an ideal gas."
+  ],
+  "pages": [
+   131,
+   132
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.131, 132",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-010",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Pressure of a gas in terms of particles",
+  "slo_id": "P-11-C-09",
+  "slo": "Explain in terms of particles the relationship between pressure, temperature and volume of a gas",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain in terms of molecules why the pressure of a gas in a closed rigid container increases (a) when it is heated and (b) when more gas is pumped in at the same temperature.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(a) On heating, the average kinetic energy and speed of the molecules increase.",
+      "marks": 1
+     },
+     {
+      "text": "They hit the walls harder and more often, so the force per unit area is greater.",
+      "marks": 1
+     },
+     {
+      "text": "(b) There are now more molecules in the same volume, moving with the same average speed.",
+      "marks": 1
+     },
+     {
+      "text": "More collisions take place with the walls each second, so the pressure increases.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(a) On heating, the average kinetic energy and speed of the molecules increase.",
+   "They hit the walls harder and more often, so the force per unit area is greater.",
+   "(b) There are now more molecules in the same volume, moving with the same average speed.",
+   "More collisions take place with the walls each second, so the pressure increases."
+  ],
+  "pages": [
+   131,
+   134,
+   135
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.131, 134, 135",
+  "confidence": "medium",
+  "confidence_note": "The book gives the assumptions and the gas laws; the step by step molecular explanation follows from them.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-011",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Boyle's law in terms of particles",
+  "slo_id": "P-11-C-09",
+  "slo": "Explain in terms of particles the relationship between pressure, temperature and volume of a gas",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "The volume of a gas is halved at constant temperature. Explain, using the motion of its molecules, what happens to its pressure.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At constant temperature the average speed (kinetic energy) of the molecules does not change.",
+      "marks": 1
+     },
+     {
+      "text": "In half the volume, the same number of molecules is packed twice as closely.",
+      "marks": 1
+     },
+     {
+      "text": "So the molecules hit each unit area of the walls twice as often in each second.",
+      "marks": 1
+     },
+     {
+      "text": "The pressure becomes double, as Boyle's law PV = constant says.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At constant temperature the average speed (kinetic energy) of the molecules does not change.",
+   "In half the volume, the same number of molecules is packed twice as closely.",
+   "So the molecules hit each unit area of the walls twice as often in each second.",
+   "The pressure becomes double, as Boyle's law PV = constant says."
+  ],
+  "pages": [
+   131,
+   134
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.131, 134",
+  "confidence": "medium",
+  "confidence_note": "The book gives the assumptions and Boyle's law; the molecular explanation follows from them.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-012",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Work done by a gas",
+  "slo_id": "P-11-C-06",
+  "slo": "Use W = pΔV for the work done at constant pressure",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A gas expands in a cylinder fitted with a frictionless piston of area A. Show that the work done by the gas at constant pressure is W = PΔV.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The force of the gas on the piston is F = PA.",
+      "marks": 1
+     },
+     {
+      "text": "When the piston moves out through a small distance Δy, W = FΔy.",
+      "marks": 1
+     },
+     {
+      "text": "So W = PAΔy.",
+      "marks": 1
+     },
+     {
+      "text": "AΔy = ΔV, the increase in volume, so W = PΔV.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The force of the gas on the piston is F = PA.",
+   "When the piston moves out through a small distance Δy, W = FΔy.",
+   "So W = PAΔy.",
+   "AΔy = ΔV, the increase in volume, so W = PΔV."
+  ],
+  "pages": [
+   132
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.132",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-013",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Work done by a gas",
+  "slo_id": "P-11-C-06",
+  "slo": "Use W = pΔV for the work done at constant pressure",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A gas expands from 2.0 × 10⁻³ m³ to 3.5 × 10⁻³ m³ at a constant pressure of 1.2 × 10⁵ Pa. Calculate the work done. How is this work shown on a P-V graph?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "W = PΔV = P(V₂ - V₁).",
+      "marks": 1
+     },
+     {
+      "text": "ΔV = 3.5 × 10⁻³ - 2.0 × 10⁻³ = 1.5 × 10⁻³ m³.",
+      "marks": 1
+     },
+     {
+      "text": "W = 1.2 × 10⁵ × 1.5 × 10⁻³ = 180 J.",
+      "marks": 1
+     },
+     {
+      "text": "It is the area under the horizontal line (isobar) between the two volumes.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "W = PΔV = P(V₂ - V₁).",
+   "ΔV = 3.5 × 10⁻³ - 2.0 × 10⁻³ = 1.5 × 10⁻³ m³.",
+   "W = 1.2 × 10⁵ × 1.5 × 10⁻³ = 180 J.",
+   "It is the area under the horizontal line (isobar) between the two volumes."
+  ],
+  "pages": [
+   132,
+   133
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.132, 133",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-014",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Work by and on a gas",
+  "slo_id": "P-11-C-07",
+  "slo": "Describe the difference between work done by a gas and work done on a gas",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between work done by a gas and work done on a gas. Give the sign of the work and of the volume change in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Work is done by the gas when it expands and pushes its surroundings.",
+      "marks": 1
+     },
+     {
+      "text": "ΔV is positive, so the work is positive.",
+      "marks": 1
+     },
+     {
+      "text": "Work is done on the gas when the surroundings compress it.",
+      "marks": 1
+     },
+     {
+      "text": "ΔV is negative, so the work is negative.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Work is done by the gas when it expands and pushes its surroundings.",
+   "ΔV is positive, so the work is positive.",
+   "Work is done on the gas when the surroundings compress it.",
+   "ΔV is negative, so the work is negative."
+  ],
+  "pages": [
+   133,
+   134
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.133, 134",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-015",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Work by and on a gas",
+  "slo_id": "P-11-C-07",
+  "slo": "Describe the difference between work done by a gas and work done on a gas",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Air is pushed into a bicycle pump with its outlet closed. Is work done on or by the air? How much work is done if the piston is locked and the air is heated? Give reasons.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Work is done on the air.",
+      "marks": 1
+     },
+     {
+      "text": "Its volume decreases (ΔV < 0) as the piston moves inward.",
+      "marks": 1
+     },
+     {
+      "text": "No work is done when the piston is locked.",
+      "marks": 1
+     },
+     {
+      "text": "The volume does not change (ΔV = 0), so W = PΔV = 0.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Work is done on the air.",
+   "Its volume decreases (ΔV < 0) as the piston moves inward.",
+   "No work is done when the piston is locked.",
+   "The volume does not change (ΔV = 0), so W = PΔV = 0."
+  ],
+  "pages": [
+   133,
+   134,
+   138
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.133, 134, 138",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-016",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "First law of thermodynamics",
+  "slo_id": "P-11-C-08",
+  "slo": "Define and use the first law of thermodynamics",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State the first law of thermodynamics in words and as an equation. What form does it take for an isothermal and for an adiabatic process?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The heat added to a system increases its internal energy and does work on the environment.",
+      "marks": 1
+     },
+     {
+      "text": "Q = ΔU + W.",
+      "marks": 1
+     },
+     {
+      "text": "Isothermal process: the temperature is constant, so ΔU = 0 and Q = W.",
+      "marks": 1
+     },
+     {
+      "text": "Adiabatic process: no heat enters or leaves, so Q = 0 and W = -ΔU.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The heat added to a system increases its internal energy and does work on the environment.",
+   "Q = ΔU + W.",
+   "Isothermal process: the temperature is constant, so ΔU = 0 and Q = W.",
+   "Adiabatic process: no heat enters or leaves, so Q = 0 and W = -ΔU."
+  ],
+  "pages": [
+   135,
+   136,
+   137
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.135, 136, 137",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-017",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "First law of thermodynamics",
+  "slo_id": "P-11-C-08",
+  "slo": "Define and use the first law of thermodynamics",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A gas absorbs 850 J of heat and does 320 J of work as it expands. Find the change in its internal energy. What would the change be if the same heat were given at constant volume?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Q = ΔU + W, so ΔU = Q - W.",
+      "marks": 1
+     },
+     {
+      "text": "ΔU = 850 - 320 = 530 J (increase).",
+      "marks": 1
+     },
+     {
+      "text": "At constant volume W = 0.",
+      "marks": 1
+     },
+     {
+      "text": "So ΔU = Q = 850 J: all the heat goes to internal energy.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Q = ΔU + W, so ΔU = Q - W.",
+   "ΔU = 850 - 320 = 530 J (increase).",
+   "At constant volume W = 0.",
+   "So ΔU = Q = 850 J: all the heat goes to internal energy."
+  ],
+  "pages": [
+   135,
+   139
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.135, 139",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-018",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Adiabatic process",
+  "slo_id": "P-11-C-08",
+  "slo": "Define and use the first law of thermodynamics",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Air rushing out of a punctured tyre feels cool. Explain with the first law of thermodynamics. Why is the process treated as adiabatic?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For an adiabatic process Q = 0, so W = -ΔU.",
+      "marks": 1
+     },
+     {
+      "text": "The air does work as it expands, at the cost of its internal energy, so its temperature falls.",
+      "marks": 1
+     },
+     {
+      "text": "The air expands very rapidly.",
+      "marks": 1
+     },
+     {
+      "text": "So there is hardly any time for heat to enter from the surroundings.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For an adiabatic process Q = 0, so W = -ΔU.",
+   "The air does work as it expands, at the cost of its internal energy, so its temperature falls.",
+   "The air expands very rapidly.",
+   "So there is hardly any time for heat to enter from the surroundings."
+  ],
+  "pages": [
+   137
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.137",
+  "confidence": "medium",
+  "confidence_note": "The tyre is our example; the book's examples are sound waves and rising air.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-019",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "First law as conservation of energy",
+  "slo_id": "P-11-C-11",
+  "slo": "Justify how the first law expresses conservation of energy",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Justify the statement that the first law of thermodynamics is the law of conservation of energy applied to a thermodynamic system. Use the pumping of air into a tyre as an example.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "By Q = ΔU + W, the energy supplied as heat equals the rise in internal energy plus the work done by the system.",
+      "marks": 1
+     },
+     {
+      "text": "So no energy is created or lost. It only changes from one form to another.",
+      "marks": 1
+     },
+     {
+      "text": "In pumping, mechanical work is done on the air.",
+      "marks": 1
+     },
+     {
+      "text": "This work appears as an increase in the internal energy of the air, so the pump and tyre become warm.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "By Q = ΔU + W, the energy supplied as heat equals the rise in internal energy plus the work done by the system.",
+   "So no energy is created or lost. It only changes from one form to another.",
+   "In pumping, mechanical work is done on the air.",
+   "This work appears as an increase in the internal energy of the air, so the pump and tyre become warm."
+  ],
+  "pages": [
+   135,
+   136
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.135, 136",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-020",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Boyle's law",
+  "slo_id": "P-11-C-10",
+  "slo": "Use pV = constant, including graphs, for a gas at constant temperature",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "An air bubble has a volume of 2.0 cm³ at a depth where the pressure is 3.0 × 10⁵ Pa. Find its volume just below the surface, where the pressure is 1.0 × 10⁵ Pa. The temperature is constant. What condition besides temperature must be fixed?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At constant temperature P₁V₁ = P₂V₂.",
+      "marks": 1
+     },
+     {
+      "text": "V₂ = (3.0 × 10⁵ × 2.0)/(1.0 × 10⁵).",
+      "marks": 1
+     },
+     {
+      "text": "V₂ = 6.0 cm³.",
+      "marks": 1
+     },
+     {
+      "text": "The amount (mass) of the gas in the bubble must be fixed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At constant temperature P₁V₁ = P₂V₂.",
+   "V₂ = (3.0 × 10⁵ × 2.0)/(1.0 × 10⁵).",
+   "V₂ = 6.0 cm³.",
+   "The amount (mass) of the gas in the bubble must be fixed."
+  ],
+  "pages": [
+   134,
+   136
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.134, 136",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-021",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Boyle's law",
+  "slo_id": "P-11-C-10",
+  "slo": "Use pV = constant, including graphs, for a gas at constant temperature",
+  "level": "Application",
+  "task": "data",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A student compresses a fixed amount of gas and records the values below. Do the readings agree with Boyle's law? What pressure is expected at 15 cm³, and what is the shape of the graph of P against V?",
+  "table": [
+   [
+    "Volume V (cm³)",
+    "60",
+    "40",
+    "30",
+    "20"
+   ],
+   [
+    "Pressure P (kPa)",
+    "100",
+    "150",
+    "200",
+    "300"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Yes: the product PV is the same for every pair of readings.",
+      "marks": 1
+     },
+     {
+      "text": "PV = 60 × 100 = 40 × 150 = 30 × 200 = 20 × 300 = 6000 kPa cm³.",
+      "marks": 1
+     },
+     {
+      "text": "P = 6000/15 = 400 kPa.",
+      "marks": 1
+     },
+     {
+      "text": "The graph is a curve (hyperbola) that falls as V increases, since P is proportional to 1/V.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Yes: the product PV is the same for every pair of readings.",
+   "PV = 60 × 100 = 40 × 150 = 30 × 200 = 20 × 300 = 6000 kPa cm³.",
+   "P = 6000/15 = 400 kPa.",
+   "The graph is a curve (hyperbola) that falls as V increases, since P is proportional to 1/V."
+  ],
+  "pages": [
+   134
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.134",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-022",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Heat engine",
+  "slo_id": "P-11-C-13",
+  "slo": "State the working principle of a heat engine",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is a heat engine? State its working principle and name its three essential parts.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A heat engine is a device that converts heat energy into mechanical work.",
+      "marks": 1
+     },
+     {
+      "text": "It takes heat Q₁ from a hot body, changes a part of it into work and gives out the rest Q₂ to a cold body: W = Q₁ - Q₂.",
+      "marks": 1
+     },
+     {
+      "text": "Hot reservoir (heat source) and cold reservoir (heat sink).",
+      "marks": 1
+     },
+     {
+      "text": "Working substance, such as a gas.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A heat engine is a device that converts heat energy into mechanical work.",
+   "It takes heat Q₁ from a hot body, changes a part of it into work and gives out the rest Q₂ to a cold body: W = Q₁ - Q₂.",
+   "Hot reservoir (heat source) and cold reservoir (heat sink).",
+   "Working substance, such as a gas."
+  ],
+  "pages": [
+   140,
+   141
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.140, 141",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-023",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Carnot engine",
+  "slo_id": "P-11-C-16",
+  "slo": "State the working principle of Carnot's engine",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "What is a Carnot engine? Name its four steps in order and state what happens to the temperature of the gas in each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is an ideal, reversible heat engine that works between a hot and a cold reservoir, using an ideal gas.",
+      "marks": 1
+     },
+     {
+      "text": "Isothermal expansion: the gas absorbs heat Q₁ and its temperature stays at T₁.",
+      "marks": 1
+     },
+     {
+      "text": "Adiabatic expansion: the temperature falls from T₁ to T₂.",
+      "marks": 1
+     },
+     {
+      "text": "Isothermal compression: heat Q₂ is given out at constant T₂; then adiabatic compression: the temperature rises from T₂ back to T₁.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is an ideal, reversible heat engine that works between a hot and a cold reservoir, using an ideal gas.",
+   "Isothermal expansion: the gas absorbs heat Q₁ and its temperature stays at T₁.",
+   "Adiabatic expansion: the temperature falls from T₁ to T₂.",
+   "Isothermal compression: heat Q₂ is given out at constant T₂; then adiabatic compression: the temperature rises from T₂ back to T₁."
+  ],
+  "pages": [
+   143,
+   144
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.143, 144",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-024",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Efficiency of a Carnot engine",
+  "slo_id": "P-11-C-23",
+  "slo": "State that the Carnot cycle sets a limit on efficiency, 1 - Tc/Th",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the formula for the maximum efficiency of a heat engine in terms of temperature. Why can no engine reach 100 % efficiency?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Efficiency = 1 - T₂/T₁, where T₁ is the absolute temperature of the hot reservoir and T₂ that of the cold reservoir.",
+      "marks": 1
+     },
+     {
+      "text": "No engine can be more efficient than a Carnot engine working between the same two temperatures.",
+      "marks": 1
+     },
+     {
+      "text": "For 100 % efficiency, T₂/T₁ must be zero, so T₂ must be 0 K or T₁ must be infinite.",
+      "marks": 1
+     },
+     {
+      "text": "No reservoir at such a temperature is available.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Efficiency = 1 - T₂/T₁, where T₁ is the absolute temperature of the hot reservoir and T₂ that of the cold reservoir.",
+   "No engine can be more efficient than a Carnot engine working between the same two temperatures.",
+   "For 100 % efficiency, T₂/T₁ must be zero, so T₂ must be 0 K or T₁ must be infinite.",
+   "No reservoir at such a temperature is available."
+  ],
+  "pages": [
+   144,
+   145
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.144, 145",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-025",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Efficiency of a Carnot engine",
+  "slo_id": "P-11-C-23",
+  "slo": "State that the Carnot cycle sets a limit on efficiency, 1 - Tc/Th",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An inventor claims an engine of 60 % efficiency working between 227 °C and 27 °C. Calculate the maximum possible efficiency and comment on the claim.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "T₁ = 227 + 273 = 500 K and T₂ = 27 + 273 = 300 K.",
+      "marks": 1
+     },
+     {
+      "text": "Maximum efficiency = (1 - 300/500) × 100 % = 40 %.",
+      "marks": 1
+     },
+     {
+      "text": "The claim is false.",
+      "marks": 1
+     },
+     {
+      "text": "By Carnot's theorem no engine can be more efficient than a Carnot engine between the same temperatures.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "T₁ = 227 + 273 = 500 K and T₂ = 27 + 273 = 300 K.",
+   "Maximum efficiency = (1 - 300/500) × 100 % = 40 %.",
+   "The claim is false.",
+   "By Carnot's theorem no engine can be more efficient than a Carnot engine between the same temperatures."
+  ],
+  "pages": [
+   144,
+   145
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.144, 145",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-026",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Reversible and irreversible processes",
+  "slo_id": "P-11-C-14",
+  "slo": "Describe reversible and irreversible processes",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Differentiate between a reversible and an irreversible process on two points and give one example of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Reversible: it can be retraced in exactly the reverse order. Irreversible: it cannot be retraced in this way.",
+      "marks": 1
+     },
+     {
+      "text": "Reversible: it causes no change in the surroundings. Irreversible: some energy is dissipated, for example by friction.",
+      "marks": 1
+     },
+     {
+      "text": "Example of a reversible process: slow melting or freezing of ice.",
+      "marks": 1
+     },
+     {
+      "text": "Example of an irreversible process: conduction of heat, any process with friction, or decay of plants.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Reversible: it can be retraced in exactly the reverse order. Irreversible: it cannot be retraced in this way.",
+   "Reversible: it causes no change in the surroundings. Irreversible: some energy is dissipated, for example by friction.",
+   "Example of a reversible process: slow melting or freezing of ice.",
+   "Example of an irreversible process: conduction of heat, any process with friction, or decay of plants."
+  ],
+  "pages": [
+   141,
+   142
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.141, 142",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-027",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Second law of thermodynamics",
+  "slo_id": "P-11-C-15",
+  "slo": "State and explain the second law of thermodynamics",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State the second law of thermodynamics in the words of Kelvin and of Clausius.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Kelvin: it is impossible for a heat engine to convert heat taken from a single reservoir entirely into work",
+      "marks": 1
+     },
+     {
+      "text": "without leaving any change in the working system.",
+      "marks": 1
+     },
+     {
+      "text": "Clausius: it is impossible to make heat flow from a cold body to a hot body",
+      "marks": 1
+     },
+     {
+      "text": "without the expenditure of work.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Kelvin: it is impossible for a heat engine to convert heat taken from a single reservoir entirely into work",
+   "without leaving any change in the working system.",
+   "Clausius: it is impossible to make heat flow from a cold body to a hot body",
+   "without the expenditure of work."
+  ],
+  "pages": [
+   142
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.142",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-028",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Second law of thermodynamics",
+  "slo_id": "P-11-C-15",
+  "slo": "State and explain the second law of thermodynamics",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The sea contains a huge amount of heat. Why can a ship not run by taking heat from the sea alone? Does this follow from the first or the second law?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The sea is a single reservoir; a heat engine also needs a colder body (sink) to which it can reject heat.",
+      "marks": 1
+     },
+     {
+      "text": "There is no sink at a lower temperature available, so no work can be obtained.",
+      "marks": 1
+     },
+     {
+      "text": "It follows from the second law, which gives the conditions under which heat can be converted into work.",
+      "marks": 1
+     },
+     {
+      "text": "The first law is not broken, as it only requires that energy be conserved.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The sea is a single reservoir; a heat engine also needs a colder body (sink) to which it can reject heat.",
+   "There is no sink at a lower temperature available, so no work can be obtained.",
+   "It follows from the second law, which gives the conditions under which heat can be converted into work.",
+   "The first law is not broken, as it only requires that energy be conserved."
+  ],
+  "pages": [
+   142,
+   143
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.142, 143",
+  "confidence": "medium",
+  "confidence_note": "The book uses the atmosphere as its example; the sea is the same idea.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-029",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Refrigerator",
+  "slo_id": "P-11-C-17",
+  "slo": "Describe that a refrigerator is a heat engine operating in reverse",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Justify the statement: \"A refrigerator is a heat engine working in reverse.\" Write the relation for its coefficient of performance for cooling.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A heat engine takes heat from a hot reservoir, does work and rejects heat to a cold reservoir.",
+      "marks": 1
+     },
+     {
+      "text": "A refrigerator takes heat Q₂ from a cold reservoir and rejects heat Q₁ to a hot reservoir.",
+      "marks": 1
+     },
+     {
+      "text": "Work W is done on its working substance (refrigerant) by the compressor: Q₁ = Q₂ + W.",
+      "marks": 1
+     },
+     {
+      "text": "Coefficient of performance for cooling = Q₂/W = Q₂/(Q₁ - Q₂).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A heat engine takes heat from a hot reservoir, does work and rejects heat to a cold reservoir.",
+   "A refrigerator takes heat Q₂ from a cold reservoir and rejects heat Q₁ to a hot reservoir.",
+   "Work W is done on its working substance (refrigerant) by the compressor: Q₁ = Q₂ + W.",
+   "Coefficient of performance for cooling = Q₂/W = Q₂/(Q₁ - Q₂)."
+  ],
+  "pages": [
+   145,
+   146
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.145, 146",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-030",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Entropy and disorder",
+  "slo_id": "P-11-C-22",
+  "slo": "Explain that entropy relates to the degree of disorder of the particles",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is entropy? Arrange ice, water and steam of equal mass in order of increasing entropy and give the reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Entropy is a measure of the disorder or randomness of a system (or of its thermal energy that is not available for work).",
+      "marks": 1
+     },
+     {
+      "text": "For heat ΔQ absorbed at temperature T, ΔS = ΔQ/T.",
+      "marks": 1
+     },
+     {
+      "text": "Ice, water, steam.",
+      "marks": 1
+     },
+     {
+      "text": "The molecules are in a fixed order in ice, move about in water, and move completely at random in steam.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Entropy is a measure of the disorder or randomness of a system (or of its thermal energy that is not available for work).",
+   "For heat ΔQ absorbed at temperature T, ΔS = ΔQ/T.",
+   "Ice, water, steam.",
+   "The molecules are in a fixed order in ice, move about in water, and move completely at random in steam."
+  ],
+  "pages": [
+   147,
+   148
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.147, 148",
+  "confidence": "medium",
+  "confidence_note": "Steam is added to the book's ice and water example.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-031",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Change in entropy",
+  "slo_id": "P-11-C-22",
+  "slo": "Explain that entropy relates to the degree of disorder of the particles",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "0.10 kg of water at 100 °C boils away completely into steam at the same temperature. Calculate the change in its entropy. What does the sign of the answer tell about the order of its molecules? (latent heat of vaporization of water = 2.26 × 10⁶ J kg⁻¹)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ΔQ = mL = 0.10 × 2.26 × 10⁶ = 2.26 × 10⁵ J.",
+      "marks": 1
+     },
+     {
+      "text": "ΔS = ΔQ/T with T = 100 + 273 = 373 K.",
+      "marks": 1
+     },
+     {
+      "text": "ΔS = 2.26 × 10⁵/373 = +606 J K⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "The positive sign shows that the entropy increases: the molecules become less ordered.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ΔQ = mL = 0.10 × 2.26 × 10⁶ = 2.26 × 10⁵ J.",
+   "ΔS = ΔQ/T with T = 100 + 273 = 373 K.",
+   "ΔS = 2.26 × 10⁵/373 = +606 J K⁻¹.",
+   "The positive sign shows that the entropy increases: the molecules become less ordered."
+  ],
+  "pages": [
+   147,
+   148,
+   149
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.147, 148, 149",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-032",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Temperature and disorder",
+  "slo_id": "P-11-C-18",
+  "slo": "Explain that an increase in temperature increases the disorder of the system",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain why heating a system increases its disorder. What happens to its entropy, and why, when it is cooled?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "When heat is added, the molecules gain kinetic energy and move faster.",
+      "marks": 1
+     },
+     {
+      "text": "Their motion becomes more random, so the disorder of the system increases (ΔS is positive).",
+      "marks": 1
+     },
+     {
+      "text": "On cooling, the entropy of the system decreases.",
+      "marks": 1
+     },
+     {
+      "text": "Heat is removed, so ΔQ and ΔS = ΔQ/T are negative and the molecules move less randomly.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "When heat is added, the molecules gain kinetic energy and move faster.",
+   "Their motion becomes more random, so the disorder of the system increases (ΔS is positive).",
+   "On cooling, the entropy of the system decreases.",
+   "Heat is removed, so ΔQ and ΔS = ΔQ/T are negative and the molecules move less randomly."
+  ],
+  "pages": [
+   129,
+   147,
+   148
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.129, 147, 148",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-033",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Entropy and degradation of energy",
+  "slo_id": "P-11-C-19",
+  "slo": "Explain that increase in entropy means degradation of energy",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why is an increase in entropy called degradation of energy? Explain with the example of a car engine.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Entropy measures the thermal energy of a system that is not available for doing useful work.",
+      "marks": 1
+     },
+     {
+      "text": "So when entropy increases, less energy remains available for work, although the total energy is conserved.",
+      "marks": 1
+     },
+     {
+      "text": "In a car engine, burning fuel gives some work and the rest of the heat is released into the atmosphere.",
+      "marks": 1
+     },
+     {
+      "text": "That heat is spread out and is no longer available for doing work.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Entropy measures the thermal energy of a system that is not available for doing useful work.",
+   "So when entropy increases, less energy remains available for work, although the total energy is conserved.",
+   "In a car engine, burning fuel gives some work and the rest of the heat is released into the atmosphere.",
+   "That heat is spread out and is no longer available for doing work."
+  ],
+  "pages": [
+   147,
+   149
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.147, 149",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-034",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Energy in natural processes",
+  "slo_id": "P-11-C-20",
+  "slo": "Explain that energy is degraded during all natural processes",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A cup of hot tea cools in a room. Is any energy lost? In what sense is the energy degraded? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "No energy is lost: the heat given out by the tea is gained by the air in the room.",
+      "marks": 1
+     },
+     {
+      "text": "The entropy gained by the cooler room is greater than the entropy lost by the hotter tea, so the total entropy increases.",
+      "marks": 1
+     },
+     {
+      "text": "The energy is degraded because it is now spread out at a lower temperature.",
+      "marks": 1
+     },
+     {
+      "text": "It cannot flow back by itself or be used to do work.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "No energy is lost: the heat given out by the tea is gained by the air in the room.",
+   "The entropy gained by the cooler room is greater than the entropy lost by the hotter tea, so the total entropy increases.",
+   "The energy is degraded because it is now spread out at a lower temperature.",
+   "It cannot flow back by itself or be used to do work."
+  ],
+  "pages": [
+   148,
+   149
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.148, 149",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-035",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Entropy in heat flow",
+  "slo_id": "P-11-C-20",
+  "slo": "Explain that energy is degraded during all natural processes",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "1200 J of heat flows from a hot body at 400 K to a cold body at 300 K. Find the net change in entropy. What does the result show about natural processes? (Take both temperatures as constant.)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Change for the hot body = -Q/T₁ = -1200/400 = -3.0 J K⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Change for the cold body = +Q/T₂ = 1200/300 = +4.0 J K⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Net change = +1.0 J K⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "In natural heat flow, from hot to cold, the total entropy always increases, so energy is degraded.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Change for the hot body = -Q/T₁ = -1200/400 = -3.0 J K⁻¹.",
+   "Change for the cold body = +Q/T₂ = 1200/300 = +4.0 J K⁻¹.",
+   "Net change = +1.0 J K⁻¹.",
+   "In natural heat flow, from hot to cold, the total entropy always increases, so energy is degraded."
+  ],
+  "pages": [
+   148
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.148",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH08-036",
+  "chapter": 8,
+  "chapter_title": "Heat and Thermodynamics",
+  "topic": "Entropy and time",
+  "slo_id": "P-11-C-21",
+  "slo": "Identify that a system tends to become less orderly over time",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A drop of ink spreads through a glass of still water. Why does the ink not gather into a drop again by itself? How is this linked with the \"arrow of time\"?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "When the ink spreads, its molecules become more disordered, so the entropy increases.",
+      "marks": 1
+     },
+     {
+      "text": "Going back into a drop would mean a decrease of entropy, which does not happen by itself in a natural process.",
+      "marks": 1
+     },
+     {
+      "text": "The entropy of an isolated system increases as time goes forward.",
+      "marks": 1
+     },
+     {
+      "text": "So a rise of entropy tells the future from the past; this is called the arrow of time.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "When the ink spreads, its molecules become more disordered, so the entropy increases.",
+   "Going back into a drop would mean a decrease of entropy, which does not happen by itself in a natural process.",
+   "The entropy of an isolated system increases as time goes forward.",
+   "So a rise of entropy tells the future from the past; this is called the arrow of time."
+  ],
+  "pages": [
+   148,
+   149
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.148, 149",
+  "confidence": "medium",
+  "confidence_note": "The ink drop is our example of the book's statement.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Advanced Short Question Test: FBISE 11th Biology, 2027 Pattern, with Marking Points | Mehak's Exam Search</title>
-  <meta name="description" content="Practice short questions for FBISE HSSC-I (11th class) Biology in the 2027 pattern of 4 marks each. Write your answer, then mark it yourself against the answer points and the book page.">
+  <title>Advanced Short Question Test: FBISE 11th Biology, Chemistry and Physics, 2027 Pattern, with Marking Points | Mehak's Exam Search</title>
+  <meta name="description" content="Practice short questions for FBISE HSSC-I (11th class) Biology, Chemistry and Physics in the 2027 pattern of 4 marks each. Write your answer, then mark it yourself against the answer points and the book page.">
   <meta name="theme-color" content="#0f2a24">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body class="test-page practice-page">
   <div class="topbar">
     <div class="wrap topbar-in">
-      <a class="home-btn" href="./" aria-label="Back to home page">
+      <a class="home-btn" href="./" id="homeLink" aria-label="Back to home page">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>
         Home
       </a>
-      <span class="topbar-title">Advanced Short Question Test · Biology</span>
-      <a class="top-link" href="practice.html">MCQ Practice Test &rarr;</a>
+      <span class="topbar-title">Advanced Short Question Test · <span class="subj-name">Biology</span></span>
+      <a class="top-link" id="mcqLink" href="practice.html">MCQ Practice Test &rarr;</a>
     </div>
   </div>
 
@@ -27,7 +27,12 @@
     <div class="wrap">
       <p class="eyebrow">Mehak's Exam Search · Advanced Short Question Test (generated)</p>
       <h1>Write short answers,<br><em>then mark them yourself.</em></h1>
-      <p class="lede">New Biology short questions of 4 marks each, as in the FBISE 2027 pattern, from every chapter of the NBF 11th class book. Write your answer, see the marking points and tick the ones you have. Physics and Chemistry are not added yet.</p>
+      <p class="lede">New <span class="subj-name">Biology</span> short questions of 4 marks each, as in the FBISE 2027 pattern, from every examined chapter of the NBF 11th class book. Write your answer, see the marking points and tick the ones you have.</p>
+      <div class="subjects" role="radiogroup" aria-label="Subject" id="subjects">
+        <button type="button" class="subject active" role="radio" aria-checked="true" data-subject="biology">Biology</button>
+        <button type="button" class="subject" role="radio" aria-checked="false" data-subject="chemistry">Chemistry</button>
+        <button type="button" class="subject" role="radio" aria-checked="false" data-subject="physics">Physics</button>
+      </div>
       <p class="practice-badge"><strong>Generated practice questions, not past paper questions.</strong> They were written from the textbook in FBISE's style, so the marking points are not an official marking scheme.</p>
     </div>
   </header>
@@ -36,7 +41,7 @@
     <!-- Setup -->
     <section id="setup" class="panel">
       <h2 class="panel-title">1. Choose chapters</h2>
-      <p class="panel-note">Chapters follow the NBF 11th class Biology book (1st edition 2024). The number next to each chapter is how many questions it has. Topics that FBISE marks as formative (not examined) in its Assessment Framework are left out.</p>
+      <p class="panel-note">Chapters follow the NBF 11th class <span class="subj-name">Biology</span> book (<span class="subj-edition">1st edition 2024</span>). The number next to each chapter is how many questions it has. Topics that FBISE marks as formative (not examined) in its Assessment Framework are left out.</p>
       <div class="quick">
         <button type="button" class="pill" id="selAll">All chapters</button>
         <button type="button" class="pill" id="selNone">Clear</button>
@@ -103,9 +108,9 @@
   </main>
 
   <footer class="wrap foot">
-    <p>These short questions are generated from the NBF 11th class Biology book (1st edition 2024) and are not FBISE past paper questions. The marking points are not official, so check any doubtful answer with your teacher or textbook.</p>
+    <p>These short questions are generated from the NBF 11th class <span class="subj-name">Biology</span> book (<span class="subj-edition">1st edition 2024</span>) and are not FBISE past paper questions. The marking points are not official, so check any doubtful answer with your teacher or textbook.</p>
   </footer>
 
-  <script src="short.js?v=1" defer></script>
+  <script src="short.js?v=3" defer></script>
 </body>
 </html>

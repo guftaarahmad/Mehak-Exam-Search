@@ -1,0 +1,647 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH02-001",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Rectangular components",
+  "slo_id": "P-11-B-01",
+  "slo": "Represent a vector in 2-D as two perpendicular components",
+  "level": "Understanding",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What are the rectangular components of a vector? For a vector A making an angle θ with the x-axis, derive expressions for its two components.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Rectangular components are the components of a vector that are perpendicular to each other, along the x-axis and the y-axis.",
+      "marks": 1
+     },
+     {
+      "text": "Figure: vector OP = A at angle θ, with perpendiculars drawn from its head to the axes, giving Aₓ along x and A_y along y.",
+      "marks": 1
+     },
+     {
+      "text": "In the right-angled triangle, cos θ = Aₓ/A, so Aₓ = A cos θ.",
+      "marks": 1
+     },
+     {
+      "text": "sin θ = A_y/A, so A_y = A sin θ.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Rectangular components are the components of a vector that are perpendicular to each other, along the x-axis and the y-axis.",
+   "Figure: vector OP = A at angle θ, with perpendiculars drawn from its head to the axes, giving Aₓ along x and A_y along y.",
+   "In the right-angled triangle, cos θ = Aₓ/A, so Aₓ = A cos θ.",
+   "sin θ = A_y/A, so A_y = A sin θ."
+  ],
+  "pages": [
+   23,
+   24
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.23, 24",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-002",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Rectangular components",
+  "slo_id": "P-11-B-01",
+  "slo": "Represent a vector in 2-D as two perpendicular components",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A boy pulls a sledge with a force of 80 N along a rope that makes 40° with the ground. Calculate the component of the force that moves the sledge forward, and the component that tends to lift it.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The forward part is the horizontal component: Fₓ = F cos θ = 80 cos 40°.",
+      "marks": 1
+     },
+     {
+      "text": "Fₓ = 61.3 N.",
+      "marks": 1
+     },
+     {
+      "text": "The lifting part is the vertical component: F_y = F sin θ = 80 sin 40°.",
+      "marks": 1
+     },
+     {
+      "text": "F_y = 51.4 N.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The forward part is the horizontal component: Fₓ = F cos θ = 80 cos 40°.",
+   "Fₓ = 61.3 N.",
+   "The lifting part is the vertical component: F_y = F sin θ = 80 sin 40°.",
+   "F_y = 51.4 N."
+  ],
+  "pages": [
+   24,
+   25
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.24, 25",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-003",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Vector from its components",
+  "slo_id": "P-11-B-01",
+  "slo": "Represent a vector in 2-D as two perpendicular components",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The horizontal and vertical components of the velocity of a ball are 9 m s⁻¹ and 12 m s⁻¹. Find the magnitude and the direction of its velocity.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Magnitude: v = √(vₓ² + v_y²) = √(9² + 12²).",
+      "marks": 1
+     },
+     {
+      "text": "v = 15 m s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Direction: tan θ = v_y/vₓ = 12/9 = 1.33.",
+      "marks": 1
+     },
+     {
+      "text": "θ = 53° above the horizontal.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Magnitude: v = √(vₓ² + v_y²) = √(9² + 12²).",
+   "v = 15 m s⁻¹.",
+   "Direction: tan θ = v_y/vₓ = 12/9 = 1.33.",
+   "θ = 53° above the horizontal."
+  ],
+  "pages": [
+   24
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.24",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-004",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Rectangular components",
+  "slo_id": "P-11-B-01",
+  "slo": "Represent a vector in 2-D as two perpendicular components",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Can a component of a vector be greater than the vector itself? Can a component be zero when the vector is not zero? Give a reason for each answer.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "No, a rectangular component cannot be greater than the vector.",
+      "marks": 1
+     },
+     {
+      "text": "Aₓ = A cos θ and A_y = A sin θ, and the values of sin θ and cos θ are never more than 1.",
+      "marks": 1
+     },
+     {
+      "text": "Yes, a component can be zero when the vector is not zero.",
+      "marks": 1
+     },
+     {
+      "text": "If the vector lies along the x-axis (θ = 0°), A_y = A sin 0° = 0. If it lies along the y-axis, Aₓ = A cos 90° = 0.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "No, a rectangular component cannot be greater than the vector.",
+   "Aₓ = A cos θ and A_y = A sin θ, and the values of sin θ and cos θ are never more than 1.",
+   "Yes, a component can be zero when the vector is not zero.",
+   "If the vector lies along the x-axis (θ = 0°), A_y = A sin 0° = 0. If it lies along the y-axis, Aₓ = A cos 90° = 0."
+  ],
+  "pages": [
+   23,
+   24
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.23, 24",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-005",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Scalar product",
+  "slo_id": "P-11-B-02",
+  "slo": "Describe the product of two vectors (dot and cross product) and their properties",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define the scalar product of two vectors with its formula. Explain why work is a scalar product, and state when the work done is maximum.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The scalar product of A and B is the product of their magnitudes and the cosine of the angle between them. The result is a scalar.",
+      "marks": 1
+     },
+     {
+      "text": "A · B = AB cos θ.",
+      "marks": 1
+     },
+     {
+      "text": "Work = F · d = Fd cos θ: only the component of force along the displacement does work, and work has no direction.",
+      "marks": 1
+     },
+     {
+      "text": "Work is maximum when force and displacement are parallel, because cos 0° = 1.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The scalar product of A and B is the product of their magnitudes and the cosine of the angle between them. The result is a scalar.",
+   "A · B = AB cos θ.",
+   "Work = F · d = Fd cos θ: only the component of force along the displacement does work, and work has no direction.",
+   "Work is maximum when force and displacement are parallel, because cos 0° = 1."
+  ],
+  "pages": [
+   25,
+   26
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.25, 26",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-006",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Vector product",
+  "slo_id": "P-11-B-02",
+  "slo": "Describe the product of two vectors (dot and cross product) and their properties",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define the vector product of two vectors with its formula. How is its direction found? Give one physical example.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The vector product of A and B is a vector whose magnitude is AB sin θ, where θ is the angle between them.",
+      "marks": 1
+     },
+     {
+      "text": "A × B = AB sin θ n̂, where n̂ is a unit vector perpendicular to the plane of A and B.",
+      "marks": 1
+     },
+     {
+      "text": "Right hand rule: curl the fingers of the right hand from the first vector to the second through the smaller angle; the erect thumb gives the direction.",
+      "marks": 1
+     },
+     {
+      "text": "Example: torque, τ = r × F (or angular momentum, L = r × p).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The vector product of A and B is a vector whose magnitude is AB sin θ, where θ is the angle between them.",
+   "A × B = AB sin θ n̂, where n̂ is a unit vector perpendicular to the plane of A and B.",
+   "Right hand rule: curl the fingers of the right hand from the first vector to the second through the smaller angle; the erect thumb gives the direction.",
+   "Example: torque, τ = r × F (or angular momentum, L = r × p)."
+  ],
+  "pages": [
+   28
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.28",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-007",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Angle between two vectors",
+  "slo_id": "P-11-B-02",
+  "slo": "Describe the product of two vectors (dot and cross product) and their properties",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two vectors are A = 3i + 4j and B = 4i - 3j. Find A · B, and use it to find the angle between them.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A · B = AₓBₓ + A_yB_y = (3)(4) + (4)(-3).",
+      "marks": 1
+     },
+     {
+      "text": "A · B = 0.",
+      "marks": 1
+     },
+     {
+      "text": "A · B = AB cos θ. Neither vector is zero (each has magnitude 5), so cos θ = 0.",
+      "marks": 1
+     },
+     {
+      "text": "θ = 90°; the vectors are perpendicular.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A · B = AₓBₓ + A_yB_y = (3)(4) + (4)(-3).",
+   "A · B = 0.",
+   "A · B = AB cos θ. Neither vector is zero (each has magnitude 5), so cos θ = 0.",
+   "θ = 90°; the vectors are perpendicular."
+  ],
+  "pages": [
+   26,
+   27
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.26, 27",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-008",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Work as a scalar product",
+  "slo_id": "P-11-B-02",
+  "slo": "Describe the product of two vectors (dot and cross product) and their properties",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A force F = (6i + 2j) N moves a body through a displacement d = (5i - 3j) m. Calculate the work done. If the displacement is reversed, what will the work be, and what does its sign mean?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "W = F · d = (6)(5) + (2)(-3).",
+      "marks": 1
+     },
+     {
+      "text": "W = 24 J.",
+      "marks": 1
+     },
+     {
+      "text": "For the reversed displacement, (-5i + 3j) m, W = -24 J.",
+      "marks": 1
+     },
+     {
+      "text": "The negative sign means that the force has a component opposite to the displacement.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "W = F · d = (6)(5) + (2)(-3).",
+   "W = 24 J.",
+   "For the reversed displacement, (-5i + 3j) m, W = -24 J.",
+   "The negative sign means that the force has a component opposite to the displacement."
+  ],
+  "pages": [
+   26,
+   27
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.26, 27",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-009",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Vector product",
+  "slo_id": "P-11-B-02",
+  "slo": "Describe the product of two vectors (dot and cross product) and their properties",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two vectors of magnitudes 8.0 and 5.0 units make an angle of 30° with each other. Calculate the magnitude of A × B. For what angle would it be maximum, and what is this maximum value?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "|A × B| = AB sin θ = (8.0)(5.0) sin 30°.",
+      "marks": 1
+     },
+     {
+      "text": "|A × B| = 20 units.",
+      "marks": 1
+     },
+     {
+      "text": "It is maximum when the vectors are perpendicular, θ = 90°, because sin 90° = 1.",
+      "marks": 1
+     },
+     {
+      "text": "Maximum value = (8.0)(5.0) = 40 units.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "|A × B| = AB sin θ = (8.0)(5.0) sin 30°.",
+   "|A × B| = 20 units.",
+   "It is maximum when the vectors are perpendicular, θ = 90°, because sin 90° = 1.",
+   "Maximum value = (8.0)(5.0) = 40 units."
+  ],
+  "pages": [
+   28,
+   29
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.28, 29",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-010",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Area by the vector product",
+  "slo_id": "P-11-B-02",
+  "slo": "Describe the product of two vectors (dot and cross product) and their properties",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Two adjacent sides of a parallelogram-shaped plate are A = (3i + 2j) m and B = (i + 4j) m. Find the area of the plate. In which direction does A × B point?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Area = |A × B|.",
+      "marks": 1
+     },
+     {
+      "text": "A × B = (AₓB_y - A_yBₓ)k = [(3)(4) - (2)(1)]k.",
+      "marks": 1
+     },
+     {
+      "text": "Area = 10 m².",
+      "marks": 1
+     },
+     {
+      "text": "A × B points along the +z-axis (k), perpendicular to the plane of the plate.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Area = |A × B|.",
+   "A × B = (AₓB_y - A_yBₓ)k = [(3)(4) - (2)(1)]k.",
+   "Area = 10 m².",
+   "A × B points along the +z-axis (k), perpendicular to the plane of the plate."
+  ],
+  "pages": [
+   28,
+   29
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.28, 29",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-011",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Properties of vector products",
+  "slo_id": "P-11-B-02",
+  "slo": "Describe the product of two vectors (dot and cross product) and their properties",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "If A × B = 0 for two non-zero vectors, what can be said about their directions? What is A · B then? Explain with formulas.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "|A × B| = AB sin θ = 0, and A and B are not zero, so sin θ = 0.",
+      "marks": 1
+     },
+     {
+      "text": "θ = 0° or 180°, so the vectors are parallel or anti-parallel.",
+      "marks": 1
+     },
+     {
+      "text": "If they are parallel, A · B = AB cos 0° = AB, its maximum value.",
+      "marks": 1
+     },
+     {
+      "text": "If they are anti-parallel, A · B = AB cos 180° = -AB.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "|A × B| = AB sin θ = 0, and A and B are not zero, so sin θ = 0.",
+   "θ = 0° or 180°, so the vectors are parallel or anti-parallel.",
+   "If they are parallel, A · B = AB cos 0° = AB, its maximum value.",
+   "If they are anti-parallel, A · B = AB cos 180° = -AB."
+  ],
+  "pages": [
+   26,
+   28
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.26, 28",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH02-012",
+  "chapter": 2,
+  "chapter_title": "Vectors",
+  "topic": "Properties of the vector product",
+  "slo_id": "P-11-B-02",
+  "slo": "Describe the product of two vectors (dot and cross product) and their properties",
+  "level": "Understanding",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Show that the vector product is not commutative. A spanner is turned with r × F as its torque. What would F × r represent in comparison?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "By the right hand rule, the fingers curl from A to B for A × B and from B to A for B × A, so the thumb points in opposite directions.",
+      "marks": 1
+     },
+     {
+      "text": "The magnitudes are equal, AB sin θ, so A × B = -(B × A) and the vector product is not commutative.",
+      "marks": 1
+     },
+     {
+      "text": "F × r has the same magnitude as the torque, rF sin θ.",
+      "marks": 1
+     },
+     {
+      "text": "Its direction is opposite to that of the torque, so the order of the vectors must be r × F.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "By the right hand rule, the fingers curl from A to B for A × B and from B to A for B × A, so the thumb points in opposite directions.",
+   "The magnitudes are equal, AB sin θ, so A × B = -(B × A) and the vector product is not commutative.",
+   "F × r has the same magnitude as the torque, rF sin θ.",
+   "Its direction is opposite to that of the torque, so the order of the vectors must be r × F."
+  ],
+  "pages": [
+   28
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.28",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

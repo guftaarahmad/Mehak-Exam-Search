@@ -1,0 +1,1298 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH16-001",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Classes of hydrocarbons",
+  "slo_id": "C-11-E-13",
+  "slo": "Classify hydrocarbons as aliphatic and aromatic",
+  "level": "Knowledge",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between aliphatic and aromatic hydrocarbons. Classify cyclohexane, benzene, but-2-ene and ethylbenzene.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Aliphatic: open chain hydrocarbons and rings that resemble them, without a benzene ring.",
+      "marks": 1
+     },
+     {
+      "text": "Aromatic: hydrocarbons with at least one benzene ring.",
+      "marks": 1
+     },
+     {
+      "text": "Aliphatic: cyclohexane (alicyclic) and but-2-ene.",
+      "marks": 1
+     },
+     {
+      "text": "Aromatic: benzene and ethylbenzene.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Aliphatic: open chain hydrocarbons and rings that resemble them, without a benzene ring.",
+   "Aromatic: hydrocarbons with at least one benzene ring.",
+   "Aliphatic: cyclohexane (alicyclic) and but-2-ene.",
+   "Aromatic: benzene and ethylbenzene."
+  ],
+  "pages": [
+   319,
+   320,
+   321
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.319, 320, 321",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-002",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Naming alkanes and cycloalkanes",
+  "slo_id": "C-11-E-14",
+  "slo": "Describe nomenclature of alkanes and cycloalkanes",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write the systematic names of (i) CH₃CH(CH₃)CH(C₂H₅)CH₂CH₃ (ii) (CH₃)₃CCH₂CH₃ (iii) a five-membered ring with one -CH₃ group (iv) a six-membered ring with -CH₃ groups on adjacent carbon atoms.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) 3-ethyl-2-methylpentane",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 2,2-dimethylbutane",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Methylcyclopentane",
+      "marks": 1
+     },
+     {
+      "text": "(iv) 1,2-dimethylcyclohexane",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) 3-ethyl-2-methylpentane",
+   "(ii) 2,2-dimethylbutane",
+   "(iii) Methylcyclopentane",
+   "(iv) 1,2-dimethylcyclohexane"
+  ],
+  "pages": [
+   298,
+   299,
+   300
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.298, 299, 300",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-003",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Naming cycloalkanes",
+  "slo_id": "C-11-E-14",
+  "slo": "Describe nomenclature of alkanes and cycloalkanes",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State two rules for naming a substituted cycloalkane. Use them to write the structures of 1,3-dimethylcyclobutane and ethylcyclopropane in words or as drawings.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The prefix cyclo is put before the name of the alkane with the same number of carbon atoms.",
+      "marks": 1
+     },
+     {
+      "text": "The ring is numbered so that the substituents get the lowest numbers, and they are written in alphabetical order.",
+      "marks": 1
+     },
+     {
+      "text": "A four-membered ring with -CH₃ on two opposite carbon atoms.",
+      "marks": 1
+     },
+     {
+      "text": "A three-membered ring with one -C₂H₅ group.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The prefix cyclo is put before the name of the alkane with the same number of carbon atoms.",
+   "The ring is numbered so that the substituents get the lowest numbers, and they are written in alphabetical order.",
+   "A four-membered ring with -CH₃ on two opposite carbon atoms.",
+   "A three-membered ring with one -C₂H₅ group."
+  ],
+  "pages": [
+   298,
+   299,
+   300
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.298, 299, 300",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-004",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Shapes of ethane and cyclopropane",
+  "slo_id": "C-11-E-15",
+  "slo": "Explain the shapes of alkanes and cycloalkanes exemplified by ethane and cyclopropane",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Compare the shapes of ethane and cyclopropane in terms of hybridization and bond angles. Which of the two has a strained C-C-C angle, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In both, each carbon atom is sp³ hybridized and forms four sigma bonds, and the molecules are not planar.",
+      "marks": 1
+     },
+     {
+      "text": "In ethane the bond angles are 109.5°, but in cyclopropane the C-C-C angle is 60°.",
+      "marks": 1
+     },
+     {
+      "text": "Cyclopropane.",
+      "marks": 1
+     },
+     {
+      "text": "60° is much smaller than the normal tetrahedral angle of 109.5°.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In both, each carbon atom is sp³ hybridized and forms four sigma bonds, and the molecules are not planar.",
+   "In ethane the bond angles are 109.5°, but in cyclopropane the C-C-C angle is 60°.",
+   "Cyclopropane.",
+   "60° is much smaller than the normal tetrahedral angle of 109.5°."
+  ],
+  "pages": [
+   323,
+   324
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.323, 324",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-005",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Unreactive nature of alkanes",
+  "slo_id": "C-11-E-16",
+  "slo": "Explain unreactive nature of alkanes towards polar reagents",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Hexane does not react with NaOH, HCl or KMnO₄ at room temperature. Explain. Name two reactions that alkanes do show and their conditions.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The electronegativities of C and H are almost equal, so the bonds are non-polar and do not attract polar reagents.",
+      "marks": 1
+     },
+     {
+      "text": "They have only strong sigma bonds, whose electrons are held firmly between the nuclei.",
+      "marks": 1
+     },
+     {
+      "text": "Substitution by halogens in ultraviolet light (free radical).",
+      "marks": 1
+     },
+     {
+      "text": "Combustion on ignition, or cracking on strong heating.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The electronegativities of C and H are almost equal, so the bonds are non-polar and do not attract polar reagents.",
+   "They have only strong sigma bonds, whose electrons are held firmly between the nuclei.",
+   "Substitution by halogens in ultraviolet light (free radical).",
+   "Combustion on ignition, or cracking on strong heating."
+  ],
+  "pages": [
+   321
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.321",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-006",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Bond fission",
+  "slo_id": "C-11-E-17",
+  "slo": "Define homolytic and heterolytic fission, free radical initiation, propagation, and termination",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between homolytic and heterolytic fission with one equation for each. Which one takes place in Cl₂ in ultraviolet light?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Homolytic: the bond breaks equally and each atom keeps one electron, forming free radicals.",
+      "marks": 1
+     },
+     {
+      "text": "Heterolytic: the bond breaks unequally and one atom takes both electrons, forming ions.",
+      "marks": 1
+     },
+     {
+      "text": "Cl₂ → 2Cl• (homolytic, in ultraviolet light)",
+      "marks": 1
+     },
+     {
+      "text": "(CH₃)₃C-Br → (CH₃)₃C⁺ + Br⁻ (heterolytic)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Homolytic: the bond breaks equally and each atom keeps one electron, forming free radicals.",
+   "Heterolytic: the bond breaks unequally and one atom takes both electrons, forming ions.",
+   "Cl₂ → 2Cl• (homolytic, in ultraviolet light)",
+   "(CH₃)₃C-Br → (CH₃)₃C⁺ + Br⁻ (heterolytic)"
+  ],
+  "pages": [
+   307
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.307",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-007",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Steps of a free radical reaction",
+  "slo_id": "C-11-E-17",
+  "slo": "Define homolytic and heterolytic fission, free radical initiation, propagation, and termination",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Explain what happens to the number of free radicals in the initiation, propagation and termination steps. Write one termination equation for the chlorination of ethane.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Initiation: free radicals are formed from a molecule by homolytic fission in ultraviolet light.",
+      "marks": 1
+     },
+     {
+      "text": "Propagation: one radical is used and a new one is formed, so the number stays the same.",
+      "marks": 1
+     },
+     {
+      "text": "Termination: two radicals combine to give a neutral molecule, so radicals are lost.",
+      "marks": 1
+     },
+     {
+      "text": "C₂H₅• + C₂H₅• → C₄H₁₀ (or C₂H₅• + Cl• → C₂H₅Cl)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Initiation: free radicals are formed from a molecule by homolytic fission in ultraviolet light.",
+   "Propagation: one radical is used and a new one is formed, so the number stays the same.",
+   "Termination: two radicals combine to give a neutral molecule, so radicals are lost.",
+   "C₂H₅• + C₂H₅• → C₄H₁₀ (or C₂H₅• + Cl• → C₂H₅Cl)"
+  ],
+  "pages": [
+   311,
+   322
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.311, 322",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-008",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Free radical substitution",
+  "slo_id": "C-11-E-18",
+  "slo": "Describe the mechanism of free radical substitution in alkanes exemplified by methane and ethane",
+  "level": "Application",
+  "task": "mechanism",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Write the initiation, propagation and one termination step for the reaction of methane with bromine in ultraviolet light. Why is a small amount of ethane found among the products?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Initiation: Br₂ → 2Br• (ultraviolet light)",
+      "marks": 1
+     },
+     {
+      "text": "Propagation: CH₄ + Br• → CH₃• + HBr and CH₃• + Br₂ → CH₃Br + Br•",
+      "marks": 1
+     },
+     {
+      "text": "Termination: CH₃• + Br• → CH₃Br (or 2Br• → Br₂)",
+      "marks": 1
+     },
+     {
+      "text": "Two methyl radicals combine: CH₃• + CH₃• → C₂H₆",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Initiation: Br₂ → 2Br• (ultraviolet light)",
+   "Propagation: CH₄ + Br• → CH₃• + HBr and CH₃• + Br₂ → CH₃Br + Br•",
+   "Termination: CH₃• + Br• → CH₃Br (or 2Br• → Br₂)",
+   "Two methyl radicals combine: CH₃• + CH₃• → C₂H₆"
+  ],
+  "pages": [
+   309,
+   310,
+   311,
+   322,
+   323
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.309, 310, 311, 322, 323",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-009",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Free radical substitution",
+  "slo_id": "C-11-E-18",
+  "slo": "Describe the mechanism of free radical substitution in alkanes exemplified by methane and ethane",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The chlorination of ethane gives a mixture of products. Explain why. How would you change the amounts of the reactants to get mainly chloroethane? What is the final product with excess chlorine?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Chlorine radicals can also attack chloroethane and replace more hydrogen atoms one after the other.",
+      "marks": 1
+     },
+     {
+      "text": "So dichloroethanes, trichloroethanes and others are formed.",
+      "marks": 1
+     },
+     {
+      "text": "A large excess of ethane should be used.",
+      "marks": 1
+     },
+     {
+      "text": "Hexachloroethane, C₂Cl₆.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Chlorine radicals can also attack chloroethane and replace more hydrogen atoms one after the other.",
+   "So dichloroethanes, trichloroethanes and others are formed.",
+   "A large excess of ethane should be used.",
+   "Hexachloroethane, C₂Cl₆."
+  ],
+  "pages": [
+   310,
+   322
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.310, 322",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-010",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Organic redox reactions",
+  "slo_id": "C-11-E-19",
+  "slo": "Identify organic redox reactions",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State with a reason whether the organic compound is oxidized or reduced: (i) CH₃CH₂OH → CH₃CHO (ii) CH₂=CH₂ → CH₃CH₃ (iii) CH₃CHO → CH₃COOH (iv) CH₃COCH₃ → CH₃CH(OH)CH₃.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Oxidized: it loses hydrogen.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Reduced: it gains hydrogen.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Oxidized: it gains oxygen.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Reduced: it gains hydrogen and has fewer bonds between carbon and oxygen.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Oxidized: it loses hydrogen.",
+   "(ii) Reduced: it gains hydrogen.",
+   "(iii) Oxidized: it gains oxygen.",
+   "(iv) Reduced: it gains hydrogen and has fewer bonds between carbon and oxygen."
+  ],
+  "pages": [
+   331,
+   332
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.331, 332",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-011",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Naming alkenes",
+  "slo_id": "C-11-E-20",
+  "slo": "Explain the nomenclature of alkenes",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name (i) CH₃CH=CHCH₂CH₃ (ii) CH₂=C(CH₃)CH₂CH₃ (iii) CH₂=CHCH₂CH=CH₂ (iv) (CH₃)₂C=C(CH₃)₂.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) pent-2-ene",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 2-methylbut-1-ene",
+      "marks": 1
+     },
+     {
+      "text": "(iii) penta-1,4-diene",
+      "marks": 1
+     },
+     {
+      "text": "(iv) 2,3-dimethylbut-2-ene",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) pent-2-ene",
+   "(ii) 2-methylbut-1-ene",
+   "(iii) penta-1,4-diene",
+   "(iv) 2,3-dimethylbut-2-ene"
+  ],
+  "pages": [
+   300,
+   301
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.300, 301",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-012",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "IUPAC rules for alkenes",
+  "slo_id": "C-11-E-27",
+  "slo": "Use the IUPAC naming system for alkenes",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State two IUPAC rules for naming alkenes. Correct the names (i) but-3-ene and (ii) 3-methylbut-3-ene.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The parent chain is the longest chain that contains the double bond.",
+      "marks": 1
+     },
+     {
+      "text": "The chain is numbered from the end nearer to the double bond, and its position is written before the suffix ene.",
+      "marks": 1
+     },
+     {
+      "text": "(i) but-1-ene",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 2-methylbut-1-ene",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The parent chain is the longest chain that contains the double bond.",
+   "The chain is numbered from the end nearer to the double bond, and its position is written before the suffix ene.",
+   "(i) but-1-ene",
+   "(ii) 2-methylbut-1-ene"
+  ],
+  "pages": [
+   300,
+   301
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.300, 301",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-013",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Shape of ethene",
+  "slo_id": "C-11-E-21",
+  "slo": "Explain shape of ethene molecule in terms of structure and bonding",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain the bonding in ethene: hybridization, sigma bonds and pi bond. Why is the molecule planar?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Each carbon atom is sp² hybridized and forms three sigma bonds, two with hydrogen and one with carbon.",
+      "marks": 1
+     },
+     {
+      "text": "The unhybridized p orbitals of the two carbon atoms overlap sideways and form a pi bond.",
+      "marks": 1
+     },
+     {
+      "text": "The three sp² orbitals of each carbon lie in one plane at angles of about 120°.",
+      "marks": 1
+     },
+     {
+      "text": "Sideways overlap needs the p orbitals to be parallel, so all six atoms lie in the same plane.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Each carbon atom is sp² hybridized and forms three sigma bonds, two with hydrogen and one with carbon.",
+   "The unhybridized p orbitals of the two carbon atoms overlap sideways and form a pi bond.",
+   "The three sp² orbitals of each carbon lie in one plane at angles of about 120°.",
+   "Sideways overlap needs the p orbitals to be parallel, so all six atoms lie in the same plane."
+  ],
+  "pages": [
+   325
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.325",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-014",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Reactivity of ethene",
+  "slo_id": "C-11-E-22",
+  "slo": "Describe the structure and reactivity of alkenes as exemplified by ethene",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why is ethene more reactive than ethane? What type of reaction does ethene mostly show, and why is it attacked by electrophiles?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Ethene has a pi bond, which is weaker than a sigma bond and breaks easily; ethane has only sigma bonds.",
+      "marks": 1
+     },
+     {
+      "text": "The pi electrons are above and below the plane and are held loosely.",
+      "marks": 1
+     },
+     {
+      "text": "Addition reactions, in which the double bond changes to a single bond.",
+      "marks": 1
+     },
+     {
+      "text": "The pi electron cloud is a region of high electron density, which attracts electron-deficient species.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Ethene has a pi bond, which is weaker than a sigma bond and breaks easily; ethane has only sigma bonds.",
+   "The pi electrons are above and below the plane and are held loosely.",
+   "Addition reactions, in which the double bond changes to a single bond.",
+   "The pi electron cloud is a region of high electron density, which attracts electron-deficient species."
+  ],
+  "pages": [
+   325
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.325",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-015",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Preparation of ethene",
+  "slo_id": "C-11-E-24",
+  "slo": "Explain dehydration of alcohols and dehydrohalogenation of RX for the preparation of ethene",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write equations with reagents and conditions for the preparation of ethene from (i) ethanol and (ii) bromoethane. Why are both called elimination reactions?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) CH₃CH₂OH → CH₂=CH₂ + H₂O (hot Al₂O₃, or concentrated H₂SO₄ and heat)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CH₃CH₂Br + NaOH → CH₂=CH₂ + NaBr + H₂O (hot ethanolic NaOH)",
+      "marks": 1
+     },
+     {
+      "text": "A small molecule, H₂O or HBr, is removed.",
+      "marks": 1
+     },
+     {
+      "text": "It is removed from two adjacent carbon atoms, and a double bond forms.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) CH₃CH₂OH → CH₂=CH₂ + H₂O (hot Al₂O₃, or concentrated H₂SO₄ and heat)",
+   "(ii) CH₃CH₂Br + NaOH → CH₂=CH₂ + NaBr + H₂O (hot ethanolic NaOH)",
+   "A small molecule, H₂O or HBr, is removed.",
+   "It is removed from two adjacent carbon atoms, and a double bond forms."
+  ],
+  "pages": [
+   324
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.324",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-016",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Reactions of ethene",
+  "slo_id": "C-11-E-25",
+  "slo": "Describe the reactions of ethene: hydrogenation, hydrohalogenation, hydration, halogenation, halohydration, epoxidation, ozonolysis, polymerization",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write the product and the reagent or conditions for (i) hydrogenation (ii) hydration (iii) epoxidation (iv) halohydration of ethene with bromine.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) CH₃CH₃: H₂ with a nickel or platinum catalyst and heat",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CH₃CH₂OH: cold concentrated H₂SO₄, then warming with water",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Epoxyethane, C₂H₄O: peroxyacetic acid",
+      "marks": 1
+     },
+     {
+      "text": "(iv) CH₂(Br)CH₂OH: bromine water (Br₂ + H₂O)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) CH₃CH₃: H₂ with a nickel or platinum catalyst and heat",
+   "(ii) CH₃CH₂OH: cold concentrated H₂SO₄, then warming with water",
+   "(iii) Epoxyethane, C₂H₄O: peroxyacetic acid",
+   "(iv) CH₂(Br)CH₂OH: bromine water (Br₂ + H₂O)"
+  ],
+  "pages": [
+   326,
+   327,
+   328,
+   329
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.326, 327, 328, 329",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-017",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Ozonolysis",
+  "slo_id": "C-11-E-25",
+  "slo": "Describe the reactions of ethene: hydrogenation, hydrohalogenation, hydration, halogenation, halohydration, epoxidation, ozonolysis, polymerization",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An alkene gives only propanone on ozonolysis, followed by zinc and water. Deduce its structure and name. What would but-1-ene give?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The two carbon atoms of C=O were joined by the double bond: (CH₃)₂C=C(CH₃)₂.",
+      "marks": 1
+     },
+     {
+      "text": "2,3-dimethylbut-2-ene",
+      "marks": 1
+     },
+     {
+      "text": "Methanal, HCHO",
+      "marks": 1
+     },
+     {
+      "text": "Propanal, CH₃CH₂CHO",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The two carbon atoms of C=O were joined by the double bond: (CH₃)₂C=C(CH₃)₂.",
+   "2,3-dimethylbut-2-ene",
+   "Methanal, HCHO",
+   "Propanal, CH₃CH₂CHO"
+  ],
+  "pages": [
+   329,
+   330
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.329, 330",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-018",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Polymerization",
+  "slo_id": "C-11-E-25",
+  "slo": "Describe the reactions of ethene: hydrogenation, hydrohalogenation, hydration, halogenation, halohydration, epoxidation, ozonolysis, polymerization",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is meant by the polymerization of ethene? Write the equation. State the conditions for one method and the advantage of a Ziegler-Natta catalyst.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Many small molecules (monomers) of ethene join together to form a very large molecule, the polymer.",
+      "marks": 1
+     },
+     {
+      "text": "nCH₂=CH₂ → (-CH₂-CH₂-)ₙ",
+      "marks": 1
+     },
+     {
+      "text": "About 400 °C and 1000 atm with traces of oxygen.",
+      "marks": 1
+     },
+     {
+      "text": "It gives a harder poly(ethene) with a higher melting point and without branching.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Many small molecules (monomers) of ethene join together to form a very large molecule, the polymer.",
+   "nCH₂=CH₂ → (-CH₂-CH₂-)ₙ",
+   "About 400 °C and 1000 atm with traces of oxygen.",
+   "It gives a harder poly(ethene) with a higher melting point and without branching."
+  ],
+  "pages": [
+   330
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.330",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-019",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Test for unsaturation",
+  "slo_id": "C-11-E-25",
+  "slo": "Describe the reactions of ethene: hydrogenation, hydrohalogenation, hydration, halogenation, halohydration, epoxidation, ozonolysis, polymerization",
+  "level": "Application",
+  "task": "test",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two jars contain ethane and ethene. Describe a chemical test to tell them apart, with the observation for each. Write the equation of the positive test in an inert solvent.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Bromine water (or bromine in CCl₄) is shaken with each gas in the dark.",
+      "marks": 1
+     },
+     {
+      "text": "Ethene decolourizes the brown bromine at once; ethane does not.",
+      "marks": 1
+     },
+     {
+      "text": "CH₂=CH₂ + Br₂ → CH₂BrCH₂Br",
+      "marks": 1
+     },
+     {
+      "text": "The product is 1,2-dibromoethane.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Bromine water (or bromine in CCl₄) is shaken with each gas in the dark.",
+   "Ethene decolourizes the brown bromine at once; ethane does not.",
+   "CH₂=CH₂ + Br₂ → CH₂BrCH₂Br",
+   "The product is 1,2-dibromoethane."
+  ],
+  "pages": [
+   326,
+   328
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.326, 328",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-020",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Conjugation",
+  "slo_id": "C-11-E-26",
+  "slo": "Explain the concept of conjugation in alkenes having alternate double bonds",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is conjugation in alkenes? Which of buta-1,3-diene and penta-1,4-diene is conjugated? Explain in terms of p orbitals.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is present in molecules with alternate double and single bonds, in which the pi electrons are delocalized.",
+      "marks": 1
+     },
+     {
+      "text": "Buta-1,3-diene.",
+      "marks": 1
+     },
+     {
+      "text": "All its carbon atoms are sp² and have parallel p orbitals that overlap along the whole chain.",
+      "marks": 1
+     },
+     {
+      "text": "In penta-1,4-diene the middle carbon is sp³ and has no unhybridized p orbital, so the bridge is broken.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is present in molecules with alternate double and single bonds, in which the pi electrons are delocalized.",
+   "Buta-1,3-diene.",
+   "All its carbon atoms are sp² and have parallel p orbitals that overlap along the whole chain.",
+   "In penta-1,4-diene the middle carbon is sp³ and has no unhybridized p orbital, so the bridge is broken."
+  ],
+  "pages": [
+   330,
+   331
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.330, 331",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-021",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Addition of bromine to ethene",
+  "slo_id": "C-11-E-28",
+  "slo": "Describe the mechanism of electrophilic addition in alkenes, using bromine / ethene and hydrogen bromide /propene as examples",
+  "level": "Application",
+  "task": "mechanism",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Describe, with curly arrows, the mechanism of the addition of Br₂ to ethene. How does the non-polar bromine molecule become an electrophile?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The pi electrons attack the δ+ bromine atom, the Br-Br bond breaks, and a cyclic bromonium ion and Br⁻ form.",
+      "marks": 1
+     },
+     {
+      "text": "Br⁻ then attacks a carbon atom of the bromonium ion and gives 1,2-dibromoethane.",
+      "marks": 1
+     },
+     {
+      "text": "When bromine comes near the double bond, its electrons are repelled by the pi electron cloud.",
+      "marks": 1
+     },
+     {
+      "text": "The Br₂ molecule becomes polarized, and the nearer atom becomes δ+.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The pi electrons attack the δ+ bromine atom, the Br-Br bond breaks, and a cyclic bromonium ion and Br⁻ form.",
+   "Br⁻ then attacks a carbon atom of the bromonium ion and gives 1,2-dibromoethane.",
+   "When bromine comes near the double bond, its electrons are repelled by the pi electron cloud.",
+   "The Br₂ molecule becomes polarized, and the nearer atom becomes δ+."
+  ],
+  "pages": [
+   328
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.328",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-022",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Addition of HBr to an alkene",
+  "slo_id": "C-11-E-28",
+  "slo": "Describe the mechanism of electrophilic addition in alkenes, using bromine / ethene and hydrogen bromide /propene as examples",
+  "level": "Application",
+  "task": "mechanism",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Write the steps of the reaction of but-1-ene with HBr that lead to the major product. Show the carbocation, and name the major and the minor product.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₂=CHCH₂CH₃ + H-Br → CH₃CH⁺CH₂CH₃ + Br⁻",
+      "marks": 1
+     },
+     {
+      "text": "This carbocation is secondary and more stable than the primary one, ⁺CH₂CH₂CH₂CH₃.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CH⁺CH₂CH₃ + Br⁻ → CH₃CH(Br)CH₂CH₃",
+      "marks": 1
+     },
+     {
+      "text": "Major: 2-bromobutane; minor: 1-bromobutane.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₂=CHCH₂CH₃ + H-Br → CH₃CH⁺CH₂CH₃ + Br⁻",
+   "This carbocation is secondary and more stable than the primary one, ⁺CH₂CH₂CH₂CH₃.",
+   "CH₃CH⁺CH₂CH₃ + Br⁻ → CH₃CH(Br)CH₂CH₃",
+   "Major: 2-bromobutane; minor: 1-bromobutane."
+  ],
+  "pages": [
+   326,
+   327
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.326, 327",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-023",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Stability of carbocations",
+  "slo_id": "C-11-E-29",
+  "slo": "Explain the inductive effects of alkyl groups on the stability of primary, secondary and tertiary cations, and use this to explain Markovnikov addition",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Arrange primary, secondary and tertiary carbocations in order of increasing stability. Explain the order with the inductive effect.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Primary < secondary < tertiary.",
+      "marks": 1
+     },
+     {
+      "text": "Alkyl groups are electron donating (positive inductive effect).",
+      "marks": 1
+     },
+     {
+      "text": "They push electrons through the sigma bonds towards the positive carbon and reduce its charge.",
+      "marks": 1
+     },
+     {
+      "text": "A tertiary carbocation has three alkyl groups, so its charge is reduced the most.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Primary < secondary < tertiary.",
+   "Alkyl groups are electron donating (positive inductive effect).",
+   "They push electrons through the sigma bonds towards the positive carbon and reduce its charge.",
+   "A tertiary carbocation has three alkyl groups, so its charge is reduced the most."
+  ],
+  "pages": [
+   327
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.327",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH16-024",
+  "chapter": 16,
+  "chapter_title": "Hydrocarbons",
+  "topic": "Markovnikov addition",
+  "slo_id": "C-11-E-29",
+  "slo": "Explain the inductive effects of alkyl groups on the stability of primary, secondary and tertiary cations, and use this to explain Markovnikov addition",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State Markovnikov's rule. Predict the major product of the reaction of 2-methylpropene with HCl and explain it in terms of carbocations.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "When an unsymmetrical reagent is added to an unsymmetrical alkene, the hydrogen goes to the carbon of the double bond that already has more hydrogen atoms.",
+      "marks": 1
+     },
+     {
+      "text": "(CH₃)₃CCl, 2-chloro-2-methylpropane",
+      "marks": 1
+     },
+     {
+      "text": "The hydrogen adds to CH₂ and forms the tertiary carbocation (CH₃)₃C⁺.",
+      "marks": 1
+     },
+     {
+      "text": "It is more stable than the primary carbocation, so it forms faster.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "When an unsymmetrical reagent is added to an unsymmetrical alkene, the hydrogen goes to the carbon of the double bond that already has more hydrogen atoms.",
+   "(CH₃)₃CCl, 2-chloro-2-methylpropane",
+   "The hydrogen adds to CH₂ and forms the tertiary carbocation (CH₃)₃C⁺.",
+   "It is more stable than the primary carbocation, so it forms faster."
+  ],
+  "pages": [
+   326,
+   327
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.326, 327",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

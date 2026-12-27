@@ -1,0 +1,1944 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH06-001",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Exothermic and endothermic reactions",
+  "slo_id": "C-11-B-75",
+  "slo": "Reactions have enthalpy changes that are exothermic (ΔH negative) or endothermic (ΔH positive)",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Distinguish between exothermic and endothermic reactions in terms of heat flow and the sign of ΔH. The formation of CO₂ from its elements has ΔH = -393.5 kJ mol⁻¹. What is ΔH for its decomposition into the elements, and of which type is it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Exothermic: heat is released to the surroundings and ΔH is negative.",
+      "marks": 1
+     },
+     {
+      "text": "Endothermic: heat is absorbed from the surroundings and ΔH is positive.",
+      "marks": 1
+     },
+     {
+      "text": "When a reaction is reversed, ΔH keeps its size and changes its sign: +393.5 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "The decomposition is endothermic.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Exothermic: heat is released to the surroundings and ΔH is negative.",
+   "Endothermic: heat is absorbed from the surroundings and ΔH is positive.",
+   "When a reaction is reversed, ΔH keeps its size and changes its sign: +393.5 kJ mol⁻¹.",
+   "The decomposition is endothermic."
+  ],
+  "pages": [
+   116,
+   117,
+   118
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.116, 117, 118",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-002",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Exothermic and endothermic processes",
+  "slo_id": "C-11-B-75",
+  "slo": "Reactions have enthalpy changes that are exothermic (ΔH negative) or endothermic (ΔH positive)",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Classify with reasons as exothermic or endothermic: (i) condensation of steam (ii) burning of natural gas (iii) thermal decomposition of limestone. In which of them do the products have more enthalpy than the reactants?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Exothermic: heat is released when intermolecular forces form between the molecules.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Exothermic: combustion always gives out heat.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Endothermic: limestone must be heated all the time to decompose.",
+      "marks": 1
+     },
+     {
+      "text": "In (iii), because ΔH = H(products) - H(reactants) is positive.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Exothermic: heat is released when intermolecular forces form between the molecules.",
+   "(ii) Exothermic: combustion always gives out heat.",
+   "(iii) Endothermic: limestone must be heated all the time to decompose.",
+   "In (iii), because ΔH = H(products) - H(reactants) is positive."
+  ],
+  "pages": [
+   116,
+   118
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.116, 118",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-003",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Reaction pathway diagram",
+  "slo_id": "C-11-B-76",
+  "slo": "Interpret a reaction pathway diagram, in terms of the enthalpy change of the reaction and of the activation energy",
+  "level": "Understanding",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Draw a labelled reaction pathway diagram for an exothermic reaction, showing the activation energy and ΔH. How does the diagram change for an endothermic reaction?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The axes are energy (vertical) and reaction pathway (horizontal), and the products are drawn lower than the reactants.",
+      "marks": 1
+     },
+     {
+      "text": "E_a is the height from the reactants to the top of the curve (the transition state).",
+      "marks": 1
+     },
+     {
+      "text": "ΔH is the difference in height between reactants and products; it is negative.",
+      "marks": 1
+     },
+     {
+      "text": "For an endothermic reaction the products are higher than the reactants and ΔH is positive.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The axes are energy (vertical) and reaction pathway (horizontal), and the products are drawn lower than the reactants.",
+   "E_a is the height from the reactants to the top of the curve (the transition state).",
+   "ΔH is the difference in height between reactants and products; it is negative.",
+   "For an endothermic reaction the products are higher than the reactants and ΔH is positive."
+  ],
+  "pages": [
+   156,
+   157,
+   158
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.156, 157, 158",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-004",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Reaction pathway diagram",
+  "slo_id": "C-11-B-76",
+  "slo": "Interpret a reaction pathway diagram, in terms of the enthalpy change of the reaction and of the activation energy",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In a reaction the activation energy of the forward reaction is 90 kJ mol⁻¹ and ΔH is -40 kJ mol⁻¹. Calculate the activation energy of the reverse reaction. Which reaction, forward or reverse, is slower at the same concentrations, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "E_a(reverse) = E_a(forward) - ΔH = 90 - (-40).",
+      "marks": 1
+     },
+     {
+      "text": "E_a(reverse) = 130 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "The reverse reaction is slower.",
+      "marks": 1
+     },
+     {
+      "text": "Fewer molecules have the higher activation energy.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "E_a(reverse) = E_a(forward) - ΔH = 90 - (-40).",
+   "E_a(reverse) = 130 kJ mol⁻¹.",
+   "The reverse reaction is slower.",
+   "Fewer molecules have the higher activation energy."
+  ],
+  "pages": [
+   156,
+   157,
+   158
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.156, 157, 158",
+  "confidence": "medium",
+  "confidence_note": "The relation between the two activation energies is read from the diagram; the book does not print it as a formula.",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-005",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Standard enthalpy changes",
+  "slo_id": "C-11-B-77",
+  "slo": "Define terms such as standard conditions, enthalpy change, reaction, formation, combustion, neutralization",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define the standard enthalpy of combustion and the standard enthalpy of neutralization. Write a thermochemical equation for the combustion of methane (ΔH°c = -890.4 kJ mol⁻¹).",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Combustion: the enthalpy change when one mole of a substance burns completely in excess oxygen under standard conditions.",
+      "marks": 1
+     },
+     {
+      "text": "Neutralization: the enthalpy change when one mole of H⁺ ions from an acid reacts with one mole of OH⁻ ions from a base to form one mole of water under standard conditions.",
+      "marks": 1
+     },
+     {
+      "text": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+      "marks": 1
+     },
+     {
+      "text": "ΔH°c = -890.4 kJ mol⁻¹, for one mole of CH₄.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Combustion: the enthalpy change when one mole of a substance burns completely in excess oxygen under standard conditions.",
+   "Neutralization: the enthalpy change when one mole of H⁺ ions from an acid reacts with one mole of OH⁻ ions from a base to form one mole of water under standard conditions.",
+   "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+   "ΔH°c = -890.4 kJ mol⁻¹, for one mole of CH₄."
+  ],
+  "pages": [
+   119,
+   120,
+   121
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.119, 120, 121",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-006",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Standard enthalpy of formation",
+  "slo_id": "C-11-B-77",
+  "slo": "Define terms such as standard conditions, enthalpy change, reaction, formation, combustion, neutralization",
+  "level": "Application",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write thermochemical equations for the standard enthalpy of formation of (i) C₆H₆(l), +49.0 kJ mol⁻¹, and (ii) NH₃(g), -46 kJ mol⁻¹. What is ΔH°f of N₂(g), and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) 6C(s) + 3H₂(g) → C₆H₆(l), ΔH°f = +49.0 kJ mol⁻¹",
+      "marks": 1
+     },
+     {
+      "text": "(ii) ½N₂(g) + 1½H₂(g) → NH₃(g), ΔH°f = -46 kJ mol⁻¹",
+      "marks": 1
+     },
+     {
+      "text": "ΔH°f of N₂(g) is zero.",
+      "marks": 1
+     },
+     {
+      "text": "It is an element in its standard state, and nothing is formed from anything else.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) 6C(s) + 3H₂(g) → C₆H₆(l), ΔH°f = +49.0 kJ mol⁻¹",
+   "(ii) ½N₂(g) + 1½H₂(g) → NH₃(g), ΔH°f = -46 kJ mol⁻¹",
+   "ΔH°f of N₂(g) is zero.",
+   "It is an element in its standard state, and nothing is formed from anything else."
+  ],
+  "pages": [
+   118,
+   119,
+   121
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.118, 119, 121",
+  "confidence": "medium",
+  "confidence_note": "The value for ammonia is a standard value and is not on the cited page.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-007",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Enthalpy of neutralization",
+  "slo_id": "C-11-B-77",
+  "slo": "Define terms such as standard conditions, enthalpy change, reaction, formation, combustion, neutralization",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The enthalpy of neutralization is about -57.4 kJ mol⁻¹ for HCl with NaOH and also for HNO₃ with KOH. Explain why. Write the net ionic equation.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Strong acids and strong bases are completely ionized in dilute solution.",
+      "marks": 1
+     },
+     {
+      "text": "The other ions (Na⁺, K⁺, Cl⁻, NO₃⁻) stay unchanged in the solution.",
+      "marks": 1
+     },
+     {
+      "text": "The only reaction in each case is the formation of water from its ions, so the heat is the same.",
+      "marks": 1
+     },
+     {
+      "text": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Strong acids and strong bases are completely ionized in dilute solution.",
+   "The other ions (Na⁺, K⁺, Cl⁻, NO₃⁻) stay unchanged in the solution.",
+   "The only reaction in each case is the formation of water from its ions, so the heat is the same.",
+   "H⁺(aq) + OH⁻(aq) → H₂O(l)"
+  ],
+  "pages": [
+   121
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.121",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-008",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Breaking and making of bonds",
+  "slo_id": "C-11-B-78",
+  "slo": "Explain that energy transfer occurs during chemical reactions because of the breaking and making of bonds",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain, in terms of bonds, why energy is transferred in a chemical reaction. When is the reaction exothermic?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Energy is absorbed to break the bonds of the reactants.",
+      "marks": 1
+     },
+     {
+      "text": "Energy is released when the new bonds of the products are formed.",
+      "marks": 1
+     },
+     {
+      "text": "The energy transferred is the difference between the two amounts.",
+      "marks": 1
+     },
+     {
+      "text": "The reaction is exothermic when more energy is released in making bonds than is absorbed in breaking them.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Energy is absorbed to break the bonds of the reactants.",
+   "Energy is released when the new bonds of the products are formed.",
+   "The energy transferred is the difference between the two amounts.",
+   "The reaction is exothermic when more energy is released in making bonds than is absorbed in breaking them."
+  ],
+  "pages": [
+   122
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.122",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-009",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "ΔH from bond energies",
+  "slo_id": "C-11-B-79",
+  "slo": "Calculate the bond energies for the enthalpy change of reaction,∆𝐻",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Calculate ΔH for N₂(g) + 3H₂(g) → 2NH₃(g). Bond energies in kJ mol⁻¹: N≡N 945, H-H 436, N-H 391. Is the reaction exothermic?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Bonds broken: 945 + 3 × 436 = 2253 kJ.",
+      "marks": 1
+     },
+     {
+      "text": "Bonds formed: 6 N-H = 6 × 391 = 2346 kJ.",
+      "marks": 1
+     },
+     {
+      "text": "ΔH = 2253 - 2346 = -93 kJ.",
+      "marks": 1
+     },
+     {
+      "text": "Yes, ΔH is negative, because more energy is released than absorbed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Bonds broken: 945 + 3 × 436 = 2253 kJ.",
+   "Bonds formed: 6 N-H = 6 × 391 = 2346 kJ.",
+   "ΔH = 2253 - 2346 = -93 kJ.",
+   "Yes, ΔH is negative, because more energy is released than absorbed."
+  ],
+  "pages": [
+   122,
+   123
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.122, 123",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-010",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Bond energy from ΔH",
+  "slo_id": "C-11-B-79",
+  "slo": "Calculate the bond energies for the enthalpy change of reaction,∆𝐻",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "For H₂(g) + F₂(g) → 2HF(g), ΔH = -542 kJ. The bond energies of H-H and F-F are 436 and 158 kJ mol⁻¹. Calculate the bond energy of H-F. What does the value show about the reactivity of HF?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ΔH = (436 + 158) - 2E(H-F) = -542.",
+      "marks": 1
+     },
+     {
+      "text": "E(H-F) = (594 + 542)/2 = 568 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "The H-F bond is very strong.",
+      "marks": 1
+     },
+     {
+      "text": "HF is therefore very stable to heat and not easily decomposed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ΔH = (436 + 158) - 2E(H-F) = -542.",
+   "E(H-F) = (594 + 542)/2 = 568 kJ mol⁻¹.",
+   "The H-F bond is very strong.",
+   "HF is therefore very stable to heat and not easily decomposed."
+  ],
+  "pages": [
+   122,
+   123
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.122, 123",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-011",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Exact and average bond energies",
+  "slo_id": "C-11-B-80",
+  "slo": "Describe that some bond energies are exact, and some bond energies are approximate",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why is the bond energy of H-H exact, while that of C-H is an average value? The four C-H bonds of methane need 1662 kJ mol⁻¹ in all. What is the average C-H bond energy?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "H₂ has only one type of bond in one type of molecule, so its value is exact.",
+      "marks": 1
+     },
+     {
+      "text": "The strength of C-H depends on the molecule and on the neighbouring atoms, so a mean value is used.",
+      "marks": 1
+     },
+     {
+      "text": "Average = 1662/4.",
+      "marks": 1
+     },
+     {
+      "text": "Average = 415.5 kJ mol⁻¹.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "H₂ has only one type of bond in one type of molecule, so its value is exact.",
+   "The strength of C-H depends on the molecule and on the neighbouring atoms, so a mean value is used.",
+   "Average = 1662/4.",
+   "Average = 415.5 kJ mol⁻¹."
+  ],
+  "pages": [
+   123
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.123",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-012",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Bond formation and bond breaking energy",
+  "slo_id": "C-11-B-101",
+  "slo": "Explain the relationship between bond formation energy, and bond breaking energy",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The energy needed to break one mole of H-Cl bonds is 431 kJ. How much energy is released when one mole of H-Cl bonds is formed? Explain, and state the sign of ΔH for each change.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "431 kJ mol⁻¹ is released.",
+      "marks": 1
+     },
+     {
+      "text": "Formation is the reverse of breaking, so the energies are equal in size and opposite in sign.",
+      "marks": 1
+     },
+     {
+      "text": "Bond breaking is endothermic: ΔH = +431 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Bond making is exothermic: ΔH = -431 kJ mol⁻¹.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "431 kJ mol⁻¹ is released.",
+   "Formation is the reverse of breaking, so the energies are equal in size and opposite in sign.",
+   "Bond breaking is endothermic: ΔH = +431 kJ mol⁻¹.",
+   "Bond making is exothermic: ΔH = -431 kJ mol⁻¹."
+  ],
+  "pages": [
+   122
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.122",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-013",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Atomization, electron affinity and lattice energy",
+  "slo_id": "C-11-B-82",
+  "slo": "Define terms such as enthalpy change of atomization, ΔHatm, lattice energy, ΔHLattice, first electron affinity, EA",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define the standard enthalpy of atomization and lattice energy. Write an equation for each, using chlorine and magnesium oxide.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Atomization: the enthalpy change when one mole of gaseous atoms is formed from the element under standard conditions.",
+      "marks": 1
+     },
+     {
+      "text": "½Cl₂(g) → Cl(g)",
+      "marks": 1
+     },
+     {
+      "text": "Lattice energy: the energy released when one mole of an ionic solid is formed from its gaseous ions.",
+      "marks": 1
+     },
+     {
+      "text": "Mg²⁺(g) + O²⁻(g) → MgO(s)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Atomization: the enthalpy change when one mole of gaseous atoms is formed from the element under standard conditions.",
+   "½Cl₂(g) → Cl(g)",
+   "Lattice energy: the energy released when one mole of an ionic solid is formed from its gaseous ions.",
+   "Mg²⁺(g) + O²⁻(g) → MgO(s)"
+  ],
+  "pages": [
+   120,
+   121,
+   122
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.120, 121, 122",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-014",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Naming energy changes",
+  "slo_id": "C-11-B-83",
+  "slo": "Use terms such as enthalpy change of atomization, ΔH, lattice energy, ΔH, first electron affinity, EA",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the enthalpy change shown by each equation: (i) Na(s) → Na(g) (ii) Na(g) → Na⁺(g) + e⁻ (iii) Br(g) + e⁻ → Br⁻(g) (iv) Na⁺(g) + Br⁻(g) → NaBr(s). State the sign of ΔH in each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Enthalpy of atomization (sublimation) of sodium: positive.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) First ionization energy of sodium: positive.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) First electron affinity of bromine: negative.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Lattice energy of sodium bromide: negative.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Enthalpy of atomization (sublimation) of sodium: positive.",
+   "(ii) First ionization energy of sodium: positive.",
+   "(iii) First electron affinity of bromine: negative.",
+   "(iv) Lattice energy of sodium bromide: negative."
+  ],
+  "pages": [
+   120,
+   121,
+   122,
+   131
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.120, 121, 122, 131",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-015",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Factors affecting electron affinity",
+  "slo_id": "C-11-B-84",
+  "slo": "Explain the factors affecting the electron affinities of elements",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Explain how nuclear charge, atomic size and shielding affect the electron affinity of an element. Why is the electron affinity of neon not favourable?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A greater nuclear charge attracts the added electron more, so more energy is released.",
+      "marks": 1
+     },
+     {
+      "text": "In a larger atom the added electron is farther from the nucleus, so less energy is released.",
+      "marks": 1
+     },
+     {
+      "text": "More shielding by inner electrons weakens the attraction, so less energy is released.",
+      "marks": 1
+     },
+     {
+      "text": "Neon has a complete valence shell, so the electron would have to enter a new, higher shell.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A greater nuclear charge attracts the added electron more, so more energy is released.",
+   "In a larger atom the added electron is farther from the nucleus, so less energy is released.",
+   "More shielding by inner electrons weakens the attraction, so less energy is released.",
+   "Neon has a complete valence shell, so the electron would have to enter a new, higher shell."
+  ],
+  "pages": [
+   136,
+   219,
+   220
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.136, 219, 220",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-016",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Born-Haber cycle",
+  "slo_id": "C-11-B-85",
+  "slo": "Construct Born–Haber cycles for ionic solids",
+  "level": "Understanding",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Draw a Born-Haber cycle for the formation of NaBr(s) from Na(s) and ½Br₂(l). Name the enthalpy change of each step. No calculation is needed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Na(s) → Na(g), atomization of Na, and ½Br₂(l) → Br(g), atomization of Br; both arrows go up.",
+      "marks": 1
+     },
+     {
+      "text": "Na(g) → Na⁺(g) + e⁻, first ionization energy; the arrow goes up.",
+      "marks": 1
+     },
+     {
+      "text": "Br(g) + e⁻ → Br⁻(g), first electron affinity; the arrow goes down.",
+      "marks": 1
+     },
+     {
+      "text": "Na⁺(g) + Br⁻(g) → NaBr(s), lattice energy, down; the direct arrow from the elements to NaBr(s) is the enthalpy of formation.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Na(s) → Na(g), atomization of Na, and ½Br₂(l) → Br(g), atomization of Br; both arrows go up.",
+   "Na(g) → Na⁺(g) + e⁻, first ionization energy; the arrow goes up.",
+   "Br(g) + e⁻ → Br⁻(g), first electron affinity; the arrow goes down.",
+   "Na⁺(g) + Br⁻(g) → NaBr(s), lattice energy, down; the direct arrow from the elements to NaBr(s) is the enthalpy of formation."
+  ],
+  "pages": [
+   121,
+   131,
+   132,
+   133
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.121, 131, 132, 133",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-017",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Born-Haber calculation",
+  "slo_id": "C-11-B-86",
+  "slo": "Perform calculations involving Born–Haber cycles",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Calculate the lattice energy of KCl from these data in kJ mol⁻¹: ΔH°f of KCl -437, atomization of K +89, first ionization energy of K +419, atomization of Cl +121, electron affinity of Cl -349. Which law is used?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ΔH°f = ΔHat(K) + IE + ΔHat(Cl) + EA + ΔHlatt.",
+      "marks": 1
+     },
+     {
+      "text": "-437 = 89 + 419 + 121 - 349 + ΔHlatt = 280 + ΔHlatt.",
+      "marks": 1
+     },
+     {
+      "text": "ΔHlatt = -437 - 280 = -717 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Hess's law.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ΔH°f = ΔHat(K) + IE + ΔHat(Cl) + EA + ΔHlatt.",
+   "-437 = 89 + 419 + 121 - 349 + ΔHlatt = 280 + ΔHlatt.",
+   "ΔHlatt = -437 - 280 = -717 kJ mol⁻¹.",
+   "Hess's law."
+  ],
+  "pages": [
+   131,
+   132
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.131, 132",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-018",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Born-Haber calculation",
+  "slo_id": "C-11-B-86",
+  "slo": "Perform calculations involving Born–Haber cycles",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "For LiF (kJ mol⁻¹): ΔH°f = -617, atomization of Li = +161, ionization energy of Li = +520, atomization of F = +79, lattice energy = -1049. Calculate the electron affinity of F. Why is it usually found in this way?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "EA = ΔH°f - [ΔHat(Li) + IE + ΔHat(F) + ΔHlatt].",
+      "marks": 1
+     },
+     {
+      "text": "EA = -617 - (161 + 520 + 79 - 1049) = -617 - (-289).",
+      "marks": 1
+     },
+     {
+      "text": "EA = -328 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "It is difficult to measure electron affinity directly.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "EA = ΔH°f - [ΔHat(Li) + IE + ΔHat(F) + ΔHlatt].",
+   "EA = -617 - (161 + 520 + 79 - 1049) = -617 - (-289).",
+   "EA = -328 kJ mol⁻¹.",
+   "It is difficult to measure electron affinity directly."
+  ],
+  "pages": [
+   131,
+   132
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.131, 132",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-019",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Lattice energy",
+  "slo_id": "C-11-B-87",
+  "slo": "Explain the effect of ionic charge and ionic radius on the numerical magnitude of lattice energy",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Which has the greater lattice energy in each pair: (i) NaF or NaI (ii) NaF or MgO? Give the reason in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) NaF.",
+      "marks": 1
+     },
+     {
+      "text": "F⁻ is smaller than I⁻, so the ions are closer and attract more strongly.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) MgO.",
+      "marks": 1
+     },
+     {
+      "text": "Its ions have charges of +2 and -2 instead of +1 and -1, so the attraction is much stronger.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) NaF.",
+   "F⁻ is smaller than I⁻, so the ions are closer and attract more strongly.",
+   "(ii) MgO.",
+   "Its ions have charges of +2 and -2 instead of +1 and -1, so the attraction is much stronger."
+  ],
+  "pages": [
+   133
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.133",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-020",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Hydration and solution",
+  "slo_id": "C-11-B-88",
+  "slo": "Apply enthalpy change with reference to hydration, and solution",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define the enthalpy of solution. NaOH dissolves with ΔH = -44.5 kJ mol⁻¹, but KI with ΔH = +20.3 kJ mol⁻¹. What is observed in each flask, and what does the sign show about lattice energy and hydration?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the enthalpy change when one mole of a substance dissolves in so much solvent that further dilution gives no more heat change.",
+      "marks": 1
+     },
+     {
+      "text": "The NaOH solution becomes hot and the KI solution becomes cold.",
+      "marks": 1
+     },
+     {
+      "text": "For NaOH the energy released in hydration is greater than the energy needed to break the lattice.",
+      "marks": 1
+     },
+     {
+      "text": "For KI the energy needed to break the lattice is greater than that released in hydration.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the enthalpy change when one mole of a substance dissolves in so much solvent that further dilution gives no more heat change.",
+   "The NaOH solution becomes hot and the KI solution becomes cold.",
+   "For NaOH the energy released in hydration is greater than the energy needed to break the lattice.",
+   "For KI the energy needed to break the lattice is greater than that released in hydration."
+  ],
+  "pages": [
+   134,
+   135
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.134, 135",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-021",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Energy cycle for solution",
+  "slo_id": "C-11-B-89",
+  "slo": "Construct an energy cycle involving enthalpy change of solution, lattice energy and enthalpy change of hydration",
+  "level": "Understanding",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Draw an energy cycle that connects the enthalpy of solution, the lattice energy and the enthalpy of hydration of an ionic solid MX. Write the relation between the three.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "MX(s) → M⁺(aq) + X⁻(aq), the direct step, is the enthalpy of solution.",
+      "marks": 1
+     },
+     {
+      "text": "MX(s) → M⁺(g) + X⁻(g) is the reverse of the lattice energy (endothermic).",
+      "marks": 1
+     },
+     {
+      "text": "M⁺(g) + X⁻(g) → M⁺(aq) + X⁻(aq) is the hydration of both ions (exothermic).",
+      "marks": 1
+     },
+     {
+      "text": "By Hess's law ΔHsol = -ΔHlatt + ΔHhyd.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "MX(s) → M⁺(aq) + X⁻(aq), the direct step, is the enthalpy of solution.",
+   "MX(s) → M⁺(g) + X⁻(g) is the reverse of the lattice energy (endothermic).",
+   "M⁺(g) + X⁻(g) → M⁺(aq) + X⁻(aq) is the hydration of both ions (exothermic).",
+   "By Hess's law ΔHsol = -ΔHlatt + ΔHhyd."
+  ],
+  "pages": [
+   135
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.135",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-022",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Calculation with energy cycles",
+  "slo_id": "C-11-B-90",
+  "slo": "Perform calculations involving the energy cycles",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "The lattice energy of LiCl is -853 kJ mol⁻¹. The enthalpies of hydration of Li⁺ and Cl⁻ are -519 and -364 kJ mol⁻¹. Calculate the enthalpy of solution. Does the solution become hot or cold?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ΔHhyd = -519 + (-364) = -883 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "ΔHsol = -ΔHlatt + ΔHhyd = +853 + (-883).",
+      "marks": 1
+     },
+     {
+      "text": "ΔHsol = -30 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "It becomes hot, because the process is exothermic.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ΔHhyd = -519 + (-364) = -883 kJ mol⁻¹.",
+   "ΔHsol = -ΔHlatt + ΔHhyd = +853 + (-883).",
+   "ΔHsol = -30 kJ mol⁻¹.",
+   "It becomes hot, because the process is exothermic."
+  ],
+  "pages": [
+   134,
+   135
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.134, 135",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-023",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Calculation with energy cycles",
+  "slo_id": "C-11-B-90",
+  "slo": "Perform calculations involving the energy cycles",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "For CaCl₂, ΔHsol = -83 kJ mol⁻¹, the lattice energy is -2258 kJ mol⁻¹ and the enthalpy of hydration of Cl⁻ is -364 kJ mol⁻¹. Calculate the enthalpy of hydration of Ca²⁺. Why is it so much larger than that of Cl⁻?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Total ΔHhyd = ΔHsol + ΔHlatt = -83 - 2258 = -2341 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "ΔHhyd(Ca²⁺) = -2341 - 2(-364).",
+      "marks": 1
+     },
+     {
+      "text": "ΔHhyd(Ca²⁺) = -1613 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Ca²⁺ has a double charge and a small radius, so it attracts water molecules much more strongly.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Total ΔHhyd = ΔHsol + ΔHlatt = -83 - 2258 = -2341 kJ mol⁻¹.",
+   "ΔHhyd(Ca²⁺) = -2341 - 2(-364).",
+   "ΔHhyd(Ca²⁺) = -1613 kJ mol⁻¹.",
+   "Ca²⁺ has a double charge and a small radius, so it attracts water molecules much more strongly."
+  ],
+  "pages": [
+   134,
+   135
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.134, 135",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-024",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Enthalpy of hydration",
+  "slo_id": "C-11-B-91",
+  "slo": "Explain the effect of ionic charge and ionic radius on the numerical magnitude of an enthalpy change of hydration",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Arrange Na⁺, Mg²⁺ and K⁺ in order of increasing size of the enthalpy of hydration. Explain with the help of charge density.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "K⁺ < Na⁺ < Mg²⁺.",
+      "marks": 1
+     },
+     {
+      "text": "Charge density is the charge of an ion divided by its radius.",
+      "marks": 1
+     },
+     {
+      "text": "Na⁺ and K⁺ have the same charge, but Na⁺ is smaller, so it has the greater charge density.",
+      "marks": 1
+     },
+     {
+      "text": "Mg²⁺ has a double charge and is the smallest, so it attracts the water molecules most and releases the most energy.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "K⁺ < Na⁺ < Mg²⁺.",
+   "Charge density is the charge of an ion divided by its radius.",
+   "Na⁺ and K⁺ have the same charge, but Na⁺ is smaller, so it has the greater charge density.",
+   "Mg²⁺ has a double charge and is the smallest, so it attracts the water molecules most and releases the most energy."
+  ],
+  "pages": [
+   136
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.136",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-025",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Entropy",
+  "slo_id": "C-11-B-92",
+  "slo": "Define the term entropy, S, as the number of possible arrangements of the particles and their energy in a given system",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is entropy? Arrange H₂O(s), H₂O(l) and H₂O(g) in order of increasing entropy and give the reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Entropy S is a measure of the number of possible arrangements of the particles and their energy in a system.",
+      "marks": 1
+     },
+     {
+      "text": "The greater the disorder, the greater the entropy.",
+      "marks": 1
+     },
+     {
+      "text": "H₂O(s) < H₂O(l) < H₂O(g).",
+      "marks": 1
+     },
+     {
+      "text": "The molecules have fixed places in ice, move past one another in water, and move freely in a much larger volume in steam.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Entropy S is a measure of the number of possible arrangements of the particles and their energy in a system.",
+   "The greater the disorder, the greater the entropy.",
+   "H₂O(s) < H₂O(l) < H₂O(g).",
+   "The molecules have fixed places in ice, move past one another in water, and move freely in a much larger volume in steam."
+  ],
+  "pages": [
+   137
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.137",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-026",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Sign of the entropy change",
+  "slo_id": "C-11-B-93",
+  "slo": "Explain the sign of the entropy changes that occur during a change in state, a temperature change and a reaction in which the number of gaseous molecules changes",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Predict the sign of ΔS for (i) CaCO₃(s) → CaO(s) + CO₂(g) and (ii) 2SO₂(g) + O₂(g) → 2SO₃(g). Give the reason in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) ΔS is positive.",
+      "marks": 1
+     },
+     {
+      "text": "A gas is formed from a solid, so the disorder increases.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) ΔS is negative.",
+      "marks": 1
+     },
+     {
+      "text": "Three moles of gas change into two moles, so the number of arrangements decreases.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) ΔS is positive.",
+   "A gas is formed from a solid, so the disorder increases.",
+   "(ii) ΔS is negative.",
+   "Three moles of gas change into two moles, so the number of arrangements decreases."
+  ],
+  "pages": [
+   137
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.137",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-027",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Sign of the entropy change",
+  "slo_id": "C-11-B-93",
+  "slo": "Explain the sign of the entropy changes that occur during a change in state, a temperature change and a reaction in which the number of gaseous molecules changes",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does the entropy of a substance change when (i) it is heated without a change of state and (ii) its vapour condenses? Explain each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) The entropy increases.",
+      "marks": 1
+     },
+     {
+      "text": "The particles have more energy, and it can be shared among them in more ways.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) The entropy decreases.",
+      "marks": 1
+     },
+     {
+      "text": "The molecules come close together in the liquid and have fewer possible arrangements.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) The entropy increases.",
+   "The particles have more energy, and it can be shared among them in more ways.",
+   "(ii) The entropy decreases.",
+   "The molecules come close together in the liquid and have fewer possible arrangements."
+  ],
+  "pages": [
+   137
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.137",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-028",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Calculation of entropy change",
+  "slo_id": "C-11-B-94",
+  "slo": "Calculate the entropy change for a reaction, ΔS, given the standard entropies, S, of the reactants and products",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Calculate ΔS° for N₂(g) + 3H₂(g) → 2NH₃(g). S° in J K⁻¹ mol⁻¹: N₂ 191.6, H₂ 130.7, NH₃ 192.5. Explain the sign.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ΔS° = ΣS°(products) - ΣS°(reactants).",
+      "marks": 1
+     },
+     {
+      "text": "ΔS° = 2(192.5) - [191.6 + 3(130.7)] = 385.0 - 583.7.",
+      "marks": 1
+     },
+     {
+      "text": "ΔS° = -198.7 J K⁻¹ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Four moles of gas change into two, so the disorder decreases.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ΔS° = ΣS°(products) - ΣS°(reactants).",
+   "ΔS° = 2(192.5) - [191.6 + 3(130.7)] = 385.0 - 583.7.",
+   "ΔS° = -198.7 J K⁻¹ mol⁻¹.",
+   "Four moles of gas change into two, so the disorder decreases."
+  ],
+  "pages": [
+   137
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.137",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-029",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Standard conditions and standard states",
+  "slo_id": "C-11-B-98",
+  "slo": "Explain the concept of standard conditions and standard states in measuring energy changes",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "What are the standard states of (i) a gas, (ii) an element and (iii) a substance in solution, as used for ΔH°? Why must such conditions be fixed?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) A gas at a pressure of 1 atm.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) The most stable physical state of the element at 1 atm and 25 °C (298 K), for example graphite for carbon.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) A solution of concentration 1 M.",
+      "marks": 1
+     },
+     {
+      "text": "ΔH changes with temperature, pressure, state and concentration, so values can be compared only under the same conditions.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) A gas at a pressure of 1 atm.",
+   "(ii) The most stable physical state of the element at 1 atm and 25 °C (298 K), for example graphite for carbon.",
+   "(iii) A solution of concentration 1 M.",
+   "ΔH changes with temperature, pressure, state and concentration, so values can be compared only under the same conditions."
+  ],
+  "pages": [
+   118
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.118",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-030",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Hess's law",
+  "slo_id": "C-11-B-99",
+  "slo": "Explain Hess's Law",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State Hess's law. Why is it useful for finding the enthalpy of formation of substances such as CCl₄ and Al₂O₃?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The enthalpy change of a reaction is the same whether it takes place in one step or in several steps.",
+      "marks": 1
+     },
+     {
+      "text": "It depends only on the initial and final states, because enthalpy is a state function.",
+      "marks": 1
+     },
+     {
+      "text": "These enthalpies cannot be measured directly in a calorimeter.",
+      "marks": 1
+     },
+     {
+      "text": "CCl₄ cannot be prepared directly from its elements, and Al is not burnt completely because a layer of oxide covers it; so ΔH is found from other reactions.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The enthalpy change of a reaction is the same whether it takes place in one step or in several steps.",
+   "It depends only on the initial and final states, because enthalpy is a state function.",
+   "These enthalpies cannot be measured directly in a calorimeter.",
+   "CCl₄ cannot be prepared directly from its elements, and Al is not burnt completely because a layer of oxide covers it; so ΔH is found from other reactions."
+  ],
+  "pages": [
+   127,
+   128
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.127, 128",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-031",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Use of Hess's law",
+  "slo_id": "C-11-B-100",
+  "slo": "Apply Hess’s Law to calculate enthalpy changes in a reaction carried out in multiple steps",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Calculate the enthalpy of formation of ethane, 2C(s) + 3H₂(g) → C₂H₆(g), from the enthalpies of combustion in kJ mol⁻¹: C -393.5, H₂ -285.8, C₂H₆ -1560. Is the formation exothermic?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ΔH°f = 2ΔH°c(C) + 3ΔH°c(H₂) - ΔH°c(C₂H₆).",
+      "marks": 1
+     },
+     {
+      "text": "= 2(-393.5) + 3(-285.8) - (-1560) = -1644.4 + 1560.",
+      "marks": 1
+     },
+     {
+      "text": "ΔH°f = -84.4 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Yes, because ΔH°f is negative.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ΔH°f = 2ΔH°c(C) + 3ΔH°c(H₂) - ΔH°c(C₂H₆).",
+   "= 2(-393.5) + 3(-285.8) - (-1560) = -1644.4 + 1560.",
+   "ΔH°f = -84.4 kJ mol⁻¹.",
+   "Yes, because ΔH°f is negative."
+  ],
+  "pages": [
+   128,
+   129
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.128, 129",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-032",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Use of Hess's law",
+  "slo_id": "C-11-B-100",
+  "slo": "Apply Hess’s Law to calculate enthalpy changes in a reaction carried out in multiple steps",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Calculate ΔH° for the combustion of methanol, CH₃OH(l) + 1½O₂(g) → CO₂(g) + 2H₂O(l). ΔH°f in kJ mol⁻¹: CH₃OH -239, CO₂ -393.5, H₂O -285.8. Why is ΔH°f of oxygen not needed?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ΔH° = ΣΔH°f(products) - ΣΔH°f(reactants).",
+      "marks": 1
+     },
+     {
+      "text": "= [-393.5 + 2(-285.8)] - (-239) = -965.1 + 239.",
+      "marks": 1
+     },
+     {
+      "text": "ΔH° = -726.1 kJ mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "O₂ is an element in its standard state, so its ΔH°f is zero.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ΔH° = ΣΔH°f(products) - ΣΔH°f(reactants).",
+   "= [-393.5 + 2(-285.8)] - (-239) = -965.1 + 239.",
+   "ΔH° = -726.1 kJ mol⁻¹.",
+   "O₂ is an element in its standard state, so its ΔH°f is zero."
+  ],
+  "pages": [
+   129,
+   130
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.129, 130",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-033",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Gibbs free energy",
+  "slo_id": "C-11-B-102",
+  "slo": "Explain Gibbs free energy",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is Gibbs free energy? Write the equation for its change at constant temperature. What do a negative, a zero and a positive value of ΔG° tell us?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the part of the energy of a system that is available to do useful work at constant temperature and pressure (G = H - TS).",
+      "marks": 1
+     },
+     {
+      "text": "ΔG° = ΔH° - TΔS°.",
+      "marks": 1
+     },
+     {
+      "text": "ΔG° negative: the process is spontaneous in the forward direction; positive: it is not spontaneous.",
+      "marks": 1
+     },
+     {
+      "text": "ΔG° zero: the system is at equilibrium.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the part of the energy of a system that is available to do useful work at constant temperature and pressure (G = H - TS).",
+   "ΔG° = ΔH° - TΔS°.",
+   "ΔG° negative: the process is spontaneous in the forward direction; positive: it is not spontaneous.",
+   "ΔG° zero: the system is at equilibrium."
+  ],
+  "pages": [
+   138
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.138",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-034",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Gibbs free energy",
+  "slo_id": "C-11-B-102",
+  "slo": "Explain Gibbs free energy",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Use ΔG° = ΔH° - TΔS° to explain why ice melts above 0 °C but not below it, although melting is endothermic.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For melting ΔH° is positive and ΔS° is also positive, because the liquid is more disordered.",
+      "marks": 1
+     },
+     {
+      "text": "Above 0 °C, TΔS° is greater than ΔH°, so ΔG° is negative and ice melts.",
+      "marks": 1
+     },
+     {
+      "text": "Below 0 °C, TΔS° is smaller than ΔH°, so ΔG° is positive and melting is not spontaneous.",
+      "marks": 1
+     },
+     {
+      "text": "At 0 °C the two are equal, ΔG° = 0, and ice and water are in equilibrium.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For melting ΔH° is positive and ΔS° is also positive, because the liquid is more disordered.",
+   "Above 0 °C, TΔS° is greater than ΔH°, so ΔG° is negative and ice melts.",
+   "Below 0 °C, TΔS° is smaller than ΔH°, so ΔG° is positive and melting is not spontaneous.",
+   "At 0 °C the two are equal, ΔG° = 0, and ice and water are in equilibrium."
+  ],
+  "pages": [
+   138
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.138",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-035",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Calorie content of food",
+  "slo_id": "C-11-B-104",
+  "slo": "Outline how enthalpy change relates to the calorie content of the food we eat",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How is the calorie content of food related to enthalpy change? A label shows 250 kcal. Express this energy in kJ. (1 kcal = 4.184 kJ)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Food is oxidized in the body in exothermic processes, for example glucose to CO₂ and H₂O.",
+      "marks": 1
+     },
+     {
+      "text": "The enthalpy change of these processes is the energy the food gives, which is stated in kilocalories.",
+      "marks": 1
+     },
+     {
+      "text": "Energy = 250 × 4.184.",
+      "marks": 1
+     },
+     {
+      "text": "Energy = 1046 kJ.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Food is oxidized in the body in exothermic processes, for example glucose to CO₂ and H₂O.",
+   "The enthalpy change of these processes is the energy the food gives, which is stated in kilocalories.",
+   "Energy = 250 × 4.184.",
+   "Energy = 1046 kJ."
+  ],
+  "pages": [
+   138,
+   139
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.138, 139",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH06-036",
+  "chapter": 6,
+  "chapter_title": "Energetics",
+  "topic": "Calorie content of food",
+  "slo_id": "C-11-B-104",
+  "slo": "Outline how enthalpy change relates to the calorie content of the food we eat",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The enthalpy of combustion of glucose, C₆H₁₂O₆, is -2802 kJ mol⁻¹. Calculate the energy from 1.00 g of glucose in kJ and in kcal. (Molar mass 180 g mol⁻¹, 1 kcal = 4.184 kJ)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "1.00 g is 1/180 mol, so energy = 2802/180.",
+      "marks": 1
+     },
+     {
+      "text": "Energy = 15.6 kJ.",
+      "marks": 1
+     },
+     {
+      "text": "In kcal: 15.6/4.184.",
+      "marks": 1
+     },
+     {
+      "text": "Energy = 3.72 kcal.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "1.00 g is 1/180 mol, so energy = 2802/180.",
+   "Energy = 15.6 kJ.",
+   "In kcal: 15.6/4.184.",
+   "Energy = 3.72 kcal."
+  ],
+  "pages": [
+   130,
+   138,
+   139
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.130, 138, 139",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

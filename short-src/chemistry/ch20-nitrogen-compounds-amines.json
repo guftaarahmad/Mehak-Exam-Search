@@ -1,0 +1,539 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH20-001",
+  "chapter": 20,
+  "chapter_title": "Nitrogen Compounds: Amines",
+  "topic": "Primary and secondary amines",
+  "slo_id": "C-11-E-54",
+  "slo": "Define primary and secondary amines; basic properties and reactivity",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define primary and secondary amines with one example of each. Why do amines act as bases? Write the equation of ethylamine with HCl.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Primary: one alkyl or aryl group is attached to nitrogen, e.g. CH₃CH₂NH₂.",
+      "marks": 1
+     },
+     {
+      "text": "Secondary: two alkyl or aryl groups are attached to nitrogen, e.g. (CH₃)₂NH.",
+      "marks": 1
+     },
+     {
+      "text": "The nitrogen atom has a lone pair of electrons that can accept a proton.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CH₂NH₂ + HCl → CH₃CH₂NH₃⁺ + Cl⁻",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Primary: one alkyl or aryl group is attached to nitrogen, e.g. CH₃CH₂NH₂.",
+   "Secondary: two alkyl or aryl groups are attached to nitrogen, e.g. (CH₃)₂NH.",
+   "The nitrogen atom has a lone pair of electrons that can accept a proton.",
+   "CH₃CH₂NH₂ + HCl → CH₃CH₂NH₃⁺ + Cl⁻"
+  ],
+  "pages": [
+   374,
+   376
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.374, 376",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH20-002",
+  "chapter": 20,
+  "chapter_title": "Nitrogen Compounds: Amines",
+  "topic": "Physical properties of amines",
+  "slo_id": "C-11-E-54",
+  "slo": "Define primary and secondary amines; basic properties and reactivity",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Ethylamine boils at 17 °C and propane at -42 °C, although their molecular masses are almost equal. Explain. Why is ethylamine soluble in water?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The N-H bond is polar, so molecules of ethylamine form hydrogen bonds with one another.",
+      "marks": 1
+     },
+     {
+      "text": "Propane molecules are held only by weak London forces.",
+      "marks": 1
+     },
+     {
+      "text": "Ethylamine molecules form hydrogen bonds with water.",
+      "marks": 1
+     },
+     {
+      "text": "Its hydrocarbon part is small, so it does not prevent mixing with water.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The N-H bond is polar, so molecules of ethylamine form hydrogen bonds with one another.",
+   "Propane molecules are held only by weak London forces.",
+   "Ethylamine molecules form hydrogen bonds with water.",
+   "Its hydrocarbon part is small, so it does not prevent mixing with water."
+  ],
+  "pages": [
+   374
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.374",
+  "confidence": "medium",
+  "confidence_note": "The two boiling points are standard values; the page gives the reason only.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH20-003",
+  "chapter": 20,
+  "chapter_title": "Nitrogen Compounds: Amines",
+  "topic": "Reactivity of amines",
+  "slo_id": "C-11-E-54",
+  "slo": "Define primary and secondary amines; basic properties and reactivity",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why can an amine act as a nucleophile? Write the equation of ethylamine with ethanoyl chloride and name the type of compound formed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The lone pair on nitrogen can be donated to an electron-deficient carbon atom.",
+      "marks": 1
+     },
+     {
+      "text": "For example it attacks the δ+ carbon of a C-X or C=O group.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃COCl + CH₃CH₂NH₂ → CH₃CONHCH₂CH₃ + HCl",
+      "marks": 1
+     },
+     {
+      "text": "An amide (N-ethylethanamide, a secondary amide).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The lone pair on nitrogen can be donated to an electron-deficient carbon atom.",
+   "For example it attacks the δ+ carbon of a C-X or C=O group.",
+   "CH₃COCl + CH₃CH₂NH₂ → CH₃CONHCH₂CH₃ + HCl",
+   "An amide (N-ethylethanamide, a secondary amide)."
+  ],
+  "pages": [
+   374,
+   376,
+   377
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.374, 376, 377",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH20-004",
+  "chapter": 20,
+  "chapter_title": "Nitrogen Compounds: Amines",
+  "topic": "Primary and secondary amines compared",
+  "slo_id": "C-11-E-55",
+  "slo": "Differences between primary and secondary amines in structure and chemical properties",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Compare methylamine and dimethylamine in terms of (i) the number of N-H bonds and (ii) basic strength. Explain (ii).",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Methylamine has two N-H bonds.",
+      "marks": 1
+     },
+     {
+      "text": "Dimethylamine has one N-H bond.",
+      "marks": 1
+     },
+     {
+      "text": "Dimethylamine is the stronger base.",
+      "marks": 1
+     },
+     {
+      "text": "It has two electron-donating alkyl groups, which increase the electron density on nitrogen, so the lone pair is donated more easily.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Methylamine has two N-H bonds.",
+   "Dimethylamine has one N-H bond.",
+   "Dimethylamine is the stronger base.",
+   "It has two electron-donating alkyl groups, which increase the electron density on nitrogen, so the lone pair is donated more easily."
+  ],
+  "pages": [
+   374,
+   376,
+   377
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.374, 376, 377",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH20-005",
+  "chapter": 20,
+  "chapter_title": "Nitrogen Compounds: Amines",
+  "topic": "Primary and secondary amines compared",
+  "slo_id": "C-11-E-55",
+  "slo": "Differences between primary and secondary amines in structure and chemical properties",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the structural formulae of a primary and a secondary amine with the formula C₂H₇N. pK_b of ammonia is 4.76 and that of methylamine is 3.38. Which is the stronger base, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Primary: CH₃CH₂NH₂",
+      "marks": 1
+     },
+     {
+      "text": "Secondary: CH₃NHCH₃",
+      "marks": 1
+     },
+     {
+      "text": "Methylamine, because the smaller pK_b means the stronger base.",
+      "marks": 1
+     },
+     {
+      "text": "The CH₃ group donates electrons to nitrogen and makes the lone pair more available.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Primary: CH₃CH₂NH₂",
+   "Secondary: CH₃NHCH₃",
+   "Methylamine, because the smaller pK_b means the stronger base.",
+   "The CH₃ group donates electrons to nitrogen and makes the lone pair more available."
+  ],
+  "pages": [
+   374,
+   376
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.374, 376",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH20-006",
+  "chapter": 20,
+  "chapter_title": "Nitrogen Compounds: Amines",
+  "topic": "Preparation of amines",
+  "slo_id": "C-11-E-56",
+  "slo": "Describe the preparation methods of primary and secondary amines, including nucleophilic substitution reactions and reduction of nitro compounds",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write the equation and the reagent for the preparation of ethylamine from (i) iodoethane (ii) ethanenitrile (iii) ethanamide. (iv) Which is the best way to get phenylamine from nitrobenzene?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) C₂H₅I + NH₃ → C₂H₅NH₂ + HI (alcoholic NH₃, heat)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CH₃CN + 4[H] → CH₃CH₂NH₂ (LiAlH₄)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) CH₃CONH₂ + 4[H] → CH₃CH₂NH₂ + H₂O (LiAlH₄)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Reduction with tin (or iron) and concentrated HCl.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) C₂H₅I + NH₃ → C₂H₅NH₂ + HI (alcoholic NH₃, heat)",
+   "(ii) CH₃CN + 4[H] → CH₃CH₂NH₂ (LiAlH₄)",
+   "(iii) CH₃CONH₂ + 4[H] → CH₃CH₂NH₂ + H₂O (LiAlH₄)",
+   "(iv) Reduction with tin (or iron) and concentrated HCl."
+  ],
+  "pages": [
+   375,
+   376
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.375, 376",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH20-007",
+  "chapter": 20,
+  "chapter_title": "Nitrogen Compounds: Amines",
+  "topic": "Amines from halogenoalkanes",
+  "slo_id": "C-11-E-56",
+  "slo": "Describe the preparation methods of primary and secondary amines, including nucleophilic substitution reactions and reduction of nitro compounds",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why does the reaction of a halogenoalkane with ammonia give a mixture of amines? How is the amount of the primary amine increased? Write the equation that gives diethylamine.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The primary amine formed is also a nucleophile (its lone pair is on nitrogen).",
+      "marks": 1
+     },
+     {
+      "text": "It attacks more halogenoalkane and gives secondary and tertiary amines and a quaternary salt.",
+      "marks": 1
+     },
+     {
+      "text": "A large excess of ammonia is used.",
+      "marks": 1
+     },
+     {
+      "text": "C₂H₅I + C₂H₅NH₂ → (C₂H₅)₂NH + HI",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The primary amine formed is also a nucleophile (its lone pair is on nitrogen).",
+   "It attacks more halogenoalkane and gives secondary and tertiary amines and a quaternary salt.",
+   "A large excess of ammonia is used.",
+   "C₂H₅I + C₂H₅NH₂ → (C₂H₅)₂NH + HI"
+  ],
+  "pages": [
+   375
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.375",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH20-008",
+  "chapter": 20,
+  "chapter_title": "Nitrogen Compounds: Amines",
+  "topic": "Reduction of nitro compounds",
+  "slo_id": "C-11-E-56",
+  "slo": "Describe the preparation methods of primary and secondary amines, including nucleophilic substitution reactions and reduction of nitro compounds",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Nitrobenzene is changed into phenylamine. Write the equation with [H]. Name the reducing agent. Is this a gain or a loss of oxygen, and how many carbon atoms does the product have?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "C₆H₅NO₂ + 6[H] → C₆H₅NH₂ + 2H₂O",
+      "marks": 1
+     },
+     {
+      "text": "Tin and concentrated HCl (or H₂ with a catalyst).",
+      "marks": 1
+     },
+     {
+      "text": "Loss of oxygen and gain of hydrogen, so it is a reduction.",
+      "marks": 1
+     },
+     {
+      "text": "Six: the ring does not change.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "C₆H₅NO₂ + 6[H] → C₆H₅NH₂ + 2H₂O",
+   "Tin and concentrated HCl (or H₂ with a catalyst).",
+   "Loss of oxygen and gain of hydrogen, so it is a reduction.",
+   "Six: the ring does not change."
+  ],
+  "pages": [
+   375
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.375",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH20-009",
+  "chapter": 20,
+  "chapter_title": "Nitrogen Compounds: Amines",
+  "topic": "Phenylamine and azo dyes",
+  "slo_id": "C-11-E-57",
+  "slo": "Explain the properties and reactivity of phenylamine and azo compounds, including their use as dyes and pigments",
+  "level": "Application",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Describe how phenylamine is converted into an orange-red azo dye. Give the reagents, the temperature and the name of the intermediate.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Phenylamine is treated with nitrous acid, HNO₂ (NaNO₂ + HCl).",
+      "marks": 1
+     },
+     {
+      "text": "C₆H₅NH₂ + HNO₂ + HCl → C₆H₅N₂Cl + 2H₂O, below 10 °C.",
+      "marks": 1
+     },
+     {
+      "text": "The intermediate is benzene diazonium chloride.",
+      "marks": 1
+     },
+     {
+      "text": "It is combined with phenol to form the azo dye, which has the -N=N- group.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Phenylamine is treated with nitrous acid, HNO₂ (NaNO₂ + HCl).",
+   "C₆H₅NH₂ + HNO₂ + HCl → C₆H₅N₂Cl + 2H₂O, below 10 °C.",
+   "The intermediate is benzene diazonium chloride.",
+   "It is combined with phenol to form the azo dye, which has the -N=N- group."
+  ],
+  "pages": [
+   377
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.377",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH20-010",
+  "chapter": 20,
+  "chapter_title": "Nitrogen Compounds: Amines",
+  "topic": "Phenylamine and azo dyes",
+  "slo_id": "C-11-E-57",
+  "slo": "Explain the properties and reactivity of phenylamine and azo compounds, including their use as dyes and pigments",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why must the solution of benzene diazonium chloride be kept cold? Why is it more stable than an alkyl diazonium salt? Give two uses of azo compounds.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It decomposes easily above 10 °C.",
+      "marks": 1
+     },
+     {
+      "text": "The delocalized electrons of the benzene ring stabilize the diazonium ion.",
+      "marks": 1
+     },
+     {
+      "text": "They are dyes and pigments in the textile industry.",
+      "marks": 1
+     },
+     {
+      "text": "They are also used in cosmetics, paints or the leather industry.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It decomposes easily above 10 °C.",
+   "The delocalized electrons of the benzene ring stabilize the diazonium ion.",
+   "They are dyes and pigments in the textile industry.",
+   "They are also used in cosmetics, paints or the leather industry."
+  ],
+  "pages": [
+   377
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.377",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

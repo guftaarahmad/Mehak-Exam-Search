@@ -1,0 +1,819 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH01-001",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Derived units",
+  "slo_id": "P-11-A-02",
+  "slo": "Express derived units as products or quotients of SI base units",
+  "level": "Understanding",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Starting from a defining equation in each case, express the volt and the ohm as products or quotients of SI base units.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Volt: V = W/Q, so 1 V = 1 J C⁻¹, where J = kg m² s⁻² and C = A s.",
+      "marks": 1
+     },
+     {
+      "text": "So 1 V = kg m² s⁻³ A⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Ohm: R = V/I, so 1 Ω = 1 V A⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "So 1 Ω = kg m² s⁻³ A⁻².",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Volt: V = W/Q, so 1 V = 1 J C⁻¹, where J = kg m² s⁻² and C = A s.",
+   "So 1 V = kg m² s⁻³ A⁻¹.",
+   "Ohm: R = V/I, so 1 Ω = 1 V A⁻¹.",
+   "So 1 Ω = kg m² s⁻³ A⁻²."
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.10, 11",
+  "confidence": "medium",
+  "confidence_note": "The method is from the book's section on derived units; the volt and the ohm are our own choice of examples.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-002",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Derived units",
+  "slo_id": "P-11-A-02",
+  "slo": "Express derived units as products or quotients of SI base units",
+  "level": "Understanding",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Express the units of Young's modulus and of the intensity of a wave in SI base units. Which physical quantity has the same base units as Young's modulus?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Young's modulus = stress/strain, and strain has no unit, so its unit is N m⁻² = (kg m s⁻²)/m².",
+      "marks": 1
+     },
+     {
+      "text": "This gives kg m⁻¹ s⁻². Pressure (or stress) has the same base units.",
+      "marks": 1
+     },
+     {
+      "text": "Intensity = power/area, so its unit is W m⁻² = (kg m² s⁻³)/m².",
+      "marks": 1
+     },
+     {
+      "text": "This gives kg s⁻³.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Young's modulus = stress/strain, and strain has no unit, so its unit is N m⁻² = (kg m s⁻²)/m².",
+   "This gives kg m⁻¹ s⁻². Pressure (or stress) has the same base units.",
+   "Intensity = power/area, so its unit is W m⁻² = (kg m² s⁻³)/m².",
+   "This gives kg s⁻³."
+  ],
+  "pages": [
+   10,
+   11
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.10, 11",
+  "confidence": "medium",
+  "confidence_note": "The method is from the book's section on derived units; the two quantities are our own choice of examples.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-003",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Homogeneity of equations",
+  "slo_id": "P-11-A-03",
+  "slo": "Analyse the homogeneity of physical equations through dimensional analysis",
+  "level": "Application",
+  "task": "dimensional proof",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Show that the equation T = 2π√(m/k), for the time period of a mass m on a spring of spring constant k, is dimensionally homogeneous.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Dimensions of the left side: [T].",
+      "marks": 1
+     },
+     {
+      "text": "Since k = F/x, the dimensions of k are [MLT⁻²]/[L] = [MT⁻²].",
+      "marks": 1
+     },
+     {
+      "text": "Dimensions of the right side: √([M]/[MT⁻²]) = √[T²] = [T], because 2π has no dimensions.",
+      "marks": 1
+     },
+     {
+      "text": "Both sides have the dimension [T], so the equation is dimensionally homogeneous.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Dimensions of the left side: [T].",
+   "Since k = F/x, the dimensions of k are [MLT⁻²]/[L] = [MT⁻²].",
+   "Dimensions of the right side: √([M]/[MT⁻²]) = √[T²] = [T], because 2π has no dimensions.",
+   "Both sides have the dimension [T], so the equation is dimensionally homogeneous."
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.11, 12",
+  "confidence": "medium",
+  "confidence_note": "The equation is our own example of the book's method.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-004",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Homogeneity of equations",
+  "slo_id": "P-11-A-03",
+  "slo": "Analyse the homogeneity of physical equations through dimensional analysis",
+  "level": "Application",
+  "task": "dimensional proof",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In Bernoulli's equation, P, ρgh and ½ρv² are added together. Show by dimensions that this is allowed, and state the principle used.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Principle of homogeneity: quantities can be added or equated only if they have the same dimensions.",
+      "marks": 1
+     },
+     {
+      "text": "Pressure P = F/A has dimensions [MLT⁻²]/[L²] = [ML⁻¹T⁻²].",
+      "marks": 1
+     },
+     {
+      "text": "ρgh has dimensions [ML⁻³][LT⁻²][L] = [ML⁻¹T⁻²].",
+      "marks": 1
+     },
+     {
+      "text": "½ρv² has dimensions [ML⁻³][L²T⁻²] = [ML⁻¹T⁻²], so all three terms can be added.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Principle of homogeneity: quantities can be added or equated only if they have the same dimensions.",
+   "Pressure P = F/A has dimensions [MLT⁻²]/[L²] = [ML⁻¹T⁻²].",
+   "ρgh has dimensions [ML⁻³][LT⁻²][L] = [ML⁻¹T⁻²].",
+   "½ρv² has dimensions [ML⁻³][L²T⁻²] = [ML⁻¹T⁻²], so all three terms can be added."
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.11, 12",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-005",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Limitations of dimensional analysis",
+  "slo_id": "P-11-A-03",
+  "slo": "Analyse the homogeneity of physical equations through dimensional analysis",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "1+3",
+  "question": "A student writes the kinetic energy as K.E. = mv² and says it must be right because the dimensions agree. Comment on this claim, and state two other limitations of dimensional analysis.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "The dimensions do agree, since [M][LT⁻¹]² = [ML²T⁻²], which is the dimension of energy.",
+      "marks": 1
+     },
+     {
+      "text": "The claim is still wrong: dimensional analysis cannot find a dimensionless constant, such as the ½ in ½mv². A dimensionally correct equation is not always physically correct.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "It cannot distinguish between quantities that have the same dimensions, such as work and torque.",
+      "marks": 1
+     },
+     {
+      "text": "It cannot be used to derive formulas that contain trigonometric, exponential or logarithmic functions.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The dimensions do agree, since [M][LT⁻¹]² = [ML²T⁻²], which is the dimension of energy.",
+   "The claim is still wrong: dimensional analysis cannot find a dimensionless constant, such as the ½ in ½mv². A dimensionally correct equation is not always physically correct.",
+   "It cannot distinguish between quantities that have the same dimensions, such as work and torque.",
+   "It cannot be used to derive formulas that contain trigonometric, exponential or logarithmic functions."
+  ],
+  "pages": [
+   12,
+   13
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.12, 13",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-006",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Deriving a formula by dimensions",
+  "slo_id": "P-11-A-04",
+  "slo": "Derive formulae in simple cases using dimensional analysis",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "The centripetal force F on a body depends on its mass m, its speed v and the radius r of its circular path. Derive a formula for F by dimensional analysis.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Let F = constant × mᵃ vᵇ rᶜ.",
+      "marks": 1
+     },
+     {
+      "text": "Dimensions of both sides: [MLT⁻²] = [M]ᵃ [LT⁻¹]ᵇ [L]ᶜ.",
+      "marks": 1
+     },
+     {
+      "text": "Comparing the powers: M gives a = 1; T gives -b = -2, so b = 2; L gives b + c = 1, so c = -1.",
+      "marks": 1
+     },
+     {
+      "text": "So F = constant × mv²/r. Experiment shows that the constant is 1.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Let F = constant × mᵃ vᵇ rᶜ.",
+   "Dimensions of both sides: [MLT⁻²] = [M]ᵃ [LT⁻¹]ᵇ [L]ᶜ.",
+   "Comparing the powers: M gives a = 1; T gives -b = -2, so b = 2; L gives b + c = 1, so c = -1.",
+   "So F = constant × mv²/r. Experiment shows that the constant is 1."
+  ],
+  "pages": [
+   12,
+   13,
+   14
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.12, 13, 14",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-007",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Deriving a formula by dimensions",
+  "slo_id": "P-11-A-04",
+  "slo": "Derive formulae in simple cases using dimensional analysis",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "The speed v of waves in deep water depends on the acceleration due to gravity g and the wavelength λ. Derive the form of the formula by dimensions. By what factor does the speed change if the wavelength becomes four times?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Let v = constant × gᵃ λᵇ, so [LT⁻¹] = [LT⁻²]ᵃ [L]ᵇ.",
+      "marks": 1
+     },
+     {
+      "text": "T gives -2a = -1, so a = ½. L gives a + b = 1, so b = ½.",
+      "marks": 1
+     },
+     {
+      "text": "So v = constant × √(gλ).",
+      "marks": 1
+     },
+     {
+      "text": "Since v ∝ √λ, four times the wavelength gives √4 = 2 times the speed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Let v = constant × gᵃ λᵇ, so [LT⁻¹] = [LT⁻²]ᵃ [L]ᵇ.",
+   "T gives -2a = -1, so a = ½. L gives a + b = 1, so b = ½.",
+   "So v = constant × √(gλ).",
+   "Since v ∝ √λ, four times the wavelength gives √4 = 2 times the speed."
+  ],
+  "pages": [
+   12,
+   13,
+   14
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.12, 13, 14",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-008",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Precision and accuracy",
+  "slo_id": "P-11-A-05",
+  "slo": "Analyse the accuracy and precision of data collected by measuring instruments",
+  "level": "Application",
+  "task": "interpret data",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The true length of a rod is 25.00 cm. Student A reads 24.31, 24.32 and 24.31 cm. Student B reads 24.7, 25.3 and 25.0 cm. Whose readings are more precise and whose are more accurate? Justify.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Student A's readings are more precise.",
+      "marks": 1
+     },
+     {
+      "text": "They agree closely with one another; they differ by only 0.01 cm.",
+      "marks": 1
+     },
+     {
+      "text": "Student B's readings are more accurate.",
+      "marks": 1
+     },
+     {
+      "text": "Their mean is 25.0 cm, which agrees with the true value, while A's mean (24.31 cm) is about 0.7 cm away from it.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Student A's readings are more precise.",
+   "They agree closely with one another; they differ by only 0.01 cm.",
+   "Student B's readings are more accurate.",
+   "Their mean is 25.0 cm, which agrees with the true value, while A's mean (24.31 cm) is about 0.7 cm away from it."
+  ],
+  "pages": [
+   14,
+   15
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.14, 15",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-009",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Precision and accuracy",
+  "slo_id": "P-11-A-05",
+  "slo": "Analyse the accuracy and precision of data collected by measuring instruments",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A length is measured as (40.0 ± 0.1) cm with a metre rule and a thickness as (0.25 ± 0.01) cm with a Vernier callipers. Which measurement is more precise and which is more accurate? Support your answer with calculation.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The thickness is more precise,",
+      "marks": 1
+     },
+     {
+      "text": "because its absolute uncertainty, 0.01 cm, is smaller than 0.1 cm.",
+      "marks": 1
+     },
+     {
+      "text": "Percentage uncertainty in the length = (0.1/40.0) × 100 = 0.25%; in the thickness = (0.01/0.25) × 100 = 4%.",
+      "marks": 1
+     },
+     {
+      "text": "The length is more accurate, because its percentage uncertainty is smaller.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The thickness is more precise,",
+   "because its absolute uncertainty, 0.01 cm, is smaller than 0.1 cm.",
+   "Percentage uncertainty in the length = (0.1/40.0) × 100 = 0.25%; in the thickness = (0.01/0.25) × 100 = 4%.",
+   "The length is more accurate, because its percentage uncertainty is smaller."
+  ],
+  "pages": [
+   15,
+   16
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.15, 16",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-010",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Uncertainty in a product or quotient",
+  "slo_id": "P-11-A-06",
+  "slo": "Assess the uncertainty in a derived quantity (absolute, fractional or percentage)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A metal block has a mass of (54.0 ± 0.5) g and a volume of (20.0 ± 0.4) cm³. Calculate its density with the uncertainty.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Density = m/V = 54.0/20.0 = 2.70 g cm⁻³.",
+      "marks": 1
+     },
+     {
+      "text": "Percentage uncertainty in m = (0.5/54.0) × 100 = 0.9%; in V = (0.4/20.0) × 100 = 2%.",
+      "marks": 1
+     },
+     {
+      "text": "In a quotient the percentage uncertainties add: 0.9% + 2% = 2.9%.",
+      "marks": 1
+     },
+     {
+      "text": "Absolute uncertainty = 2.9% of 2.70 = 0.08, so the density is (2.70 ± 0.08) g cm⁻³.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Density = m/V = 54.0/20.0 = 2.70 g cm⁻³.",
+   "Percentage uncertainty in m = (0.5/54.0) × 100 = 0.9%; in V = (0.4/20.0) × 100 = 2%.",
+   "In a quotient the percentage uncertainties add: 0.9% + 2% = 2.9%.",
+   "Absolute uncertainty = 2.9% of 2.70 = 0.08, so the density is (2.70 ± 0.08) g cm⁻³."
+  ],
+  "pages": [
+   16,
+   17,
+   18
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.16, 17, 18",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-011",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Uncertainty in a power",
+  "slo_id": "P-11-A-06",
+  "slo": "Assess the uncertainty in a derived quantity (absolute, fractional or percentage)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "The radius of a steel ball is (1.20 ± 0.01) cm. Find its volume with the uncertainty.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "V = (4/3)πr³ = (4/3)(3.14)(1.20)³ = 7.24 cm³.",
+      "marks": 1
+     },
+     {
+      "text": "Percentage uncertainty in r = (0.01/1.20) × 100 = 0.83%.",
+      "marks": 1
+     },
+     {
+      "text": "The power of r is 3, so the percentage uncertainty in V = 3 × 0.83% = 2.5%.",
+      "marks": 1
+     },
+     {
+      "text": "Absolute uncertainty = 2.5% of 7.24 = 0.18, so V = (7.24 ± 0.18) cm³, or (7.2 ± 0.2) cm³.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "V = (4/3)πr³ = (4/3)(3.14)(1.20)³ = 7.24 cm³.",
+   "Percentage uncertainty in r = (0.01/1.20) × 100 = 0.83%.",
+   "The power of r is 3, so the percentage uncertainty in V = 3 × 0.83% = 2.5%.",
+   "Absolute uncertainty = 2.5% of 7.24 = 0.18, so V = (7.24 ± 0.18) cm³, or (7.2 ± 0.2) cm³."
+  ],
+  "pages": [
+   16,
+   18
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.16, 18",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-012",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Uncertainty in a sum or difference",
+  "slo_id": "P-11-A-06",
+  "slo": "Assess the uncertainty in a derived quantity (absolute, fractional or percentage)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The inner and outer diameters of a pipe are (2.40 ± 0.01) cm and (3.00 ± 0.01) cm. Find the difference of the diameters with its uncertainty, and the percentage uncertainty in this difference.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Difference = 3.00 - 2.40 = 0.60 cm.",
+      "marks": 1
+     },
+     {
+      "text": "In a subtraction the absolute uncertainties add: 0.01 + 0.01 = 0.02 cm, so the difference is (0.60 ± 0.02) cm.",
+      "marks": 1
+     },
+     {
+      "text": "Percentage uncertainty = (0.02/0.60) × 100",
+      "marks": 1
+     },
+     {
+      "text": "= 3.3%.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Difference = 3.00 - 2.40 = 0.60 cm.",
+   "In a subtraction the absolute uncertainties add: 0.01 + 0.01 = 0.02 cm, so the difference is (0.60 ± 0.02) cm.",
+   "Percentage uncertainty = (0.02/0.60) × 100",
+   "= 3.3%."
+  ],
+  "pages": [
+   16
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.16",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-013",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Uncertainty in a timing experiment",
+  "slo_id": "P-11-A-06",
+  "slo": "Assess the uncertainty in a derived quantity (absolute, fractional or percentage)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A stopwatch of least count 0.1 s is used to time a pendulum. Student P times 5 vibrations as 9.0 s and student Q times 50 vibrations as 90.0 s. Find the time period with its uncertainty for each. Which result is better, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "P: T = 9.0/5 = 1.80 s, with uncertainty 0.1/5 = 0.02 s, so T = (1.80 ± 0.02) s.",
+      "marks": 1
+     },
+     {
+      "text": "Q: T = 90.0/50 = 1.80 s, with uncertainty 0.1/50 = 0.002 s, so T = (1.800 ± 0.002) s.",
+      "marks": 1
+     },
+     {
+      "text": "Q's result is better, because its uncertainty is ten times smaller.",
+      "marks": 1
+     },
+     {
+      "text": "The least count is divided by the number of vibrations, so timing more vibrations reduces the uncertainty in T.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "P: T = 9.0/5 = 1.80 s, with uncertainty 0.1/5 = 0.02 s, so T = (1.80 ± 0.02) s.",
+   "Q: T = 90.0/50 = 1.80 s, with uncertainty 0.1/50 = 0.002 s, so T = (1.800 ± 0.002) s.",
+   "Q's result is better, because its uncertainty is ten times smaller.",
+   "The least count is divided by the number of vibrations, so timing more vibrations reduces the uncertainty in T."
+  ],
+  "pages": [
+   17
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.17",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-014",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Uncertainty in measurements",
+  "slo_id": "P-11-A-07",
+  "slo": "Justify why all measurements contain some uncertainty",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why does every measurement contain some uncertainty? Name the two factors that cause it, with an example of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "No instrument can measure below its least count, so the true value is known only within a range and not exactly.",
+      "marks": 1
+     },
+     {
+      "text": "So a result is written with its range, e.g. (37.5 ± 0.1) cm.",
+      "marks": 1
+     },
+     {
+      "text": "Limitation of the instrument (systematic): e.g. a metre rule reads only to 1 mm, or has a zero error.",
+      "marks": 1
+     },
+     {
+      "text": "Skill of the experimenter: e.g. reaction time in starting a stopwatch, or reading a scale from a wrong angle.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "No instrument can measure below its least count, so the true value is known only within a range and not exactly.",
+   "So a result is written with its range, e.g. (37.5 ± 0.1) cm.",
+   "Limitation of the instrument (systematic): e.g. a metre rule reads only to 1 mm, or has a zero error.",
+   "Skill of the experimenter: e.g. reaction time in starting a stopwatch, or reading a scale from a wrong angle."
+  ],
+  "pages": [
+   15
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.15",
+  "confidence": "medium",
+  "confidence_note": "The examples of the two factors are partly our own.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH01-015",
+  "chapter": 1,
+  "chapter_title": "Physical Quantities and Measurements",
+  "topic": "Reducing uncertainty",
+  "slo_id": "P-11-A-07",
+  "slo": "Justify why all measurements contain some uncertainty",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A student says, \"If I use a better instrument and take many readings, my result will have no uncertainty.\" Which part of this idea is useful, and why is the conclusion wrong?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A better instrument has a smaller least count, so the absolute uncertainty becomes smaller.",
+      "marks": 1
+     },
+     {
+      "text": "Taking the average of many readings reduces the effect of random errors.",
+      "marks": 1
+     },
+     {
+      "text": "The conclusion is wrong, because even the best instrument has a least count, below which it cannot measure.",
+      "marks": 1
+     },
+     {
+      "text": "The skill of the observer also has a limit, so the uncertainty can be reduced but never made zero.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A better instrument has a smaller least count, so the absolute uncertainty becomes smaller.",
+   "Taking the average of many readings reduces the effect of random errors.",
+   "The conclusion is wrong, because even the best instrument has a least count, below which it cannot measure.",
+   "The skill of the observer also has a limit, so the uncertainty can be reduced but never made zero."
+  ],
+  "pages": [
+   15,
+   16,
+   17
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.15, 16, 17",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

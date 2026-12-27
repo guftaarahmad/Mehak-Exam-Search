@@ -1,0 +1,490 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH13-001",
+  "chapter": 13,
+  "chapter_title": "Environmental Chemistry: Air",
+  "topic": "Primary and secondary pollutants",
+  "slo_id": "C-11-D-02",
+  "slo": "Describe the factors that affect air quality",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between primary and secondary air pollutants with one example of each. Name two human activities and one natural event that lower the quality of air.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Primary pollutants are given out directly from a source, for example CO or SO₂.",
+      "marks": 1
+     },
+     {
+      "text": "Secondary pollutants form by chemical reactions in the atmosphere, for example ground-level ozone or PAN.",
+      "marks": 1
+     },
+     {
+      "text": "Human activities: vehicles and industry (or power plants, burning of coal).",
+      "marks": 1
+     },
+     {
+      "text": "Natural event: wildfires or dust storms.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Primary pollutants are given out directly from a source, for example CO or SO₂.",
+   "Secondary pollutants form by chemical reactions in the atmosphere, for example ground-level ozone or PAN.",
+   "Human activities: vehicles and industry (or power plants, burning of coal).",
+   "Natural event: wildfires or dust storms."
+  ],
+  "pages": [
+   253,
+   254
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.253, 254",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH13-002",
+  "chapter": 13,
+  "chapter_title": "Environmental Chemistry: Air",
+  "topic": "Air pollutants, sources and effects",
+  "slo_id": "C-11-D-02",
+  "slo": "Describe the factors that affect air quality",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Give the main source and one harmful effect of each: (i) carbon monoxide (ii) particulate matter (iii) sulphur dioxide (iv) volatile organic compounds.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Incomplete combustion of fuels; it reduces the ability of blood to carry oxygen.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Combustion, construction and dust; it causes respiratory and heart diseases.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Burning of coal and oil; it causes breathing problems and acid rain.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Vehicle emissions and household products; they form ground-level ozone, which harms the lungs.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Incomplete combustion of fuels; it reduces the ability of blood to carry oxygen.",
+   "(ii) Combustion, construction and dust; it causes respiratory and heart diseases.",
+   "(iii) Burning of coal and oil; it causes breathing problems and acid rain.",
+   "(iv) Vehicle emissions and household products; they form ground-level ozone, which harms the lungs."
+  ],
+  "pages": [
+   253,
+   254
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.253, 254",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH13-003",
+  "chapter": 13,
+  "chapter_title": "Environmental Chemistry: Air",
+  "topic": "Human activities and air quality",
+  "slo_id": "C-11-D-02",
+  "slo": "Describe the factors that affect air quality",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain how (i) deforestation and (ii) the use of CFCs affect the atmosphere.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Trees absorb CO₂ and act as carbon sinks.",
+      "marks": 1
+     },
+     {
+      "text": "When they are cut, more CO₂ stays in the air and global warming increases.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CFCs reach the upper atmosphere and break down ozone molecules, so the ozone layer becomes thinner.",
+      "marks": 1
+     },
+     {
+      "text": "More harmful UV radiation then reaches the surface of the earth.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Trees absorb CO₂ and act as carbon sinks.",
+   "When they are cut, more CO₂ stays in the air and global warming increases.",
+   "(ii) CFCs reach the upper atmosphere and break down ozone molecules, so the ozone layer becomes thinner.",
+   "More harmful UV radiation then reaches the surface of the earth."
+  ],
+  "pages": [
+   254,
+   255,
+   256
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.254, 255, 256",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH13-004",
+  "chapter": 13,
+  "chapter_title": "Environmental Chemistry: Air",
+  "topic": "Factors that affect air quality",
+  "slo_id": "C-11-D-02",
+  "slo": "Describe the factors that affect air quality",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A city has heavy traffic, brick kilns that burn coal, and very few trees. Suggest two factors that make its air poor and two measures that would improve it.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Vehicles give out NOₓ, CO and hydrocarbons.",
+      "marks": 1
+     },
+     {
+      "text": "Coal gives out SO₂ and particulate matter (and there are few trees to absorb CO₂).",
+      "marks": 1
+     },
+     {
+      "text": "Vehicles should be tested and fitted with catalytic converters.",
+      "marks": 1
+     },
+     {
+      "text": "Cleaner or renewable energy should replace coal (or more trees should be planted).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Vehicles give out NOₓ, CO and hydrocarbons.",
+   "Coal gives out SO₂ and particulate matter (and there are few trees to absorb CO₂).",
+   "Vehicles should be tested and fitted with catalytic converters.",
+   "Cleaner or renewable energy should replace coal (or more trees should be planted)."
+  ],
+  "pages": [
+   254,
+   256,
+   260,
+   261,
+   262
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.254, 256, 260, 261, 262",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH13-005",
+  "chapter": 13,
+  "chapter_title": "Environmental Chemistry: Air",
+  "topic": "Types of smog",
+  "slo_id": "C-11-D-06",
+  "slo": "Identify the chemical reactions and processes that occur in the atmosphere (some examples include the formation of smog and acid rain)",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Compare photochemical smog and industrial smog in terms of source and composition.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Photochemical smog comes mainly from vehicle emissions in cities with strong sunlight.",
+      "marks": 1
+     },
+     {
+      "text": "It contains NOₓ, VOCs, ozone and PAN.",
+      "marks": 1
+     },
+     {
+      "text": "Industrial smog comes from the burning of coal and other fossil fuels.",
+      "marks": 1
+     },
+     {
+      "text": "It contains large amounts of particulate matter and sulphur dioxide.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Photochemical smog comes mainly from vehicle emissions in cities with strong sunlight.",
+   "It contains NOₓ, VOCs, ozone and PAN.",
+   "Industrial smog comes from the burning of coal and other fossil fuels.",
+   "It contains large amounts of particulate matter and sulphur dioxide."
+  ],
+  "pages": [
+   256
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.256",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH13-006",
+  "chapter": 13,
+  "chapter_title": "Environmental Chemistry: Air",
+  "topic": "Chemistry of smog",
+  "slo_id": "C-11-D-06",
+  "slo": "Identify the chemical reactions and processes that occur in the atmosphere (some examples include the formation of smog and acid rain)",
+  "level": "Understanding",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Write equations that show how sunlight, NO₂ and oxygen form ozone at ground level, and how NO uses up ozone. State one harmful effect of this ozone.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "NO₂ → NO + O (sunlight)",
+      "marks": 1
+     },
+     {
+      "text": "O₂ + O → O₃",
+      "marks": 1
+     },
+     {
+      "text": "NO + O₃ → NO₂ + O₂",
+      "marks": 1
+     },
+     {
+      "text": "It irritates the respiratory system (or damages crops).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "NO₂ → NO + O (sunlight)",
+   "O₂ + O → O₃",
+   "NO + O₃ → NO₂ + O₂",
+   "It irritates the respiratory system (or damages crops)."
+  ],
+  "pages": [
+   256,
+   257
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.256, 257",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH13-007",
+  "chapter": 13,
+  "chapter_title": "Environmental Chemistry: Air",
+  "topic": "Acid rain",
+  "slo_id": "C-11-D-06",
+  "slo": "Identify the chemical reactions and processes that occur in the atmosphere (some examples include the formation of smog and acid rain)",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is acid rain? Normal rain is also slightly acidic; explain why with an equation. Name the two main gases that cause acid rain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is rain with a pH of less than 5.6.",
+      "marks": 1
+     },
+     {
+      "text": "CO₂ of the air dissolves in rain and forms weak carbonic acid: CO₂ + H₂O ⇌ H₂CO₃",
+      "marks": 1
+     },
+     {
+      "text": "Sulphur dioxide, SO₂.",
+      "marks": 1
+     },
+     {
+      "text": "Oxides of nitrogen, NOₓ.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is rain with a pH of less than 5.6.",
+   "CO₂ of the air dissolves in rain and forms weak carbonic acid: CO₂ + H₂O ⇌ H₂CO₃",
+   "Sulphur dioxide, SO₂.",
+   "Oxides of nitrogen, NOₓ."
+  ],
+  "pages": [
+   258
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.258",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH13-008",
+  "chapter": 13,
+  "chapter_title": "Environmental Chemistry: Air",
+  "topic": "Acid rain",
+  "slo_id": "C-11-D-06",
+  "slo": "Identify the chemical reactions and processes that occur in the atmosphere (some examples include the formation of smog and acid rain)",
+  "level": "Understanding",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write balanced equations for the formation of H₂SO₄ from SO₂ and of HNO₃ from NO₂ in moist air. Which human activities release these two gases?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "2SO₂ + O₂ + 2H₂O → 2H₂SO₄",
+      "marks": 1
+     },
+     {
+      "text": "4NO₂ + O₂ + 2H₂O → 4HNO₃",
+      "marks": 1
+     },
+     {
+      "text": "SO₂: burning of coal and oil in power plants and industry.",
+      "marks": 1
+     },
+     {
+      "text": "NOₓ: vehicles and other burning of fuels at high temperature.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "2SO₂ + O₂ + 2H₂O → 2H₂SO₄",
+   "4NO₂ + O₂ + 2H₂O → 4HNO₃",
+   "SO₂: burning of coal and oil in power plants and industry.",
+   "NOₓ: vehicles and other burning of fuels at high temperature."
+  ],
+  "pages": [
+   258,
+   259
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.258, 259",
+  "confidence": "medium",
+  "confidence_note": "The book prints an unbalanced equation for HNO₃; a balanced one with oxygen is used here.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH13-009",
+  "chapter": 13,
+  "chapter_title": "Environmental Chemistry: Air",
+  "topic": "Effects of acid rain",
+  "slo_id": "C-11-D-06",
+  "slo": "Identify the chemical reactions and processes that occur in the atmosphere (some examples include the formation of smog and acid rain)",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Old marble monuments are being damaged in an industrial city. Explain with an equation. Give two effects of acid rain on lakes and soil.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Marble is CaCO₃, and the acids in the rain attack it.",
+      "marks": 1
+     },
+     {
+      "text": "CaCO₃ + H₂SO₄ → CaSO₄ + CO₂ + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "It lowers the pH of lakes, so fish and other aquatic life are harmed (gills are clogged by aluminium compounds).",
+      "marks": 1
+     },
+     {
+      "text": "It lowers the pH of the soil and damages leaves, so forests and crops suffer.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Marble is CaCO₃, and the acids in the rain attack it.",
+   "CaCO₃ + H₂SO₄ → CaSO₄ + CO₂ + H₂O",
+   "It lowers the pH of lakes, so fish and other aquatic life are harmed (gills are clogged by aluminium compounds).",
+   "It lowers the pH of the soil and damages leaves, so forests and crops suffer."
+  ],
+  "pages": [
+   258,
+   259
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.258, 259",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]
