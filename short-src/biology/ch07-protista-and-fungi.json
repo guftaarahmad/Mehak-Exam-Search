@@ -1,0 +1,568 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH07-001",
+  "chapter": 7,
+  "chapter_title": "Protista and Fungi",
+  "topic": "Protists as a diverse group",
+  "slo_id": "B-11-O-26",
+  "slo": "Explain protists as a diverse group of eukaryotes that has polyphyletic origin and defined only by exclusion from other groups.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "\"Protists are defined by what they are not.\" Explain this statement. Why is their origin called polyphyletic?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Protists are eukaryotes that do not fit into the plants, animals or fungi.",
+      "marks": 1
+     },
+     {
+      "text": "They are put together only for convenience, by exclusion from the other groups, and not because they share special characters.",
+      "marks": 1
+     },
+     {
+      "text": "Polyphyletic means that the members of a group do not come from one common ancestor.",
+      "marks": 1
+     },
+     {
+      "text": "Protists evolved independently from different ancestral sources, so they are not closely related to each other.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Protists are eukaryotes that do not fit into the plants, animals or fungi.",
+   "They are put together only for convenience, by exclusion from the other groups, and not because they share special characters.",
+   "Polyphyletic means that the members of a group do not come from one common ancestor.",
+   "Protists evolved independently from different ancestral sources, so they are not closely related to each other."
+  ],
+  "pages": [
+   178
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.178",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH07-002",
+  "chapter": 7,
+  "chapter_title": "Protista and Fungi",
+  "topic": "Diversity of protists",
+  "slo_id": "B-11-O-26",
+  "slo": "Explain protists as a diverse group of eukaryotes that has polyphyletic origin and defined only by exclusion from other groups.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Giant kelp, Amoeba-like protozoa and water molds are all placed among protists. Show the diversity of protists by comparing these three in size or body form and in nutrition.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Giant kelp is multicellular and may be 60 metres long, while protozoa are single-celled and microscopic.",
+      "marks": 1
+     },
+     {
+      "text": "Kelp has chlorophyll and makes its own food by photosynthesis.",
+      "marks": 1
+     },
+     {
+      "text": "Protozoa are animal-like and take in food from other living things.",
+      "marks": 1
+     },
+     {
+      "text": "Water molds absorb their food, as fungi do.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Giant kelp is multicellular and may be 60 metres long, while protozoa are single-celled and microscopic.",
+   "Kelp has chlorophyll and makes its own food by photosynthesis.",
+   "Protozoa are animal-like and take in food from other living things.",
+   "Water molds absorb their food, as fungi do."
+  ],
+  "pages": [
+   178
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.178",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH07-003",
+  "chapter": 7,
+  "chapter_title": "Protista and Fungi",
+  "topic": "Protists and other groups",
+  "slo_id": "B-11-O-26",
+  "slo": "Explain protists as a diverse group of eukaryotes that has polyphyletic origin and defined only by exclusion from other groups.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Give one feature in which protists differ from bacteria and one in which multicellular protists differ from plants and animals. State two different ways in which protists live with other organisms.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Protists have eukaryotic cells with a nucleus and membrane-bound organelles, while bacteria are prokaryotic.",
+      "marks": 1
+     },
+     {
+      "text": "Multicellular protists have simple bodies without specialized tissues, unlike plants and animals.",
+      "marks": 1
+     },
+     {
+      "text": "Some live in mutualism, where both partners benefit.",
+      "marks": 1
+     },
+     {
+      "text": "Some live as parasites, taking food from the animals or plants they infect.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Protists have eukaryotic cells with a nucleus and membrane-bound organelles, while bacteria are prokaryotic.",
+   "Multicellular protists have simple bodies without specialized tissues, unlike plants and animals.",
+   "Some live in mutualism, where both partners benefit.",
+   "Some live as parasites, taking food from the animals or plants they infect."
+  ],
+  "pages": [
+   178
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.178",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH07-004",
+  "chapter": 7,
+  "chapter_title": "Protista and Fungi",
+  "topic": "Lichens",
+  "slo_id": "B-11-O-34",
+  "slo": "Explain the mutualism established in mycorrhizae and lichen associations.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A lichen can grow on bare rock where neither of its partners could live alone. Name the two partners and explain what each one gives to the other. State the recent view about this relationship.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A lichen is an association of a fungus (mostly an ascomycete) with a green alga or a cyanobacterium.",
+      "marks": 1
+     },
+     {
+      "text": "The algal partner makes food by photosynthesis, which the fungus uses.",
+      "marks": 1
+     },
+     {
+      "text": "The fungus protects the algal cells from drying out.",
+      "marks": 1
+     },
+     {
+      "text": "Recent research suggests that it may be a controlled parasitism of the fungus on the algal cells.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A lichen is an association of a fungus (mostly an ascomycete) with a green alga or a cyanobacterium.",
+   "The algal partner makes food by photosynthesis, which the fungus uses.",
+   "The fungus protects the algal cells from drying out.",
+   "Recent research suggests that it may be a controlled parasitism of the fungus on the algal cells."
+  ],
+  "pages": [
+   197
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.197",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH07-005",
+  "chapter": 7,
+  "chapter_title": "Protista and Fungi",
+  "topic": "Mycorrhizae",
+  "slo_id": "B-11-O-34",
+  "slo": "Explain the mutualism established in mycorrhizae and lichen associations.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Pine seedlings planted in sterilized soil grew poorly, but grew well when forest soil was mixed in. Explain this result. What does the fungus gain from the partnership?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Sterilized soil has no mycorrhizal fungi, while forest soil brings these fungi to the roots.",
+      "marks": 1
+     },
+     {
+      "text": "The fungal hyphae increase the contact and surface area of the root with the soil.",
+      "marks": 1
+     },
+     {
+      "text": "More phosphorus, zinc and copper are therefore taken up, and the seedlings grow better.",
+      "marks": 1
+     },
+     {
+      "text": "The fungus gets organic food (sugars) made by the plant.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sterilized soil has no mycorrhizal fungi, while forest soil brings these fungi to the roots.",
+   "The fungal hyphae increase the contact and surface area of the root with the soil.",
+   "More phosphorus, zinc and copper are therefore taken up, and the seedlings grow better.",
+   "The fungus gets organic food (sugars) made by the plant."
+  ],
+  "pages": [
+   197
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.197",
+  "confidence": "medium",
+  "confidence_note": "The seedling experiment is our own example of the book's statement that plants with mycorrhizae grow better; the food given to the fungus follows from \"mutually beneficial\".",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH07-006",
+  "chapter": 7,
+  "chapter_title": "Protista and Fungi",
+  "topic": "Types of mycorrhizae",
+  "slo_id": "B-11-O-34",
+  "slo": "Explain the mutualism established in mycorrhizae and lichen associations.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In root section A the fungal hyphae are inside the outer root cells; in root section B they form a sheath around the root. Name the type of mycorrhiza in each and give one more feature of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Section A shows endomycorrhiza.",
+      "marks": 1
+     },
+     {
+      "text": "Its hyphae form coils, swellings and tiny branches in the cells and also extend into the soil.",
+      "marks": 1
+     },
+     {
+      "text": "Section B shows ectomycorrhiza.",
+      "marks": 1
+     },
+     {
+      "text": "Its hyphae grow between the cell walls and it is common in trees such as pines and firs.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Section A shows endomycorrhiza.",
+   "Its hyphae form coils, swellings and tiny branches in the cells and also extend into the soil.",
+   "Section B shows ectomycorrhiza.",
+   "Its hyphae grow between the cell walls and it is common in trees such as pines and firs."
+  ],
+  "pages": [
+   198
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.198",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH07-007",
+  "chapter": 7,
+  "chapter_title": "Protista and Fungi",
+  "topic": "Edible fungi",
+  "slo_id": "B-11-O-35",
+  "slo": "Give examples of edible fungi.",
+  "level": "Knowledge",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Name any two edible fungi (or fungi used to make food). Why should wild mushrooms not be eaten without the advice of an expert?",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Agaricus, the common edible mushroom.",
+      "marks": 1
+     },
+     {
+      "text": "Morchella esculenta (morel).",
+      "marks": 1
+     },
+     {
+      "text": "Truffles, whose fruiting bodies lie underground.",
+      "marks": 1
+     },
+     {
+      "text": "Aspergillus tamarii, used to make soy sauce from soybeans.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Edible and poisonous mushrooms look very much alike and may even belong to the same genus.",
+      "marks": 1
+     },
+     {
+      "text": "Some, such as Amanita (death cap or destroying angel), can kill a person even if a single mushroom is eaten.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Agaricus, the common edible mushroom.",
+   "Morchella esculenta (morel).",
+   "Edible and poisonous mushrooms look very much alike and may even belong to the same genus.",
+   "Some, such as Amanita (death cap or destroying angel), can kill a person even if a single mushroom is eaten."
+  ],
+  "pages": [
+   198,
+   199
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.198, 199",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH07-008",
+  "chapter": 7,
+  "chapter_title": "Protista and Fungi",
+  "topic": "Ecological impact of fungi",
+  "slo_id": "B-11-O-36",
+  "slo": "Describe the ecological impact of fungi causing decomposition of recycling of materials.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Imagine a forest in which all fungi have died. Predict two effects on the soil and two effects on other living things.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Dead leaves and wood would pile up, because fungi are chief decomposers.",
+      "marks": 1
+     },
+     {
+      "text": "Mineral nutrients would stay locked in dead matter and the soil would become poor.",
+      "marks": 1
+     },
+     {
+      "text": "Less humus would form, so the soil structure would become poor.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Trees would grow poorly because mycorrhizae would be lost and uptake of nutrients would fall.",
+      "marks": 1
+     },
+     {
+      "text": "Less carbon dioxide would return to the air for photosynthesis.",
+      "marks": 1
+     },
+     {
+      "text": "Populations of microscopic soil organisms would no longer be controlled by predatory fungi.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Dead leaves and wood would pile up, because fungi are chief decomposers.",
+   "Mineral nutrients would stay locked in dead matter and the soil would become poor.",
+   "Trees would grow poorly because mycorrhizae would be lost and uptake of nutrients would fall.",
+   "Less carbon dioxide would return to the air for photosynthesis."
+  ],
+  "pages": [
+   199
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.199",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH07-009",
+  "chapter": 7,
+  "chapter_title": "Protista and Fungi",
+  "topic": "Pathogenic fungi",
+  "slo_id": "B-11-O-37",
+  "slo": "Discuss the pathogenic role of fungi",
+  "level": "Understanding",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "For each disease given below, state whether it affects plants or humans and name the fungus or group of fungi that causes it.",
+  "table": [
+   [
+    "Disease"
+   ],
+   [
+    "1. Rust of wheat"
+   ],
+   [
+    "2. Athlete's foot"
+   ],
+   [
+    "3. Oral thrush"
+   ],
+   [
+    "4. Powdery mildew"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Rust of wheat affects plants and is caused by basidiomycetes.",
+      "marks": 1
+     },
+     {
+      "text": "Athlete's foot affects humans (skin of the feet) and is caused by Tinea pedis.",
+      "marks": 1
+     },
+     {
+      "text": "Oral thrush affects humans and is caused by the yeast Candida.",
+      "marks": 1
+     },
+     {
+      "text": "Powdery mildew affects plants and is caused by ascomycetes.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Rust of wheat affects plants and is caused by basidiomycetes.",
+   "Athlete's foot affects humans (skin of the feet) and is caused by Tinea pedis.",
+   "Oral thrush affects humans and is caused by the yeast Candida.",
+   "Powdery mildew affects plants and is caused by ascomycetes."
+  ],
+  "pages": [
+   199,
+   200
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.199, 200",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH07-010",
+  "chapter": 7,
+  "chapter_title": "Protista and Fungi",
+  "topic": "Pathogenic fungi",
+  "slo_id": "B-11-O-37",
+  "slo": "Discuss the pathogenic role of fungi",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Peanuts stored in a damp room became mouldy, and the owner wants to sell them after removing the mould. Advise the owner with a scientific reason. How do superficial fungal infections differ from systemic ones?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The peanuts should not be sold or eaten.",
+      "marks": 1
+     },
+     {
+      "text": "Aspergillus flavus growing on badly stored grains produces aflatoxin, a cancer-causing toxin that stays in the food.",
+      "marks": 1
+     },
+     {
+      "text": "Superficial infections affect only the skin, hair or nails, e.g. ringworm.",
+      "marks": 1
+     },
+     {
+      "text": "Systemic infections affect internal organs and may spread through the body, e.g. histoplasmosis of the lungs.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The peanuts should not be sold or eaten.",
+   "Aspergillus flavus growing on badly stored grains produces aflatoxin, a cancer-causing toxin that stays in the food.",
+   "Superficial infections affect only the skin, hair or nails, e.g. ringworm.",
+   "Systemic infections affect internal organs and may spread through the body, e.g. histoplasmosis of the lungs."
+  ],
+  "pages": [
+   200
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.200",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

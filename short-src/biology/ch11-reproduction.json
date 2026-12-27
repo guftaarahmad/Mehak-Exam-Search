@@ -1,0 +1,543 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH11-001",
+  "chapter": 11,
+  "chapter_title": "Reproduction",
+  "topic": "Male reproductive system",
+  "slo_id": "B-11-H-01",
+  "slo": "Describe the structures of the male reproductive system and identify their functions",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Trace the path of a sperm from the place of its formation to the outside of the body. Name the parts of the testis and ducts in the correct order. At which place are sperms stored?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Sperms form in the seminiferous tubules and pass through the rete testis and efferent ductules.",
+      "marks": 1
+     },
+     {
+      "text": "They enter the epididymis and then the vas deferens.",
+      "marks": 1
+     },
+     {
+      "text": "They pass through the ejaculatory duct into the urethra and out of the body.",
+      "marks": 1
+     },
+     {
+      "text": "Sperms are stored in the epididymis.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sperms form in the seminiferous tubules and pass through the rete testis and efferent ductules.",
+   "They enter the epididymis and then the vas deferens.",
+   "They pass through the ejaculatory duct into the urethra and out of the body.",
+   "Sperms are stored in the epididymis."
+  ],
+  "pages": [
+   298,
+   299
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.298, 299",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH11-002",
+  "chapter": 11,
+  "chapter_title": "Reproduction",
+  "topic": "Male reproductive system",
+  "slo_id": "B-11-H-01",
+  "slo": "Describe the structures of the male reproductive system and identify their functions",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In a boy the testes failed to descend into the scrotum and remained in the abdomen. Predict the effect on sperm production and give the reason. Name two accessory glands and state the use of their secretion.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Sperm production will be very low or absent.",
+      "marks": 1
+     },
+     {
+      "text": "Spermatogenesis is most efficient at about 35 degrees C, which is about two degrees below the body temperature.",
+      "marks": 1
+     },
+     {
+      "text": "Any two of seminal vesicles, prostate gland and bulbourethral (Cowper's) glands.",
+      "marks": 1
+     },
+     {
+      "text": "Their secretion forms semen, which gives nutrients, protection and a medium of transport to the sperms.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sperm production will be very low or absent.",
+   "Spermatogenesis is most efficient at about 35 degrees C, which is about two degrees below the body temperature.",
+   "Any two of seminal vesicles, prostate gland and bulbourethral (Cowper's) glands.",
+   "Their secretion forms semen, which gives nutrients, protection and a medium of transport to the sperms."
+  ],
+  "pages": [
+   298,
+   299
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.298, 299",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH11-003",
+  "chapter": 11,
+  "chapter_title": "Reproduction",
+  "topic": "Hormones of male",
+  "slo_id": "B-11-H-02",
+  "slo": "Define male reproductive hormones and explain their functions",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A man has normal testes, but his pituitary gland does not release LH. Predict the effect on testosterone and on two secondary sexual characters. Explain your answer.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "The level of testosterone falls.",
+      "marks": 1
+     },
+     {
+      "text": "LH stimulates the interstitial cells of Leydig to make testosterone, and without LH they are not stimulated.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Growth of facial hair is poor.",
+      "marks": 1
+     },
+     {
+      "text": "The voice does not deepen.",
+      "marks": 1
+     },
+     {
+      "text": "Growth of axillary and pubic hair is poor.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The level of testosterone falls.",
+   "LH stimulates the interstitial cells of Leydig to make testosterone, and without LH they are not stimulated.",
+   "Growth of facial hair is poor.",
+   "The voice does not deepen."
+  ],
+  "pages": [
+   300,
+   301
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.300, 301",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH11-004",
+  "chapter": 11,
+  "chapter_title": "Reproduction",
+  "topic": "Hormones of male",
+  "slo_id": "B-11-H-02",
+  "slo": "Define male reproductive hormones and explain their functions",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State the source and one function of each of these hormones in the male: GnRH, FSH, testosterone, inhibin.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "GnRH is released by the hypothalamus and causes the anterior pituitary to release FSH and LH.",
+      "marks": 1
+     },
+     {
+      "text": "FSH is released by the anterior pituitary and stimulates Sertoli cells to help spermatogenesis.",
+      "marks": 1
+     },
+     {
+      "text": "Testosterone is released by the Leydig cells; it stimulates spermatogenesis and secondary sexual characters.",
+      "marks": 1
+     },
+     {
+      "text": "Inhibin is released by Sertoli cells when the sperm count is too high; it reduces GnRH and FSH.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "GnRH is released by the hypothalamus and causes the anterior pituitary to release FSH and LH.",
+   "FSH is released by the anterior pituitary and stimulates Sertoli cells to help spermatogenesis.",
+   "Testosterone is released by the Leydig cells; it stimulates spermatogenesis and secondary sexual characters.",
+   "Inhibin is released by Sertoli cells when the sperm count is too high; it reduces GnRH and FSH."
+  ],
+  "pages": [
+   301
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.301",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH11-005",
+  "chapter": 11,
+  "chapter_title": "Reproduction",
+  "topic": "Negative feedback in male",
+  "slo_id": "B-11-H-02",
+  "slo": "Define male reproductive hormones and explain their functions",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain with a flow chart how the level of testosterone in blood is kept steady. What happens to the release of inhibin when the sperm count falls to 20 million per ml?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "GnRH causes the release of LH, which makes Leydig cells secrete testosterone.",
+      "marks": 1
+     },
+     {
+      "text": "A high level of testosterone acts on the hypothalamus and pituitary and inhibits GnRH, FSH and LH, so testosterone falls again; this is negative feedback.",
+      "marks": 1
+     },
+     {
+      "text": "Sertoli cells stop releasing inhibin.",
+      "marks": 1
+     },
+     {
+      "text": "GnRH and FSH rise again, so spermatogenesis and the sperm count increase.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "GnRH causes the release of LH, which makes Leydig cells secrete testosterone.",
+   "A high level of testosterone acts on the hypothalamus and pituitary and inhibits GnRH, FSH and LH, so testosterone falls again; this is negative feedback.",
+   "Sertoli cells stop releasing inhibin.",
+   "GnRH and FSH rise again, so spermatogenesis and the sperm count increase."
+  ],
+  "pages": [
+   301
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.301",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH11-006",
+  "chapter": 11,
+  "chapter_title": "Reproduction",
+  "topic": "Female reproductive system",
+  "slo_id": "B-11-H-03",
+  "slo": "Explain the structures of female reproductive system and describe their functions",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State where each of the following normally takes place in the female reproductive system and name one special feature of that part: release of ovum; fertilization; implantation; passage of the baby at birth.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Release of ovum: the ovary, which contains follicles, each with an immature egg.",
+      "marks": 1
+     },
+     {
+      "text": "Fertilization: the oviduct (Fallopian tube), about 10 cm long, which carries the egg towards the uterus.",
+      "marks": 1
+     },
+     {
+      "text": "Implantation: the endometrium, the spongy inner lining of the uterus.",
+      "marks": 1
+     },
+     {
+      "text": "Passage of the baby: the vagina (birth canal), a thin-walled tube 8 to 10 cm long.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Release of ovum: the ovary, which contains follicles, each with an immature egg.",
+   "Fertilization: the oviduct (Fallopian tube), about 10 cm long, which carries the egg towards the uterus.",
+   "Implantation: the endometrium, the spongy inner lining of the uterus.",
+   "Passage of the baby: the vagina (birth canal), a thin-walled tube 8 to 10 cm long."
+  ],
+  "pages": [
+   301,
+   302,
+   303
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.301, 302, 303",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH11-007",
+  "chapter": 11,
+  "chapter_title": "Reproduction",
+  "topic": "Uterus and oviduct",
+  "slo_id": "B-11-H-03",
+  "slo": "Explain the structures of female reproductive system and describe their functions",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Relate the structure of the myometrium and the endometrium to their functions. If both oviducts of a woman are blocked, she ovulates but cannot conceive naturally. Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Myometrium is a thick layer of smooth muscle that contracts rhythmically to push out the baby.",
+      "marks": 1
+     },
+     {
+      "text": "Endometrium is a spongy lining rich in blood in which the embryo is implanted and nourished.",
+      "marks": 1
+     },
+     {
+      "text": "Ovulation goes on because the ovaries and their hormones are normal.",
+      "marks": 1
+     },
+     {
+      "text": "The sperm and the egg cannot meet, because fertilization normally takes place in the oviduct.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Myometrium is a thick layer of smooth muscle that contracts rhythmically to push out the baby.",
+   "Endometrium is a spongy lining rich in blood in which the embryo is implanted and nourished.",
+   "Ovulation goes on because the ovaries and their hormones are normal.",
+   "The sperm and the egg cannot meet, because fertilization normally takes place in the oviduct."
+  ],
+  "pages": [
+   302
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.302",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH11-008",
+  "chapter": 11,
+  "chapter_title": "Reproduction",
+  "topic": "Menstrual cycle",
+  "slo_id": "B-11-H-04",
+  "slo": "Describe the menstrual cycle and the hormones involved.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "In a regular 28-day cycle, state the phase to which each of these days belongs and one event of that day: day 3, day 10, day 14, day 22.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Day 3: menstrual phase; the endometrium is shed with bleeding.",
+      "marks": 1
+     },
+     {
+      "text": "Day 10: proliferative phase; a follicle grows and estrogen makes the endometrium thick again.",
+      "marks": 1
+     },
+     {
+      "text": "Day 14: end of the proliferative phase; a sudden rise of LH causes ovulation.",
+      "marks": 1
+     },
+     {
+      "text": "Day 22: secretory phase; progesterone from the corpus luteum keeps the endometrium ready and uterine glands secrete glycogen.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Day 3: menstrual phase; the endometrium is shed with bleeding.",
+   "Day 10: proliferative phase; a follicle grows and estrogen makes the endometrium thick again.",
+   "Day 14: end of the proliferative phase; a sudden rise of LH causes ovulation.",
+   "Day 22: secretory phase; progesterone from the corpus luteum keeps the endometrium ready and uterine glands secrete glycogen."
+  ],
+  "pages": [
+   304,
+   305,
+   306
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.304, 305, 306",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH11-009",
+  "chapter": 11,
+  "chapter_title": "Reproduction",
+  "topic": "Hormones of menstrual cycle",
+  "slo_id": "B-11-H-04",
+  "slo": "Describe the menstrual cycle and the hormones involved.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain what would happen in a cycle if (i) the LH surge did not occur and (ii) the corpus luteum did not break down because fertilization had taken place.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Without the LH surge the mature follicle would not release its egg, so there would be no ovulation.",
+      "marks": 1
+     },
+     {
+      "text": "No corpus luteum would form, so progesterone would stay low.",
+      "marks": 1
+     },
+     {
+      "text": "With fertilization the corpus luteum would go on secreting progesterone.",
+      "marks": 1
+     },
+     {
+      "text": "Progesterone would maintain the endometrium, so menstruation would not occur and the embryo could be implanted.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Without the LH surge the mature follicle would not release its egg, so there would be no ovulation.",
+   "No corpus luteum would form, so progesterone would stay low.",
+   "With fertilization the corpus luteum would go on secreting progesterone.",
+   "Progesterone would maintain the endometrium, so menstruation would not occur and the embryo could be implanted."
+  ],
+  "pages": [
+   304,
+   305,
+   306
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.304, 305, 306",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH11-010",
+  "chapter": 11,
+  "chapter_title": "Reproduction",
+  "topic": "Hormones of menstrual cycle",
+  "slo_id": "B-11-H-04",
+  "slo": "Describe the menstrual cycle and the hormones involved.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Construct a table to show the source and one main role of FSH, LH, estrogen and progesterone in the menstrual cycle.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "FSH: from the anterior pituitary; it stimulates growth of follicles and secretion of estrogen.",
+      "marks": 1
+     },
+     {
+      "text": "LH: from the anterior pituitary; it causes ovulation and changes the ruptured follicle into the corpus luteum.",
+      "marks": 1
+     },
+     {
+      "text": "Estrogen: from the follicle; it rebuilds the endometrium and reduces FSH by negative feedback.",
+      "marks": 1
+     },
+     {
+      "text": "Progesterone: from the corpus luteum; it prepares the endometrium for implantation.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "FSH: from the anterior pituitary; it stimulates growth of follicles and secretion of estrogen.",
+   "LH: from the anterior pituitary; it causes ovulation and changes the ruptured follicle into the corpus luteum.",
+   "Estrogen: from the follicle; it rebuilds the endometrium and reduces FSH by negative feedback.",
+   "Progesterone: from the corpus luteum; it prepares the endometrium for implantation."
+  ],
+  "pages": [
+   304,
+   305,
+   306
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.304, 305, 306",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

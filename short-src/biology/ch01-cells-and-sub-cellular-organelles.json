@@ -1,0 +1,849 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH01-001",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Plant and animal cell ultrastructure",
+  "slo_id": "B-11-D-02",
+  "slo": "Identify the ultrastructure of animal and plant cells.",
+  "level": "Understanding",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A student sees an electron micrograph of a cell with a large central vacuole and organelles containing stacked discs. Identify the type of cell and give one more structure that should be visible in it but not in an animal cell. Then name two structures the student would expect in an animal cell but not in this one.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "It is a plant cell, because a large central vacuole and chloroplasts (grana are stacked discs) belong to plant cells.",
+      "marks": 1
+     },
+     {
+      "text": "A cell wall should also be visible outside its plasma membrane.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Centrioles are expected in the animal cell and are absent from higher plant cells.",
+      "marks": 1
+     },
+     {
+      "text": "Lysosomes are expected in the animal cell; in plants certain vacuoles share their function.",
+      "marks": 1
+     },
+     {
+      "text": "Small food vacuoles or many small vacuoles are expected instead of one large central vacuole.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is a plant cell, because a large central vacuole and chloroplasts (grana are stacked discs) belong to plant cells.",
+   "A cell wall should also be visible outside its plasma membrane.",
+   "Centrioles are expected in the animal cell and are absent from higher plant cells.",
+   "Lysosomes are expected in the animal cell; in plants certain vacuoles share their function."
+  ],
+  "pages": [
+   22,
+   24,
+   26,
+   27
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.22, 24, 26, 27",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-002",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Endomembrane system",
+  "slo_id": "B-11-D-03",
+  "slo": "Describe the structure and functions of subcellular organelles. (mitochondria, nucleus -cell membrane, chloroplast, lysosomes, cell wall, centrioles, - Golgi apparatus, smooth endoplasmic reticulum, rough endoplasmic reticulum, vesicles, peroxisome, vacuoles, ribosomes",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A gland cell is given a radioactive amino acid. Trace, in the correct order, the organelles through which the label passes until the finished protein leaves the cell. State what each of the first two organelles does to it.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The label first appears at the ribosomes on the rough ER and then in the rough ER itself.",
+      "marks": 1
+     },
+     {
+      "text": "It then passes in vesicles to the Golgi complex, and from there in secretory vesicles to the plasma membrane, where exocytosis releases it.",
+      "marks": 1
+     },
+     {
+      "text": "Ribosomes on the rough ER join the amino acids into the secretory protein, which leaves the ER wrapped in vesicles.",
+      "marks": 1
+     },
+     {
+      "text": "The Golgi complex collects the protein, modifies it for its specific function and packs it into vesicles.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The label first appears at the ribosomes on the rough ER and then in the rough ER itself.",
+   "It then passes in vesicles to the Golgi complex, and from there in secretory vesicles to the plasma membrane, where exocytosis releases it.",
+   "Ribosomes on the rough ER join the amino acids into the secretory protein, which leaves the ER wrapped in vesicles.",
+   "The Golgi complex collects the protein, modifies it for its specific function and packs it into vesicles."
+  ],
+  "pages": [
+   20,
+   22
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.20, 22",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-003",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Lysosomes and mitochondria",
+  "slo_id": "B-11-D-03",
+  "slo": "Describe the structure and functions of subcellular organelles. (mitochondria, nucleus -cell membrane, chloroplast, lysosomes, cell wall, centrioles, - Golgi apparatus, smooth endoplasmic reticulum, rough endoplasmic reticulum, vesicles, peroxisome, vacuoles, ribosomes",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An athlete stops training after a leg injury, and the number of mitochondria in the leg muscle cells falls over the next weeks. Name and explain the process responsible. Suggest why the muscle cells had many mitochondria during training.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The process is autophagy, the self-eating process of a cell.",
+      "marks": 1
+     },
+     {
+      "text": "A lysosome engulfs and digests the cell's own unwanted organelles, here the extra mitochondria, with its hydrolytic enzymes.",
+      "marks": 1
+     },
+     {
+      "text": "During training the muscle cells contracted repeatedly and needed much more energy.",
+      "marks": 1
+     },
+     {
+      "text": "Mitochondria produce ATP by aerobic respiration, so their number rises with the metabolic activity of the cell.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The process is autophagy, the self-eating process of a cell.",
+   "A lysosome engulfs and digests the cell's own unwanted organelles, here the extra mitochondria, with its hydrolytic enzymes.",
+   "During training the muscle cells contracted repeatedly and needed much more energy.",
+   "Mitochondria produce ATP by aerobic respiration, so their number rises with the metabolic activity of the cell."
+  ],
+  "pages": [
+   23,
+   25
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.23, 25",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-004",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Peroxisomes and lysosomes",
+  "slo_id": "B-11-D-03",
+  "slo": "Describe the structure and functions of subcellular organelles. (mitochondria, nucleus -cell membrane, chloroplast, lysosomes, cell wall, centrioles, - Golgi apparatus, smooth endoplasmic reticulum, rough endoplasmic reticulum, vesicles, peroxisome, vacuoles, ribosomes",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Liver cells contain both peroxisomes and lysosomes. Compare the enzymes and the main job of the two organelles, and explain why peroxisomes must contain catalase.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Lysosomes contain hydrolytic (digestive) enzymes, while peroxisomes contain oxidative enzymes such as peroxidase, catalase and glycolic acid oxidase.",
+      "marks": 1
+     },
+     {
+      "text": "Lysosomes digest food, foreign particles and worn-out organelles, while peroxisomes detoxify substances such as alcohol.",
+      "marks": 1
+     },
+     {
+      "text": "Oxidation of alcohol in the peroxisome produces hydrogen peroxide, which is itself toxic.",
+      "marks": 1
+     },
+     {
+      "text": "Catalase immediately breaks hydrogen peroxide into water and oxygen, so the cell is protected.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Lysosomes contain hydrolytic (digestive) enzymes, while peroxisomes contain oxidative enzymes such as peroxidase, catalase and glycolic acid oxidase.",
+   "Lysosomes digest food, foreign particles and worn-out organelles, while peroxisomes detoxify substances such as alcohol.",
+   "Oxidation of alcohol in the peroxisome produces hydrogen peroxide, which is itself toxic.",
+   "Catalase immediately breaks hydrogen peroxide into water and oxygen, so the cell is protected."
+  ],
+  "pages": [
+   24,
+   23
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.24, 23",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-005",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Plant cell wall",
+  "slo_id": "B-11-D-03",
+  "slo": "Describe the structure and functions of subcellular organelles. (mitochondria, nucleus -cell membrane, chloroplast, lysosomes, cell wall, centrioles, - Golgi apparatus, smooth endoplasmic reticulum, rough endoplasmic reticulum, vesicles, peroxisome, vacuoles, ribosomes",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Construct a table to compare the primary and secondary walls of a plant cell on the basis of position, time of formation, composition and flexibility.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Position: the primary wall is inner to the middle lamella; the secondary wall lies between the primary wall and the plasma membrane.",
+      "marks": 1
+     },
+     {
+      "text": "Time of formation: the primary wall forms in newly growing cells; the secondary wall forms only after the cell reaches its maximum size.",
+      "marks": 1
+     },
+     {
+      "text": "Composition: the primary wall has cellulose, hemicellulose and pectin; the secondary wall has cellulose, hemicellulose, lignin, inorganic salts and waxes.",
+      "marks": 1
+     },
+     {
+      "text": "Flexibility: the primary wall is thin and slightly flexible; the secondary wall is thick and rigid.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Position: the primary wall is inner to the middle lamella; the secondary wall lies between the primary wall and the plasma membrane.",
+   "Time of formation: the primary wall forms in newly growing cells; the secondary wall forms only after the cell reaches its maximum size.",
+   "Composition: the primary wall has cellulose, hemicellulose and pectin; the secondary wall has cellulose, hemicellulose, lignin, inorganic salts and waxes.",
+   "Flexibility: the primary wall is thin and slightly flexible; the secondary wall is thick and rigid."
+  ],
+  "pages": [
+   11,
+   12
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.11, 12",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-006",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Cell signalling",
+  "slo_id": "B-11-D-04",
+  "slo": "Define cell signalling.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "1+3",
+  "question": "What is meant by cell signalling? Name its three stages in order and state what happens in each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Cell signalling is the process by which cells communicate with other cells of the body or with the external environment.",
+      "marks": 1
+     },
+     {
+      "text": "Reception: the target cell detects the signal molecule (ligand) when it binds to a receptor protein at the surface or inside the cell.",
+      "marks": 1
+     },
+     {
+      "text": "Transduction: binding changes the receptor, and the signal is converted into a form that can bring about a cellular response.",
+      "marks": 1
+     },
+     {
+      "text": "Response: the transduced signal triggers a specific activity, for example enzyme catalysis or activation of a gene.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Cell signalling is the process by which cells communicate with other cells of the body or with the external environment.",
+   "Reception: the target cell detects the signal molecule (ligand) when it binds to a receptor protein at the surface or inside the cell.",
+   "Transduction: binding changes the receptor, and the signal is converted into a form that can bring about a cellular response.",
+   "Response: the transduced signal triggers a specific activity, for example enzyme catalysis or activation of a gene."
+  ],
+  "pages": [
+   14,
+   15
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.14, 15",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-007",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Protein and steroid signalling",
+  "slo_id": "B-11-D-05",
+  "slo": "Discuss the pathway of a signal from outside the cell to the inside. (Protein signal and steroid signal)",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A drug blocks the formation of cyclic AMP in target cells. Predict its effect on the action of a peptide hormone and on the action of testosterone, giving a reason in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The action of the peptide hormone is stopped or greatly reduced.",
+      "marks": 1
+     },
+     {
+      "text": "A peptide hormone cannot cross the membrane, so it acts as first messenger at a surface receptor and depends on a second messenger such as cAMP inside the cell.",
+      "marks": 1
+     },
+     {
+      "text": "The action of testosterone is not affected.",
+      "marks": 1
+     },
+     {
+      "text": "Testosterone is a lipid-soluble steroid that diffuses into the cell, binds an internal receptor, and the complex acts directly on DNA without cAMP.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The action of the peptide hormone is stopped or greatly reduced.",
+   "A peptide hormone cannot cross the membrane, so it acts as first messenger at a surface receptor and depends on a second messenger such as cAMP inside the cell.",
+   "The action of testosterone is not affected.",
+   "Testosterone is a lipid-soluble steroid that diffuses into the cell, binds an internal receptor, and the complex acts directly on DNA without cAMP."
+  ],
+  "pages": [
+   15
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.15",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-008",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Stem cells",
+  "slo_id": "B-11-D-06",
+  "slo": "Define Stem cells and advantages of using stem cells",
+  "level": "Knowledge",
+  "task": "state",
+  "marks": 4,
+  "mark_split": "1+3",
+  "question": "Define stem cells and state any three advantages of using them in medicine.",
+  "table": [],
+  "marking": [
+   {
+    "need": 1,
+    "any": false,
+    "points": [
+     {
+      "text": "A stem cell is a cell with the unique ability to develop into specialized cell types in the body.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 3,
+    "any": true,
+    "points": [
+     {
+      "text": "They provide new cells that replace specialized cells which are damaged or lost.",
+      "marks": 1
+     },
+     {
+      "text": "They can divide again and again to produce new cells.",
+      "marks": 1
+     },
+     {
+      "text": "The new cells can change into the different cell types that make up the body.",
+      "marks": 1
+     },
+     {
+      "text": "They can be used in therapy for spinal cord injuries, type 1 diabetes, Parkinson's disease, heart disease or burns.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A stem cell is a cell with the unique ability to develop into specialized cell types in the body.",
+   "They provide new cells that replace specialized cells which are damaged or lost.",
+   "They can divide again and again to produce new cells.",
+   "The new cells can change into the different cell types that make up the body."
+  ],
+  "pages": [
+   30,
+   31
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.30, 31",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-009",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Types of stem cells",
+  "slo_id": "B-11-D-07",
+  "slo": "Categorize different types of stem cells",
+  "level": "Understanding",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Four stem cells P, Q, R and S are described below. Classify each one by its potency.",
+  "table": [
+   [
+    "Cell",
+    "What it can form"
+   ],
+   [
+    "P",
+    "All possible cell types; taken from the first few cells of a zygote"
+   ],
+   [
+    "Q",
+    "Almost any cell type; taken from an early embryo"
+   ],
+   [
+    "R",
+    "A closely related family of cells, such as red cells, white cells and platelets"
+   ],
+   [
+    "S",
+    "Only its own type of cell"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "P is totipotent, because it can differentiate into all possible cell types.",
+      "marks": 1
+     },
+     {
+      "text": "Q is pluripotent; embryonic stem cells are an example.",
+      "marks": 1
+     },
+     {
+      "text": "R is multipotent; adult stem cells of bone marrow are an example.",
+      "marks": 1
+     },
+     {
+      "text": "S is unipotent; adult muscle stem cells are an example.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "P is totipotent, because it can differentiate into all possible cell types.",
+   "Q is pluripotent; embryonic stem cells are an example.",
+   "R is multipotent; adult stem cells of bone marrow are an example.",
+   "S is unipotent; adult muscle stem cells are an example."
+  ],
+  "pages": [
+   30,
+   31
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.30, 31",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-010",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Induced pluripotent stem cells",
+  "slo_id": "B-11-D-08",
+  "slo": "Evaluate the advantages and disadvantages of using induced Pluripotent Stem Cells.",
+  "level": "Application",
+  "task": "evaluate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A hospital plans to repair a patient's damaged heart tissue with cells grown from the patient's own skin. Name the type of stem cell made from the skin and evaluate the plan by giving one advantage and two risks.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "The cells are induced pluripotent stem cells (iPSCs), made in the laboratory by reprogramming body cells.",
+      "marks": 1
+     },
+     {
+      "text": "Advantage: the cells come from the patient, so the risk of rejection is lower (or: no human embryo is used, so ethical concerns are avoided).",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Risk: retroviruses used to deliver the reprogramming genes can insert their DNA anywhere in the genome.",
+      "marks": 1
+     },
+     {
+      "text": "Risk: this insertion can trigger cancer-causing genes.",
+      "marks": 1
+     },
+     {
+      "text": "Risk: the transplanted cells may overgrow and form a cancer.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The cells are induced pluripotent stem cells (iPSCs), made in the laboratory by reprogramming body cells.",
+   "Advantage: the cells come from the patient, so the risk of rejection is lower (or: no human embryo is used, so ethical concerns are avoided).",
+   "Risk: retroviruses used to deliver the reprogramming genes can insert their DNA anywhere in the genome.",
+   "Risk: this insertion can trigger cancer-causing genes."
+  ],
+  "pages": [
+   31
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.31",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-011",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Membrane transport",
+  "slo_id": "B-11-D-10",
+  "slo": "Explain the 4 membrane transport mechanisms with diagrams: (simple diffusion, Facilitated diffusion, Osmosis, Active transport).",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Molecule X enters a cell faster as its outside concentration rises, but the rate then becomes constant. Its entry continues when ATP production is stopped. Identify the type of transport and justify your answer from both observations.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "X enters by facilitated diffusion.",
+      "marks": 1
+     },
+     {
+      "text": "It is passive and moves down its concentration gradient, so it needs no ATP and continues when ATP production is stopped.",
+      "marks": 1
+     },
+     {
+      "text": "Its rate becomes constant because it depends on carrier proteins, which are limited in number and become saturated.",
+      "marks": 1
+     },
+     {
+      "text": "Simple diffusion is ruled out because it uses no transport protein and would not level off; active transport is ruled out because it needs energy.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "X enters by facilitated diffusion.",
+   "It is passive and moves down its concentration gradient, so it needs no ATP and continues when ATP production is stopped.",
+   "Its rate becomes constant because it depends on carrier proteins, which are limited in number and become saturated.",
+   "Simple diffusion is ruled out because it uses no transport protein and would not level off; active transport is ruled out because it needs energy."
+  ],
+  "pages": [
+   16,
+   17,
+   18
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.16, 17, 18",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-012",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Active transport",
+  "slo_id": "B-11-D-10",
+  "slo": "Explain the 4 membrane transport mechanisms with diagrams: (simple diffusion, Facilitated diffusion, Osmosis, Active transport).",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does primary active transport differ from secondary active transport in its source of energy? Explain each with an example of the ions involved.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Primary active transport uses energy directly from ATP made in respiration.",
+      "marks": 1
+     },
+     {
+      "text": "Secondary active transport uses the energy of an electrochemical gradient of ions.",
+      "marks": 1
+     },
+     {
+      "text": "Example of primary: the sodium-potassium pump moves sodium ions out of the cell and potassium ions into it against their gradients.",
+      "marks": 1
+     },
+     {
+      "text": "Example of secondary: a transporter lets Na+ or H+ move down its gradient and couples this to the uphill movement of another molecule or ion.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Primary active transport uses energy directly from ATP made in respiration.",
+   "Secondary active transport uses the energy of an electrochemical gradient of ions.",
+   "Example of primary: the sodium-potassium pump moves sodium ions out of the cell and potassium ions into it against their gradients.",
+   "Example of secondary: a transporter lets Na+ or H+ move down its gradient and couples this to the uphill movement of another molecule or ion."
+  ],
+  "pages": [
+   18
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.18",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-013",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Prokaryotic and eukaryotic cells",
+  "slo_id": "B-11-D-11",
+  "slo": "Differentiate between prokaryotic and eukaryotic cells with diagrams.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Differentiate between a bacterial cell and an animal cell with respect to genetic material, ribosomes, cell wall and membrane-bound organelles.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Genetic material: in the bacterial cell the DNA lies in the cytoplasm without a nuclear membrane; in the animal cell it is inside a true nucleus.",
+      "marks": 1
+     },
+     {
+      "text": "Ribosomes: the bacterial cell has 70S ribosomes; the animal cell has 80S ribosomes in its cytoplasm.",
+      "marks": 1
+     },
+     {
+      "text": "Cell wall: the bacterial cell has a wall of peptidoglycan; the animal cell has no cell wall.",
+      "marks": 1
+     },
+     {
+      "text": "Membrane-bound organelles: they are absent in the bacterial cell; the animal cell has mitochondria, Golgi complex, ER and others.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Genetic material: in the bacterial cell the DNA lies in the cytoplasm without a nuclear membrane; in the animal cell it is inside a true nucleus.",
+   "Ribosomes: the bacterial cell has 70S ribosomes; the animal cell has 80S ribosomes in its cytoplasm.",
+   "Cell wall: the bacterial cell has a wall of peptidoglycan; the animal cell has no cell wall.",
+   "Membrane-bound organelles: they are absent in the bacterial cell; the animal cell has mitochondria, Golgi complex, ER and others."
+  ],
+  "pages": [
+   11,
+   29,
+   30
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.11, 29, 30",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-014",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Structure of a phospholipid",
+  "slo_id": "B-11-D-14",
+  "slo": "Write the chemical structure of a single phospholipid (Glycerol as a three carbon molecule, phosphate group, one unsaturated fatty acid tail and one saturated fatty acid tail).",
+  "level": "Understanding",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Draw a labelled diagram of a single phospholipid molecule and show which part of it faces water in a membrane.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A glycerol of three carbon atoms is drawn as the backbone.",
+      "marks": 1
+     },
+     {
+      "text": "A phosphate group is attached to the third carbon of glycerol.",
+      "marks": 1
+     },
+     {
+      "text": "Two fatty acid tails are attached to the first and second carbons, one straight (saturated) and one bent (unsaturated).",
+      "marks": 1
+     },
+     {
+      "text": "The phosphate head is labelled hydrophilic and faces water, and the tails are labelled hydrophobic and face inwards.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A glycerol of three carbon atoms is drawn as the backbone.",
+   "A phosphate group is attached to the third carbon of glycerol.",
+   "Two fatty acid tails are attached to the first and second carbons, one straight (saturated) and one bent (unsaturated).",
+   "The phosphate head is labelled hydrophilic and faces water, and the tails are labelled hydrophobic and face inwards."
+  ],
+  "pages": [
+   69,
+   13
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.69, 13",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH01-015",
+  "chapter": 1,
+  "chapter_title": "Cells and Sub-Cellular Organelles",
+  "topic": "Endocytosis and exocytosis",
+  "slo_id": "B-11-D-15",
+  "slo": "Describe endocytosis and exocytosis with diagrams.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A white blood cell takes in a bacterium, while a sweat gland cell releases its secretion. Name the process in each case and describe how the plasma membrane takes part in each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The white blood cell shows endocytosis (phagocytosis).",
+      "marks": 1
+     },
+     {
+      "text": "The sweat gland cell shows exocytosis.",
+      "marks": 1
+     },
+     {
+      "text": "In endocytosis the membrane folds inwards around the bacterium and pinches off to form a vesicle (food vacuole) inside the cell.",
+      "marks": 1
+     },
+     {
+      "text": "In exocytosis a vesicle moves to the plasma membrane, fuses with it and opens to release its contents outside.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The white blood cell shows endocytosis (phagocytosis).",
+   "The sweat gland cell shows exocytosis.",
+   "In endocytosis the membrane folds inwards around the bacterium and pinches off to form a vesicle (food vacuole) inside the cell.",
+   "In exocytosis a vesicle moves to the plasma membrane, fuses with it and opens to release its contents outside."
+  ],
+  "pages": [
+   32,
+   33
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.32, 33",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

@@ -1,0 +1,1573 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH02-001",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Biochemistry and molecular biology",
+  "slo_id": "B-11-C-01",
+  "slo": "Define biochemistry/molecular biology",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define biochemistry and state any two ways in which its knowledge is useful to a biologist.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Biochemistry is the study of the composition and structure of chemical compounds found in living organisms.",
+      "marks": 1
+     },
+     {
+      "text": "It also studies the chemical processes that take place within living organisms.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "It helps to explore cell biology and anatomy, because cells, tissues and organs have a specific biochemical organization.",
+      "marks": 1
+     },
+     {
+      "text": "It is essential for physiology, because processes such as muscle contraction are explained in biochemical terms.",
+      "marks": 1
+     },
+     {
+      "text": "It helps to discuss the origin of life, evolution and variation biochemically.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Biochemistry is the study of the composition and structure of chemical compounds found in living organisms.",
+   "It also studies the chemical processes that take place within living organisms.",
+   "It helps to explore cell biology and anatomy, because cells, tissues and organs have a specific biochemical organization.",
+   "It is essential for physiology, because processes such as muscle contraction are explained in biochemical terms."
+  ],
+  "pages": [
+   44
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.44",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-002",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Fundamental biological molecules",
+  "slo_id": "B-11-C-03",
+  "slo": "Distinguish carbohydrates, proteins, lipids and nucleic acids as the four fundamental kinds of biological molecules.",
+  "level": "Understanding",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Results of tests on four pure biological molecules are given below. Identify each molecule as carbohydrate, protein, lipid or nucleic acid, with a reason.",
+  "table": [
+   [
+    "Molecule",
+    "Finding"
+   ],
+   [
+    "W",
+    "Made of amino acids"
+   ],
+   [
+    "X",
+    "Insoluble in water but soluble in ether"
+   ],
+   [
+    "Y",
+    "Contains pentose sugar, phosphate and nitrogenous bases"
+   ],
+   [
+    "Z",
+    "Gives glucose on complete hydrolysis"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "W is a protein, because proteins are polymers of amino acids.",
+      "marks": 1
+     },
+     {
+      "text": "X is a lipid, because lipids are hydrophobic and dissolve in organic solvents.",
+      "marks": 1
+     },
+     {
+      "text": "Y is a nucleic acid, because its units are nucleotides made of a pentose sugar, a phosphate and a base.",
+      "marks": 1
+     },
+     {
+      "text": "Z is a carbohydrate, because polysaccharides such as starch are built of glucose units.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "W is a protein, because proteins are polymers of amino acids.",
+   "X is a lipid, because lipids are hydrophobic and dissolve in organic solvents.",
+   "Y is a nucleic acid, because its units are nucleotides made of a pentose sugar, a phosphate and a base.",
+   "Z is a carbohydrate, because polysaccharides such as starch are built of glucose units."
+  ],
+  "pages": [
+   59,
+   61,
+   66,
+   71
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.59, 61, 66, 71",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-003",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Properties of water",
+  "slo_id": "B-11-C-05",
+  "slo": "State the properties of water (high polarity, hydrogen bonding, high specific heat, high heat of vaporization, cohesion, hydrophobic exclusion, ionization and lower density",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Desert animals lose heat by sweating, and the temperature of a lake changes little between day and night. Name the property of water involved in each case and explain how it works.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Sweating depends on the high heat of vaporization of water.",
+      "marks": 1
+     },
+     {
+      "text": "Much body heat is used to change a small amount of sweat into vapour, so the body cools with little loss of water.",
+      "marks": 1
+     },
+     {
+      "text": "The steady lake temperature depends on the high specific heat capacity of water.",
+      "marks": 1
+     },
+     {
+      "text": "Much of the heat absorbed is used in breaking hydrogen bonds, so the temperature rises very little.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sweating depends on the high heat of vaporization of water.",
+   "Much body heat is used to change a small amount of sweat into vapour, so the body cools with little loss of water.",
+   "The steady lake temperature depends on the high specific heat capacity of water.",
+   "Much of the heat absorbed is used in breaking hydrogen bonds, so the temperature rises very little."
+  ],
+  "pages": [
+   50
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.50",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-004",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Lower density of ice and hydrophobic exclusion",
+  "slo_id": "B-11-C-05",
+  "slo": "State the properties of water (high polarity, hydrogen bonding, high specific heat, high heat of vaporization, cohesion, hydrophobic exclusion, ionization and lower density",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Fish survive in a lake whose surface has frozen. Explain this by the arrangement of water molecules in ice. Also explain why oil drops shaken in water soon join into one large drop.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In ice, water molecules form the maximum number of hydrogen bonds and are held apart in a lattice, so ice is less dense than water and floats.",
+      "marks": 1
+     },
+     {
+      "text": "The floating ice insulates the water below, which stays liquid, so organisms can live under it.",
+      "marks": 1
+     },
+     {
+      "text": "Oil is non-polar (hydrophobic) and cannot form hydrogen bonds with water.",
+      "marks": 1
+     },
+     {
+      "text": "By hydrophobic exclusion the drops join to reduce their contact area with water.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In ice, water molecules form the maximum number of hydrogen bonds and are held apart in a lattice, so ice is less dense than water and floats.",
+   "The floating ice insulates the water below, which stays liquid, so organisms can live under it.",
+   "Oil is non-polar (hydrophobic) and cannot form hydrogen bonds with water.",
+   "By hydrophobic exclusion the drops join to reduce their contact area with water."
+  ],
+  "pages": [
+   51
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.51",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-005",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Classification of carbohydrates",
+  "slo_id": "B-11-C-06",
+  "slo": "Define carbohydrates and classify them.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What are carbohydrates? On what basis are they divided into three main classes? Name the classes with one example each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Carbohydrates are compounds of carbon, hydrogen and oxygen; they are polyhydroxy aldehydes or ketones, or substances that give these on hydrolysis.",
+      "marks": 1
+     },
+     {
+      "text": "They are classified on the basis of the number of sugar (saccharide) units they give on hydrolysis.",
+      "marks": 1
+     },
+     {
+      "text": "Monosaccharides are single units, e.g. glucose.",
+      "marks": 0.5
+     },
+     {
+      "text": "Oligosaccharides give 2 to 10 units, e.g. sucrose.",
+      "marks": 0.5
+     },
+     {
+      "text": "Polysaccharides give more than ten units, e.g. starch.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Carbohydrates are compounds of carbon, hydrogen and oxygen; they are polyhydroxy aldehydes or ketones, or substances that give these on hydrolysis.",
+   "They are classified on the basis of the number of sugar (saccharide) units they give on hydrolysis.",
+   "Monosaccharides are single units, e.g. glucose.",
+   "Oligosaccharides give 2 to 10 units, e.g. sucrose.",
+   "Polysaccharides give more than ten units, e.g. starch."
+  ],
+  "pages": [
+   51,
+   52
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.51, 52",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-006",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Monosaccharides",
+  "slo_id": "B-11-C-07",
+  "slo": "Compare and contrast the properties and roles of monosaccharides and write their formula",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Construct a table to compare glucose and ribose on the basis of number of carbon atoms, molecular formula, functional group and one biological role.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Number of carbon atoms: glucose is a hexose with six; ribose is a pentose with five.",
+      "marks": 1
+     },
+     {
+      "text": "Molecular formula: glucose is C6H12O6; ribose is C5H10O5.",
+      "marks": 1
+     },
+     {
+      "text": "Functional group: both are aldoses, because each has an aldehyde group.",
+      "marks": 1
+     },
+     {
+      "text": "Role: glucose is the main respiratory fuel and the unit of starch, glycogen and cellulose; ribose is part of RNA, ATP and other nucleotides.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Number of carbon atoms: glucose is a hexose with six; ribose is a pentose with five.",
+   "Molecular formula: glucose is C6H12O6; ribose is C5H10O5.",
+   "Functional group: both are aldoses, because each has an aldehyde group.",
+   "Role: glucose is the main respiratory fuel and the unit of starch, glycogen and cellulose; ribose is part of RNA, ATP and other nucleotides."
+  ],
+  "pages": [
+   52,
+   53,
+   55
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.52, 53, 55",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-007",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Disaccharides",
+  "slo_id": "B-11-C-09",
+  "slo": "Distinguish the properties and roles of disaccharides",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Plants move their food as sucrose and not as glucose. Give two properties of sucrose that suit it for transport. Then name the disaccharide found in germinating seeds and state its role there.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Sucrose is very soluble, so it can be moved efficiently in high concentration.",
+      "marks": 1
+     },
+     {
+      "text": "Sucrose is relatively unreactive chemically, so it is not used up on the way.",
+      "marks": 1
+     },
+     {
+      "text": "Sucrose is a non-reducing sugar, so it does not react with other substances during transport.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "The disaccharide in germinating seeds is maltose.",
+      "marks": 1
+     },
+     {
+      "text": "Maltose is formed by the breakdown of starch and acts as an energy source for the growing seedling.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sucrose is very soluble, so it can be moved efficiently in high concentration.",
+   "Sucrose is relatively unreactive chemically, so it is not used up on the way.",
+   "The disaccharide in germinating seeds is maltose.",
+   "Maltose is formed by the breakdown of starch and acts as an energy source for the growing seedling."
+  ],
+  "pages": [
+   56,
+   57
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.56, 57",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-008",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Glycosidic bonds",
+  "slo_id": "B-11-C-10",
+  "slo": "Describe glycosidic bonds in disaccharides.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How is a glycosidic bond formed? Compare the glycosidic linkages of maltose and lactose with respect to the sugars joined and the type of linkage.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It forms by condensation, when the hydroxyl group of one ring sugar reacts with the hydrogen of a hydroxyl group of another.",
+      "marks": 1
+     },
+     {
+      "text": "One water molecule is released and the two sugars are held by a covalent bond.",
+      "marks": 1
+     },
+     {
+      "text": "Maltose has two alpha-glucose units joined by an alpha-1,4 linkage.",
+      "marks": 1
+     },
+     {
+      "text": "Lactose has beta-galactose and beta-glucose joined by a beta-1,4 linkage.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It forms by condensation, when the hydroxyl group of one ring sugar reacts with the hydrogen of a hydroxyl group of another.",
+   "One water molecule is released and the two sugars are held by a covalent bond.",
+   "Maltose has two alpha-glucose units joined by an alpha-1,4 linkage.",
+   "Lactose has beta-galactose and beta-glucose joined by a beta-1,4 linkage."
+  ],
+  "pages": [
+   57,
+   58
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.57, 58",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-009",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Polysaccharides",
+  "slo_id": "B-11-C-11",
+  "slo": "Describe the structure properties and roles of polysaccharides starch, glycogen, cellulose and chitin.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two white powders are both polymers of glucose. Powder A turns blue with iodine solution and powder B gives no colour. Name the two powders. Explain why humans get energy from A but not from B.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Powder A is starch.",
+      "marks": 1
+     },
+     {
+      "text": "Powder B is cellulose.",
+      "marks": 1
+     },
+     {
+      "text": "Starch has alpha-glucose units joined by alpha linkages, which amylase and maltase of the human gut break into glucose.",
+      "marks": 1
+     },
+     {
+      "text": "Cellulose has beta-1,4 linkages, and humans have no cellulase to break them, so it passes out as roughage.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Powder A is starch.",
+   "Powder B is cellulose.",
+   "Starch has alpha-glucose units joined by alpha linkages, which amylase and maltase of the human gut break into glucose.",
+   "Cellulose has beta-1,4 linkages, and humans have no cellulase to break them, so it passes out as roughage."
+  ],
+  "pages": [
+   59,
+   60
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.59, 60",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-010",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Glycogen and chitin",
+  "slo_id": "B-11-C-11",
+  "slo": "Describe the structure properties and roles of polysaccharides starch, glycogen, cellulose and chitin.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Differentiate between glycogen and chitin with respect to monomer, type of linkage, branching and role in organisms.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Monomer: glycogen is made of alpha-glucose; chitin is made of N-acetyl glucosamine, a modified glucose.",
+      "marks": 1
+     },
+     {
+      "text": "Linkage: glycogen has alpha-1,4 linkages with alpha-1,6 at the branches; chitin has beta-1,4 linkages.",
+      "marks": 1
+     },
+     {
+      "text": "Branching: glycogen is highly branched; chitin is un-branched.",
+      "marks": 1
+     },
+     {
+      "text": "Role: glycogen is the storage carbohydrate of animals; chitin is structural, in fungal cell walls and arthropod exoskeletons.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Monomer: glycogen is made of alpha-glucose; chitin is made of N-acetyl glucosamine, a modified glucose.",
+   "Linkage: glycogen has alpha-1,4 linkages with alpha-1,6 at the branches; chitin has beta-1,4 linkages.",
+   "Branching: glycogen is highly branched; chitin is un-branched.",
+   "Role: glycogen is the storage carbohydrate of animals; chitin is structural, in fungal cell walls and arthropod exoskeletons."
+  ],
+  "pages": [
+   59,
+   60
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.59, 60",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-011",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Amino acids",
+  "slo_id": "B-11-C-12",
+  "slo": "Define protein, amino acid and recognized essential amino acid and structural formula of amino acid.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the general structural formula of an amino acid and name the part that makes one amino acid different from another. What makes an amino acid essential? Give two examples.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The formula shows a central alpha carbon bonded to an amino group (-NH2), a carboxyl group (-COOH), a hydrogen atom and an R group.",
+      "marks": 1
+     },
+     {
+      "text": "The R group is different in each of the 20 amino acids and gives each its chemical properties.",
+      "marks": 1
+     },
+     {
+      "text": "An essential amino acid cannot be made by the human body and must be taken in the diet.",
+      "marks": 1
+     },
+     {
+      "text": "First example, e.g. lysine (or leucine, isoleucine, valine).",
+      "marks": 0.5
+     },
+     {
+      "text": "Second example, e.g. tryptophan (or histidine, methionine, phenylalanine, threonine).",
+      "marks": 0.5
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The formula shows a central alpha carbon bonded to an amino group (-NH2), a carboxyl group (-COOH), a hydrogen atom and an R group.",
+   "The R group is different in each of the 20 amino acids and gives each its chemical properties.",
+   "An essential amino acid cannot be made by the human body and must be taken in the diet.",
+   "First example, e.g. lysine (or leucine, isoleucine, valine).",
+   "Second example, e.g. tryptophan (or histidine, methionine, phenylalanine, threonine)."
+  ],
+  "pages": [
+   61,
+   62
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.61, 62",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-012",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Peptide linkage",
+  "slo_id": "B-11-C-13",
+  "slo": "Outline the synthesis and breakage of peptide linkages.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Glycine and alanine join to form a dipeptide. Outline how the bond between them is formed. How many water molecules are used to break a chain of 50 amino acids completely into single amino acids? Give a reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The -OH from the carboxyl group of glycine and an -H from the amino group of alanine are removed as water.",
+      "marks": 1
+     },
+     {
+      "text": "A peptide bond forms between the carbon of the carboxyl group and the nitrogen of the amino group (C-N).",
+      "marks": 1
+     },
+     {
+      "text": "49 water molecules are used.",
+      "marks": 1
+     },
+     {
+      "text": "A chain of 50 amino acids has 49 peptide bonds, and hydrolysis of each bond uses one water molecule.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The -OH from the carboxyl group of glycine and an -H from the amino group of alanine are removed as water.",
+   "A peptide bond forms between the carbon of the carboxyl group and the nitrogen of the amino group (C-N).",
+   "49 water molecules are used.",
+   "A chain of 50 amino acids has 49 peptide bonds, and hydrolysis of each bond uses one water molecule."
+  ],
+  "pages": [
+   62
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.62",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-013",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Amino acid sequence",
+  "slo_id": "B-11-C-14",
+  "slo": "Justify the significance of the sequence of amino acids through the example of sickle cell haemoglobin.",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In sickle cell haemoglobin only one amino acid out of 146 in the beta chain is changed. State the change and its cause. Justify how this small change harms the whole body.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Glutamic acid at position six of the beta chain is replaced by valine.",
+      "marks": 1
+     },
+     {
+      "text": "It is caused by a point mutation in which one nucleotide of the beta-globin gene is replaced.",
+      "marks": 1
+     },
+     {
+      "text": "The changed sequence makes abnormal haemoglobin, and the red blood cells become sickle shaped, stiff and sticky.",
+      "marks": 1
+     },
+     {
+      "text": "These cells block blood flow in the vessels, which causes pain and damage to organs.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Glutamic acid at position six of the beta chain is replaced by valine.",
+   "It is caused by a point mutation in which one nucleotide of the beta-globin gene is replaced.",
+   "The changed sequence makes abnormal haemoglobin, and the red blood cells become sickle shaped, stiff and sticky.",
+   "These cells block blood flow in the vessels, which causes pain and damage to organs."
+  ],
+  "pages": [
+   64
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.64",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-014",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Globular and fibrous proteins",
+  "slo_id": "B-11-C-15",
+  "slo": "Classify proteins as globular and fibrous proteins.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Protein M is soluble in water and can be crystallized. Protein N is insoluble, elastic and thread-like. Classify each protein with one example. State the level of structure in which each one works.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "M is a globular protein, e.g. enzymes, antibodies or protein hormones.",
+      "marks": 1
+     },
+     {
+      "text": "N is a fibrous protein, e.g. keratin, collagen, actin or myosin.",
+      "marks": 1
+     },
+     {
+      "text": "M works in its tertiary or quaternary structure.",
+      "marks": 1
+     },
+     {
+      "text": "N works in its secondary structure.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "M is a globular protein, e.g. enzymes, antibodies or protein hormones.",
+   "N is a fibrous protein, e.g. keratin, collagen, actin or myosin.",
+   "M works in its tertiary or quaternary structure.",
+   "N works in its secondary structure."
+  ],
+  "pages": [
+   64
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.64",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-015",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Structural and functional proteins",
+  "slo_id": "B-11-C-16",
+  "slo": "List the roles of structural proteins and functional proteins with 3 examples",
+  "level": "Knowledge",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name two structural and two functional proteins of the human body and state the role of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Collagen (structural) forms the matrix of bone and cartilage and is part of ligaments and tendons.",
+      "marks": 1
+     },
+     {
+      "text": "Elastin (structural) supports connective tissues such as tendons and ligaments.",
+      "marks": 1
+     },
+     {
+      "text": "Keratin (structural) strengthens hair, nails and other protective coverings.",
+      "marks": 1
+     },
+     {
+      "text": "Histone (structural) arranges DNA into chromosomes.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Haemoglobin (functional) transports oxygen in the blood.",
+      "marks": 1
+     },
+     {
+      "text": "Antibodies (functional) give immunity against antigens.",
+      "marks": 1
+     },
+     {
+      "text": "Enzymes (functional) speed up the reactions of metabolism.",
+      "marks": 1
+     },
+     {
+      "text": "Fibrinogen (functional) takes part in blood clotting.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Collagen (structural) forms the matrix of bone and cartilage and is part of ligaments and tendons.",
+   "Elastin (structural) supports connective tissues such as tendons and ligaments.",
+   "Haemoglobin (functional) transports oxygen in the blood.",
+   "Antibodies (functional) give immunity against antigens."
+  ],
+  "pages": [
+   65
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.65",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-016",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Lipids",
+  "slo_id": "B-11-C-17",
+  "slo": "Define lipids",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "1+3",
+  "question": "Define lipids. Why does one gram of lipid give about twice as much energy as one gram of carbohydrate? State any two roles of lipids in the body.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Lipids are a heterogeneous group of organic compounds that are insoluble in water but soluble in organic solvents such as ether, acetone and alcohol.",
+      "marks": 1
+     },
+     {
+      "text": "They have a higher content of carbon and hydrogen and relatively less oxygen than carbohydrates, so they release more energy on oxidation.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "They are components of cell membranes (phospholipids and cholesterol).",
+      "marks": 1
+     },
+     {
+      "text": "They act as energy stores (triglycerides).",
+      "marks": 1
+     },
+     {
+      "text": "They give insulation, protection and waterproofing.",
+      "marks": 1
+     },
+     {
+      "text": "Some act as hormones (steroid hormones).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Lipids are a heterogeneous group of organic compounds that are insoluble in water but soluble in organic solvents such as ether, acetone and alcohol.",
+   "They have a higher content of carbon and hydrogen and relatively less oxygen than carbohydrates, so they release more energy on oxidation.",
+   "They are components of cell membranes (phospholipids and cholesterol).",
+   "They act as energy stores (triglycerides)."
+  ],
+  "pages": [
+   66
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.66",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-017",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Phospholipids and waxes",
+  "slo_id": "B-11-C-18",
+  "slo": "Describe the properties and roles of acylglycerols, phospholipids, terpenes and waxes.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Phospholipids are called amphipathic molecules. Explain this term and relate it to their place in the cell membrane. State why waxes, unlike phospholipids, are suited to cover leaf surfaces.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Amphipathic means that the molecule has both a polar (hydrophilic) end and a non-polar (hydrophobic) end.",
+      "marks": 1
+     },
+     {
+      "text": "In water the hydrophilic heads face outwards and the hydrophobic tails face each other, which forms the lipid bilayer of the membrane.",
+      "marks": 1
+     },
+     {
+      "text": "Waxes are highly hydrophobic throughout, so a layer of cutin or wax makes the leaf waterproof.",
+      "marks": 1
+     },
+     {
+      "text": "Waxes are chemically inert and resist atmospheric oxidation, so the covering lasts.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Amphipathic means that the molecule has both a polar (hydrophilic) end and a non-polar (hydrophobic) end.",
+   "In water the hydrophilic heads face outwards and the hydrophobic tails face each other, which forms the lipid bilayer of the membrane.",
+   "Waxes are highly hydrophobic throughout, so a layer of cutin or wax makes the leaf waterproof.",
+   "Waxes are chemically inert and resist atmospheric oxidation, so the covering lasts."
+  ],
+  "pages": [
+   66,
+   69
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.66, 69",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-018",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Acylglycerol structure",
+  "slo_id": "B-11-C-19",
+  "slo": "Illustrate the molecular structure (making and breaking) of an acylglycerol, a phospholipid and a terpene",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "One molecule of glycerol reacts with three molecules of fatty acid. Name the reaction, the main product and the number of water molecules released. Why is the product called a neutral lipid?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The reaction is esterification (a condensation reaction).",
+      "marks": 1
+     },
+     {
+      "text": "The product is a triacylglycerol (triglyceride), and three water molecules are released.",
+      "marks": 1
+     },
+     {
+      "text": "All three -OH groups of glycerol are now joined to fatty acids by ester bonds.",
+      "marks": 1
+     },
+     {
+      "text": "No charge-bearing -OH group is left, so the molecule is neutral.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The reaction is esterification (a condensation reaction).",
+   "The product is a triacylglycerol (triglyceride), and three water molecules are released.",
+   "All three -OH groups of glycerol are now joined to fatty acids by ester bonds.",
+   "No charge-bearing -OH group is left, so the molecule is neutral."
+  ],
+  "pages": [
+   67
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.67",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-019",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Saturated and unsaturated fatty acids",
+  "slo_id": "B-11-C-19",
+  "slo": "Illustrate the molecular structure (making and breaking) of an acylglycerol, a phospholipid and a terpene",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Butter is solid and olive oil is liquid at room temperature. Explain the difference through the type of fatty acids they contain, and name one fatty acid of each type.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Butter has mostly saturated fatty acids, whose carbon atoms carry the maximum number of hydrogen atoms.",
+      "marks": 1
+     },
+     {
+      "text": "Saturated fatty acids have a higher melting point, so the fat is solid, e.g. palmitic acid.",
+      "marks": 1
+     },
+     {
+      "text": "Olive oil has mostly unsaturated fatty acids, which have one or more double bonds between carbon atoms.",
+      "marks": 1
+     },
+     {
+      "text": "Unsaturated fatty acids have a lower melting point, so the oil is liquid, e.g. oleic acid.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Butter has mostly saturated fatty acids, whose carbon atoms carry the maximum number of hydrogen atoms.",
+   "Saturated fatty acids have a higher melting point, so the fat is solid, e.g. palmitic acid.",
+   "Olive oil has mostly unsaturated fatty acids, which have one or more double bonds between carbon atoms.",
+   "Unsaturated fatty acids have a lower melting point, so the oil is liquid, e.g. oleic acid."
+  ],
+  "pages": [
+   68
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.68",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-020",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Steroids and prostaglandins",
+  "slo_id": "B-11-C-20",
+  "slo": "Evaluate steroids and prostaglandins as important groups of lipids",
+  "level": "Application",
+  "task": "evaluate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Cholesterol is often thought to be only harmful. Argue against this view with two useful roles. How does aspirin reduce pain and fever?",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Cholesterol is a structural component of the cell membrane.",
+      "marks": 1
+     },
+     {
+      "text": "It is the precursor of bile acids, whose salts emulsify fats.",
+      "marks": 1
+     },
+     {
+      "text": "It is the precursor of steroid hormones such as testosterone, progesterone and estrogen.",
+      "marks": 1
+     },
+     {
+      "text": "It is the precursor of vitamin D, which regulates calcium metabolism.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Prostaglandins induce fever and inflammation and increase the sensation of pain.",
+      "marks": 1
+     },
+     {
+      "text": "Aspirin inhibits the synthesis of prostaglandins, so fever and pain are reduced.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Cholesterol is a structural component of the cell membrane.",
+   "It is the precursor of bile acids, whose salts emulsify fats.",
+   "Prostaglandins induce fever and inflammation and increase the sensation of pain.",
+   "Aspirin inhibits the synthesis of prostaglandins, so fever and pain are reduced."
+  ],
+  "pages": [
+   70
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.70",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-021",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Nucleotide structure",
+  "slo_id": "B-11-C-21",
+  "slo": "Describe nucleic acids and molecular structure of nucleotides.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Name the three components of a nucleotide and state how they are joined. How does a nucleoside differ from it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A nucleotide has a pentose sugar, a nitrogenous base and a phosphate group.",
+      "marks": 1
+     },
+     {
+      "text": "The base is attached to carbon 1 of the sugar and the phosphate to its carbon 5.",
+      "marks": 1
+     },
+     {
+      "text": "A nucleoside has only the pentose sugar and the nitrogenous base.",
+      "marks": 1
+     },
+     {
+      "text": "It has no phosphate, so adding phosphate changes a nucleoside into a nucleotide.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A nucleotide has a pentose sugar, a nitrogenous base and a phosphate group.",
+   "The base is attached to carbon 1 of the sugar and the phosphate to its carbon 5.",
+   "A nucleoside has only the pentose sugar and the nitrogenous base.",
+   "It has no phosphate, so adding phosphate changes a nucleoside into a nucleotide."
+  ],
+  "pages": [
+   71,
+   72
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.71, 72",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-022",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Nitrogenous bases",
+  "slo_id": "B-11-C-22",
+  "slo": "Distinguish among the nitrogenous bases found in the nucleotides of nucleic acids.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A sample of double-stranded DNA has 20% adenine. Work out the percentage of each of the other three bases. Classify the four bases as purines and pyrimidines.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Thymine is 20%, because adenine is always equal to thymine.",
+      "marks": 1
+     },
+     {
+      "text": "Guanine and cytosine are 30% each, because the remaining 60% is shared equally.",
+      "marks": 1
+     },
+     {
+      "text": "Adenine and guanine are purines, which have a double ring.",
+      "marks": 1
+     },
+     {
+      "text": "Cytosine and thymine are pyrimidines, which have a single ring.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Thymine is 20%, because adenine is always equal to thymine.",
+   "Guanine and cytosine are 30% each, because the remaining 60% is shared equally.",
+   "Adenine and guanine are purines, which have a double ring.",
+   "Cytosine and thymine are pyrimidines, which have a single ring."
+  ],
+  "pages": [
+   72,
+   75
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.72, 75",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-023",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Phosphodiester bond",
+  "slo_id": "B-11-C-24",
+  "slo": "Illustrate the formation of phosphodiester bond.",
+  "level": "Application",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Illustrate with a flow chart how two nucleotides are joined by a phosphodiester bond in a growing DNA strand.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The phosphate group on carbon 5 of the incoming nucleotide comes close to the -OH group on carbon 3 of the sugar at the end of the strand.",
+      "marks": 1
+     },
+     {
+      "text": "The bond between the first and second phosphate breaks and pyrophosphate is released.",
+      "marks": 1
+     },
+     {
+      "text": "The remaining phosphate forms an ester bond with carbon 3 of the previous sugar.",
+      "marks": 1
+     },
+     {
+      "text": "The same phosphate is now joined to two sugars (carbon 5 of one and carbon 3 of the other), which makes a phosphodiester bond.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The phosphate group on carbon 5 of the incoming nucleotide comes close to the -OH group on carbon 3 of the sugar at the end of the strand.",
+   "The bond between the first and second phosphate breaks and pyrophosphate is released.",
+   "The remaining phosphate forms an ester bond with carbon 3 of the previous sugar.",
+   "The same phosphate is now joined to two sugars (carbon 5 of one and carbon 3 of the other), which makes a phosphodiester bond."
+  ],
+  "pages": [
+   73,
+   74
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.73, 74",
+  "confidence": "medium",
+  "confidence_note": "The order of steps follows the book's description on pages 73 and 74; the diagram there is the clearest source.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-024",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Watson and Crick model",
+  "slo_id": "B-11-C-25",
+  "slo": "Explain the double helical structure of DNA as proposed by Watson and Crick.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A piece of DNA is 34 nm long. Calculate the number of turns and the number of base pairs in it. State any two other features of the Watson and Crick model.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Each turn is 3.4 nm long, so the piece has 34 / 3.4 = 10 turns.",
+      "marks": 1
+     },
+     {
+      "text": "Each turn has 10 base pairs, so it has 100 base pairs.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "DNA has two polynucleotide chains coiled into a double helix of constant width 2 nm.",
+      "marks": 1
+     },
+     {
+      "text": "The two chains are antiparallel, one running 5' to 3' and the other 3' to 5'.",
+      "marks": 1
+     },
+     {
+      "text": "Adenine pairs with thymine by two hydrogen bonds and guanine with cytosine by three.",
+      "marks": 1
+     },
+     {
+      "text": "The two chains are complementary to each other.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Each turn is 3.4 nm long, so the piece has 34 / 3.4 = 10 turns.",
+   "Each turn has 10 base pairs, so it has 100 base pairs.",
+   "DNA has two polynucleotide chains coiled into a double helix of constant width 2 nm.",
+   "The two chains are antiparallel, one running 5' to 3' and the other 3' to 5'."
+  ],
+  "pages": [
+   75,
+   76
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.75, 76",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-025",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Structure of RNA",
+  "slo_id": "B-11-C-26",
+  "slo": "Explain the general structure of RNA.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "How does the general structure of RNA differ from that of DNA? Explain how a part of an RNA molecule can still become double stranded.",
+  "table": [],
+  "marking": [
+   {
+    "need": 3,
+    "any": false,
+    "points": [
+     {
+      "text": "RNA is generally single stranded, while DNA is a double helix.",
+      "marks": 1
+     },
+     {
+      "text": "RNA has ribose sugar, while DNA has deoxyribose.",
+      "marks": 1
+     },
+     {
+      "text": "RNA has uracil in place of the thymine of DNA.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 1,
+    "any": false,
+    "points": [
+     {
+      "text": "Complementary regions of the same RNA strand pair with each other, so it folds back and shows a secondary double-stranded structure, as in tRNA.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "RNA is generally single stranded, while DNA is a double helix.",
+   "RNA has ribose sugar, while DNA has deoxyribose.",
+   "RNA has uracil in place of the thymine of DNA.",
+   "Complementary regions of the same RNA strand pair with each other, so it folds back and shows a secondary double-stranded structure, as in tRNA."
+  ],
+  "pages": [
+   71,
+   72,
+   76
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.71, 72, 76",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-026",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Types of RNA",
+  "slo_id": "B-11-C-27",
+  "slo": "Distinguish in terms of functions and roles, the three types of RNA",
+  "level": "Application",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Three RNA molecules from a cell are described below. Name each type and state its role. Which one would you expect in the largest amount?",
+  "table": [
+   [
+    "RNA",
+    "Description"
+   ],
+   [
+    "1",
+    "About 80 nucleotides long, cloverleaf shape, CCA at the 3' end"
+   ],
+   [
+    "2",
+    "Length depends on the size of the gene, carries codons"
+   ],
+   [
+    "3",
+    "Found with proteins in two subunits"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "RNA 1 is transfer RNA; it brings a specific amino acid to the ribosome.",
+      "marks": 1
+     },
+     {
+      "text": "RNA 2 is messenger RNA; it carries the genetic message from DNA to the ribosome.",
+      "marks": 1
+     },
+     {
+      "text": "RNA 3 is ribosomal RNA; it forms part of the ribosome, the platform for protein synthesis.",
+      "marks": 1
+     },
+     {
+      "text": "Ribosomal RNA is present in the largest amount, about 80% of the total RNA.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "RNA 1 is transfer RNA; it brings a specific amino acid to the ribosome.",
+   "RNA 2 is messenger RNA; it carries the genetic message from DNA to the ribosome.",
+   "RNA 3 is ribosomal RNA; it forms part of the ribosome, the platform for protein synthesis.",
+   "Ribosomal RNA is present in the largest amount, about 80% of the total RNA."
+  ],
+  "pages": [
+   76,
+   77
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.76, 77",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH02-027",
+  "chapter": 2,
+  "chapter_title": "Molecular Biology",
+  "topic": "Conjugated molecules",
+  "slo_id": "B-11-C-29",
+  "slo": "Define conjugated molecules and describe the roles of common conjugated molecules i.e. glycolipids, glycoproteins, lipoproteins and nucleoproteins.",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "1+3",
+  "question": "What are conjugated molecules? Describe any three of them with their composition and one role or location each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 1,
+    "any": false,
+    "points": [
+     {
+      "text": "Conjugated molecules are formed when molecules of one kind are joined with molecules of another kind.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 3,
+    "any": true,
+    "points": [
+     {
+      "text": "Glycolipids are lipids with one or more simple sugars; they occur in the white matter of the brain and the myelin sheath.",
+      "marks": 1
+     },
+     {
+      "text": "Glycoproteins are proteins attached to carbohydrates; they act as hormones, receptors, transport proteins and blood group antigens.",
+      "marks": 1
+     },
+     {
+      "text": "Lipoproteins are proteins combined with phospholipids; they occur in milk, blood, egg yolk and membranes.",
+      "marks": 1
+     },
+     {
+      "text": "Nucleoproteins are simple basic proteins with nucleic acid; they occur in chromosomes and ribosomes.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Conjugated molecules are formed when molecules of one kind are joined with molecules of another kind.",
+   "Glycolipids are lipids with one or more simple sugars; they occur in the white matter of the brain and the myelin sheath.",
+   "Glycoproteins are proteins attached to carbohydrates; they act as hormones, receptors, transport proteins and blood group antigens.",
+   "Lipoproteins are proteins combined with phospholipids; they occur in milk, blood, egg yolk and membranes."
+  ],
+  "pages": [
+   78
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.78",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

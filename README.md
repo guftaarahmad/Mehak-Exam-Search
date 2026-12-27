@@ -4,7 +4,7 @@ Pick a subject (Biology, Chemistry or Physics), type a topic and see every FBISE
 
 Live site: https://guftaarahmad.github.io/Mehak-Exam-Search/
 
-- `index.html`: home page with a subject menu and three main buttons: Past paper Questions by Topic, MCQ test from Past papers and Advanced MCQ Practice Test. Old links with `?q=` are forwarded to the search page.
+- `index.html`: home page with a subject menu and four main buttons: Past paper Questions by Topic, MCQ test from Past papers, Advanced MCQ Practice Test and Advanced Short Question Test. Old links with `?q=` are forwarded to the search page.
 - `search.html`, `app.js`: the topic search page (no build step). The subject menu switches data files; `?subject=chemistry` or `?subject=physics` opens that subject directly.
 - `style.css`: shared styles for all pages.
 - `data/questions.json`: all Biology questions, generated from per-paper files.
@@ -38,6 +38,15 @@ No HSSC-I exam was held in 2020 and no 2021 paper was found.
 - After submitting, each answer shows the book page/section and a one-line reason. Items marked `medium` confidence (unclear book wording, or the book differs from other references) carry a note, and the setup page can leave them out.
 - Source files: `practice-src/<subject>/chNN-*.json` (one per chapter). Rebuild the page data with `python3 tools/make_practice.py practice-src/<subject> data/practice-<subject>.json`.
 - The past paper search and MCQ test do not use these files.
+
+## Advanced Short Question Test (generated, not past papers)
+
+`short.html` + `short.js` (fourth button on the home page) is a self-marked test of **generated short questions**. Biology only so far. Each question carries 4 marks, as in Section B of the FBISE 2027 pattern (notification of 7 August 2026). The student writes an answer, opens the marking points and ticks the ones the answer has; the page adds up the marks and lists the points to revise.
+
+- 272 questions in 15 chapters, written from the NBF Grade 11 Biology book (1st edition 2024). They cover all 181 SLOs that FBISE examines in the written theory paper; formative and practical-only SLOs are left out.
+- The marking points together form the model answer. They are not an official FBISE marking scheme, and no question is copied from a past paper.
+- In the data, `groups` holds the marking points; `need` is the most marks a group can give, so "any 2" lists cannot give more than 2.
+- Source files: `short-src/biology/chNN-*.json`. Rebuild with `python3 tools/make_short.py short-src/biology data/short-biology.json assessment-framework/biology-slos.json`; it stops if marks do not add up to 4 or an SLO is not examined.
 
 ## Formative topics are not examined (Biology)
 

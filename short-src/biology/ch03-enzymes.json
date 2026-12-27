@@ -1,0 +1,930 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH03-001",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Active site",
+  "slo_id": "B-11-F-01",
+  "slo": "Identify the role and component parts of the active site of an enzyme.",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is the active site of an enzyme? What is it made of? Name its two component parts and state the role of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The active site is a specific, charge-bearing, three-dimensional cavity of the enzyme where the substrate attaches.",
+      "marks": 1
+     },
+     {
+      "text": "It is made of only 3 to 12 amino acids, which are brought together by the folding of the protein.",
+      "marks": 1
+     },
+     {
+      "text": "The binding site recognizes the proper substrate and binds it to form the enzyme-substrate complex.",
+      "marks": 1
+     },
+     {
+      "text": "The catalytic site carries out the catalysis and changes the substrate into product.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The active site is a specific, charge-bearing, three-dimensional cavity of the enzyme where the substrate attaches.",
+   "It is made of only 3 to 12 amino acids, which are brought together by the folding of the protein.",
+   "The binding site recognizes the proper substrate and binds it to form the enzyme-substrate complex.",
+   "The catalytic site carries out the catalysis and changes the substrate into product."
+  ],
+  "pages": [
+   84
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.84",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-002",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Active site",
+  "slo_id": "B-11-F-01",
+  "slo": "Identify the role and component parts of the active site of an enzyme.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An enzyme has 200 amino acids. Changing one of them stopped its activity completely, but changing another had no effect. Explain both results.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The first amino acid was part of the active site, where only a few amino acids act directly on the substrate.",
+      "marks": 1
+     },
+     {
+      "text": "Changing it altered the shape or charge of the binding or catalytic site, so the substrate could not bind or be changed into product.",
+      "marks": 1
+     },
+     {
+      "text": "The second amino acid was outside the active site, in the part that keeps up the globular shape of the enzyme.",
+      "marks": 1
+     },
+     {
+      "text": "Its change did not disturb the shape of the active site, so catalysis went on as before.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The first amino acid was part of the active site, where only a few amino acids act directly on the substrate.",
+   "Changing it altered the shape or charge of the binding or catalytic site, so the substrate could not bind or be changed into product.",
+   "The second amino acid was outside the active site, in the part that keeps up the globular shape of the enzyme.",
+   "Its change did not disturb the shape of the active site, so catalysis went on as before."
+  ],
+  "pages": [
+   84,
+   86,
+   89
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.84, 86, 89",
+  "confidence": "medium",
+  "confidence_note": "The numbers are our own example; the ideas are from the book's account of the active site.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-003",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Cofactors",
+  "slo_id": "B-11-F-02",
+  "slo": "Differentiate among the three types of cofactors i.e. in organic ions, prosthetic group and coenzymes, with examples.",
+  "level": "Understanding",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Classify each of the following cofactors by type, giving the reason: magnesium ion needed by hexokinase; NAD+ that leaves the enzyme after the reaction; iron porphyrin of cytochrome. What is the protein part left after removing a cofactor called?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Magnesium ion is an inorganic ion (activator), because it is a metal ion that activates the enzyme.",
+      "marks": 1
+     },
+     {
+      "text": "NAD+ is a coenzyme, because it is an organic, vitamin-derived molecule that is loosely attached and can separate.",
+      "marks": 1
+     },
+     {
+      "text": "Iron porphyrin is a prosthetic group, because it is permanently bound to the enzyme protein.",
+      "marks": 1
+     },
+     {
+      "text": "The protein part left without its cofactor is the apoenzyme, which is inactive.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Magnesium ion is an inorganic ion (activator), because it is a metal ion that activates the enzyme.",
+   "NAD+ is a coenzyme, because it is an organic, vitamin-derived molecule that is loosely attached and can separate.",
+   "Iron porphyrin is a prosthetic group, because it is permanently bound to the enzyme protein.",
+   "The protein part left without its cofactor is the apoenzyme, which is inactive."
+  ],
+  "pages": [
+   85
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.85",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-004",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Coenzymes and vitamins",
+  "slo_id": "B-11-F-02",
+  "slo": "Differentiate among the three types of cofactors i.e. in organic ions, prosthetic group and coenzymes, with examples.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Vitamins are needed only in very small amounts, yet their deficiency slows many reactions of metabolism. Explain both parts of this statement with reference to enzymes.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Many coenzymes are vitamins or are derived from vitamins, e.g. NAD+ and FAD.",
+      "marks": 1
+     },
+     {
+      "text": "Without the coenzyme the enzyme stays as an inactive apoenzyme, so reactions that depend on it slow down.",
+      "marks": 1
+     },
+     {
+      "text": "Coenzymes are not used up in the reaction and are released unchanged after it.",
+      "marks": 1
+     },
+     {
+      "text": "The same coenzyme molecule can work again and again, so only a small amount is needed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Many coenzymes are vitamins or are derived from vitamins, e.g. NAD+ and FAD.",
+   "Without the coenzyme the enzyme stays as an inactive apoenzyme, so reactions that depend on it slow down.",
+   "Coenzymes are not used up in the reaction and are released unchanged after it.",
+   "The same coenzyme molecule can work again and again, so only a small amount is needed."
+  ],
+  "pages": [
+   85
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.85",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-005",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Models of enzyme action",
+  "slo_id": "B-11-F-03",
+  "slo": "Explain the mechanism of enzyme action through the Induced Fit Model, including comparing it with Lock and Key Model.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Compare the lock and key model with the induced fit model on the basis of scientist, nature of the active site, change on binding of substrate and one example of enzyme.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Scientist: the lock and key model was given by Emil Fischer (1894); the induced fit model by Daniel Koshland (1959).",
+      "marks": 1
+     },
+     {
+      "text": "Active site: it is rigid in the lock and key model; it is flexible in the induced fit model.",
+      "marks": 1
+     },
+     {
+      "text": "On binding: the active site does not change in the lock and key model; in the induced fit model the substrate induces a change that moulds the site around it.",
+      "marks": 1
+     },
+     {
+      "text": "Example: sucrase or maltase for lock and key; hexokinase or carbonic anhydrase for induced fit.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Scientist: the lock and key model was given by Emil Fischer (1894); the induced fit model by Daniel Koshland (1959).",
+   "Active site: it is rigid in the lock and key model; it is flexible in the induced fit model.",
+   "On binding: the active site does not change in the lock and key model; in the induced fit model the substrate induces a change that moulds the site around it.",
+   "Example: sucrase or maltase for lock and key; hexokinase or carbonic anhydrase for induced fit."
+  ],
+  "pages": [
+   86,
+   87,
+   88
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.86, 87, 88",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-006",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Models of enzyme action",
+  "slo_id": "B-11-F-03",
+  "slo": "Explain the mechanism of enzyme action through the Induced Fit Model, including comparing it with Lock and Key Model.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Urease acts only on urea. Some other enzymes act on several related substrates. Which model of enzyme action suits each case? Give a reason for each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Urease is best explained by the lock and key model.",
+      "marks": 1
+     },
+     {
+      "text": "Its active site has a fixed shape that fits only one substrate, as a lock takes only one key.",
+      "marks": 1
+     },
+     {
+      "text": "Enzymes acting on related substrates are best explained by the induced fit model.",
+      "marks": 1
+     },
+     {
+      "text": "Their active site is flexible and can change its shape to fit substrates that are slightly different.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Urease is best explained by the lock and key model.",
+   "Its active site has a fixed shape that fits only one substrate, as a lock takes only one key.",
+   "Enzymes acting on related substrates are best explained by the induced fit model.",
+   "Their active site is flexible and can change its shape to fit substrates that are slightly different."
+  ],
+  "pages": [
+   86,
+   87,
+   88
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.86, 87, 88",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-007",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Enzyme catalysis",
+  "slo_id": "B-11-F-04",
+  "slo": "Explain enzyme catalysis with example of specific reactions",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Use the digestion of sucrose by sucrase to explain the steps of enzyme catalysis. Show the steps in the form of an equation or flow chart.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Sucrose binds at the active site of sucrase to form an enzyme-substrate (ES) complex.",
+      "marks": 1
+     },
+     {
+      "text": "The binding activates the catalytic site, which breaks the bond of sucrose and forms an enzyme-product (EP) complex.",
+      "marks": 1
+     },
+     {
+      "text": "Glucose and fructose are released, and sucrase is free and unchanged to act again.",
+      "marks": 1
+     },
+     {
+      "text": "Equation: E + S -> ES -> EP -> E + P, with sucrase as E, sucrose as S, and glucose and fructose as P.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sucrose binds at the active site of sucrase to form an enzyme-substrate (ES) complex.",
+   "The binding activates the catalytic site, which breaks the bond of sucrose and forms an enzyme-product (EP) complex.",
+   "Glucose and fructose are released, and sucrase is free and unchanged to act again.",
+   "Equation: E + S -> ES -> EP -> E + P, with sucrase as E, sucrose as S, and glucose and fructose as P."
+  ],
+  "pages": [
+   86,
+   94
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.86, 94",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-008",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Energy of activation",
+  "slo_id": "B-11-F-05",
+  "slo": "Define energy of activation and discuss through graph how an enzyme speeds up a reaction by lowering the energy of activation.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define energy of activation. Draw a graph of energy against progress of reaction to show the effect of an enzyme on it.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Energy of activation is the minimum energy needed to start (activate) a chemical reaction.",
+      "marks": 1
+     },
+     {
+      "text": "An enzyme lowers the energy of activation, so more substrate molecules can react and the reaction is faster.",
+      "marks": 1
+     },
+     {
+      "text": "Graph: axes are labelled, with energy on the y-axis and progress of reaction on the x-axis, and the curve without enzyme has the higher peak.",
+      "marks": 1
+     },
+     {
+      "text": "Graph: the curve with enzyme has a lower peak, but both start at the same energy of substrate and end at the same energy of product.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Energy of activation is the minimum energy needed to start (activate) a chemical reaction.",
+   "An enzyme lowers the energy of activation, so more substrate molecules can react and the reaction is faster.",
+   "Graph: axes are labelled, with energy on the y-axis and progress of reaction on the x-axis, and the curve without enzyme has the higher peak.",
+   "Graph: the curve with enzyme has a lower peak, but both start at the same energy of substrate and end at the same energy of product."
+  ],
+  "pages": [
+   88
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.88",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-009",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Temperature and enzymes",
+  "slo_id": "B-11-F-06",
+  "slo": "Explain the effect of temperature on the rate of enzyme action with example of human and thermophilic bacteria",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A human enzyme and an enzyme of a hot-spring bacterium are both kept at 70 degrees C. Predict the activity of each and give reasons.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The human enzyme loses its activity at 70 degrees C.",
+      "marks": 1
+     },
+     {
+      "text": "Its optimum is about 37 degrees C; at much higher temperature its bonds break and the globular shape is lost, which is denaturation.",
+      "marks": 1
+     },
+     {
+      "text": "The bacterial enzyme stays active and works at or near its maximum rate.",
+      "marks": 1
+     },
+     {
+      "text": "Thermophilic bacteria live in hot springs, so their enzymes are heat stable and have optimum temperatures of 70 degrees C or more.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The human enzyme loses its activity at 70 degrees C.",
+   "Its optimum is about 37 degrees C; at much higher temperature its bonds break and the globular shape is lost, which is denaturation.",
+   "The bacterial enzyme stays active and works at or near its maximum rate.",
+   "Thermophilic bacteria live in hot springs, so their enzymes are heat stable and have optimum temperatures of 70 degrees C or more."
+  ],
+  "pages": [
+   89
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.89",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-010",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Temperature and enzymes",
+  "slo_id": "B-11-F-06",
+  "slo": "Explain the effect of temperature on the rate of enzyme action with example of human and thermophilic bacteria",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Rate of reaction of a human enzyme at different temperatures is given. Explain the change from 17 to 27 degrees C and the change from 37 to 57 degrees C.",
+  "table": [
+   [
+    "Temperature (degrees C)",
+    "17",
+    "27",
+    "37",
+    "57"
+   ],
+   [
+    "Rate (units)",
+    "10",
+    "20",
+    "40",
+    "2"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "From 17 to 27 degrees C the rate doubles, as expected for a rise of 10 degrees.",
+      "marks": 1
+     },
+     {
+      "text": "Heat gives kinetic energy to enzyme and substrate molecules, so they collide more often and form more ES complexes.",
+      "marks": 1
+     },
+     {
+      "text": "From 37 to 57 degrees C the rate falls sharply because the temperature is above the optimum.",
+      "marks": 1
+     },
+     {
+      "text": "Heat breaks the weak bonds that hold the enzyme's shape, so the active site is lost (denaturation).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "From 17 to 27 degrees C the rate doubles, as expected for a rise of 10 degrees.",
+   "Heat gives kinetic energy to enzyme and substrate molecules, so they collide more often and form more ES complexes.",
+   "From 37 to 57 degrees C the rate falls sharply because the temperature is above the optimum.",
+   "Heat breaks the weak bonds that hold the enzyme's shape, so the active site is lost (denaturation)."
+  ],
+  "pages": [
+   89
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.89",
+  "confidence": "medium",
+  "confidence_note": "The values in the table are our own, made to follow the rule in the book that a rise of 10 degrees doubles the rate.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-011",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Enzyme inhibition",
+  "slo_id": "B-11-F-09",
+  "slo": "Describe enzymatic inhibition, its types and its significance with examples.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between reversible and irreversible inhibition of enzymes with one example each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Reversible: the inhibitor is held by weak bonds and its effect can be removed, e.g. by adding more substrate.",
+      "marks": 1
+     },
+     {
+      "text": "Irreversible: the inhibitor binds tightly by covalent bonds or destroys the enzyme, so activity is not recovered.",
+      "marks": 1
+     },
+     {
+      "text": "Example of reversible: malonate acting on succinate dehydrogenase (or sulphonamide drugs).",
+      "marks": 1
+     },
+     {
+      "text": "Example of irreversible: cyanide acting on cytochrome oxidase (or heavy metal ions such as mercury).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Reversible: the inhibitor is held by weak bonds and its effect can be removed, e.g. by adding more substrate.",
+   "Irreversible: the inhibitor binds tightly by covalent bonds or destroys the enzyme, so activity is not recovered.",
+   "Example of reversible: malonate acting on succinate dehydrogenase (or sulphonamide drugs).",
+   "Example of irreversible: cyanide acting on cytochrome oxidase (or heavy metal ions such as mercury)."
+  ],
+  "pages": [
+   90,
+   91,
+   92
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.90, 91, 92",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-012",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Significance of inhibition",
+  "slo_id": "B-11-F-09",
+  "slo": "Describe enzymatic inhibition, its types and its significance with examples.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Sulphonamide drugs kill bacteria without harming human cells. Explain how a competitive inhibitor can act as a medicine, and state two ideas about enzymes that competitive inhibitors support.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The drug resembles the normal substrate of a bacterial enzyme and occupies its active site.",
+      "marks": 1
+     },
+     {
+      "text": "The bacterial reaction stops, so the bacterium cannot grow, while human cells are unaffected because they do not have this enzyme.",
+      "marks": 1
+     },
+     {
+      "text": "They support the lock and key hypothesis, because only a molecule of similar shape fits the active site.",
+      "marks": 1
+     },
+     {
+      "text": "They show that substances similar to the substrate can bind but are not acted upon by the enzyme.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The drug resembles the normal substrate of a bacterial enzyme and occupies its active site.",
+   "The bacterial reaction stops, so the bacterium cannot grow, while human cells are unaffected because they do not have this enzyme.",
+   "They support the lock and key hypothesis, because only a molecule of similar shape fits the active site.",
+   "They show that substances similar to the substrate can bind but are not acted upon by the enzyme."
+  ],
+  "pages": [
+   90,
+   91
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.90, 91",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-013",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Competitive and non-competitive inhibitors",
+  "slo_id": "B-11-F-11",
+  "slo": "Categorize inhibitors into competitive and non-competitive inhibitors.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Inhibitor P loses its effect when much more substrate is added. Inhibitor Q reduces the rate however much substrate is added. Categorize P and Q and explain the difference in terms of where they bind.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "P is a competitive inhibitor.",
+      "marks": 1
+     },
+     {
+      "text": "P resembles the substrate and competes for the active site, so a high concentration of substrate displaces it.",
+      "marks": 1
+     },
+     {
+      "text": "Q is a non-competitive inhibitor.",
+      "marks": 1
+     },
+     {
+      "text": "Q binds at a site other than the active site and changes the shape of the enzyme, so extra substrate cannot remove its effect.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "P is a competitive inhibitor.",
+   "P resembles the substrate and competes for the active site, so a high concentration of substrate displaces it.",
+   "Q is a non-competitive inhibitor.",
+   "Q binds at a site other than the active site and changes the shape of the enzyme, so extra substrate cannot remove its effect."
+  ],
+  "pages": [
+   90,
+   91,
+   92
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.90, 91, 92",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-014",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Feedback inhibition",
+  "slo_id": "B-11-F-12",
+  "slo": "Explain feedback inhibition.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In bacteria, threonine is made from aspartate by five enzymes acting one after another. What happens to this pathway when threonine collects in the cell? Of what benefit is this to the cell?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Excess threonine binds to the first enzyme of the pathway at a site other than its active site (allosteric site).",
+      "marks": 1
+     },
+     {
+      "text": "The first enzyme becomes inactive, so the whole pathway stops; this is feedback inhibition.",
+      "marks": 1
+     },
+     {
+      "text": "The cell does not waste substrate and energy in making more product than it needs.",
+      "marks": 1
+     },
+     {
+      "text": "When threonine is used up it leaves the enzyme and the pathway starts again, so its level stays controlled.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Excess threonine binds to the first enzyme of the pathway at a site other than its active site (allosteric site).",
+   "The first enzyme becomes inactive, so the whole pathway stops; this is feedback inhibition.",
+   "The cell does not waste substrate and energy in making more product than it needs.",
+   "When threonine is used up it leaves the enzyme and the pathway starts again, so its level stays controlled."
+  ],
+  "pages": [
+   92
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.92",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-015",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Classes of enzymes",
+  "slo_id": "B-11-F-13",
+  "slo": "Classify enzymes on the basis of the reactions catalysed (oxido-reductases, transferases, hydrolases, isomerases, and ligases).",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Place the enzyme of each of the following reactions in its class, with a reason.",
+  "table": [
+   [
+    "Reaction"
+   ],
+   [
+    "1. Glucose + ATP -> glucose 6-phosphate + ADP"
+   ],
+   [
+    "2. Glucose 6-phosphate -> fructose 6-phosphate"
+   ],
+   [
+    "3. Protein + water -> peptides"
+   ],
+   [
+    "4. Joining of nucleotides to make DNA, using energy of ATP"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Reaction 1: transferase, because a phosphate group is transferred from ATP to glucose.",
+      "marks": 1
+     },
+     {
+      "text": "Reaction 2: isomerase, because one isomer is changed into another by rearrangement of atoms.",
+      "marks": 1
+     },
+     {
+      "text": "Reaction 3: hydrolase, because the bond is broken by adding water.",
+      "marks": 1
+     },
+     {
+      "text": "Reaction 4: ligase, because two molecules are joined with energy from ATP.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Reaction 1: transferase, because a phosphate group is transferred from ATP to glucose.",
+   "Reaction 2: isomerase, because one isomer is changed into another by rearrangement of atoms.",
+   "Reaction 3: hydrolase, because the bond is broken by adding water.",
+   "Reaction 4: ligase, because two molecules are joined with energy from ATP."
+  ],
+  "pages": [
+   93,
+   94
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.93, 94",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-016",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Classes of enzymes",
+  "slo_id": "B-11-F-13",
+  "slo": "Classify enzymes on the basis of the reactions catalysed (oxido-reductases, transferases, hydrolases, isomerases, and ligases).",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How do lyases differ from hydrolases, although both break bonds? What do oxidoreductases do? Give one example for each of the three classes.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Hydrolases break bonds by adding water, whereas lyases break bonds without water.",
+      "marks": 1
+     },
+     {
+      "text": "Oxidoreductases catalyse oxidation and reduction, that is, the transfer of electrons or hydrogen from one molecule to another.",
+      "marks": 1
+     },
+     {
+      "text": "Examples: pepsin is a hydrolase and histidine decarboxylase is a lyase.",
+      "marks": 1
+     },
+     {
+      "text": "Example: cytochrome oxidase is an oxidoreductase.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Hydrolases break bonds by adding water, whereas lyases break bonds without water.",
+   "Oxidoreductases catalyse oxidation and reduction, that is, the transfer of electrons or hydrogen from one molecule to another.",
+   "Examples: pepsin is a hydrolase and histidine decarboxylase is a lyase.",
+   "Example: cytochrome oxidase is an oxidoreductase."
+  ],
+  "pages": [
+   93
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.93",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH03-017",
+  "chapter": 3,
+  "chapter_title": "Enzymes",
+  "topic": "Enzymes and their substrates",
+  "slo_id": "B-11-F-14",
+  "slo": "Classify enzymes on the basis of the substrates they use (lipases, diastase, amylase, proteases etc.)",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A meal contains starch, milk sugar, meat protein and oil. Name the enzyme group and one enzyme that digests each item, and give the product formed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Starch: a carbohydrase, amylase, changes it into maltose.",
+      "marks": 1
+     },
+     {
+      "text": "Milk sugar (lactose): a carbohydrase, lactase, changes it into glucose and galactose.",
+      "marks": 1
+     },
+     {
+      "text": "Meat protein: a protease, pepsin or trypsin, changes it into smaller polypeptides or peptones.",
+      "marks": 1
+     },
+     {
+      "text": "Oil: a lipase, pancreatic lipase, changes it into fatty acids and glycerol.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Starch: a carbohydrase, amylase, changes it into maltose.",
+   "Milk sugar (lactose): a carbohydrase, lactase, changes it into glucose and galactose.",
+   "Meat protein: a protease, pepsin or trypsin, changes it into smaller polypeptides or peptones.",
+   "Oil: a lipase, pancreatic lipase, changes it into fatty acids and glycerol."
+  ],
+  "pages": [
+   94
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.94",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

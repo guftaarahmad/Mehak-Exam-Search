@@ -1,0 +1,1312 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH06-001",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Habitats of bacteria",
+  "slo_id": "B-11-O-03",
+  "slo": "Justify the occurrence of bacteria in the widest range of habitats.",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Bacteria are found in flowing streams, in dry soil and in boiling-hot places. Justify this wide range of habitats by relating any four structural features of bacteria to survival.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": true,
+    "points": [
+     {
+      "text": "Flagella let bacteria move towards favourable places and away from unfavourable ones.",
+      "marks": 1
+     },
+     {
+      "text": "Pili stick bacteria to rocks in flowing streams or to the lining of the intestine.",
+      "marks": 1
+     },
+     {
+      "text": "Endospores survive lack of water and nutrients, extreme heat or cold and most poisons.",
+      "marks": 1
+     },
+     {
+      "text": "Branching filaments of actinomycetes bridge the dry gaps between soil particles.",
+      "marks": 1
+     },
+     {
+      "text": "Heat-loving groups such as Aquificates are extremely thermophilic and live at very high temperatures.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Flagella let bacteria move towards favourable places and away from unfavourable ones.",
+   "Pili stick bacteria to rocks in flowing streams or to the lining of the intestine.",
+   "Endospores survive lack of water and nutrients, extreme heat or cold and most poisons.",
+   "Branching filaments of actinomycetes bridge the dry gaps between soil particles."
+  ],
+  "pages": [
+   151
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.151",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-002",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Cyanobacteria",
+  "slo_id": "B-11-O-05",
+  "slo": "Justify cyanobacteria are considered as the most prominent of the photosynthetic bacteria",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A farmer adds Nostoc and Anabaena to a rice field and uses less nitrogen fertilizer. Justify this practice. Give two reasons why cyanobacteria are the most prominent photosynthetic bacteria.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "These cyanobacteria fix atmospheric nitrogen in heterocysts.",
+      "marks": 1
+     },
+     {
+      "text": "The fixed nitrogen increases the fertility of the soil, so less fertilizer is needed.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "They release oxygen during photosynthesis, as plants do.",
+      "marks": 1
+     },
+     {
+      "text": "They are believed to have first introduced oxygen into the primitive atmosphere.",
+      "marks": 1
+     },
+     {
+      "text": "They live in very varied places such as fresh water, salt water, moist soil, tree trunks and hot springs.",
+      "marks": 1
+     },
+     {
+      "text": "They contain chlorophyll a and phycobilins, so they absorb a wide range of light.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "These cyanobacteria fix atmospheric nitrogen in heterocysts.",
+   "The fixed nitrogen increases the fertility of the soil, so less fertilizer is needed.",
+   "They release oxygen during photosynthesis, as plants do.",
+   "They are believed to have first introduced oxygen into the primitive atmosphere."
+  ],
+  "pages": [
+   152,
+   153
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.152, 153",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-003",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Bacterial cell wall",
+  "slo_id": "B-11-O-06",
+  "slo": "Describe detailed structure and chemical composition of bacterial cell wall and other coverings.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Name the chief chemical of the bacterial cell wall and describe its composition. State its two functions. What would happen to a bacterium in fresh water if this layer were destroyed?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is peptidoglycan (murein), a network made of sugars (glycan) and peptides, found only in bacteria.",
+      "marks": 1
+     },
+     {
+      "text": "It gives structural support to the cell.",
+      "marks": 0.5
+     },
+     {
+      "text": "It maintains the characteristic shape of the cell.",
+      "marks": 0.5
+     },
+     {
+      "text": "Water would enter the cell by osmosis.",
+      "marks": 1
+     },
+     {
+      "text": "Without the wall to resist the pressure the cell would swell and burst.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is peptidoglycan (murein), a network made of sugars (glycan) and peptides, found only in bacteria.",
+   "It gives structural support to the cell.",
+   "It maintains the characteristic shape of the cell.",
+   "Water would enter the cell by osmosis.",
+   "Without the wall to resist the pressure the cell would swell and burst."
+  ],
+  "pages": [
+   154
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.154",
+  "confidence": "medium",
+  "confidence_note": "The composition and functions are stated in the book; the effect in fresh water is an application of osmosis from Chapter 1.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-004",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Coverings of bacteria",
+  "slo_id": "B-11-O-06",
+  "slo": "Describe detailed structure and chemical composition of bacterial cell wall and other coverings.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A Gram-negative bacterium that carries a capsule is resistant to penicillin. Name, from outside to inside, the coverings of this cell and state how one of them explains the resistance.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Outermost is the capsule, a gelatinous layer of polysaccharide that helps it to stick to human tissues.",
+      "marks": 1
+     },
+     {
+      "text": "Next is the outer membrane of lipopolysaccharides, lipoproteins and phospholipids, followed by a thin layer of peptidoglycan.",
+      "marks": 1
+     },
+     {
+      "text": "Innermost is the cytoplasmic (cell) membrane, with the periplasmic space between it and the outer membrane.",
+      "marks": 1
+     },
+     {
+      "text": "The periplasmic space holds beta-lactamase enzymes, which break down penicillin.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Outermost is the capsule, a gelatinous layer of polysaccharide that helps it to stick to human tissues.",
+   "Next is the outer membrane of lipopolysaccharides, lipoproteins and phospholipids, followed by a thin layer of peptidoglycan.",
+   "Innermost is the cytoplasmic (cell) membrane, with the periplasmic space between it and the outer membrane.",
+   "The periplasmic space holds beta-lactamase enzymes, which break down penicillin."
+  ],
+  "pages": [
+   154,
+   155
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.154, 155",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-005",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Shapes of bacteria",
+  "slo_id": "B-11-O-08",
+  "slo": "Illustrate with diagrams the great diversity of shapes and sizes found in bacteria.",
+  "level": "Application",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Draw and name the arrangement of bacteria in each of these observations.",
+  "table": [
+   [
+    "Observation"
+   ],
+   [
+    "1. Spheres in a long chain"
+   ],
+   [
+    "2. Spheres in a bunch like grapes"
+   ],
+   [
+    "3. A curved rod like a comma"
+   ],
+   [
+    "4. Eight spheres in a cube-like packet"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Observation 1: streptococci, drawn as spheres in a chain.",
+      "marks": 1
+     },
+     {
+      "text": "Observation 2: staphylococci, drawn as spheres in an irregular cluster.",
+      "marks": 1
+     },
+     {
+      "text": "Observation 3: vibrio, drawn as a comma-shaped rod.",
+      "marks": 1
+     },
+     {
+      "text": "Observation 4: sarcina (octate), drawn as a packet of eight spheres.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Observation 1: streptococci, drawn as spheres in a chain.",
+   "Observation 2: staphylococci, drawn as spheres in an irregular cluster.",
+   "Observation 3: vibrio, drawn as a comma-shaped rod.",
+   "Observation 4: sarcina (octate), drawn as a packet of eight spheres."
+  ],
+  "pages": [
+   155
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.155",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-006",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Diversity of size and shape",
+  "slo_id": "B-11-O-08",
+  "slo": "Illustrate with diagrams the great diversity of shapes and sizes found in bacteria.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How do spirochetes differ from bacilli in shape and in the way they occur? Give one example of each. State the range of size found in bacteria.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Bacilli are rod shaped, while spirochetes are thin-walled, flexible spiral rods.",
+      "marks": 1
+     },
+     {
+      "text": "Bacilli may occur in pairs or in stacks (palisade), while spirochetes usually occur singly and seldom form colonies.",
+      "marks": 1
+     },
+     {
+      "text": "Examples: Escherichia coli is a bacillus and Treponema pallidum is a spirochete.",
+      "marks": 1
+     },
+     {
+      "text": "Bacteria range in size from about 0.1 to 600 micrometres.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Bacilli are rod shaped, while spirochetes are thin-walled, flexible spiral rods.",
+   "Bacilli may occur in pairs or in stacks (palisade), while spirochetes usually occur singly and seldom form colonies.",
+   "Examples: Escherichia coli is a bacillus and Treponema pallidum is a spirochete.",
+   "Bacteria range in size from about 0.1 to 600 micrometres."
+  ],
+  "pages": [
+   155
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.155",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-007",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Endospore formation",
+  "slo_id": "B-11-O-09",
+  "slo": "Justify the endospore formation in bacteria as a mechanism of survival to withstand unfavourable conditions.",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Soil was boiled for ten minutes, yet Bacillus grew from it when it was later placed in nutrient medium. Explain. Why is endospore formation not called reproduction?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Bacillus survived as endospores, which have a thick coat and very little water and so resist high temperature.",
+      "marks": 1
+     },
+     {
+      "text": "In the nutrient medium, conditions were favourable, and the endospores germinated into active vegetative cells.",
+      "marks": 1
+     },
+     {
+      "text": "One bacterium forms only one endospore.",
+      "marks": 1
+     },
+     {
+      "text": "One endospore gives only one bacterium, so the number of cells does not increase.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Bacillus survived as endospores, which have a thick coat and very little water and so resist high temperature.",
+   "In the nutrient medium, conditions were favourable, and the endospores germinated into active vegetative cells.",
+   "One bacterium forms only one endospore.",
+   "One endospore gives only one bacterium, so the number of cells does not increase."
+  ],
+  "pages": [
+   157
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.157",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-008",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Stages of endospore formation",
+  "slo_id": "B-11-O-09",
+  "slo": "Justify the endospore formation in bacteria as a mechanism of survival to withstand unfavourable conditions.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Arrange the main events of endospore formation in a flow chart, from the start of unfavourable conditions to the release of the spore.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "DNA replicates, and the cell divides unequally into a larger mother cell and a smaller forespore.",
+      "marks": 1
+     },
+     {
+      "text": "Protective membranes and layers of peptidoglycan form around the forespore.",
+      "marks": 1
+     },
+     {
+      "text": "The mother cell adds a protein spore coat, and the spore loses most of its water (maturation).",
+      "marks": 1
+     },
+     {
+      "text": "The mother cell breaks and releases the mature, dormant endospore.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "DNA replicates, and the cell divides unequally into a larger mother cell and a smaller forespore.",
+   "Protective membranes and layers of peptidoglycan form around the forespore.",
+   "The mother cell adds a protein spore coat, and the spore loses most of its water (maturation).",
+   "The mother cell breaks and releases the mature, dormant endospore."
+  ],
+  "pages": [
+   157
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.157",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-009",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Motility in bacteria",
+  "slo_id": "B-11-O-10",
+  "slo": "Explain motility in bacteria.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "E. coli swims forward and then suddenly tumbles. Of what use is tumbling? Explain how spirochetes and bacteria with pili move without ordinary flagellar swimming.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Tumbling lets the cell reorient itself and change direction.",
+      "marks": 1
+     },
+     {
+      "text": "Swimming and tumbling together give a three-dimensional random walk, which helps the cell to find better conditions.",
+      "marks": 1
+     },
+     {
+      "text": "Spirochetes have a helical body that twists about as it moves.",
+      "marks": 1
+     },
+     {
+      "text": "Bacteria with pili show twitching motility: a pilus extends, anchors and then retracts, pulling the cell like a grappling hook.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Tumbling lets the cell reorient itself and change direction.",
+   "Swimming and tumbling together give a three-dimensional random walk, which helps the cell to find better conditions.",
+   "Spirochetes have a helical body that twists about as it moves.",
+   "Bacteria with pili show twitching motility: a pilus extends, anchors and then retracts, pulling the cell like a grappling hook."
+  ],
+  "pages": [
+   158
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.158",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-010",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Taxes and flagella",
+  "slo_id": "B-11-O-10",
+  "slo": "Explain motility in bacteria.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Bacteria in a drop of water collect around a speck of sugar and move away from a speck of acid. Name this behaviour and explain it. Name the arrangement of flagella that is (i) one at each end and (ii) all over the surface.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The behaviour is chemotaxis, one of the taxes.",
+      "marks": 1
+     },
+     {
+      "text": "The bacteria are attracted by a favourable chemical and repelled by a harmful one, and they move with their flagella accordingly.",
+      "marks": 1
+     },
+     {
+      "text": "One flagellum at each end is called amphitrichous.",
+      "marks": 1
+     },
+     {
+      "text": "Flagella all over the surface are called peritrichous.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The behaviour is chemotaxis, one of the taxes.",
+   "The bacteria are attracted by a favourable chemical and repelled by a harmful one, and they move with their flagella accordingly.",
+   "One flagellum at each end is called amphitrichous.",
+   "Flagella all over the surface are called peritrichous."
+  ],
+  "pages": [
+   158
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.158",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-011",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Bacterial flagellum",
+  "slo_id": "B-11-O-11",
+  "slo": "Describe with diagram structure of bacterial flagellum.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Draw a labelled diagram of a bacterial flagellum and state how each of its three parts helps in movement.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Diagram: the filament, hook and basal body are drawn and labelled in the correct order.",
+      "marks": 1
+     },
+     {
+      "text": "The basal body lies just beneath the cell membrane and produces the rotatory motion.",
+      "marks": 1
+     },
+     {
+      "text": "The hook connects the basal body to the filament and passes the rotation on.",
+      "marks": 1
+     },
+     {
+      "text": "The filament is a hollow helix of the protein flagellin; its 360-degree rotation makes the cell spin and move forward.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Diagram: the filament, hook and basal body are drawn and labelled in the correct order.",
+   "The basal body lies just beneath the cell membrane and produces the rotatory motion.",
+   "The hook connects the basal body to the filament and passes the rotation on.",
+   "The filament is a hollow helix of the protein flagellin; its 360-degree rotation makes the cell spin and move forward."
+  ],
+  "pages": [
+   158
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.158",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-012",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Genomic organization",
+  "slo_id": "B-11-O-12",
+  "slo": "Describe genomic organization of bacteria with respect to circular DNA and plasmids.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A bacterium lost its plasmid but went on growing normally in a simple medium. Explain why. Describe the main chromosome of a typical bacterium and name one process in which plasmids take part.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Plasmids are accessory rings of DNA, additional to the chromosome.",
+      "marks": 1
+     },
+     {
+      "text": "The genes needed for normal life are on the main chromosome, so the cell can live without the plasmid.",
+      "marks": 1
+     },
+     {
+      "text": "The main chromosome is a single circular DNA molecule of about 5 million base pairs in E. coli.",
+      "marks": 1
+     },
+     {
+      "text": "Plasmids are transferred from donor to recipient in conjugation.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Plasmids are accessory rings of DNA, additional to the chromosome.",
+   "The genes needed for normal life are on the main chromosome, so the cell can live without the plasmid.",
+   "The main chromosome is a single circular DNA molecule of about 5 million base pairs in E. coli.",
+   "Plasmids are transferred from donor to recipient in conjugation."
+  ],
+  "pages": [
+   159,
+   165
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.159, 165",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-013",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Nutrition in bacteria",
+  "slo_id": "B-11-O-13",
+  "slo": "Classify bacteria on the basis of methods of obtaining energy and carbon.",
+  "level": "Application",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Classify the following bacteria by their source of energy and carbon.",
+  "table": [
+   [
+    "Bacterium"
+   ],
+   [
+    "1. Purple sulphur bacterium living in light"
+   ],
+   [
+    "2. Nitrifying bacterium oxidizing ammonia"
+   ],
+   [
+    "3. Bacterium growing on dead leaves"
+   ],
+   [
+    "4. Mycobacterium tuberculosis in the lungs"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Bacterium 1 is a photosynthetic autotroph: energy from light and carbon from CO2.",
+      "marks": 1
+     },
+     {
+      "text": "Bacterium 2 is a chemoautotroph: energy from oxidation of an inorganic substance and carbon from CO2.",
+      "marks": 1
+     },
+     {
+      "text": "Bacterium 3 is a saprotrophic heterotroph: energy and carbon from dead organic matter.",
+      "marks": 1
+     },
+     {
+      "text": "Bacterium 4 is a parasitic heterotroph: energy and carbon from the living host.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Bacterium 1 is a photosynthetic autotroph: energy from light and carbon from CO2.",
+   "Bacterium 2 is a chemoautotroph: energy from oxidation of an inorganic substance and carbon from CO2.",
+   "Bacterium 3 is a saprotrophic heterotroph: energy and carbon from dead organic matter.",
+   "Bacterium 4 is a parasitic heterotroph: energy and carbon from the living host."
+  ],
+  "pages": [
+   159,
+   160
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.159, 160",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-014",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Photosynthesis in bacteria",
+  "slo_id": "B-11-O-14",
+  "slo": "Differentiate between the photosynthesis mechanisms in cyanobacteria and other photosynthetic bacteria.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Construct a table to compare photosynthesis of cyanobacteria with that of purple and green sulphur bacteria on the basis of pigments, site, electron donor and release of oxygen.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Pigments: cyanobacteria have chlorophyll a and phycobilins; the others have bacteriochlorophylls.",
+      "marks": 1
+     },
+     {
+      "text": "Site: thylakoids in cyanobacteria; infoldings of the cell membrane (chromatophores) in the others.",
+      "marks": 1
+     },
+     {
+      "text": "Electron donor: water in cyanobacteria; hydrogen sulphide or other compounds in the others.",
+      "marks": 1
+     },
+     {
+      "text": "Oxygen: it is released by cyanobacteria; it is not released by the others.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Pigments: cyanobacteria have chlorophyll a and phycobilins; the others have bacteriochlorophylls.",
+   "Site: thylakoids in cyanobacteria; infoldings of the cell membrane (chromatophores) in the others.",
+   "Electron donor: water in cyanobacteria; hydrogen sulphide or other compounds in the others.",
+   "Oxygen: it is released by cyanobacteria; it is not released by the others."
+  ],
+  "pages": [
+   160,
+   161
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.160, 161",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-015",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Growth of bacteria",
+  "slo_id": "B-11-O-15",
+  "slo": "List the phases in the growth of bacteria.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A few bacteria were put into fresh broth. There was little increase at first, then very fast increase, and after some hours the number became constant. Name these three phases in order. Give any two reasons for the constant number.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "The phase of little increase is the lag phase, in which the cells prepare for division.",
+      "marks": 1
+     },
+     {
+      "text": "The phase of fast increase is the log (exponential) phase, and the phase of constant number is the stationary phase.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Essential nutrients are exhausted.",
+      "marks": 1
+     },
+     {
+      "text": "Toxic waste products of metabolism accumulate.",
+      "marks": 1
+     },
+     {
+      "text": "Oxygen is depleted if the bacteria are aerobic.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The phase of little increase is the lag phase, in which the cells prepare for division.",
+   "The phase of fast increase is the log (exponential) phase, and the phase of constant number is the stationary phase.",
+   "Essential nutrients are exhausted.",
+   "Toxic waste products of metabolism accumulate."
+  ],
+  "pages": [
+   161,
+   162
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.161, 162",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-016",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Growth of bacteria",
+  "slo_id": "B-11-O-15",
+  "slo": "List the phases in the growth of bacteria.",
+  "level": "Application",
+  "task": "calculate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Escherichia coli divides every 20 minutes under good conditions. Starting with 10 cells in the log phase, how many cells will there be after one hour? Name the phase that follows the stationary phase and state what happens in it.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "One hour has 60 / 20 = 3 generations.",
+      "marks": 1
+     },
+     {
+      "text": "The number of cells is 10 x 2 x 2 x 2 = 80.",
+      "marks": 1
+     },
+     {
+      "text": "The phase after the stationary phase is the death (decline) phase.",
+      "marks": 1
+     },
+     {
+      "text": "In it cells stop multiplying and the death rate increases.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "One hour has 60 / 20 = 3 generations.",
+   "The number of cells is 10 x 2 x 2 x 2 = 80.",
+   "The phase after the stationary phase is the death (decline) phase.",
+   "In it cells stop multiplying and the death rate increases."
+  ],
+  "pages": [
+   161,
+   162
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.161, 162",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-017",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Binary fission",
+  "slo_id": "B-11-O-16",
+  "slo": "Describe different methods of reproduction in bacteria.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Outline the steps of binary fission in a bacterium. Why are the daughter cells genetically identical?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "DNA replication: the circular chromosome is copied to give two identical DNA molecules.",
+      "marks": 1
+     },
+     {
+      "text": "Elongation: the cell grows longer by adding new wall and membrane material.",
+      "marks": 1
+     },
+     {
+      "text": "Division: the plasma membrane pinches inwards and a septum separates the two cells.",
+      "marks": 1
+     },
+     {
+      "text": "Each daughter cell receives one exact copy of the original chromosome, so the cells are identical.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "DNA replication: the circular chromosome is copied to give two identical DNA molecules.",
+   "Elongation: the cell grows longer by adding new wall and membrane material.",
+   "Division: the plasma membrane pinches inwards and a septum separates the two cells.",
+   "Each daughter cell receives one exact copy of the original chromosome, so the cells are identical."
+  ],
+  "pages": [
+   162
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.162",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-018",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Genetic recombination",
+  "slo_id": "B-11-O-16",
+  "slo": "Describe different methods of reproduction in bacteria.",
+  "level": "Application",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Recombination in bacteria can occur through a bridge, through a virus or through naked DNA. Name the process in each case. Which one would be stopped by an enzyme that digests DNA in the medium, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Through a bridge between two cells it is conjugation, and through a bacteriophage it is transduction.",
+      "marks": 1
+     },
+     {
+      "text": "Through absorption of free DNA fragments it is transformation.",
+      "marks": 1
+     },
+     {
+      "text": "Transformation would be stopped by the enzyme.",
+      "marks": 1
+     },
+     {
+      "text": "Its DNA lies free in the medium and is digested, while in the other two the DNA is protected inside the bridge or the virus coat.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Through a bridge between two cells it is conjugation, and through a bacteriophage it is transduction.",
+   "Through absorption of free DNA fragments it is transformation.",
+   "Transformation would be stopped by the enzyme.",
+   "Its DNA lies free in the medium and is digested, while in the other two the DNA is protected inside the bridge or the virus coat."
+  ],
+  "pages": [
+   163,
+   164,
+   165
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.163, 164, 165",
+  "confidence": "medium",
+  "confidence_note": "The enzyme experiment is our own application; the book describes the three processes on the pages given.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-019",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Bacteria as recyclers",
+  "slo_id": "B-11-O-19",
+  "slo": "Describe bacteria as recyclers of nature. Outline the ecological and economic importance of bacteria.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "What would happen to the nitrogen cycle if all bacteria disappeared from the soil? Answer by naming three groups of bacteria and the change that each one brings about.",
+  "table": [],
+  "marking": [
+   {
+    "need": 3,
+    "any": true,
+    "points": [
+     {
+      "text": "Saprotrophic soil bacteria would not break down nitrogenous wastes and dead bodies into ammonia.",
+      "marks": 1
+     },
+     {
+      "text": "Nitrosomonas and Nitrobacter would not convert ammonia into nitrate (nitrification).",
+      "marks": 1
+     },
+     {
+      "text": "Rhizobium of root nodules would not convert nitrogen gas into ammonium (nitrogen fixation).",
+      "marks": 1
+     },
+     {
+      "text": "Denitrifying bacteria would not return nitrogen gas to the air from nitrates.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 1,
+    "any": false,
+    "points": [
+     {
+      "text": "So nitrogen would stay locked in dead matter, plants would lack usable nitrogen and the cycle would stop.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Saprotrophic soil bacteria would not break down nitrogenous wastes and dead bodies into ammonia.",
+   "Nitrosomonas and Nitrobacter would not convert ammonia into nitrate (nitrification).",
+   "Rhizobium of root nodules would not convert nitrogen gas into ammonium (nitrogen fixation).",
+   "So nitrogen would stay locked in dead matter, plants would lack usable nitrogen and the cycle would stop."
+  ],
+  "pages": [
+   166
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.166",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-020",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Importance of bacteria",
+  "slo_id": "B-11-O-19",
+  "slo": "Describe bacteria as recyclers of nature. Outline the ecological and economic importance of bacteria.",
+  "level": "Knowledge",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State one way in which bacteria are useful in each of the following: fuel production, medicine, dairy industry and cleaning of oil spills.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Fuel: bacteria decompose dung and other organic waste and produce methane (biogas).",
+      "marks": 1
+     },
+     {
+      "text": "Medicine: they give antibiotics such as streptomycin (or, when engineered, insulin).",
+      "marks": 1
+     },
+     {
+      "text": "Dairy industry: certain strains make yogurt, cheese and butter.",
+      "marks": 1
+     },
+     {
+      "text": "Oil spills: oil-eating bacteria can be engineered to clean up beaches (bioremediation).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Fuel: bacteria decompose dung and other organic waste and produce methane (biogas).",
+   "Medicine: they give antibiotics such as streptomycin (or, when engineered, insulin).",
+   "Dairy industry: certain strains make yogurt, cheese and butter.",
+   "Oil spills: oil-eating bacteria can be engineered to clean up beaches (bioremediation)."
+  ],
+  "pages": [
+   166,
+   167,
+   168
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.166, 167, 168",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-021",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Normal flora",
+  "slo_id": "B-11-O-23",
+  "slo": "Define the term normal flora.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define normal flora. Name any two members with their location in the human body. When would you expect a normal flora to be harmful?",
+  "table": [],
+  "marking": [
+   {
+    "need": 1,
+    "any": false,
+    "points": [
+     {
+      "text": "Normal flora is the bacteria (and fungi) that are permanent residents of certain parts of the body, especially skin, oropharynx, colon and vagina.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 1,
+    "any": true,
+    "points": [
+     {
+      "text": "Escherichia coli lives in the colon.",
+      "marks": 0.5
+     },
+     {
+      "text": "Staphylococcus aureus lives in the nose and on the skin.",
+      "marks": 0.5
+     },
+     {
+      "text": "Lactobacillus lives in the mouth, colon and vagina.",
+      "marks": 0.5
+     },
+     {
+      "text": "Viridans streptococci live in the mouth and nasopharynx.",
+      "marks": 0.5
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "They may cause disease if they reach a part of the body where they do not normally live, such as the blood.",
+      "marks": 1
+     },
+     {
+      "text": "They may cause disease when the immune system of the person is weak.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Normal flora is the bacteria (and fungi) that are permanent residents of certain parts of the body, especially skin, oropharynx, colon and vagina.",
+   "Escherichia coli lives in the colon.",
+   "Staphylococcus aureus lives in the nose and on the skin.",
+   "They may cause disease if they reach a part of the body where they do not normally live, such as the blood.",
+   "They may cause disease when the immune system of the person is weak."
+  ],
+  "pages": [
+   171,
+   172
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.171, 172",
+  "confidence": "medium",
+  "confidence_note": "The harmful role of normal flora is not described in the book; it is a common fact given for reasoning.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-022",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Benefits of bacterial flora",
+  "slo_id": "B-11-O-24",
+  "slo": "Describe the benefits of the bacterial flora of humans.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A patient developed diarrhoea and a lack of vitamin K after a long course of antibiotics. Explain both effects by relating them to the bacterial flora of the gut.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The antibiotic killed the useful bacteria of the gut along with the harmful ones.",
+      "marks": 1
+     },
+     {
+      "text": "Gut bacteria such as E. coli make vitamin K, so its supply fell.",
+      "marks": 1
+     },
+     {
+      "text": "Useful bacteria normally act as a barrier and stop harmful bacteria from colonizing the gut (competitive exclusion).",
+      "marks": 1
+     },
+     {
+      "text": "Without this barrier harmful bacteria grew and disturbed the balance of the gut, causing diarrhoea.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The antibiotic killed the useful bacteria of the gut along with the harmful ones.",
+   "Gut bacteria such as E. coli make vitamin K, so its supply fell.",
+   "Useful bacteria normally act as a barrier and stop harmful bacteria from colonizing the gut (competitive exclusion).",
+   "Without this barrier harmful bacteria grew and disturbed the balance of the gut, causing diarrhoea."
+  ],
+  "pages": [
+   171,
+   172
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.171, 172",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH06-023",
+  "chapter": 6,
+  "chapter_title": "Prokaryotes",
+  "topic": "Control of bacteria",
+  "slo_id": "B-11-O-25",
+  "slo": "List the chemical and physical methods used to control harmful bacteria.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Suggest a suitable method, with a reason, to control bacteria in each case: drinking water of a city; an antibiotic solution damaged by heat; a cut on the skin; fresh milk.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "City water: chlorine or chloramine, because these chemicals disinfect a large volume of water.",
+      "marks": 1
+     },
+     {
+      "text": "Heat-sensitive antibiotic solution: membrane filter, because it removes bacteria without heating.",
+      "marks": 1
+     },
+     {
+      "text": "Cut on the skin: an antiseptic such as an iodine or alcohol preparation, because it is safe on living tissue.",
+      "marks": 1
+     },
+     {
+      "text": "Fresh milk: pasteurization (71 degrees C for 15 seconds), because it kills harmful bacteria but keeps the taste.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "City water: chlorine or chloramine, because these chemicals disinfect a large volume of water.",
+   "Heat-sensitive antibiotic solution: membrane filter, because it removes bacteria without heating.",
+   "Cut on the skin: an antiseptic such as an iodine or alcohol preparation, because it is safe on living tissue.",
+   "Fresh milk: pasteurization (71 degrees C for 15 seconds), because it kills harmful bacteria but keeps the taste."
+  ],
+  "pages": [
+   172,
+   173
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.172, 173",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

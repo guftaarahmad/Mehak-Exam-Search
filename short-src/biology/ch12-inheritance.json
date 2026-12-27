@@ -1,0 +1,1368 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH12-001",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Gene",
+  "slo_id": "B-11-H-05",
+  "slo": "Define gene (as a sequence of nucleotides as part of DNA, which codes for the formation of a polypeptide.)",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define a gene. A polypeptide has 150 amino acids. How many nucleotides of the gene code for these amino acids? Name the two steps by which the gene is expressed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A gene is a sequence of nucleotides, as a part of DNA, that codes for the formation of a polypeptide.",
+      "marks": 1
+     },
+     {
+      "text": "450 nucleotides, because three bases code for one amino acid (150 x 3).",
+      "marks": 1
+     },
+     {
+      "text": "The first step is transcription, in which the message of DNA is copied into mRNA in the nucleus.",
+      "marks": 1
+     },
+     {
+      "text": "The second step is translation, in which ribosomes make the polypeptide from the message of mRNA.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A gene is a sequence of nucleotides, as a part of DNA, that codes for the formation of a polypeptide.",
+   "450 nucleotides, because three bases code for one amino acid (150 x 3).",
+   "The first step is transcription, in which the message of DNA is copied into mRNA in the nucleus.",
+   "The second step is translation, in which ribosomes make the polypeptide from the message of mRNA."
+  ],
+  "pages": [
+   311
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.311",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-002",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Incomplete dominance",
+  "slo_id": "B-11-H-12",
+  "slo": "Explain incomplete dominance and exemplify it through the inheritance of flower colour in 4 0‟ clock plant",
+  "level": "Application",
+  "task": "calculate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A pink-flowered four o'clock plant is crossed with a white-flowered one. Show the cross and give the phenotypic ratio of the offspring. Why can a gardener never get a pure-breeding pink plant?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The parents are Rr (pink) and rr (white); their gametes are R and r, and r.",
+      "marks": 1
+     },
+     {
+      "text": "The offspring are 1 pink (Rr) : 1 white (rr).",
+      "marks": 1
+     },
+     {
+      "text": "Pink plants are always heterozygous, because pink is the blend of red and white alleles.",
+      "marks": 1
+     },
+     {
+      "text": "On selfing they give red, pink and white in the ratio 1:2:1, so they never breed true.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The parents are Rr (pink) and rr (white); their gametes are R and r, and r.",
+   "The offspring are 1 pink (Rr) : 1 white (rr).",
+   "Pink plants are always heterozygous, because pink is the blend of red and white alleles.",
+   "On selfing they give red, pink and white in the ratio 1:2:1, so they never breed true."
+  ],
+  "pages": [
+   317
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.317",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-003",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Incomplete dominance",
+  "slo_id": "B-11-H-12",
+  "slo": "Explain incomplete dominance and exemplify it through the inheritance of flower colour in 4 0‟ clock plant",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In a cross of red and white four o'clock plants all F1 flowers were pink. Does this prove that alleles mix permanently? Explain with the F2 result.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "No, the alleles do not mix; only their effects blend in the heterozygote.",
+      "marks": 1
+     },
+     {
+      "text": "Neither the red nor the white allele is completely dominant, so the F1 has an intermediate colour.",
+      "marks": 1
+     },
+     {
+      "text": "When F1 plants are crossed, red, pink and white flowers appear in the ratio 1:2:1.",
+      "marks": 1
+     },
+     {
+      "text": "Red and white reappear unchanged, so the alleles stayed separate and segregated during gamete formation.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "No, the alleles do not mix; only their effects blend in the heterozygote.",
+   "Neither the red nor the white allele is completely dominant, so the F1 has an intermediate colour.",
+   "When F1 plants are crossed, red, pink and white flowers appear in the ratio 1:2:1.",
+   "Red and white reappear unchanged, so the alleles stayed separate and segregated during gamete formation."
+  ],
+  "pages": [
+   317
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.317",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-004",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Incomplete dominance and codominance",
+  "slo_id": "B-11-H-13",
+  "slo": "Differentiate between incomplete dominance and codominance.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In cattle, a cross of red and white parents gives roan calves with both red and white hairs. In snapdragon, a red and white cross gives pink flowers. Name the type of dominance in each and justify your answer.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Cattle show codominance.",
+      "marks": 1
+     },
+     {
+      "text": "Both alleles express independently in the heterozygote, so both parental phenotypes appear together.",
+      "marks": 1
+     },
+     {
+      "text": "Snapdragon shows incomplete dominance.",
+      "marks": 1
+     },
+     {
+      "text": "The effects of the two alleles blend, so the heterozygote has an intermediate phenotype.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Cattle show codominance.",
+   "Both alleles express independently in the heterozygote, so both parental phenotypes appear together.",
+   "Snapdragon shows incomplete dominance.",
+   "The effects of the two alleles blend, so the heterozygote has an intermediate phenotype."
+  ],
+  "pages": [
+   317,
+   318
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.317, 318",
+  "confidence": "medium",
+  "confidence_note": "Cattle and snapdragon are standard examples but are not in the book, which uses MN blood group and the four o'clock plant.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-005",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Alleles and multiple alleles",
+  "slo_id": "B-11-H-14",
+  "slo": "Define alleles and multiple alleles",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between alleles and multiple alleles with an example. A gene has five alleles in a population. How many of them can one person carry, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Alleles are alternative forms of a gene at the same locus on homologous chromosomes, e.g. R and r for seed shape.",
+      "marks": 1
+     },
+     {
+      "text": "Multiple alleles are more than two alternative forms of a gene in a population, e.g. IA, IB and i of the ABO blood group.",
+      "marks": 1
+     },
+     {
+      "text": "One person can carry any two of the five.",
+      "marks": 1
+     },
+     {
+      "text": "A diploid person has only two homologous chromosomes, so the locus is present only twice.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Alleles are alternative forms of a gene at the same locus on homologous chromosomes, e.g. R and r for seed shape.",
+   "Multiple alleles are more than two alternative forms of a gene in a population, e.g. IA, IB and i of the ABO blood group.",
+   "One person can carry any two of the five.",
+   "A diploid person has only two homologous chromosomes, so the locus is present only twice."
+  ],
+  "pages": [
+   318,
+   319
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.318, 319",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-006",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "ABO alleles",
+  "slo_id": "B-11-H-15",
+  "slo": "State the alleles responsible for the trait of ABO blood groups.",
+  "level": "Knowledge",
+  "task": "state",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State the alleles of the ABO blood group and the dominance relation between them. Write all possible genotypes of blood groups A, AB and O.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The three alleles are IA, IB and i.",
+      "marks": 1
+     },
+     {
+      "text": "IA and IB are completely dominant over i and are codominant to each other.",
+      "marks": 1
+     },
+     {
+      "text": "Group A is IA IA or IA i.",
+      "marks": 1
+     },
+     {
+      "text": "Group AB is IA IB, and group O is ii.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The three alleles are IA, IB and i.",
+   "IA and IB are completely dominant over i and are codominant to each other.",
+   "Group A is IA IA or IA i.",
+   "Group AB is IA IB, and group O is ii."
+  ],
+  "pages": [
+   319,
+   320
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.319, 320",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-007",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "ABO inheritance",
+  "slo_id": "B-11-H-15",
+  "slo": "State the alleles responsible for the trait of ABO blood groups.",
+  "level": "Application",
+  "task": "calculate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A mother has blood group AB and the father has blood group O. Work out the blood groups possible in their children. A child of group O is claimed to be theirs. Does genetics support this claim?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The gametes of the mother carry IA or IB; the gametes of the father carry only i.",
+      "marks": 1
+     },
+     {
+      "text": "The children are 50% group A (IA i) and 50% group B (IB i).",
+      "marks": 1
+     },
+     {
+      "text": "The claim is not supported.",
+      "marks": 1
+     },
+     {
+      "text": "A group O child (ii) must get i from both parents, but this mother has no i allele.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The gametes of the mother carry IA or IB; the gametes of the father carry only i.",
+   "The children are 50% group A (IA i) and 50% group B (IB i).",
+   "The claim is not supported.",
+   "A group O child (ii) must get i from both parents, but this mother has no i allele."
+  ],
+  "pages": [
+   319,
+   320
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.319, 320",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-008",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Blood transfusion",
+  "slo_id": "B-11-H-18",
+  "slo": "Investigate the reasons for O -ve individual as the Universal donor and AB +ve as the Universal recipient.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "An accident patient of blood group A negative needs blood. The donors are A positive, O negative and B negative. State for each donor whether the blood is safe, with a reason. Which patient could receive blood from all three donors?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A positive is not safe, because its D antigen (Rh factor) stimulates the Rh negative patient to make anti-Rh antibodies.",
+      "marks": 1
+     },
+     {
+      "text": "O negative is safe, because its red cells have no A, B or D antigen.",
+      "marks": 1
+     },
+     {
+      "text": "B negative is not safe, because the anti-B antibodies of the patient would clump the red cells.",
+      "marks": 1
+     },
+     {
+      "text": "An AB positive patient could receive all three, because the plasma has no anti-A, anti-B or anti-Rh antibodies.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A positive is not safe, because its D antigen (Rh factor) stimulates the Rh negative patient to make anti-Rh antibodies.",
+   "O negative is safe, because its red cells have no A, B or D antigen.",
+   "B negative is not safe, because the anti-B antibodies of the patient would clump the red cells.",
+   "An AB positive patient could receive all three, because the plasma has no anti-A, anti-B or anti-Rh antibodies."
+  ],
+  "pages": [
+   320,
+   321,
+   322,
+   323
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.320, 321, 322, 323",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-009",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Rh blood group",
+  "slo_id": "B-11-H-20",
+  "slo": "Associate the positive and negative blood groups with the presence and absence of Rh factor.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What does \"positive\" mean in the blood group B positive? How does the production of anti-Rh antibody differ from that of anti-A and anti-B antibodies? Can two Rh positive parents have an Rh negative child?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Positive means that the D antigen (Rh factor) is present on the red blood cells.",
+      "marks": 1
+     },
+     {
+      "text": "Anti-A and anti-B antibodies are made without any stimulus.",
+      "marks": 1
+     },
+     {
+      "text": "Anti-Rh antibody is made by an Rh negative person only after exposure to the Rh antigen.",
+      "marks": 1
+     },
+     {
+      "text": "Yes, if both parents are heterozygous (Dd), a child can be dd, which is Rh negative.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Positive means that the D antigen (Rh factor) is present on the red blood cells.",
+   "Anti-A and anti-B antibodies are made without any stimulus.",
+   "Anti-Rh antibody is made by an Rh negative person only after exposure to the Rh antigen.",
+   "Yes, if both parents are heterozygous (Dd), a child can be dd, which is Rh negative."
+  ],
+  "pages": [
+   323,
+   324
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.323, 324",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-010",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Polygenic inheritance and epistasis",
+  "slo_id": "B-11-H-24",
+  "slo": "Define and relate the terms; polygenic and epistasis.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define polygenic inheritance and epistasis. In what way are they similar, and how do the phenotypes they produce differ?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Polygenic inheritance is the control of one trait by two or more gene pairs at different loci that act in an additive way.",
+      "marks": 1
+     },
+     {
+      "text": "Epistasis is the interaction in which a gene at one locus hides the effect of a gene at another locus.",
+      "marks": 1
+     },
+     {
+      "text": "Both involve the interaction of more than one gene pair.",
+      "marks": 1
+     },
+     {
+      "text": "Polygenic traits show continuous variation, whereas epistatic traits show discontinuous variation.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Polygenic inheritance is the control of one trait by two or more gene pairs at different loci that act in an additive way.",
+   "Epistasis is the interaction in which a gene at one locus hides the effect of a gene at another locus.",
+   "Both involve the interaction of more than one gene pair.",
+   "Polygenic traits show continuous variation, whereas epistatic traits show discontinuous variation."
+  ],
+  "pages": [
+   325,
+   327,
+   328
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.325, 327, 328",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-011",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Wheat grain colour",
+  "slo_id": "B-11-H-25",
+  "slo": "Describe polygenic inheritance using suitable examples from plants (grain colour in wheat) and animals (skin colour in man).",
+  "level": "Application",
+  "task": "calculate",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "In wheat, each of the alleles A, B and C adds an equal dose of red colour. Arrange the grains AABbCc, aabbCc, AaBbCc and aabbcc from darkest to lightest and name the colour of any two. Which cross of pure parents gives AaBbCc grains?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The number of colour alleles is four in AABbCc, three in AaBbCc, one in aabbCc and none in aabbcc.",
+      "marks": 1
+     },
+     {
+      "text": "So the order is AABbCc, AaBbCc, aabbCc, aabbcc.",
+      "marks": 1
+     },
+     {
+      "text": "Any two colours: AABbCc red, AaBbCc light red, aabbCc light pink, aabbcc white.",
+      "marks": 1
+     },
+     {
+      "text": "The cross is dark red AABBCC with white aabbcc.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The number of colour alleles is four in AABbCc, three in AaBbCc, one in aabbCc and none in aabbcc.",
+   "So the order is AABbCc, AaBbCc, aabbCc, aabbcc.",
+   "Any two colours: AABbCc red, AaBbCc light red, aabbCc light pink, aabbcc white.",
+   "The cross is dark red AABBCC with white aabbcc."
+  ],
+  "pages": [
+   325,
+   326
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.325, 326",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-012",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Human skin colour",
+  "slo_id": "B-11-H-25",
+  "slo": "Describe polygenic inheritance using suitable examples from plants (grain colour in wheat) and animals (skin colour in man).",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two parents of intermediate skin colour (AaBbCc) had one very dark and one very light child. Explain how this is possible. Why can skin colour not be explained by a single pair of alleles?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Each parent makes gametes with every combination from ABC to abc.",
+      "marks": 1
+     },
+     {
+      "text": "A child that gets ABC from both parents is AABBCC (very dark), and one that gets abc from both is aabbcc (very light).",
+      "marks": 1
+     },
+     {
+      "text": "A single pair of alleles would give only two or three distinct phenotypes.",
+      "marks": 1
+     },
+     {
+      "text": "Skin colour shows a continuous range of shades, because at least three gene pairs add to the amount of melanin.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Each parent makes gametes with every combination from ABC to abc.",
+   "A child that gets ABC from both parents is AABBCC (very dark), and one that gets abc from both is aabbcc (very light).",
+   "A single pair of alleles would give only two or three distinct phenotypes.",
+   "Skin colour shows a continuous range of shades, because at least three gene pairs add to the amount of melanin."
+  ],
+  "pages": [
+   326,
+   327
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.326, 327",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-013",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Polygenic traits in humans",
+  "slo_id": "B-11-H-26",
+  "slo": "List at least five polygenic traits discovered in humans.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Human height is controlled by many gene pairs, while ABO blood group is controlled by one. How can you tell this from the phenotypes seen in a population? Name any four other human traits of the same type as height.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Height shows continuous variation: people of every height occur between short and tall, because the effects of many genes add up.",
+      "marks": 1
+     },
+     {
+      "text": "ABO blood group shows discontinuous variation: only four distinct types (A, B, AB, O) occur, with nothing in between.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Skin colour.",
+      "marks": 0.5
+     },
+     {
+      "text": "Intelligence.",
+      "marks": 0.5
+     },
+     {
+      "text": "Blood pressure.",
+      "marks": 0.5
+     },
+     {
+      "text": "Risk of diabetes.",
+      "marks": 0.5
+     },
+     {
+      "text": "Risk of cancer.",
+      "marks": 0.5
+     },
+     {
+      "text": "Risk of heart disease.",
+      "marks": 0.5
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Height shows continuous variation: people of every height occur between short and tall, because the effects of many genes add up.",
+   "ABO blood group shows discontinuous variation: only four distinct types (A, B, AB, O) occur, with nothing in between.",
+   "Skin colour.",
+   "Intelligence.",
+   "Blood pressure.",
+   "Risk of diabetes."
+  ],
+  "pages": [
+   327
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.327",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-014",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Coat colour in Labrador",
+  "slo_id": "B-11-H-27",
+  "slo": "Give one example of epistasis from mammals (coat colour inheritance in Labrador retrievers) and one from plants (pigment phenotype in foxgloves) and justify modified Mendelian ratios.",
+  "level": "Application",
+  "task": "calculate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two black Labradors, both BbEe, are mated and produce 16 puppies in the expected ratio. Give the number of black, chocolate and yellow puppies. Explain why the ratio is not 9:3:3:1.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "There are 9 black, 3 chocolate and 4 yellow puppies.",
+      "marks": 1
+     },
+     {
+      "text": "The genotypes are B_E_ for black, bbE_ for chocolate and B_ee or bbee for yellow.",
+      "marks": 1
+     },
+     {
+      "text": "Two recessive alleles ee are epistatic and hide the effect of both B and b.",
+      "marks": 1
+     },
+     {
+      "text": "So the B_ee (3) and bbee (1) classes look alike, and 3 + 1 become 4 yellow.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "There are 9 black, 3 chocolate and 4 yellow puppies.",
+   "The genotypes are B_E_ for black, bbE_ for chocolate and B_ee or bbee for yellow.",
+   "Two recessive alleles ee are epistatic and hide the effect of both B and b.",
+   "So the B_ee (3) and bbee (1) classes look alike, and 3 + 1 become 4 yellow."
+  ],
+  "pages": [
+   328,
+   329
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.328, 329",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-015",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Epistasis in foxglove",
+  "slo_id": "B-11-H-27",
+  "slo": "Give one example of epistasis from mammals (coat colour inheritance in Labrador retrievers) and one from plants (pigment phenotype in foxgloves) and justify modified Mendelian ratios.",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In foxglove, a cross of two DdWw plants gives white, dark red and light red flowers in the ratio 12:3:1. Name the epistatic allele and explain its effect. Write the genotypes that give dark red and light red flowers.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The epistatic allele is the dominant W.",
+      "marks": 1
+     },
+     {
+      "text": "W restricts the pigment to the throat of the flower, so all plants with W look white whether they have D or d; this makes the class of 12.",
+      "marks": 1
+     },
+     {
+      "text": "Dark red flowers are D_ww.",
+      "marks": 1
+     },
+     {
+      "text": "Light red flowers are ddww.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The epistatic allele is the dominant W.",
+   "W restricts the pigment to the throat of the flower, so all plants with W look white whether they have D or d; this makes the class of 12.",
+   "Dark red flowers are D_ww.",
+   "Light red flowers are ddww."
+  ],
+  "pages": [
+   329,
+   330
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.329, 330",
+  "confidence": "medium",
+  "confidence_note": "The two pages of the book do not agree fully on the colour names; this answer follows the text on page 329 and the 12:3:1 ratio given there.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-016",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Linkage and crossing over",
+  "slo_id": "B-11-H-28",
+  "slo": "Describe the terms gene linkage and crossing over.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define gene linkage. Drosophila has four pairs of chromosomes. How many linkage groups does it have? How does crossing over break linkage?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Gene linkage is the staying together of genes on the same chromosome, so that they tend to be inherited together.",
+      "marks": 1
+     },
+     {
+      "text": "It has four linkage groups, because the number of linkage groups equals the number of homologous pairs.",
+      "marks": 1
+     },
+     {
+      "text": "In prophase I of meiosis homologous chromosomes pair and exchange parts of their chromatids.",
+      "marks": 1
+     },
+     {
+      "text": "Linked alleles are brought into new combinations, so recombinant gametes are formed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Gene linkage is the staying together of genes on the same chromosome, so that they tend to be inherited together.",
+   "It has four linkage groups, because the number of linkage groups equals the number of homologous pairs.",
+   "In prophase I of meiosis homologous chromosomes pair and exchange parts of their chromatids.",
+   "Linked alleles are brought into new combinations, so recombinant gametes are formed."
+  ],
+  "pages": [
+   331,
+   332
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.331, 332",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-017",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Detecting linkage",
+  "slo_id": "B-11-H-28",
+  "slo": "Describe the terms gene linkage and crossing over.",
+  "level": "Application",
+  "task": "interpret",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A plant AaBb is test crossed with aabb. The results of two different experiments are given. What do you conclude about the genes in each experiment? Give reasons.",
+  "table": [
+   [
+    "Phenotype",
+    "AB",
+    "Ab",
+    "aB",
+    "ab"
+   ],
+   [
+    "Experiment 1",
+    "25%",
+    "25%",
+    "25%",
+    "25%"
+   ],
+   [
+    "Experiment 2",
+    "42%",
+    "8%",
+    "8%",
+    "42%"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In experiment 1 the genes are not linked.",
+      "marks": 1
+     },
+     {
+      "text": "All four types are equal (1:1:1:1), so the genes assort independently.",
+      "marks": 1
+     },
+     {
+      "text": "In experiment 2 the genes are linked, but incompletely.",
+      "marks": 1
+     },
+     {
+      "text": "Parental types (AB, ab) are more than recombinant types (Ab, aB), and the few recombinants arise by crossing over.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In experiment 1 the genes are not linked.",
+   "All four types are equal (1:1:1:1), so the genes assort independently.",
+   "In experiment 2 the genes are linked, but incompletely.",
+   "Parental types (AB, ab) are more than recombinant types (Ab, aB), and the few recombinants arise by crossing over."
+  ],
+  "pages": [
+   331
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.331",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-018",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Sex determination",
+  "slo_id": "B-11-H-31",
+  "slo": "Explain the XX-XY mechanism of sex determination in mammals.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In mammals the father, not the mother, decides the sex of the child. Explain this statement with a diagram. Why is the sex ratio about 1:1?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The female is XX and makes only one type of egg, each with an X chromosome.",
+      "marks": 1
+     },
+     {
+      "text": "The male is XY and makes two types of sperm, X and Y; an X sperm gives a girl (XX) and a Y sperm gives a boy (XY).",
+      "marks": 1
+     },
+     {
+      "text": "Half of the sperms carry X and half carry Y.",
+      "marks": 1
+     },
+     {
+      "text": "Both types have an equal chance to fertilize the egg, so boys and girls are equally likely.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The female is XX and makes only one type of egg, each with an X chromosome.",
+   "The male is XY and makes two types of sperm, X and Y; an X sperm gives a girl (XX) and a Y sperm gives a boy (XY).",
+   "Half of the sperms carry X and half carry Y.",
+   "Both types have an equal chance to fertilize the egg, so boys and girls are equally likely."
+  ],
+  "pages": [
+   333,
+   334
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.333, 334",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-019",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Human karyotype",
+  "slo_id": "B-11-H-32",
+  "slo": "Identify male and female individuals from the karyotype of man.",
+  "level": "Knowledge",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Karyotype 1 shows 22 pairs of autosomes and two long, similar sex chromosomes. Karyotype 2 shows 22 pairs and two sex chromosomes of unequal size. Identify the sex of each person with a reason. How many chromosomes are in a normal egg of person 1?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Karyotype 1 is of a female.",
+      "marks": 1
+     },
+     {
+      "text": "Karyotype 2 is of a male.",
+      "marks": 1
+     },
+     {
+      "text": "The two similar chromosomes are XX of a female, and the unequal pair is one large X and one small Y of a male.",
+      "marks": 1
+     },
+     {
+      "text": "An egg has 23 chromosomes: 22 autosomes and one X.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Karyotype 1 is of a female.",
+   "Karyotype 2 is of a male.",
+   "The two similar chromosomes are XX of a female, and the unequal pair is one large X and one small Y of a male.",
+   "An egg has 23 chromosomes: 22 autosomes and one X."
+  ],
+  "pages": [
+   333
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.333",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-020",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Sex determination problem",
+  "slo_id": "B-11-H-33",
+  "slo": "Solve the genetics problems related to XX- XY, sex determination.",
+  "level": "Application",
+  "task": "calculate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A couple has three sons. What is the probability that their fourth child will be a daughter? What was the probability that all the first three children would be sons? Explain the rule used.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The probability of a daughter is 1/2 (50%).",
+      "marks": 1
+     },
+     {
+      "text": "Each birth is an independent event, so earlier sons do not affect it.",
+      "marks": 1
+     },
+     {
+      "text": "The probability of three sons is 1/2 x 1/2 x 1/2 = 1/8.",
+      "marks": 1
+     },
+     {
+      "text": "By the product rule, the probability of independent events happening together is the product of their separate probabilities.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The probability of a daughter is 1/2 (50%).",
+   "Each birth is an independent event, so earlier sons do not affect it.",
+   "The probability of three sons is 1/2 x 1/2 x 1/2 = 1/8.",
+   "By the product rule, the probability of independent events happening together is the product of their separate probabilities."
+  ],
+  "pages": [
+   334
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.334",
+  "confidence": "medium",
+  "confidence_note": "The product rule is given on page 316 of the book.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-021",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Sex linkage",
+  "slo_id": "B-11-H-34",
+  "slo": "Describe the concept of sex linkage.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is a sex-linked trait? A white-eyed female Drosophila is crossed with a red-eyed male. Predict the eye colour of the sons and the daughters with reasons.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A sex-linked trait is controlled by an allele present on a sex chromosome, X or Y.",
+      "marks": 1
+     },
+     {
+      "text": "The white-eye allele (r) is recessive and X-linked, so the parents are XrXr and XRY.",
+      "marks": 1
+     },
+     {
+      "text": "All sons are white eyed (XrY), because they get their only X from the mother.",
+      "marks": 1
+     },
+     {
+      "text": "All daughters are red eyed (XRXr), because they get the dominant XR from the father.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A sex-linked trait is controlled by an allele present on a sex chromosome, X or Y.",
+   "The white-eye allele (r) is recessive and X-linked, so the parents are XrXr and XRY.",
+   "All sons are white eyed (XrY), because they get their only X from the mother.",
+   "All daughters are red eyed (XRXr), because they get the dominant XR from the father."
+  ],
+  "pages": [
+   334,
+   335
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.334, 335",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-022",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Holandric genes",
+  "slo_id": "B-11-H-36",
+  "slo": "Describe the sex linked inheritance of male characters due to Y-chromosome and the effect of Hollandric genes.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A man with hair on the rim of his ears has three sons and two daughters. How many of these children are expected to show the trait? Explain and give one more example of such a trait.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "All three sons will show it, and none of the daughters.",
+      "marks": 1
+     },
+     {
+      "text": "The gene is on the non-homologous part of the Y chromosome, so it is a holandric gene.",
+      "marks": 1
+     },
+     {
+      "text": "A son receives the Y chromosome only from his father, while a daughter receives none.",
+      "marks": 1
+     },
+     {
+      "text": "Another example is webbing of toes (or porcupine man).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "All three sons will show it, and none of the daughters.",
+   "The gene is on the non-homologous part of the Y chromosome, so it is a holandric gene.",
+   "A son receives the Y chromosome only from his father, while a daughter receives none.",
+   "Another example is webbing of toes (or porcupine man)."
+  ],
+  "pages": [
+   336
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.336",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-023",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "X-linked recessive inheritance",
+  "slo_id": "B-11-H-37",
+  "slo": "Describe the X linked disorders with reference to the patterns of inheritance.",
+  "level": "Application",
+  "task": "calculate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A woman with normal vision, whose father was colour blind, marries a man with normal vision. Give the genotypes of both. What are the chances that a son and that a daughter of this couple is colour blind?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The woman is a carrier, XC Xc, because she got Xc from her colour-blind father.",
+      "marks": 1
+     },
+     {
+      "text": "The man is XC Y.",
+      "marks": 1
+     },
+     {
+      "text": "Half (50%) of the sons are expected to be colour blind (Xc Y).",
+      "marks": 1
+     },
+     {
+      "text": "None of the daughters is colour blind; half of them are carriers.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The woman is a carrier, XC Xc, because she got Xc from her colour-blind father.",
+   "The man is XC Y.",
+   "Half (50%) of the sons are expected to be colour blind (Xc Y).",
+   "None of the daughters is colour blind; half of them are carriers."
+  ],
+  "pages": [
+   336,
+   337
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.336, 337",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-024",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "X-linked dominant and recessive disorders",
+  "slo_id": "B-11-H-37",
+  "slo": "Describe the X linked disorders with reference to the patterns of inheritance.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "An affected father has a normal wife who is not a carrier. Compare what is expected in his sons and daughters if the disorder is X-linked recessive and if it is X-linked dominant. Give one example of each type.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Recessive: no son is affected, and all daughters are carriers but look normal.",
+      "marks": 1
+     },
+     {
+      "text": "Dominant: no son is affected, but all daughters are affected.",
+      "marks": 1
+     },
+     {
+      "text": "In both cases sons are safe because they get the Y, not the X, chromosome of their father.",
+      "marks": 1
+     },
+     {
+      "text": "Example of recessive: haemophilia A; example of dominant: hypophosphatemic (vitamin D resistant) rickets.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Recessive: no son is affected, and all daughters are carriers but look normal.",
+   "Dominant: no son is affected, but all daughters are affected.",
+   "In both cases sons are safe because they get the Y, not the X, chromosome of their father.",
+   "Example of recessive: haemophilia A; example of dominant: hypophosphatemic (vitamin D resistant) rickets."
+  ],
+  "pages": [
+   336
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.336",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH12-025",
+  "chapter": 12,
+  "chapter_title": "Inheritance",
+  "topic": "Sex-linked disorders",
+  "slo_id": "B-11-H-38",
+  "slo": "Name some of the sex-linked disorders of man (Red green colour blindness, Haemophilia) .",
+  "level": "Knowledge",
+  "task": "state",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Name two sex-linked disorders of man and state the defect in each. Why are these disorders more common in men than in women?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Haemophilia A or B: the blood does not clot properly, because a clotting factor (VIII or IX) is defective or absent.",
+      "marks": 1
+     },
+     {
+      "text": "Red-green colour blindness: red and green cone cells do not work, so these colours cannot be told apart.",
+      "marks": 1
+     },
+     {
+      "text": "A man has only one X chromosome, so a single recessive allele shows the disorder.",
+      "marks": 1
+     },
+     {
+      "text": "A woman has two X chromosomes and is affected only if both carry the recessive allele.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Haemophilia A or B: the blood does not clot properly, because a clotting factor (VIII or IX) is defective or absent.",
+   "Red-green colour blindness: red and green cone cells do not work, so these colours cannot be told apart.",
+   "A man has only one X chromosome, so a single recessive allele shows the disorder.",
+   "A woman has two X chromosomes and is affected only if both carry the recessive allele."
+  ],
+  "pages": [
+   337,
+   338,
+   339
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.337, 338, 339",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]
