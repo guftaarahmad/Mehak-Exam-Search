@@ -69,4 +69,5 @@ The site can be installed on a phone and used offline. This is a layer on top of
 - `pwa.js`: loaded by every page. It shows the install hint (home page only, hidden for 30 days after closing) and the "Refresh" bar when files used by the open page have changed.
 - Keep raising the `?v=` numbers as before: a higher number is fetched at once. Without it, students get the change at the next check, about once an hour.
 - `install.html`: a separate link to share for installing the app (Android). It shows only the name and an Install button, and forwards to the site when the app is already installed (`related_applications` in the manifest makes that check possible). It is not linked from the site on purpose.
+- `app.css`: used only inside the installed app. It shows the short labels (`class="app-label" hidden` in the pages) and hides the long headings, descriptions and notes, which stay on the website. Change an app label in the page itself.
 - A new page needs the same block of tags in its `<head>` as the other pages, from `rel="manifest"` to `pwa.js`.
