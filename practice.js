@@ -18,6 +18,15 @@
         "Prokaryotes", "Protista and Fungi", "Kingdom Plantae", "Diversity in Plant Functions", "Animalia",
         "Reproduction", "Inheritance", "Chromosome and DNA", "Evolution", "Ecology"],
     },
+    // Chapter 1 has no MCQs: its only SLO is formative.
+    chemistry: {
+      name: "Chemistry", edition: "1st edition 2024", data: "data/practice-chemistry.json?v=1",
+      chapters: ["History of Chemistry", "Atomic Structure", "Chemical Bonding", "Stoichiometry",
+        "States and Phases of Matter", "Energetics", "Chemical Kinetics", "Chemical Equilibrium",
+        "Acids-Bases Chemistry", "Periodic Table", "Nitrogen and Sulphur", "Halogens",
+        "Environmental Chemistry: Air", "Environmental Chemistry: Water", "Organic Chemistry", "Hydrocarbons",
+        "Halogenoalkanes", "Alcohols", "Carbonyl Compounds", "Nitrogen Compounds: Amines", "Organic Synthesis", "Energy"],
+    },
     physics: {
       name: "Physics", edition: "2nd edition 2025", data: "data/practice-physics.json?v=1",
       chapters: ["Physical Quantities and Measurements", "Vectors", "Translatory Motion", "Rotational and Circular Motion",

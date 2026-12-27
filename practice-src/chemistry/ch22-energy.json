@@ -1,0 +1,226 @@
+{
+ "meta": {
+  "label": "GENERATED PRACTICE QUESTIONS (written by Claude from the NBF Grade 11 Chemistry book, 1st Ed. 2024). NOT FBISE past-paper questions; answers are not official.",
+  "subject": "Chemistry",
+  "grade": "HSSC-I (Grade 11)",
+  "book": "NBF Model Textbook of Chemistry Grade 11, NCP 2022-23, 1st Ed. 2024",
+  "chapter": 22,
+  "chapter_title": "Energy",
+  "count": 9,
+  "topics": [
+   "Fossil fuels: formation, properties and uses"
+  ],
+  "slo_source": "FBISE Assessment Framework, Chemistry XI (NCP 2022-23); summative SLOs only",
+  "page_numbers": "PDF page numbers of the scanned book PDF in fbise-books-11th/chemistry/ (same as the printed page numbers)",
+  "created": "2026-12-27"
+ },
+ "questions": [
+  {
+   "id": "GEN-CHM11-CH22-001",
+   "chapter": 22,
+   "chapter_title": "Energy",
+   "topic": "Fossil fuels: formation, properties and uses",
+   "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+   "slo_id": "C-11-F-07",
+   "stem": "Coal, oil and natural gas are called fossil fuels because they were formed from:",
+   "options": {
+    "A": "melted rocks",
+    "B": "sea salts",
+    "C": "remains of organisms",
+    "D": "meteorites"
+   },
+   "answer": "C",
+   "justification": "The remains were buried underground for millions of years.",
+   "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397",
+   "confidence": "high",
+   "confidence_note": "",
+   "numerically_checked": false,
+   "origin": "generated-practice",
+   "is_past_paper": false
+  },
+  {
+   "id": "GEN-CHM11-CH22-002",
+   "chapter": 22,
+   "chapter_title": "Energy",
+   "topic": "Fossil fuels: formation, properties and uses",
+   "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+   "slo_id": "C-11-F-07",
+   "stem": "The main component of natural gas is:",
+   "options": {
+    "A": "hydrogen",
+    "B": "methane",
+    "C": "propane",
+    "D": "ethane"
+   },
+   "answer": "B",
+   "justification": "It also contains some ethane, propane and butane.",
+   "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397",
+   "confidence": "high",
+   "confidence_note": "",
+   "numerically_checked": false,
+   "origin": "generated-practice",
+   "is_past_paper": false
+  },
+  {
+   "id": "GEN-CHM11-CH22-003",
+   "chapter": 22,
+   "chapter_title": "Energy",
+   "topic": "Fossil fuels: formation, properties and uses",
+   "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+   "slo_id": "C-11-F-07",
+   "stem": "The word petroleum comes from Latin words that mean:",
+   "options": {
+    "A": "sea and gas",
+    "B": "rock and oil",
+    "C": "fire and stone",
+    "D": "black and water"
+   },
+   "answer": "B",
+   "justification": "Petra means rock and oleum means oil.",
+   "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397",
+   "confidence": "high",
+   "confidence_note": "",
+   "numerically_checked": false,
+   "origin": "generated-practice",
+   "is_past_paper": false
+  },
+  {
+   "id": "GEN-CHM11-CH22-004",
+   "chapter": 22,
+   "chapter_title": "Energy",
+   "topic": "Fossil fuels: formation, properties and uses",
+   "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+   "slo_id": "C-11-F-07",
+   "stem": "Crude oil is mainly a mixture of:",
+   "options": {
+    "A": "hydrocarbons",
+    "B": "alcohols",
+    "C": "carbohydrates",
+    "D": "carboxylic acids"
+   },
+   "answer": "A",
+   "justification": "It is a thick, dark liquid.",
+   "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397",
+   "confidence": "high",
+   "confidence_note": "",
+   "numerically_checked": false,
+   "origin": "generated-practice",
+   "is_past_paper": false
+  },
+  {
+   "id": "GEN-CHM11-CH22-005",
+   "chapter": 22,
+   "chapter_title": "Energy",
+   "topic": "Fossil fuels: formation, properties and uses",
+   "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+   "slo_id": "C-11-F-07",
+   "stem": "Dead marine plants and animals changed into petroleum under layers of mud because of heat, pressure and:",
+   "options": {
+    "A": "excess of oxygen",
+    "B": "strong sunlight",
+    "C": "absence of air",
+    "D": "very low temperature"
+   },
+   "answer": "C",
+   "justification": "Bacteria also helped this change.",
+   "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397",
+   "confidence": "high",
+   "confidence_note": "",
+   "numerically_checked": false,
+   "origin": "generated-practice",
+   "is_past_paper": false
+  },
+  {
+   "id": "GEN-CHM11-CH22-006",
+   "chapter": 22,
+   "chapter_title": "Energy",
+   "topic": "Fossil fuels: formation, properties and uses",
+   "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+   "slo_id": "C-11-F-07",
+   "stem": "In an oil field, natural gas is usually found:",
+   "options": {
+    "A": "only in coal",
+    "B": "dissolved in sea water",
+    "C": "below the oil",
+    "D": "above the oil"
+   },
+   "answer": "D",
+   "justification": "It is much less dense than the oil.",
+   "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397",
+   "confidence": "high",
+   "confidence_note": "",
+   "numerically_checked": false,
+   "origin": "generated-practice",
+   "is_past_paper": false
+  },
+  {
+   "id": "GEN-CHM11-CH22-007",
+   "chapter": 22,
+   "chapter_title": "Energy",
+   "topic": "Fossil fuels: formation, properties and uses",
+   "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+   "slo_id": "C-11-F-07",
+   "stem": "When a well is drilled, natural gas comes out first because it is:",
+   "options": {
+    "A": "heavier than the oil",
+    "B": "mixed with water",
+    "C": "pumped out before the oil",
+    "D": "at high pressure on top of the oil"
+   },
+   "answer": "D",
+   "justification": "Oil is pumped out after the gas pressure falls.",
+   "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397",
+   "confidence": "high",
+   "confidence_note": "",
+   "numerically_checked": false,
+   "origin": "generated-practice",
+   "is_past_paper": false
+  },
+  {
+   "id": "GEN-CHM11-CH22-008",
+   "chapter": 22,
+   "chapter_title": "Energy",
+   "topic": "Fossil fuels: formation, properties and uses",
+   "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+   "slo_id": "C-11-F-07",
+   "stem": "Apart from their use as fuels, crude oil and natural gas are important raw materials for:",
+   "options": {
+    "A": "plastics",
+    "B": "common salt",
+    "C": "cement",
+    "D": "glass"
+   },
+   "answer": "A",
+   "justification": "Petrochemicals made from them give plastics and many other products.",
+   "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397",
+   "confidence": "high",
+   "confidence_note": "",
+   "numerically_checked": false,
+   "origin": "generated-practice",
+   "is_past_paper": false
+  },
+  {
+   "id": "GEN-CHM11-CH22-009",
+   "chapter": 22,
+   "chapter_title": "Energy",
+   "topic": "Fossil fuels: formation, properties and uses",
+   "slo": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world",
+   "slo_id": "C-11-F-07",
+   "stem": "Fossil fuels are called non-renewable because they:",
+   "options": {
+    "A": "take millions of years to form",
+    "B": "give out carbon dioxide",
+    "C": "are mixtures of hydrocarbons",
+    "D": "are found under the ground"
+   },
+   "answer": "A",
+   "justification": "They are used much faster than they form.",
+   "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.397-406",
+   "confidence": "high",
+   "confidence_note": "",
+   "numerically_checked": false,
+   "origin": "generated-practice",
+   "is_past_paper": false
+  }
+ ]
+}

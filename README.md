@@ -29,11 +29,12 @@ No HSSC-I exam was held in 2020 and no 2021 paper was found.
 
 ## Practice MCQs (generated, not past papers)
 
-`practice.html` + `practice.js` (third button on the home page) run the same kind of test as `test.html`, but on **generated practice MCQs** written chapter by chapter from the NBF 11th class Biology (1st edition 2024) and Physics (2nd edition 2025) books (National Curriculum 2022-23) for students sitting the 2027 exams. They are not FBISE past paper questions and their answers are not official; the page says so at the top and tags every question "Practice".
+`practice.html` + `practice.js` (third button on the home page) run the same kind of test as `test.html`, but on **generated practice MCQs** written chapter by chapter from the NBF 11th class Biology (1st edition 2024), Chemistry (1st edition 2024) and Physics (2nd edition 2025) books (National Curriculum 2022-23) for students sitting the 2027 exams. They are not FBISE past paper questions and their answers are not official; the page says so at the top and tags every question "Practice".
 
 - Biology: 724 MCQs (50 per chapter; Chapters 11 and 14 have 37), of which the formative ones are skipped (see below).
+- Chemistry: 879 MCQs in Chapters 2 to 22, including 19 scenario sets of four questions. Chapter 1 has none, because its only SLO is formative. Written from summative SLOs only.
 - Physics: 761 MCQs in 14 chapters, including 16 scenario sets of four questions (each question carries its scenario text, so it can be shuffled alone). They were written from summative SLOs only, so nothing needs to be skipped.
-- The subject menu switches data files; `?subject=physics` opens Physics directly. Chemistry has no practice MCQs yet.
+- The subject menu switches data files; `?subject=chemistry` or `?subject=physics` opens that subject directly.
 - After submitting, each answer shows the book page/section and a one-line reason. Items marked `medium` confidence (unclear book wording, or the book differs from other references) carry a note, and the setup page can leave them out.
 - Source files: `practice-src/<subject>/chNN-*.json` (one per chapter). Rebuild the page data with `python3 tools/make_practice.py practice-src/<subject> data/practice-<subject>.json`.
 - The past paper search and MCQ test do not use these files.
