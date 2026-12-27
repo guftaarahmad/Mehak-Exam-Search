@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mehak's Exam Search</title>
+  <meta name="description" content="FBISE past papers and practice tests">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f2a24">
+  <meta property="og:title" content="Mehak's Exam Search">
+  <meta property="og:description" content="FBISE past papers and practice tests">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://guftaarahmad.github.io/Mehak-Exam-Search/icons/icon-512.png">
+  <script>
+    // Opened inside the installed app: go straight to the site.
+    if (matchMedia("(display-mode: standalone)").matches) location.replace("./");
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <script src="pwa.js?v=1" defer></script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=8">
+  <style>
+    body.install-page {
+      min-height: 100vh; min-height: 100svh; padding: 2rem 1.5rem;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; background: var(--deep); color: #f4f1e8;
+    }
+    .install-page img { border-radius: 24px; }
+    .install-page h1 { font-size: 2rem; margin: 1.25rem 0 .5rem; }
+    .install-page p { margin: 0; }
+    #install {
+      width: 100%; max-width: 340px; min-height: 68px; margin: 2.5rem 0 1rem;
+      border: 0; border-radius: 999px; background: var(--gold); color: var(--deep);
+      font: inherit; font-size: 1.35rem; font-weight: 600; cursor: pointer;
+    }
+    #install:disabled { opacity: .7; cursor: default; }
+    #install:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    #note { max-width: 340px; font-size: .9rem; color: #c9d3ce; }
+    #install[hidden] + #note { margin-top: 1.5rem; }
+    /* The "Refresh" bar from pwa.js belongs to the website, not this page. */
+    .install-page .pwa-bar { display: none; }
+  </style>
+</head>
+<body class="install-page">
+  <main>
+    <img src="icons/icon-192.png" width="112" height="112" alt="">
+    <h1>Mehak's Exam Search</h1>
+    <p>FBISE past papers and practice tests</p>
+    <button type="button" id="install">Install app</button>
+    <p id="note" role="status">Works offline after install</p>
+  </main>
+  <script>
+  (() => {
+    "use strict";
+    const button = document.getElementById("install");
+    const note = document.getElementById("note");
+    const MENU = "Tap ⋮ in Chrome, then “Add to Home screen”.";
+    // Chrome allows the install prompt only after a tap and about 30 seconds on the page.
+    const GIVE_UP_AFTER = 40 * 1000;
+    let prompt = null;
+    let timer = 0;
+
+    function ready(text) {
+      clearTimeout(timer);
+      timer = 0;
+      button.disabled = false;
+      button.textContent = "Install app";
+      if (text) note.textContent = text;
+    }
+
+    async function install() {
+      const event = prompt;
+      prompt = null; // each prompt works once; Chrome sends a new one if it is dismissed
+      try {
+        await event.prompt();
+        const { outcome } = await event.userChoice;
+        if (outcome !== "accepted") return;
+        button.disabled = true;
+        button.textContent = "Installing…";
+        note.textContent = "Works offline after install";
+      } catch {
+        // The tap was too long ago, so another one is needed.
+        prompt = event;
+        ready("Ready. Tap Install app.");
+      }
+    }
+
+    button.addEventListener("click", () => {
+      if (prompt) { install(); return; }
+      // Other browsers, and pages opened inside apps such as Facebook, cannot install.
+      if (!("onbeforeinstallprompt" in window) || /; wv\)/.test(navigator.userAgent)) {
+        note.textContent = "Open this link in Chrome on Android to install.";
+        return;
+      }
+      button.disabled = true;
+      button.textContent = "Getting ready…";
+      note.textContent = `Up to 30 seconds. Or: ${MENU}`;
+      timer = setTimeout(() => ready(MENU), GIVE_UP_AFTER);
+    });
+
+    window.addEventListener("beforeinstallprompt", (event) => {
+      event.preventDefault();
+      prompt = event;
+      if (!timer) return;
+      if (navigator.userActivation && navigator.userActivation.isActive) { ready(); install(); }
+      else ready("Ready. Tap Install app.");
+    });
+
+    window.addEventListener("appinstalled", () => {
+      clearTimeout(timer);
+      button.hidden = true;
+      note.textContent = "Installed. Open it from your home screen.";
+    });
+
+    // Already installed, but the link was opened in the browser. Needs
+    // "related_applications" in manifest.webmanifest.
+    if (navigator.getInstalledRelatedApps) {
+      navigator.getInstalledRelatedApps()
+        .then((apps) => { if (apps.length) location.replace("./"); })
+        .catch(() => {});
+    }
+  })();
+  </script>
+</body>
+</html>
