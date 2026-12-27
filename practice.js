@@ -1,33 +1,46 @@
 (() => {
   "use strict";
 
-  // Practice MCQs: generated from the NBF 11th class Biology book (National
+  // Practice MCQs: generated from the NBF 11th class books (National
   // Curriculum 2022-23), NOT FBISE past paper questions. Same flow as the
   // past paper test (test.js): pick chapters and a number, answer shuffled
   // questions, then see the score, mistakes and the book page for each answer.
-  const DATA = "data/practice-biology.json?v=3";
   // FBISE's Assessment Framework marks some SLOs "formative": taught but NOT examined.
   // MCQs on those topics stay in the data file (flag "formative") but are skipped here.
   // Set to false to bring them back.
   const EXCLUDE_FORMATIVE = true;
   // MCQs on SLOs that are "summative for practical" (PBA) only are kept for class 12 but left out here.
   const EXCLUDE_PRACTICAL = true;
-  const CHAPTERS = ["Cells and Sub-Cellular Organelles", "Molecular Biology", "Enzymes", "Bioenergetics", "Acellular Life",
-    "Prokaryotes", "Protista and Fungi", "Kingdom Plantae", "Diversity in Plant Functions", "Animalia",
-    "Reproduction", "Inheritance", "Chromosome and DNA", "Evolution", "Ecology"];
+  const SUBJECTS = {
+    biology: {
+      name: "Biology", edition: "1st edition 2024", data: "data/practice-biology.json?v=3",
+      chapters: ["Cells and Sub-Cellular Organelles", "Molecular Biology", "Enzymes", "Bioenergetics", "Acellular Life",
+        "Prokaryotes", "Protista and Fungi", "Kingdom Plantae", "Diversity in Plant Functions", "Animalia",
+        "Reproduction", "Inheritance", "Chromosome and DNA", "Evolution", "Ecology"],
+    },
+    physics: {
+      name: "Physics", edition: "2nd edition 2025", data: "data/practice-physics.json?v=1",
+      chapters: ["Physical Quantities and Measurements", "Vectors", "Translatory Motion", "Rotational and Circular Motion",
+        "Work and Energy", "Fluid Mechanics", "Physics of Solids", "Heat and Thermodynamics", "Waves",
+        "Electrostatics", "Electricity", "Electromagnetism", "Relativity", "Particle Physics"],
+    },
+  };
   const CONF_LABEL = { high: "High confidence", medium: "Medium confidence" };
 
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const L = "ABCD";
 
+  const params = new URL(location.href).searchParams;
+  let subject = SUBJECTS[params.get("subject")] ? params.get("subject") : "biology";
+  const cache = {};
   let pool = [];
   let selected = new Set();
   let count = 20;
   let test = [];
   let answers = [];
 
-  const chapterName = (n) => `${n}. ${CHAPTERS[n - 1]}`;
+  const chapterName = (n) => `${n}. ${SUBJECTS[subject].chapters[n - 1]}`;
 
   function show(section) {
     for (const id of ["setup", "test", "result"]) $(id).hidden = id !== section;
@@ -46,7 +59,7 @@
   }
 
   function renderChapters() {
-    $("chapters").innerHTML = CHAPTERS.map((_, i) => {
+    $("chapters").innerHTML = SUBJECTS[subject].chapters.map((_, i) => {
       const n = i + 1;
       const c = pool.filter((q) => q.chapter === n).length;
       return `<label class="chap${c ? "" : " empty"}"><input type="checkbox" value="${n}" ${c ? "" : "disabled"}>
@@ -62,6 +75,44 @@
   function selectAll() {
     selected = new Set(pool.map((q) => q.chapter));
     updatePool();
+  }
+
+  function load(name) {
+    if (!cache[name]) {
+      cache[name] = fetch(SUBJECTS[name].data).then((r) => r.json())
+        .then((j) => j.questions.filter((q) => Number.isInteger(q.answer) && q.options && q.options.length === 4 && !(EXCLUDE_FORMATIVE && q.formative) && !(EXCLUDE_PRACTICAL && q.practical)));
+    }
+    return cache[name];
+  }
+
+  function setSubject(name) {
+    subject = name;
+    const url = new URL(location.href);
+    if (name !== "biology") url.searchParams.set("subject", name); else url.searchParams.delete("subject");
+    history.replaceState(null, "", url);
+    const sq = name === "biology" ? "" : `?subject=${name}`;
+    $("homeLink").href = `./${sq}`;
+    document.querySelectorAll(".test-link").forEach((a) => { a.href = `test.html${sq}`; });
+    document.querySelectorAll(".subject").forEach((b) => {
+      const on = b.dataset.subject === name;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-checked", String(on));
+    });
+    document.querySelectorAll(".subj-name").forEach((el) => { el.textContent = SUBJECTS[name].name; });
+    document.querySelectorAll(".subj-edition").forEach((el) => { el.textContent = SUBJECTS[name].edition; });
+    $("chapters").textContent = "Loading MCQs…";
+    $("pool").textContent = "";
+    $("startBtn").disabled = true;
+    show("setup");
+    return load(name).then((qs) => {
+      if (subject !== name) return;
+      pool = qs;
+      renderChapters();
+      selectAll();
+    }).catch(() => {
+      delete cache[name];
+      if (subject === name) $("chapters").textContent = "Could not load MCQs. Please refresh the page.";
+    });
   }
 
   function shuffle(a) {
@@ -152,7 +203,7 @@
       .filter((x) => reviewMode === "all" || x.a !== x.q.key);
     $("review").innerHTML = items.length ? items.map(({ q, i, a }) => {
       const ok = a === q.key;
-      const why = String(q.why).split(" | ");
+      const page = String(q.source).split("PDF ").pop();
       return `<li class="q rq ${ok ? "right" : "wrong"} c-${esc(q.conf)}">
         ${qHead(q, i)}
         <ul class="ropts">${q.order.map((k, j) => {
@@ -162,7 +213,7 @@
         }).join("")}</ul>
         <p class="verdict">${a === null ? "Not answered." : ok ? "Correct." : `Your answer: ${L[a]}.`} Correct answer: <strong>${L[q.key]}</strong>
           <span class="conf ${esc(q.conf)}">${esc(CONF_LABEL[q.conf] || "")}</span></p>
-        <p class="why"><b>Why:</b> ${esc(why[why.length - 1])} <span class="muted">(NBF Biology 11, ${esc(why[0])})</span></p>
+        <p class="why"><b>Why:</b> ${esc(q.why)} <span class="muted">(NBF ${esc(SUBJECTS[subject].name)} 11, ${esc(page)})</span></p>
         ${q.conf !== "high" && q.note ? `<p class="unsure-note">${esc(q.note)}</p>` : ""}
       </li>`;
     }).join("") : `<li class="q"><p class="q-text">No mistakes. Well done!</p></li>`;
@@ -186,10 +237,9 @@
   $("retakeBtn").addEventListener("click", () => startTest(test.map(({ order, key, ...q }) => q)));
   $("newBtn").addEventListener("click", () => show("setup"));
 
-  $("chapters").textContent = "Loading MCQs…";
-  fetch(DATA).then((r) => r.json()).then((j) => {
-    pool = j.questions.filter((q) => Number.isInteger(q.answer) && q.options && q.options.length === 4 && !(EXCLUDE_FORMATIVE && q.formative) && !(EXCLUDE_PRACTICAL && q.practical));
-    renderChapters();
-    selectAll();
-  }).catch(() => { $("chapters").textContent = "Could not load MCQs. Please refresh the page."; });
+  document.querySelectorAll(".subject").forEach((b) => b.addEventListener("click", () => {
+    if (b.dataset.subject !== subject) setSubject(b.dataset.subject);
+  }));
+
+  setSubject(subject);
 })();
