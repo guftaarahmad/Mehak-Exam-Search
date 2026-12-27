@@ -1,0 +1,1520 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH12-001",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Magnetic field",
+  "slo_id": "P-09-E-28",
+  "slo": "Define and explain magnetic fields",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is a magnetic field? Name two things that produce it, and write two properties of magnetic field lines.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the region around a magnet in which a small magnet, a magnetic material or a moving charge feels a magnetic force.",
+      "marks": 1
+     },
+     {
+      "text": "It is produced by a permanent magnet and by a current-carrying conductor (or a moving charge, or a changing electric field).",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Magnetic field lines never cross each other.",
+      "marks": 1
+     },
+     {
+      "text": "They always form closed loops.",
+      "marks": 1
+     },
+     {
+      "text": "Their density shows the strength of the field.",
+      "marks": 1
+     },
+     {
+      "text": "Outside the magnet they go from the north pole to the south pole.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the region around a magnet in which a small magnet, a magnetic material or a moving charge feels a magnetic force.",
+   "It is produced by a permanent magnet and by a current-carrying conductor (or a moving charge, or a changing electric field).",
+   "Magnetic field lines never cross each other.",
+   "They always form closed loops."
+  ],
+  "pages": [
+   220,
+   221
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.220, 221",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-002",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Magnetic and electric field lines",
+  "slo_id": "P-09-E-28",
+  "slo": "Define and explain magnetic fields",
+  "level": "Knowledge",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Give one difference between magnetic field lines and electric field lines. What does this difference tell about single magnetic poles? How does the closeness of lines compare in both?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Magnetic field lines form closed loops: inside the magnet they run from the south to the north pole.",
+      "marks": 1
+     },
+     {
+      "text": "Electric field lines start on positive charges and end on negative charges.",
+      "marks": 1
+     },
+     {
+      "text": "So single magnetic poles (monopoles) do not exist, while single positive or negative charges do.",
+      "marks": 1
+     },
+     {
+      "text": "In both, lines that are closer together show a stronger field.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Magnetic field lines form closed loops: inside the magnet they run from the south to the north pole.",
+   "Electric field lines start on positive charges and end on negative charges.",
+   "So single magnetic poles (monopoles) do not exist, while single positive or negative charges do.",
+   "In both, lines that are closer together show a stronger field."
+  ],
+  "pages": [
+   188,
+   190,
+   220,
+   221
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.188, 190, 220, 221",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-003",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Force on a current-carrying conductor",
+  "slo_id": "P-09-E-29",
+  "slo": "State that a force may act on a current-carrying conductor in a magnetic field",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why does a wire carrying current feel a force when placed across a magnetic field? What happens to the force if the current is reversed?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The current produces its own magnetic field around the wire.",
+      "marks": 1
+     },
+     {
+      "text": "This field and the external field add on one side of the wire and oppose on the other, so the wire is pushed from the stronger to the weaker side.",
+      "marks": 1
+     },
+     {
+      "text": "The force is also reversed.",
+      "marks": 1
+     },
+     {
+      "text": "The direction of the wire's own field is reversed, so the stronger and weaker sides change places.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The current produces its own magnetic field around the wire.",
+   "This field and the external field add on one side of the wire and oppose on the other, so the wire is pushed from the stronger to the weaker side.",
+   "The force is also reversed.",
+   "The direction of the wire's own field is reversed, so the stronger and weaker sides change places."
+  ],
+  "pages": [
+   222
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.222",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-004",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Force on a current-carrying conductor",
+  "slo_id": "P-09-E-30",
+  "slo": "Use F = BIL sinθ with Fleming's left-hand rule",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A wire 0.40 m long carries 6.0 A at 30° to a uniform magnetic field of 0.25 T. Find the force on it. At what angle would the force be greatest?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "F = BIL sinθ.",
+      "marks": 1
+     },
+     {
+      "text": "F = 0.25 × 6.0 × 0.40 × sin30°.",
+      "marks": 1
+     },
+     {
+      "text": "F = 0.30 N.",
+      "marks": 1
+     },
+     {
+      "text": "The force is greatest at 90°, when the wire is perpendicular to the field.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "F = BIL sinθ.",
+   "F = 0.25 × 6.0 × 0.40 × sin30°.",
+   "F = 0.30 N.",
+   "The force is greatest at 90°, when the wire is perpendicular to the field."
+  ],
+  "pages": [
+   223,
+   224
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.223, 224",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-005",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Fleming's left-hand rule",
+  "slo_id": "P-09-E-30",
+  "slo": "Use F = BIL sinθ with Fleming's left-hand rule",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State Fleming's left-hand rule. A horizontal wire carries current towards the east in a magnetic field directed towards the north. What is the direction of the force on it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Hold the thumb, forefinger and middle finger of the left hand at right angles to one another, with the forefinger along the field and the middle finger along the current.",
+      "marks": 1
+     },
+     {
+      "text": "The thumb then points along the force on the conductor.",
+      "marks": 1
+     },
+     {
+      "text": "Here the forefinger points north and the middle finger points east.",
+      "marks": 1
+     },
+     {
+      "text": "The thumb points vertically upward, so the force is upward.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Hold the thumb, forefinger and middle finger of the left hand at right angles to one another, with the forefinger along the field and the middle finger along the current.",
+   "The thumb then points along the force on the conductor.",
+   "Here the forefinger points north and the middle finger points east.",
+   "The thumb points vertically upward, so the force is upward."
+  ],
+  "pages": [
+   224
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.224",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-006",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Force on a current-carrying conductor",
+  "slo_id": "P-09-E-30",
+  "slo": "Use F = BIL sinθ with Fleming's left-hand rule",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A straight horizontal wire of mass 12 g and length 0.30 m lies at right angles to a horizontal magnetic field of 0.80 T. What current will make the magnetic force just balance its weight? (g = 9.8 m s⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For balance, the upward magnetic force equals the weight: BIL sin90° = mg.",
+      "marks": 1
+     },
+     {
+      "text": "I = mg/(BL).",
+      "marks": 1
+     },
+     {
+      "text": "I = (0.012 × 9.8)/(0.80 × 0.30).",
+      "marks": 1
+     },
+     {
+      "text": "I = 0.49 A.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For balance, the upward magnetic force equals the weight: BIL sin90° = mg.",
+   "I = mg/(BL).",
+   "I = (0.012 × 9.8)/(0.80 × 0.30).",
+   "I = 0.49 A."
+  ],
+  "pages": [
+   223,
+   224
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.223, 224",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-007",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Magnetic flux density",
+  "slo_id": "P-09-E-31",
+  "slo": "Define magnetic flux density",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define magnetic flux density in terms of the force on a current-carrying conductor. Define its SI unit.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the force per unit current per unit length on a conductor",
+      "marks": 1
+     },
+     {
+      "text": "placed at right angles to the magnetic field: B = F/IL.",
+      "marks": 1
+     },
+     {
+      "text": "The SI unit is the tesla (T).",
+      "marks": 1
+     },
+     {
+      "text": "It is 1 T when a 1 m long conductor carrying 1 A, placed perpendicular to the field, feels a force of 1 N.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the force per unit current per unit length on a conductor",
+   "placed at right angles to the magnetic field: B = F/IL.",
+   "The SI unit is the tesla (T).",
+   "It is 1 T when a 1 m long conductor carrying 1 A, placed perpendicular to the field, feels a force of 1 N."
+  ],
+  "pages": [
+   225
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.225",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-008",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Force on a moving charge",
+  "slo_id": "P-09-E-32",
+  "slo": "Use F = BqV sinθ",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A proton moves at 4.0 × 10⁶ m s⁻¹ at right angles to a magnetic field of 0.50 T. Find the magnetic force on it. What would the force be if it moved along the field? (e = 1.6 × 10⁻¹⁹ C)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "F = qvB sinθ with θ = 90°.",
+      "marks": 1
+     },
+     {
+      "text": "F = 1.6 × 10⁻¹⁹ × 4.0 × 10⁶ × 0.50.",
+      "marks": 1
+     },
+     {
+      "text": "F = 3.2 × 10⁻¹³ N.",
+      "marks": 1
+     },
+     {
+      "text": "Along the field θ = 0°, so sinθ = 0 and the force is zero.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "F = qvB sinθ with θ = 90°.",
+   "F = 1.6 × 10⁻¹⁹ × 4.0 × 10⁶ × 0.50.",
+   "F = 3.2 × 10⁻¹³ N.",
+   "Along the field θ = 0°, so sinθ = 0 and the force is zero."
+  ],
+  "pages": [
+   226,
+   227
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.226, 227",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-009",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Force on a moving charge",
+  "slo_id": "P-09-E-32",
+  "slo": "Use F = BqV sinθ",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An electron and a proton enter a uniform magnetic field with the same velocity at right angles to it. Compare the size and the direction of the magnetic forces on them, and give reasons.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The forces are equal in size.",
+      "marks": 1
+     },
+     {
+      "text": "F = qvB, and both have the same magnitude of charge, the same speed and the same field.",
+      "marks": 1
+     },
+     {
+      "text": "The forces are in opposite directions.",
+      "marks": 1
+     },
+     {
+      "text": "The charges have opposite signs, so the force on the electron is opposite to that on the proton.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The forces are equal in size.",
+   "F = qvB, and both have the same magnitude of charge, the same speed and the same field.",
+   "The forces are in opposite directions.",
+   "The charges have opposite signs, so the force on the electron is opposite to that on the proton."
+  ],
+  "pages": [
+   226,
+   227
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.226, 227",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-010",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Circular motion in a magnetic field",
+  "slo_id": "P-09-E-33",
+  "slo": "Describe the motion of a charged particle in a uniform magnetic field",
+  "level": "Understanding",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A charged particle enters a uniform magnetic field at right angles. Explain why its path is a circle, and show that r = mv/qB.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The magnetic force is always perpendicular to the velocity, so it changes only the direction of motion and not the speed.",
+      "marks": 1
+     },
+     {
+      "text": "This force of constant size acts as the centripetal force, so the path is a circle.",
+      "marks": 1
+     },
+     {
+      "text": "qvB = mv²/r.",
+      "marks": 1
+     },
+     {
+      "text": "Therefore r = mv/(qB).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The magnetic force is always perpendicular to the velocity, so it changes only the direction of motion and not the speed.",
+   "This force of constant size acts as the centripetal force, so the path is a circle.",
+   "qvB = mv²/r.",
+   "Therefore r = mv/(qB)."
+  ],
+  "pages": [
+   228
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.228",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-011",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Circular motion in a magnetic field",
+  "slo_id": "P-09-E-33",
+  "slo": "Describe the motion of a charged particle in a uniform magnetic field",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An electron moving at 1.8 × 10⁷ m s⁻¹ enters a uniform field of 2.0 × 10⁻³ T at right angles. Find the radius of its path. What path would it follow if it entered at 45° to the field? (e = 1.6 × 10⁻¹⁹ C, m = 9.1 × 10⁻³¹ kg)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "r = mv/(qB) = (9.1 × 10⁻³¹ × 1.8 × 10⁷)/(1.6 × 10⁻¹⁹ × 2.0 × 10⁻³).",
+      "marks": 1
+     },
+     {
+      "text": "r = 0.051 m (5.1 cm).",
+      "marks": 1
+     },
+     {
+      "text": "It would follow a helical (spiral) path.",
+      "marks": 1
+     },
+     {
+      "text": "Its velocity has a part along the field, which does not change, and a part across the field, which makes it go round.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "r = mv/(qB) = (9.1 × 10⁻³¹ × 1.8 × 10⁷)/(1.6 × 10⁻¹⁹ × 2.0 × 10⁻³).",
+   "r = 0.051 m (5.1 cm).",
+   "It would follow a helical (spiral) path.",
+   "Its velocity has a part along the field, which does not change, and a part across the field, which makes it go round."
+  ],
+  "pages": [
+   226,
+   228
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.226, 228",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-012",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Velocity selector",
+  "slo_id": "P-09-E-34",
+  "slo": "Explain velocity selection by electric and magnetic fields",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain how crossed electric and magnetic fields select charged particles of one velocity. What happens to a particle that is slower than this velocity?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The electric and magnetic forces on the particle act in opposite directions.",
+      "marks": 1
+     },
+     {
+      "text": "Only particles for which qE = qvB, that is v = E/B, pass straight through without deflection.",
+      "marks": 1
+     },
+     {
+      "text": "For a slower particle the magnetic force qvB is smaller than the electric force qE.",
+      "marks": 1
+     },
+     {
+      "text": "So it is deflected in the direction of the electric force.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The electric and magnetic forces on the particle act in opposite directions.",
+   "Only particles for which qE = qvB, that is v = E/B, pass straight through without deflection.",
+   "For a slower particle the magnetic force qvB is smaller than the electric force qE.",
+   "So it is deflected in the direction of the electric force."
+  ],
+  "pages": [
+   229
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.229",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-013",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Velocity selector",
+  "slo_id": "P-09-E-34",
+  "slo": "Explain velocity selection by electric and magnetic fields",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In a velocity selector E = 6.0 × 10⁴ V m⁻¹ and B = 0.15 T. Find the speed of the particles that pass undeflected. Would the selected speed be different for particles of double the charge? Why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "v = E/B = 6.0 × 10⁴/0.15.",
+      "marks": 1
+     },
+     {
+      "text": "v = 4.0 × 10⁵ m s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "No, the selected speed is the same.",
+      "marks": 1
+     },
+     {
+      "text": "The charge q cancels from qE = qvB, so v depends only on E and B.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "v = E/B = 6.0 × 10⁴/0.15.",
+   "v = 4.0 × 10⁵ m s⁻¹.",
+   "No, the selected speed is the same.",
+   "The charge q cancels from qE = qvB, so v depends only on E and B."
+  ],
+  "pages": [
+   229
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.229",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-014",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Magnetic field patterns",
+  "slo_id": "P-09-E-35",
+  "slo": "Sketch field patterns of a straight wire, flat coil and solenoid",
+  "level": "Application",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Sketch the magnetic field pattern due to a current in (a) a long straight wire and (b) a solenoid. Mark the directions and state one feature of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(a) Concentric circles around the wire, with arrows given by the right-hand rule (thumb along the current, fingers along the field).",
+      "marks": 1
+     },
+     {
+      "text": "Feature: the field is stronger near the wire and becomes weaker with distance (circles farther apart).",
+      "marks": 1
+     },
+     {
+      "text": "(b) Parallel, equally spaced lines inside the solenoid, joined by loops outside, like the field of a bar magnet.",
+      "marks": 1
+     },
+     {
+      "text": "Feature: the field inside is strong and uniform; one end acts as the north pole and the other as the south pole.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(a) Concentric circles around the wire, with arrows given by the right-hand rule (thumb along the current, fingers along the field).",
+   "Feature: the field is stronger near the wire and becomes weaker with distance (circles farther apart).",
+   "(b) Parallel, equally spaced lines inside the solenoid, joined by loops outside, like the field of a bar magnet.",
+   "Feature: the field inside is strong and uniform; one end acts as the north pole and the other as the south pole."
+  ],
+  "pages": [
+   230,
+   231
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.230, 231",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-015",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Magnetic field patterns",
+  "slo_id": "P-09-E-35",
+  "slo": "Sketch field patterns of a straight wire, flat coil and solenoid",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Describe the magnetic field pattern of a flat circular coil carrying current, near the wire and at its centre. How can the field at the centre be made stronger?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Near the wire the field lines are closed loops around it (nearly circles).",
+      "marks": 1
+     },
+     {
+      "text": "At the centre the lines are nearly straight and perpendicular to the plane of the coil.",
+      "marks": 1
+     },
+     {
+      "text": "By increasing the current in the coil.",
+      "marks": 1
+     },
+     {
+      "text": "By making the radius of the coil smaller (or by using more turns).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Near the wire the field lines are closed loops around it (nearly circles).",
+   "At the centre the lines are nearly straight and perpendicular to the plane of the coil.",
+   "By increasing the current in the coil.",
+   "By making the radius of the coil smaller (or by using more turns)."
+  ],
+  "pages": [
+   230
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.230",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-016",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Ferrous core in a solenoid",
+  "slo_id": "P-09-E-36",
+  "slo": "State that a ferrous core increases the field of a solenoid",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What happens to the magnetic field of a solenoid when an iron rod is pushed into it? Explain why. Would a wooden rod do the same?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The magnetic field becomes many times stronger.",
+      "marks": 1
+     },
+     {
+      "text": "Iron is a ferrous material: it is magnetized by the field of the solenoid and its own field adds to it.",
+      "marks": 1
+     },
+     {
+      "text": "No, a wooden rod would make almost no difference.",
+      "marks": 1
+     },
+     {
+      "text": "Wood is not magnetized; iron has a very high relative permeability (B = μᵣμ₀nI).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The magnetic field becomes many times stronger.",
+   "Iron is a ferrous material: it is magnetized by the field of the solenoid and its own field adds to it.",
+   "No, a wooden rod would make almost no difference.",
+   "Wood is not magnetized; iron has a very high relative permeability (B = μᵣμ₀nI)."
+  ],
+  "pages": [
+   231,
+   232
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.231, 232",
+  "confidence": "medium",
+  "confidence_note": "The book describes only ferrous cores; wood is added by us for contrast.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-017",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Force between parallel currents",
+  "slo_id": "P-09-E-37",
+  "slo": "Explain the forces between current-carrying conductors",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two long parallel wires carry currents in the same direction. Do they attract or repel each other? Explain with their magnetic fields. What changes if one current is reversed?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "They attract each other.",
+      "marks": 1
+     },
+     {
+      "text": "Between the wires their fields are in opposite directions, so the field there is weaker than outside; each wire is pushed towards the weaker region.",
+      "marks": 1
+     },
+     {
+      "text": "If one current is reversed, the wires repel each other.",
+      "marks": 1
+     },
+     {
+      "text": "The fields between them now act in the same direction, so the field there is stronger and pushes the wires apart.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "They attract each other.",
+   "Between the wires their fields are in opposite directions, so the field there is weaker than outside; each wire is pushed towards the weaker region.",
+   "If one current is reversed, the wires repel each other.",
+   "The fields between them now act in the same direction, so the field there is stronger and pushes the wires apart."
+  ],
+  "pages": [
+   232,
+   233
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.232, 233",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-018",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Force between parallel currents",
+  "slo_id": "P-09-E-37",
+  "slo": "Explain the forces between current-carrying conductors",
+  "level": "Understanding",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Derive the expression for the force per unit length between two long parallel wires carrying currents I₁ and I₂ at a distance r apart.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The first wire produces a field B₁ = μ₀I₁/2πr at the position of the second wire.",
+      "marks": 1
+     },
+     {
+      "text": "The force on a length L of the second wire is F = B₁I₂L.",
+      "marks": 1
+     },
+     {
+      "text": "F = μ₀I₁I₂L/2πr.",
+      "marks": 1
+     },
+     {
+      "text": "Force per unit length: F/L = μ₀I₁I₂/2πr; the force on the first wire is equal and opposite.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The first wire produces a field B₁ = μ₀I₁/2πr at the position of the second wire.",
+   "The force on a length L of the second wire is F = B₁I₂L.",
+   "F = μ₀I₁I₂L/2πr.",
+   "Force per unit length: F/L = μ₀I₁I₂/2πr; the force on the first wire is equal and opposite."
+  ],
+  "pages": [
+   233,
+   234
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.233, 234",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-019",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Magnetic flux",
+  "slo_id": "P-09-E-38",
+  "slo": "Define magnetic flux",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define magnetic flux and give its unit. For what positions of a flat surface in a uniform field is the flux maximum and zero?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Magnetic flux is the scalar product of the magnetic flux density B and the vector area A: Φ = B·A = BA cosθ.",
+      "marks": 1
+     },
+     {
+      "text": "Its SI unit is the weber (Wb).",
+      "marks": 1
+     },
+     {
+      "text": "Maximum flux, Φ = BA, when the surface is perpendicular to the field lines (θ = 0°).",
+      "marks": 1
+     },
+     {
+      "text": "Zero flux when the surface is parallel to the field lines (θ = 90°).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Magnetic flux is the scalar product of the magnetic flux density B and the vector area A: Φ = B·A = BA cosθ.",
+   "Its SI unit is the weber (Wb).",
+   "Maximum flux, Φ = BA, when the surface is perpendicular to the field lines (θ = 0°).",
+   "Zero flux when the surface is parallel to the field lines (θ = 90°)."
+  ],
+  "pages": [
+   234
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.234",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-020",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Magnetic flux",
+  "slo_id": "P-09-E-39",
+  "slo": "Use Φ = BA",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A rectangular frame 20 cm by 15 cm is placed in a uniform magnetic field of 0.40 T. Find the flux through it when its plane is (a) perpendicular to the field and (b) turned so that the angle between the field and the normal to the frame is 60°.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(a) A = 0.20 × 0.15 = 0.030 m², and Φ = BA.",
+      "marks": 1
+     },
+     {
+      "text": "Φ = 0.40 × 0.030 = 0.012 Wb.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Φ = BA cosθ = 0.012 × cos60°.",
+      "marks": 1
+     },
+     {
+      "text": "Φ = 6.0 × 10⁻³ Wb.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(a) A = 0.20 × 0.15 = 0.030 m², and Φ = BA.",
+   "Φ = 0.40 × 0.030 = 0.012 Wb.",
+   "(b) Φ = BA cosθ = 0.012 × cos60°.",
+   "Φ = 6.0 × 10⁻³ Wb."
+  ],
+  "pages": [
+   234,
+   235
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.234, 235",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-021",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Magnetic flux linkage",
+  "slo_id": "P-09-E-40",
+  "slo": "Use the concept of magnetic flux linkage",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is magnetic flux linkage? State its unit. Give two ways to increase the flux linkage of a coil in a given magnetic field.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the product of the magnetic flux through one turn and the number of turns of the coil: NΦ = BAN.",
+      "marks": 1
+     },
+     {
+      "text": "Its unit is the weber turn (Wb turns).",
+      "marks": 1
+     },
+     {
+      "text": "By increasing the number of turns N.",
+      "marks": 1
+     },
+     {
+      "text": "By increasing the area of each turn (or turning the coil so that it is perpendicular to the field).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the product of the magnetic flux through one turn and the number of turns of the coil: NΦ = BAN.",
+   "Its unit is the weber turn (Wb turns).",
+   "By increasing the number of turns N.",
+   "By increasing the area of each turn (or turning the coil so that it is perpendicular to the field)."
+  ],
+  "pages": [
+   235
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.235",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-022",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Magnetic flux linkage",
+  "slo_id": "P-09-E-40",
+  "slo": "Use the concept of magnetic flux linkage",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A coil of 250 turns, each of area 4.0 × 10⁻³ m², is placed with its plane perpendicular to a field of 60 mT. Find its flux linkage. What is the flux linkage if its plane is parallel to the field?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "NΦ = BAN.",
+      "marks": 1
+     },
+     {
+      "text": "NΦ = 60 × 10⁻³ × 4.0 × 10⁻³ × 250.",
+      "marks": 1
+     },
+     {
+      "text": "NΦ = 0.060 Wb turns.",
+      "marks": 1
+     },
+     {
+      "text": "Zero, because no field lines pass through the coil.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "NΦ = BAN.",
+   "NΦ = 60 × 10⁻³ × 4.0 × 10⁻³ × 250.",
+   "NΦ = 0.060 Wb turns.",
+   "Zero, because no field lines pass through the coil."
+  ],
+  "pages": [
+   235
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.235",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-023",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Experiments on electromagnetic induction",
+  "slo_id": "P-09-E-41",
+  "slo": "Explain experiments that demonstrate Faraday's and Lenz's laws",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A coil is connected to a galvanometer. Describe what is observed when a bar magnet is (a) held still inside it, (b) pushed in and (c) pulled out. What conclusion is drawn?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(a) There is no deflection when the magnet is at rest.",
+      "marks": 1
+     },
+     {
+      "text": "(b) There is a deflection while the magnet is moving in.",
+      "marks": 1
+     },
+     {
+      "text": "(c) There is a deflection in the opposite direction while it is moving out.",
+      "marks": 1
+     },
+     {
+      "text": "Conclusion: an e.m.f. is induced only while the magnetic flux through the coil is changing.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(a) There is no deflection when the magnet is at rest.",
+   "(b) There is a deflection while the magnet is moving in.",
+   "(c) There is a deflection in the opposite direction while it is moving out.",
+   "Conclusion: an e.m.f. is induced only while the magnetic flux through the coil is changing."
+  ],
+  "pages": [
+   236,
+   237
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.236, 237",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-024",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Lenz's law",
+  "slo_id": "P-09-E-41",
+  "slo": "Explain experiments that demonstrate Faraday's and Lenz's laws",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State Lenz's law. Explain that it follows from the law of conservation of energy, taking the north pole of a magnet moving towards a coil.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The direction of the induced current is always such as to oppose the change that causes it.",
+      "marks": 1
+     },
+     {
+      "text": "The near face of the coil becomes a north pole and repels the approaching magnet.",
+      "marks": 1
+     },
+     {
+      "text": "Work must be done against this repulsion to keep the magnet moving.",
+      "marks": 1
+     },
+     {
+      "text": "This mechanical energy is changed into electrical energy in the coil, so energy is conserved.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The direction of the induced current is always such as to oppose the change that causes it.",
+   "The near face of the coil becomes a north pole and repels the approaching magnet.",
+   "Work must be done against this repulsion to keep the magnet moving.",
+   "This mechanical energy is changed into electrical energy in the coil, so energy is conserved."
+  ],
+  "pages": [
+   238,
+   239
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.238, 239",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-025",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Faraday's law",
+  "slo_id": "P-09-E-42",
+  "slo": "Use Faraday's and Lenz's laws to solve problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "The flux through each turn of a 400-turn coil changes from 5.0 × 10⁻⁴ Wb to 2.0 × 10⁻⁴ Wb in 0.060 s. Find the average induced e.m.f. and the current if the resistance of the circuit is 8.0 Ω.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Induced e.m.f. = N ΔΦ/Δt (in magnitude).",
+      "marks": 1
+     },
+     {
+      "text": "ε = 400 × (5.0 × 10⁻⁴ - 2.0 × 10⁻⁴)/0.060 = 2.0 V.",
+      "marks": 1
+     },
+     {
+      "text": "I = ε/R = 2.0/8.0.",
+      "marks": 1
+     },
+     {
+      "text": "I = 0.25 A.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Induced e.m.f. = N ΔΦ/Δt (in magnitude).",
+   "ε = 400 × (5.0 × 10⁻⁴ - 2.0 × 10⁻⁴)/0.060 = 2.0 V.",
+   "I = ε/R = 2.0/8.0.",
+   "I = 0.25 A."
+  ],
+  "pages": [
+   236,
+   240
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.236, 240",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-026",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Faraday's law",
+  "slo_id": "P-09-E-42",
+  "slo": "Use Faraday's and Lenz's laws to solve problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A flat coil of 80 turns and area 5.0 × 10⁻³ m² is perpendicular to a magnetic field that rises steadily from 0.10 T to 0.40 T in 0.20 s. Calculate the induced e.m.f. How would it change if the field rose in half the time?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ε = N ΔΦ/Δt = N A ΔB/Δt.",
+      "marks": 1
+     },
+     {
+      "text": "ε = 80 × 5.0 × 10⁻³ × (0.40 - 0.10)/0.20.",
+      "marks": 1
+     },
+     {
+      "text": "ε = 0.60 V.",
+      "marks": 1
+     },
+     {
+      "text": "It would be doubled (1.2 V), because the rate of change of flux is doubled.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ε = N ΔΦ/Δt = N A ΔB/Δt.",
+   "ε = 80 × 5.0 × 10⁻³ × (0.40 - 0.10)/0.20.",
+   "ε = 0.60 V.",
+   "It would be doubled (1.2 V), because the rate of change of flux is doubled."
+  ],
+  "pages": [
+   236,
+   238
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.236, 238",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-027",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Lenz's law",
+  "slo_id": "P-09-E-42",
+  "slo": "Use Faraday's and Lenz's laws to solve problems",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A strong magnet falls through a copper pipe much more slowly than an equal piece of unmagnetized iron. Explain with Faraday's and Lenz's laws.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The falling magnet changes the magnetic flux through the walls of the pipe, so an e.m.f. and currents are induced in it (Faraday's law).",
+      "marks": 1
+     },
+     {
+      "text": "By Lenz's law, these currents oppose the motion of the magnet that causes them.",
+      "marks": 1
+     },
+     {
+      "text": "The upward magnetic force on the magnet reduces its acceleration, so it falls slowly.",
+      "marks": 1
+     },
+     {
+      "text": "The iron piece is not a magnet, so it causes no change of flux, no induced current and no opposing force.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The falling magnet changes the magnetic flux through the walls of the pipe, so an e.m.f. and currents are induced in it (Faraday's law).",
+   "By Lenz's law, these currents oppose the motion of the magnet that causes them.",
+   "The upward magnetic force on the magnet reduces its acceleration, so it falls slowly.",
+   "The iron piece is not a magnet, so it causes no change of flux, no induced current and no opposing force."
+  ],
+  "pages": [
+   238,
+   239
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.238, 239",
+  "confidence": "medium",
+  "confidence_note": "The pipe is our example of the law; the book uses a magnet and a coil.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH12-028",
+  "chapter": 12,
+  "chapter_title": "Electromagnetism",
+  "topic": "Seismometer",
+  "slo_id": "P-09-E-43",
+  "slo": "Explain how seismometers use electromagnetic induction",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Explain how a seismometer uses electromagnetic induction to record an earthquake. Why does a stronger earthquake give a larger signal?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "When the ground shakes, there is relative motion between the magnet and the coil in the seismometer.",
+      "marks": 1
+     },
+     {
+      "text": "The magnetic flux through the coil changes, so an e.m.f. and a current are induced (Faraday's law).",
+      "marks": 1
+     },
+     {
+      "text": "The current is sent to an external circuit, where it is recorded as a graph.",
+      "marks": 1
+     },
+     {
+      "text": "In a stronger earthquake the coil and magnet move relative to each other faster, so the rate of change of flux and the induced e.m.f. are greater.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "When the ground shakes, there is relative motion between the magnet and the coil in the seismometer.",
+   "The magnetic flux through the coil changes, so an e.m.f. and a current are induced (Faraday's law).",
+   "The current is sent to an external circuit, where it is recorded as a graph.",
+   "In a stronger earthquake the coil and magnet move relative to each other faster, so the rate of change of flux and the induced e.m.f. are greater."
+  ],
+  "pages": [
+   240,
+   241
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.240, 241",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

@@ -1,0 +1,1617 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH09-001",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Intensity of a wave",
+  "slo_id": "P-11-D-01",
+  "slo": "Use intensity = power/area and intensity proportional to amplitude squared",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A small loudspeaker sends out sound with a power of 0.50 W through a window of area 0.80 m². Find the intensity at the window and the energy passing through it in 2.0 minutes.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "I = P/A = 0.50/0.80.",
+      "marks": 1
+     },
+     {
+      "text": "I = 0.63 W m⁻².",
+      "marks": 1
+     },
+     {
+      "text": "E = P × t (or I × A × t) = 0.50 × 120.",
+      "marks": 1
+     },
+     {
+      "text": "E = 60 J.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "I = P/A = 0.50/0.80.",
+   "I = 0.63 W m⁻².",
+   "E = P × t (or I × A × t) = 0.50 × 120.",
+   "E = 60 J."
+  ],
+  "pages": [
+   155,
+   156
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.155, 156",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-002",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Intensity and amplitude",
+  "slo_id": "P-11-D-01",
+  "slo": "Use intensity = power/area and intensity proportional to amplitude squared",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The amplitude of a wave falls to one third of its first value. How does its intensity change? By what factor must the amplitude be raised to make the intensity 16 times as great? Give the relation used.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Intensity is proportional to the square of the amplitude: I ∝ A².",
+      "marks": 1
+     },
+     {
+      "text": "I becomes (1/3)² = 1/9 of its first value.",
+      "marks": 1
+     },
+     {
+      "text": "For 16 times the intensity, (A₂/A₁)² = 16.",
+      "marks": 1
+     },
+     {
+      "text": "A₂/A₁ = √16 = 4 times.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Intensity is proportional to the square of the amplitude: I ∝ A².",
+   "I becomes (1/3)² = 1/9 of its first value.",
+   "For 16 times the intensity, (A₂/A₁)² = 16.",
+   "A₂/A₁ = √16 = 4 times."
+  ],
+  "pages": [
+   155,
+   156
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.155, 156",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-003",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Doppler effect",
+  "slo_id": "P-11-D-02",
+  "slo": "Explain the Doppler effect for a moving source and a stationary observer",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Explain, in terms of wavelength, why the pitch of an ambulance siren sounds higher to a standing person as the ambulance comes closer.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The change in the apparent frequency caused by relative motion of source and observer is called the Doppler effect.",
+      "marks": 1
+     },
+     {
+      "text": "Between sending two waves, the ambulance moves towards the person, so the waves in front of it are crowded together: the wavelength becomes shorter.",
+      "marks": 1
+     },
+     {
+      "text": "The speed of sound in air stays the same.",
+      "marks": 1
+     },
+     {
+      "text": "As f = v/λ, a shorter wavelength gives a higher frequency, so the pitch is higher.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The change in the apparent frequency caused by relative motion of source and observer is called the Doppler effect.",
+   "Between sending two waves, the ambulance moves towards the person, so the waves in front of it are crowded together: the wavelength becomes shorter.",
+   "The speed of sound in air stays the same.",
+   "As f = v/λ, a shorter wavelength gives a higher frequency, so the pitch is higher."
+  ],
+  "pages": [
+   156,
+   158
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.156, 158",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-004",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Doppler effect",
+  "slo_id": "P-11-D-02",
+  "slo": "Explain the Doppler effect for a moving source and a stationary observer",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A car sounding its horn passes a person standing at the roadside. Compare the frequency heard before and after it passes with the true frequency. When would the person hear the true frequency?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Before passing (car approaching), the frequency heard is higher than the true frequency.",
+      "marks": 1
+     },
+     {
+      "text": "After passing (car going away), it is lower, because the wavelength is stretched.",
+      "marks": 1
+     },
+     {
+      "text": "The person hears the true frequency when the car is at rest.",
+      "marks": 1
+     },
+     {
+      "text": "Then there is no relative motion between the source and the observer, so the wavelength does not change.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Before passing (car approaching), the frequency heard is higher than the true frequency.",
+   "After passing (car going away), it is lower, because the wavelength is stretched.",
+   "The person hears the true frequency when the car is at rest.",
+   "Then there is no relative motion between the source and the observer, so the wavelength does not change."
+  ],
+  "pages": [
+   156,
+   158,
+   159
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.156, 158, 159",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-005",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Doppler effect for a moving source",
+  "slo_id": "P-11-D-03",
+  "slo": "Use fo = fs v/(v ± vs) for a moving source",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A police car sounding a siren of 680 Hz moves at 30 m s⁻¹ on a straight road. Find the frequency heard by a person standing ahead of it and by one standing behind it. (speed of sound = 340 m s⁻¹)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Source approaching: f' = f v/(v - v_s) = 680 × 340/(340 - 30).",
+      "marks": 1
+     },
+     {
+      "text": "f' = 746 Hz.",
+      "marks": 1
+     },
+     {
+      "text": "Source going away: f' = f v/(v + v_s) = 680 × 340/(340 + 30).",
+      "marks": 1
+     },
+     {
+      "text": "f' = 625 Hz.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Source approaching: f' = f v/(v - v_s) = 680 × 340/(340 - 30).",
+   "f' = 746 Hz.",
+   "Source going away: f' = f v/(v + v_s) = 680 × 340/(340 + 30).",
+   "f' = 625 Hz."
+  ],
+  "pages": [
+   158,
+   159
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.158, 159",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-006",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Doppler effect for a moving source",
+  "slo_id": "P-11-D-03",
+  "slo": "Use fo = fs v/(v ± vs) for a moving source",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A train whistle has a true frequency of 600 Hz, but a man standing on the platform hears 640 Hz. Is the train coming or going? Find its speed. (speed of sound = 340 m s⁻¹)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The train is coming towards him, because the frequency heard is higher.",
+      "marks": 1
+     },
+     {
+      "text": "f' = f v/(v - v_s), so v - v_s = f v/f' = 600 × 340/640.",
+      "marks": 1
+     },
+     {
+      "text": "v - v_s = 318.75 m s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "v_s = 340 - 318.75 = 21 m s⁻¹.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The train is coming towards him, because the frequency heard is higher.",
+   "f' = f v/(v - v_s), so v - v_s = f v/f' = 600 × 340/640.",
+   "v - v_s = 318.75 m s⁻¹.",
+   "v_s = 340 - 318.75 = 21 m s⁻¹."
+  ],
+  "pages": [
+   158,
+   159
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.158, 159",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-007",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Uses of the Doppler effect",
+  "slo_id": "P-11-D-04",
+  "slo": "Explain the applications of the Doppler effect",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does a radar speed trap find the speed of a car? How does it know whether the car is coming or going away?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Radio waves of a fixed frequency are sent towards the car and are reflected from it.",
+      "marks": 1
+     },
+     {
+      "text": "The motion of the car changes their frequency; the size of the change gives the speed.",
+      "marks": 1
+     },
+     {
+      "text": "If the reflected frequency is higher, the car is coming towards the radar.",
+      "marks": 1
+     },
+     {
+      "text": "If the reflected frequency is lower, the car is going away from it.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Radio waves of a fixed frequency are sent towards the car and are reflected from it.",
+   "The motion of the car changes their frequency; the size of the change gives the speed.",
+   "If the reflected frequency is higher, the car is coming towards the radar.",
+   "If the reflected frequency is lower, the car is going away from it."
+  ],
+  "pages": [
+   159,
+   160
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.159, 160",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-008",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Uses of the Doppler effect",
+  "slo_id": "P-11-D-04",
+  "slo": "Explain the applications of the Doppler effect",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What do the terms red shift and blue shift of starlight tell an astronomer? How is the Doppler effect used by doctors to examine the heart?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Red shift: the frequency is shifted lower, so the star is moving away from the Earth.",
+      "marks": 1
+     },
+     {
+      "text": "Blue shift: the frequency is shifted higher, so the star is moving towards the Earth.",
+      "marks": 1
+     },
+     {
+      "text": "Ultrasound waves are sent to the heart and blood vessels and are reflected by the moving blood.",
+      "marks": 1
+     },
+     {
+      "text": "The returning waves are turned into pictures of the blood flow, which show blocked arteries or leaking valves.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Red shift: the frequency is shifted lower, so the star is moving away from the Earth.",
+   "Blue shift: the frequency is shifted higher, so the star is moving towards the Earth.",
+   "Ultrasound waves are sent to the heart and blood vessels and are reflected by the moving blood.",
+   "The returning waves are turned into pictures of the blood flow, which show blocked arteries or leaking valves."
+  ],
+  "pages": [
+   160,
+   161
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.160, 161",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-009",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Principle of superposition",
+  "slo_id": "P-11-D-07",
+  "slo": "Use the principle of superposition to solve problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State the principle of superposition. At one instant three waves displace the same particle by +4.0 mm, -1.5 mm and -0.5 mm along the same line. Find the resultant displacement.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "When two or more waves pass through the same region at the same time, the total displacement at a point",
+      "marks": 1
+     },
+     {
+      "text": "is the vector sum of the displacements due to each wave at that point.",
+      "marks": 1
+     },
+     {
+      "text": "y = y₁ + y₂ + y₃ = 4.0 + (-1.5) + (-0.5).",
+      "marks": 1
+     },
+     {
+      "text": "y = +2.0 mm.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "When two or more waves pass through the same region at the same time, the total displacement at a point",
+   "is the vector sum of the displacements due to each wave at that point.",
+   "y = y₁ + y₂ + y₃ = 4.0 + (-1.5) + (-0.5).",
+   "y = +2.0 mm."
+  ],
+  "pages": [
+   161
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.161",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-010",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Principle of superposition",
+  "slo_id": "P-11-D-07",
+  "slo": "Use the principle of superposition to solve problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two waves of the same frequency with amplitudes 5.0 cm and 3.0 cm travel along the same direction. Find the amplitude of the resultant wave when they meet (a) in phase and (b) out of phase by 180°. What type of interference is each?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(a) Resultant amplitude = 5.0 + 3.0 = 8.0 cm.",
+      "marks": 1
+     },
+     {
+      "text": "This is constructive interference.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Resultant amplitude = 5.0 - 3.0 = 2.0 cm.",
+      "marks": 1
+     },
+     {
+      "text": "This is destructive interference.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(a) Resultant amplitude = 5.0 + 3.0 = 8.0 cm.",
+   "This is constructive interference.",
+   "(b) Resultant amplitude = 5.0 - 3.0 = 2.0 cm.",
+   "This is destructive interference."
+  ],
+  "pages": [
+   161,
+   162,
+   163
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.161, 162, 163",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-011",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Constructive and destructive interference",
+  "slo_id": "P-11-D-08",
+  "slo": "Differentiate between constructive and destructive interference",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Differentiate between constructive and destructive interference on the basis of overlap of crests, phase difference, path difference and resultant amplitude.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Constructive: crest falls on crest and trough on trough. Destructive: crest falls on trough.",
+      "marks": 1
+     },
+     {
+      "text": "Constructive: waves are in phase. Destructive: waves are out of phase by 180°.",
+      "marks": 1
+     },
+     {
+      "text": "Constructive: path difference is a whole multiple of λ. Destructive: it is an odd multiple of λ/2.",
+      "marks": 1
+     },
+     {
+      "text": "Constructive: amplitude is the sum of the two. Destructive: amplitude is the difference of the two (zero for equal amplitudes).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Constructive: crest falls on crest and trough on trough. Destructive: crest falls on trough.",
+   "Constructive: waves are in phase. Destructive: waves are out of phase by 180°.",
+   "Constructive: path difference is a whole multiple of λ. Destructive: it is an odd multiple of λ/2.",
+   "Constructive: amplitude is the sum of the two. Destructive: amplitude is the difference of the two (zero for equal amplitudes)."
+  ],
+  "pages": [
+   162,
+   163
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.162, 163",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-012",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Interference of sound",
+  "slo_id": "P-11-D-08",
+  "slo": "Differentiate between constructive and destructive interference",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two loudspeakers send out sound of wavelength 0.80 m in phase. A listener is 5.6 m from one and 4.4 m from the other. Is the sound loud or faint? What happens if the listener moves to a point where the path difference is 1.6 m?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Path difference = 5.6 - 4.4 = 1.2 m = 3 × (0.80/2), an odd multiple of λ/2.",
+      "marks": 1
+     },
+     {
+      "text": "So the interference is destructive and the sound is faint.",
+      "marks": 1
+     },
+     {
+      "text": "1.6 m = 2 × 0.80 m, a whole multiple of λ.",
+      "marks": 1
+     },
+     {
+      "text": "So the interference is constructive and the sound is loud.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Path difference = 5.6 - 4.4 = 1.2 m = 3 × (0.80/2), an odd multiple of λ/2.",
+   "So the interference is destructive and the sound is faint.",
+   "1.6 m = 2 × 0.80 m, a whole multiple of λ.",
+   "So the interference is constructive and the sound is loud."
+  ],
+  "pages": [
+   163,
+   164
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.163, 164",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-013",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Coherent waves",
+  "slo_id": "P-11-D-14",
+  "slo": "Explain the term coherence",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What are coherent waves? Can the light from two separate bulbs produce a steady interference pattern? Give the reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Coherent waves have the same frequency",
+      "marks": 1
+     },
+     {
+      "text": "and a constant phase difference.",
+      "marks": 1
+     },
+     {
+      "text": "No, two bulbs cannot produce a steady pattern.",
+      "marks": 1
+     },
+     {
+      "text": "They give out light independently, so the phase difference keeps changing and the waves are not coherent.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Coherent waves have the same frequency",
+   "and a constant phase difference.",
+   "No, two bulbs cannot produce a steady pattern.",
+   "They give out light independently, so the phase difference keeps changing and the waves are not coherent."
+  ],
+  "pages": [
+   162
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.162",
+  "confidence": "medium",
+  "confidence_note": "The book defines coherence; the example of two bulbs is standard but is not on this page.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-014",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Noise-cancelling headphones",
+  "slo_id": "P-11-D-09",
+  "slo": "Apply superposition to noise-cancelling headphones",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Explain how noise-cancelling headphones reduce outside noise by using superposition of waves.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The headphone senses the unwanted sound that comes from the surroundings.",
+      "marks": 1
+     },
+     {
+      "text": "Its circuit produces a cancelling sound wave through a small loudspeaker.",
+      "marks": 1
+     },
+     {
+      "text": "This wave has the same amplitude as the noise and is 180° out of phase with it.",
+      "marks": 1
+     },
+     {
+      "text": "The two waves interfere destructively inside the ear cup, so the noise is cancelled.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The headphone senses the unwanted sound that comes from the surroundings.",
+   "Its circuit produces a cancelling sound wave through a small loudspeaker.",
+   "This wave has the same amplitude as the noise and is 180° out of phase with it.",
+   "The two waves interfere destructively inside the ear cup, so the noise is cancelled."
+  ],
+  "pages": [
+   164
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.164",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-015",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Formation of stationary waves",
+  "slo_id": "P-11-D-11",
+  "slo": "Explain the formation of a stationary wave graphically",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Explain how a stationary wave is formed on a string fixed at both ends. Draw one loop and mark its nodes and antinode.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A wave sent along the string is reflected at the fixed end, giving two identical waves moving in opposite directions.",
+      "marks": 1
+     },
+     {
+      "text": "The two waves superpose to form a stationary wave.",
+      "marks": 1
+     },
+     {
+      "text": "At nodes the displacement is always zero; here they are at the two fixed ends.",
+      "marks": 1
+     },
+     {
+      "text": "At the antinode, in the middle of the loop, the amplitude is greatest.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A wave sent along the string is reflected at the fixed end, giving two identical waves moving in opposite directions.",
+   "The two waves superpose to form a stationary wave.",
+   "At nodes the displacement is always zero; here they are at the two fixed ends.",
+   "At the antinode, in the middle of the loop, the amplitude is greatest."
+  ],
+  "pages": [
+   166,
+   167
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.166, 167",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-016",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Nodes and antinodes",
+  "slo_id": "P-11-D-11",
+  "slo": "Explain the formation of a stationary wave graphically",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In a stationary wave the distance between two neighbouring nodes is 12 cm. Find the wavelength and the distance between a node and the next antinode. Does this wave carry energy along the medium?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Distance between neighbouring nodes = λ/2, so λ = 2 × 12 = 24 cm.",
+      "marks": 1
+     },
+     {
+      "text": "Distance from a node to the next antinode = λ/4 = 6.0 cm.",
+      "marks": 1
+     },
+     {
+      "text": "No, a stationary wave does not transfer energy from particle to particle along the medium.",
+      "marks": 1
+     },
+     {
+      "text": "The energy stays between the nodes, because the wave does not move forward.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Distance between neighbouring nodes = λ/2, so λ = 2 × 12 = 24 cm.",
+   "Distance from a node to the next antinode = λ/4 = 6.0 cm.",
+   "No, a stationary wave does not transfer energy from particle to particle along the medium.",
+   "The energy stays between the nodes, because the wave does not move forward."
+  ],
+  "pages": [
+   167
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.167",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-017",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Harmonics on a stretched string",
+  "slo_id": "P-11-D-12",
+  "slo": "Explain the formation of harmonics in stationary waves",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Show that the fundamental frequency of a stretched string of length L is f₁ = v/2L, and that the frequency when it vibrates in two loops is 2f₁.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "With one loop, L = λ₁/2, so λ₁ = 2L.",
+      "marks": 1
+     },
+     {
+      "text": "f₁ = v/λ₁ = v/2L.",
+      "marks": 1
+     },
+     {
+      "text": "With two loops, L = λ₂, so f₂ = v/λ₂ = v/L.",
+      "marks": 1
+     },
+     {
+      "text": "f₂ = 2(v/2L) = 2f₁.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "With one loop, L = λ₁/2, so λ₁ = 2L.",
+   "f₁ = v/λ₁ = v/2L.",
+   "With two loops, L = λ₂, so f₂ = v/λ₂ = v/L.",
+   "f₂ = 2(v/2L) = 2f₁."
+  ],
+  "pages": [
+   168,
+   170
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.168, 170",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-018",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Harmonics on a stretched string",
+  "slo_id": "P-11-D-12",
+  "slo": "Explain the formation of harmonics in stationary waves",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A sitar string of length 0.60 m carries waves at 360 m s⁻¹. Calculate its fundamental frequency, and the frequency and wavelength when it vibrates in three loops.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "f₁ = v/2L = 360/(2 × 0.60).",
+      "marks": 1
+     },
+     {
+      "text": "f₁ = 300 Hz.",
+      "marks": 1
+     },
+     {
+      "text": "f₃ = 3f₁ = 900 Hz.",
+      "marks": 1
+     },
+     {
+      "text": "λ₃ = 2L/3 = 0.40 m.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "f₁ = v/2L = 360/(2 × 0.60).",
+   "f₁ = 300 Hz.",
+   "f₃ = 3f₁ = 900 Hz.",
+   "λ₃ = 2L/3 = 0.40 m."
+  ],
+  "pages": [
+   168,
+   169,
+   170
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.168, 169, 170",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-019",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Harmonics in organ pipes",
+  "slo_id": "P-11-D-12",
+  "slo": "Explain the formation of harmonics in stationary waves",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An open pipe has a fundamental frequency of 200 Hz. Find its length. What will its fundamental frequency be, and which harmonics will remain, if one end is closed? (speed of sound = 340 m s⁻¹)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Open pipe: f₁ = v/2L, so L = 340/(2 × 200).",
+      "marks": 1
+     },
+     {
+      "text": "L = 0.85 m.",
+      "marks": 1
+     },
+     {
+      "text": "Closed at one end: f₁ = v/4L = 340/(4 × 0.85) = 100 Hz.",
+      "marks": 1
+     },
+     {
+      "text": "Only the odd harmonics remain (100 Hz, 300 Hz, 500 Hz and so on).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Open pipe: f₁ = v/2L, so L = 340/(2 × 200).",
+   "L = 0.85 m.",
+   "Closed at one end: f₁ = v/4L = 340/(4 × 0.85) = 100 Hz.",
+   "Only the odd harmonics remain (100 Hz, 300 Hz, 500 Hz and so on)."
+  ],
+  "pages": [
+   171,
+   172,
+   173,
+   174
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.171, 172, 173, 174",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-020",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Harmonics in organ pipes",
+  "slo_id": "P-11-D-12",
+  "slo": "Explain the formation of harmonics in stationary waves",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why is there a node at the closed end and an antinode at the open end of a pipe closed at one end? Draw or describe its fundamental mode and relate L to λ.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At the closed end the air molecules have very little freedom to vibrate, so a node is formed.",
+      "marks": 1
+     },
+     {
+      "text": "At the open end the molecules are free to vibrate, so an antinode is formed.",
+      "marks": 1
+     },
+     {
+      "text": "In the fundamental mode there is one node at the closed end and one antinode at the open end.",
+      "marks": 1
+     },
+     {
+      "text": "The length holds one quarter of a wavelength: L = λ₁/4.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At the closed end the air molecules have very little freedom to vibrate, so a node is formed.",
+   "At the open end the molecules are free to vibrate, so an antinode is formed.",
+   "In the fundamental mode there is one node at the closed end and one antinode at the open end.",
+   "The length holds one quarter of a wavelength: L = λ₁/4."
+  ],
+  "pages": [
+   170,
+   172,
+   173,
+   174
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.170, 172, 173, 174",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-021",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Beats",
+  "slo_id": "P-11-D-15",
+  "slo": "Explain beats",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What are beats? Explain how the loud and faint sounds are produced when two notes of 256 Hz and 260 Hz are sounded together, and give the number of beats per second.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Beats are the periodic rise and fall of loudness heard when two sounds of slightly different frequency are played together.",
+      "marks": 1
+     },
+     {
+      "text": "Loud sound is heard when the two waves meet crest to crest (constructive interference).",
+      "marks": 1
+     },
+     {
+      "text": "Faint sound is heard when crest meets trough (destructive interference).",
+      "marks": 1
+     },
+     {
+      "text": "Beats per second = 260 - 256 = 4.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Beats are the periodic rise and fall of loudness heard when two sounds of slightly different frequency are played together.",
+   "Loud sound is heard when the two waves meet crest to crest (constructive interference).",
+   "Faint sound is heard when crest meets trough (destructive interference).",
+   "Beats per second = 260 - 256 = 4."
+  ],
+  "pages": [
+   165
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.165",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-022",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Tuning by beats",
+  "slo_id": "P-11-D-16",
+  "slo": "Illustrate how beats are generated in musical instruments",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A guitar string sounded with a 440 Hz tuning fork gives 5 beats per second. What are the two possible frequencies of the string? When the string is tightened slightly, the beats fall to 3 per second. What was its first frequency? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Beat frequency = |f - 440| = 5.",
+      "marks": 1
+     },
+     {
+      "text": "So f is 435 Hz or 445 Hz.",
+      "marks": 1
+     },
+     {
+      "text": "Tightening raises the frequency of the string.",
+      "marks": 1
+     },
+     {
+      "text": "The beats become fewer, so the string is moving closer to 440 Hz; its first frequency was 435 Hz.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Beat frequency = |f - 440| = 5.",
+   "So f is 435 Hz or 445 Hz.",
+   "Tightening raises the frequency of the string.",
+   "The beats become fewer, so the string is moving closer to 440 Hz; its first frequency was 435 Hz."
+  ],
+  "pages": [
+   165,
+   166
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.165, 166",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-023",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Tuning by beats",
+  "slo_id": "P-11-D-16",
+  "slo": "Illustrate how beats are generated in musical instruments",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Describe how a musician tunes a piano string with a tuning fork by listening to beats.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The string is struck and the tuning fork is sounded at the same time.",
+      "marks": 1
+     },
+     {
+      "text": "If beats are heard, their frequencies are not equal.",
+      "marks": 1
+     },
+     {
+      "text": "The tension of the string is adjusted, and the test is repeated; the beats become slower as the frequencies come closer.",
+      "marks": 1
+     },
+     {
+      "text": "When no beats are heard, the string has the same frequency as the fork and is in tune.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The string is struck and the tuning fork is sounded at the same time.",
+   "If beats are heard, their frequencies are not equal.",
+   "The tension of the string is adjusted, and the test is repeated; the beats become slower as the frequencies come closer.",
+   "When no beats are heard, the string has the same frequency as the fork and is in tune."
+  ],
+  "pages": [
+   166
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.166",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-024",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Polarization",
+  "slo_id": "P-11-D-05",
+  "slo": "Explain that polarization is associated with transverse waves",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is polarization of light? What does it tell us about the nature of light waves, and why can sound waves in air not be polarized?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Polarization is the process of making the vibrations of light take place in a single plane.",
+      "marks": 1
+     },
+     {
+      "text": "It shows that light waves are transverse.",
+      "marks": 1
+     },
+     {
+      "text": "Only transverse waves have vibrations perpendicular to the direction of travel, which can be limited to one plane.",
+      "marks": 1
+     },
+     {
+      "text": "Sound waves in air are longitudinal: they vibrate along the direction of travel, so there is no plane to select.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Polarization is the process of making the vibrations of light take place in a single plane.",
+   "It shows that light waves are transverse.",
+   "Only transverse waves have vibrations perpendicular to the direction of travel, which can be limited to one plane.",
+   "Sound waves in air are longitudinal: they vibrate along the direction of travel, so there is no plane to select."
+  ],
+  "pages": [
+   175
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.175",
+  "confidence": "medium",
+  "confidence_note": "The book states that polarization belongs to transverse waves; the reason for sound is standard and is also a book exercise.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-025",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Malus's law",
+  "slo_id": "P-11-D-06",
+  "slo": "Define and apply Malus's law",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State Malus's law. Plane polarized light of intensity 20 W m⁻² falls on an analyser whose axis makes 30° with that of the light. Find the intensity that passes through.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The intensity of the light passed by the analyser is directly proportional to the square of the cosine of the angle",
+      "marks": 1
+     },
+     {
+      "text": "between the transmission axes of the polarizer and the analyser: I = I₀ cos²θ.",
+      "marks": 1
+     },
+     {
+      "text": "I = 20 × cos²30° = 20 × 0.75.",
+      "marks": 1
+     },
+     {
+      "text": "I = 15 W m⁻².",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The intensity of the light passed by the analyser is directly proportional to the square of the cosine of the angle",
+   "between the transmission axes of the polarizer and the analyser: I = I₀ cos²θ.",
+   "I = 20 × cos²30° = 20 × 0.75.",
+   "I = 15 W m⁻²."
+  ],
+  "pages": [
+   176,
+   177
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.176, 177",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-026",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Malus's law",
+  "slo_id": "P-11-D-06",
+  "slo": "Define and apply Malus's law",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two Polaroid filters are held in line in front of a lamp and one of them is slowly turned. At what angles between their axes is the light brightest and darkest? At what angle is half of the maximum intensity passed? Use Malus's law.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Brightest at 0° (or 180°), because cos²0° = 1.",
+      "marks": 1
+     },
+     {
+      "text": "Darkest (no light) at 90°, because cos²90° = 0.",
+      "marks": 1
+     },
+     {
+      "text": "For half, cos²θ = ½, so cosθ = 0.707.",
+      "marks": 1
+     },
+     {
+      "text": "θ = 45°.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Brightest at 0° (or 180°), because cos²0° = 1.",
+   "Darkest (no light) at 90°, because cos²90° = 0.",
+   "For half, cos²θ = ½, so cosθ = 0.707.",
+   "θ = 45°."
+  ],
+  "pages": [
+   176
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.176",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-027",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Uses of polaroids",
+  "slo_id": "P-11-D-17",
+  "slo": "Explain the use of polaroids in sky photography and stress analysis",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain how a polaroid improves a photograph of clouds, and how polaroids show stress in a transparent plastic.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The light coming from the sky is polarized, so a polaroid in front of the lens can cut it down.",
+      "marks": 1
+     },
+     {
+      "text": "The background sky becomes dark and the clouds stand out clearly.",
+      "marks": 1
+     },
+     {
+      "text": "The plastic is placed between two polarizing plates, and a coloured pattern is seen.",
+      "marks": 1
+     },
+     {
+      "text": "Places where many coloured bands crowd together are places of high stress, where the plastic is most likely to break.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The light coming from the sky is polarized, so a polaroid in front of the lens can cut it down.",
+   "The background sky becomes dark and the clouds stand out clearly.",
+   "The plastic is placed between two polarizing plates, and a coloured pattern is seen.",
+   "Places where many coloured bands crowd together are places of high stress, where the plastic is most likely to break."
+  ],
+  "pages": [
+   177
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.177",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-028",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Diffraction of water waves",
+  "slo_id": "P-11-D-13",
+  "slo": "Analyse experiments that demonstrate diffraction (effect of gap width)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Plane water waves in a ripple tank pass through a gap. Describe what is seen when the gap is (a) nearly equal to the wavelength and (b) much wider than the wavelength.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(a) The waves spread out widely after the gap.",
+      "marks": 1
+     },
+     {
+      "text": "They become almost semicircular.",
+      "marks": 1
+     },
+     {
+      "text": "(b) The waves mostly pass straight through as plane waves.",
+      "marks": 1
+     },
+     {
+      "text": "Only a small bending (diffraction) is seen near the edges of the gap.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(a) The waves spread out widely after the gap.",
+   "They become almost semicircular.",
+   "(b) The waves mostly pass straight through as plane waves.",
+   "Only a small bending (diffraction) is seen near the edges of the gap."
+  ],
+  "pages": [
+   178
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.178",
+  "confidence": "medium",
+  "confidence_note": "The book says \"obstacle\" for the wide case; it is applied here to a gap, as its figure shows.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-029",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Diffraction of light",
+  "slo_id": "P-11-D-13",
+  "slo": "Analyse experiments that demonstrate diffraction (effect of gap width)",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "We can hear a person who is behind an open door but cannot see them. Explain with the idea of diffraction. What must be done to observe the diffraction of light?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Sound has a wavelength comparable with the width of the door, so it spreads (diffracts) around it.",
+      "marks": 1
+     },
+     {
+      "text": "Light has a very small wavelength compared with the door, so it hardly bends.",
+      "marks": 1
+     },
+     {
+      "text": "Light must be passed through a very narrow slit or over a sharp (knife) edge.",
+      "marks": 1
+     },
+     {
+      "text": "The size of the slit must be comparable with the wavelength of light.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sound has a wavelength comparable with the width of the door, so it spreads (diffracts) around it.",
+   "Light has a very small wavelength compared with the door, so it hardly bends.",
+   "Light must be passed through a very narrow slit or over a sharp (knife) edge.",
+   "The size of the slit must be comparable with the wavelength of light."
+  ],
+  "pages": [
+   178
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.178",
+  "confidence": "medium",
+  "confidence_note": "The door is our example; the book gives the condition on the size of the opening.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH09-030",
+  "chapter": 9,
+  "chapter_title": "Waves",
+  "topic": "Gravitational waves",
+  "slo_id": "P-11-D-18",
+  "slo": "Describe gravitational waves qualitatively",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What are gravitational waves? Name one event that produces them strongly, and explain why the waves made by a moving car are not detected.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "They are ripples in spacetime, made by accelerating objects, that move outward like ripples on water.",
+      "marks": 1
+     },
+     {
+      "text": "They are produced strongly when two black holes orbit each other and collide (or in a supernova, or by two big stars orbiting each other).",
+      "marks": 1
+     },
+     {
+      "text": "A car also makes gravitational waves when it accelerates.",
+      "marks": 1
+     },
+     {
+      "text": "But its mass and acceleration are far too small, so the waves are too weak for our instruments.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "They are ripples in spacetime, made by accelerating objects, that move outward like ripples on water.",
+   "They are produced strongly when two black holes orbit each other and collide (or in a supernova, or by two big stars orbiting each other).",
+   "A car also makes gravitational waves when it accelerates.",
+   "But its mass and acceleration are far too small, so the waves are too weak for our instruments."
+  ],
+  "pages": [
+   179
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.179",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

@@ -1,0 +1,931 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH03-001",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Equations of motion",
+  "slo_id": "P-11-B-04",
+  "slo": "Solve problems using the equations of motion, including free fall",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A motorcycle moving at 20 m s⁻¹ is brought to rest with uniform retardation in 5.0 s. Calculate its acceleration and the distance it covers before stopping.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "v_f = v_i + at gives a = (0 - 20)/5.0.",
+      "marks": 1
+     },
+     {
+      "text": "a = -4.0 m s⁻²; the negative sign shows retardation.",
+      "marks": 1
+     },
+     {
+      "text": "S = v_i t + ½at² = (20)(5.0) + ½(-4.0)(5.0)².",
+      "marks": 1
+     },
+     {
+      "text": "S = 50 m.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "v_f = v_i + at gives a = (0 - 20)/5.0.",
+   "a = -4.0 m s⁻²; the negative sign shows retardation.",
+   "S = v_i t + ½at² = (20)(5.0) + ½(-4.0)(5.0)².",
+   "S = 50 m."
+  ],
+  "pages": [
+   34,
+   35,
+   36
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.34, 35, 36",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-002",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Free fall",
+  "slo_id": "P-11-B-04",
+  "slo": "Solve problems using the equations of motion, including free fall",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A stone is dropped from a bridge and hits the water after 2.0 s. Find the height of the bridge and the speed of the stone just before it hits the water. (g = 9.8 m s⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Height: h = v_i t + ½gt² = 0 + ½(9.8)(2.0)².",
+      "marks": 1
+     },
+     {
+      "text": "So h = 19.6 m.",
+      "marks": 1
+     },
+     {
+      "text": "v_f = v_i + gt = 0 + (9.8)(2.0).",
+      "marks": 1
+     },
+     {
+      "text": "v_f = 19.6 m s⁻¹.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Height: h = v_i t + ½gt² = 0 + ½(9.8)(2.0)².",
+   "So h = 19.6 m.",
+   "v_f = v_i + gt = 0 + (9.8)(2.0).",
+   "v_f = 19.6 m s⁻¹."
+  ],
+  "pages": [
+   36,
+   37
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.36, 37",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-003",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Stopping distance",
+  "slo_id": "P-11-B-04",
+  "slo": "Solve problems using the equations of motion, including free fall",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A car moving at 15 m s⁻¹ stops in 25 m when the brakes are applied. Calculate its retardation. If the same car moves at 30 m s⁻¹ with the same retardation, what will the stopping distance be?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "2aS = v_f² - v_i², with v_f = 0.",
+      "marks": 1
+     },
+     {
+      "text": "a = -(15)²/(2 × 25).",
+      "marks": 1
+     },
+     {
+      "text": "a = -4.5 m s⁻², so the retardation is 4.5 m s⁻².",
+      "marks": 1
+     },
+     {
+      "text": "S = (30)²/(2 × 4.5) = 100 m. Doubling the speed makes the stopping distance four times.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "2aS = v_f² - v_i², with v_f = 0.",
+   "a = -(15)²/(2 × 25).",
+   "a = -4.5 m s⁻², so the retardation is 4.5 m s⁻².",
+   "S = (30)²/(2 × 4.5) = 100 m. Doubling the speed makes the stopping distance four times."
+  ],
+  "pages": [
+   35,
+   36
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.35, 36",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-004",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Vertical motion under gravity",
+  "slo_id": "P-11-B-04",
+  "slo": "Solve problems using the equations of motion, including free fall",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A ball is thrown vertically upward at 14.7 m s⁻¹. After how much time does it reach its highest point, and how high does it rise? (g = 9.8 m s⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At the highest point v_f = 0, so 0 = 14.7 - 9.8t.",
+      "marks": 1
+     },
+     {
+      "text": "t = 1.5 s.",
+      "marks": 1
+     },
+     {
+      "text": "2gh = v_i², so h = (14.7)²/(2 × 9.8).",
+      "marks": 1
+     },
+     {
+      "text": "So h = 11.0 m.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At the highest point v_f = 0, so 0 = 14.7 - 9.8t.",
+   "t = 1.5 s.",
+   "2gh = v_i², so h = (14.7)²/(2 × 9.8).",
+   "So h = 11.0 m."
+  ],
+  "pages": [
+   36,
+   37
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.36, 37",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-005",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Projectile motion",
+  "slo_id": "P-11-B-05",
+  "slo": "Evaluate and analyse projectile motion in the absence of air resistance",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A football is kicked at 20 m s⁻¹ at 30° with the ground. Calculate the time it stays in the air and its horizontal range. (g = 9.8 m s⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "T = 2v_i sin θ/g = 2(20)(sin 30°)/9.8.",
+      "marks": 1
+     },
+     {
+      "text": "T = 2.04 s.",
+      "marks": 1
+     },
+     {
+      "text": "R = v_i² sin 2θ/g = (20)² sin 60°/9.8.",
+      "marks": 1
+     },
+     {
+      "text": "R = 35.3 m.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "T = 2v_i sin θ/g = 2(20)(sin 30°)/9.8.",
+   "T = 2.04 s.",
+   "R = v_i² sin 2θ/g = (20)² sin 60°/9.8.",
+   "R = 35.3 m."
+  ],
+  "pages": [
+   40,
+   41,
+   43
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.40, 41, 43",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-006",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Horizontally launched projectile",
+  "slo_id": "P-11-B-05",
+  "slo": "Evaluate and analyse projectile motion in the absence of air resistance",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A ball rolls off a horizontal table 0.80 m high at 3.0 m s⁻¹. Find the time it takes to reach the floor, and how far from the foot of the table it lands. (g = 9.8 m s⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Vertically v_iy = 0, so y = ½gt² and t = √(2 × 0.80/9.8).",
+      "marks": 1
+     },
+     {
+      "text": "t = 0.40 s.",
+      "marks": 1
+     },
+     {
+      "text": "Horizontally the velocity is constant, so x = vₓt = (3.0)(0.40).",
+      "marks": 1
+     },
+     {
+      "text": "x = 1.2 m.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Vertically v_iy = 0, so y = ½gt² and t = √(2 × 0.80/9.8).",
+   "t = 0.40 s.",
+   "Horizontally the velocity is constant, so x = vₓt = (3.0)(0.40).",
+   "x = 1.2 m."
+  ],
+  "pages": [
+   38,
+   39,
+   43
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.38, 39, 43",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-007",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Time of flight",
+  "slo_id": "P-11-B-05",
+  "slo": "Evaluate and analyse projectile motion in the absence of air resistance",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Derive the expression for the time of flight of a projectile launched from the ground at an angle θ. How is it related to the time taken to reach the highest point?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For vertical motion, S = v_iy t + ½a_y t², with v_iy = v_i sin θ and a_y = -g.",
+      "marks": 1
+     },
+     {
+      "text": "The projectile returns to the same level, so S = 0 when t = T: 0 = (v_i sin θ)T - ½gT².",
+      "marks": 1
+     },
+     {
+      "text": "So T = 2v_i sin θ/g.",
+      "marks": 1
+     },
+     {
+      "text": "The time to the highest point is v_i sin θ/g, which is half the time of flight.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For vertical motion, S = v_iy t + ½a_y t², with v_iy = v_i sin θ and a_y = -g.",
+   "The projectile returns to the same level, so S = 0 when t = T: 0 = (v_i sin θ)T - ½gT².",
+   "So T = 2v_i sin θ/g.",
+   "The time to the highest point is v_i sin θ/g, which is half the time of flight."
+  ],
+  "pages": [
+   40,
+   41
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.40, 41",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-008",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Range of a projectile",
+  "slo_id": "P-11-B-05",
+  "slo": "Evaluate and analyse projectile motion in the absence of air resistance",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A long jumper wants the greatest range. Use the range formula to find the best angle of projection. Which other angle gives the same range as 25° at the same speed? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "R = v_i² sin 2θ/g. For a given speed it is greatest when sin 2θ = 1, that is 2θ = 90°.",
+      "marks": 1
+     },
+     {
+      "text": "So θ = 45°, if air resistance is neglected.",
+      "marks": 1
+     },
+     {
+      "text": "Angles that add up to 90° (complementary angles) give the same range, because sin 2(90° - θ) = sin(180° - 2θ) = sin 2θ.",
+      "marks": 1
+     },
+     {
+      "text": "So the other angle is 90° - 25° = 65°.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "R = v_i² sin 2θ/g. For a given speed it is greatest when sin 2θ = 1, that is 2θ = 90°.",
+   "So θ = 45°, if air resistance is neglected.",
+   "Angles that add up to 90° (complementary angles) give the same range, because sin 2(90° - θ) = sin(180° - 2θ) = sin 2θ.",
+   "So the other angle is 90° - 25° = 65°."
+  ],
+  "pages": [
+   41,
+   42
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.41, 42",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-009",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Independence of horizontal and vertical motion",
+  "slo_id": "P-11-B-05",
+  "slo": "Evaluate and analyse projectile motion in the absence of air resistance",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two identical balls leave the same height together. One is dropped and the other is thrown horizontally. Which reaches the level ground first? Which has the greater speed on landing? Neglect air resistance and give reasons.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Both reach the ground at the same time.",
+      "marks": 1
+     },
+     {
+      "text": "The vertical motion does not depend on the horizontal motion: both start with zero vertical velocity and fall with the same acceleration g.",
+      "marks": 1
+     },
+     {
+      "text": "The thrown ball has the greater speed on landing.",
+      "marks": 1
+     },
+     {
+      "text": "Both have the same vertical velocity, but the thrown ball also keeps its horizontal velocity, and v = √(vₓ² + v_y²).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Both reach the ground at the same time.",
+   "The vertical motion does not depend on the horizontal motion: both start with zero vertical velocity and fall with the same acceleration g.",
+   "The thrown ball has the greater speed on landing.",
+   "Both have the same vertical velocity, but the thrown ball also keeps its horizontal velocity, and v = √(vₓ² + v_y²)."
+  ],
+  "pages": [
+   37,
+   38,
+   39
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.37, 38, 39",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-010",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Air resistance and projectiles",
+  "slo_id": "P-11-B-06",
+  "slo": "Predict qualitatively how air resistance affects projectile motion",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Sketch the path of a projectile with and without air resistance on the same axes. Describe two effects of air resistance on the path.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Sketch: without air resistance the path is a symmetrical parabola.",
+      "marks": 1
+     },
+     {
+      "text": "Sketch: with air resistance the path is lower and shorter and is not symmetrical; it falls more steeply than it rises.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "The horizontal range becomes smaller.",
+      "marks": 1
+     },
+     {
+      "text": "The maximum height becomes smaller.",
+      "marks": 1
+     },
+     {
+      "text": "The projectile lands with less speed, because its energy decreases.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Sketch: without air resistance the path is a symmetrical parabola.",
+   "Sketch: with air resistance the path is lower and shorter and is not symmetrical; it falls more steeply than it rises.",
+   "The horizontal range becomes smaller.",
+   "The maximum height becomes smaller."
+  ],
+  "pages": [
+   42
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.42",
+  "confidence": "medium",
+  "confidence_note": "The steeper fall is standard physics; the book describes and draws the reduced height and range.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-011",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Air resistance and projectiles",
+  "slo_id": "P-11-B-06",
+  "slo": "Predict qualitatively how air resistance affects projectile motion",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does air resistance change the horizontal and the vertical components of the velocity of a projectile? Why does a cricket ball therefore not reach the range given by R = v² sin 2θ/g?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Horizontal component: it is no longer constant but decreases all along the path, because air resistance has a horizontal part opposite to the motion.",
+      "marks": 1
+     },
+     {
+      "text": "Vertical component: while the ball rises it decreases faster than under gravity alone, because air resistance and gravity both act against it.",
+      "marks": 1
+     },
+     {
+      "text": "The formula assumes a constant horizontal velocity and only gravity acting.",
+      "marks": 1
+     },
+     {
+      "text": "With air resistance the ball loses energy and its horizontal velocity decreases, so the real range is less than the formula gives.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Horizontal component: it is no longer constant but decreases all along the path, because air resistance has a horizontal part opposite to the motion.",
+   "Vertical component: while the ball rises it decreases faster than under gravity alone, because air resistance and gravity both act against it.",
+   "The formula assumes a constant horizontal velocity and only gravity acting.",
+   "With air resistance the ball loses energy and its horizontal velocity decreases, so the real range is less than the formula gives."
+  ],
+  "pages": [
+   42
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.42",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-012",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Air resistance and projectiles",
+  "slo_id": "P-11-B-06",
+  "slo": "Predict qualitatively how air resistance affects projectile motion",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A relief packet is released from an aeroplane flying horizontally at constant velocity. Where will it land compared with the aeroplane (a) without air resistance and (b) with air resistance? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(a) It lands directly below the aeroplane.",
+      "marks": 1
+     },
+     {
+      "text": "It keeps the same horizontal velocity as the aeroplane while it falls.",
+      "marks": 1
+     },
+     {
+      "text": "(b) It lands behind the aeroplane.",
+      "marks": 1
+     },
+     {
+      "text": "Air resistance reduces its horizontal velocity, while the aeroplane goes on with constant velocity.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(a) It lands directly below the aeroplane.",
+   "It keeps the same horizontal velocity as the aeroplane while it falls.",
+   "(b) It lands behind the aeroplane.",
+   "Air resistance reduces its horizontal velocity, while the aeroplane goes on with constant velocity."
+  ],
+  "pages": [
+   38,
+   39,
+   42
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.38, 39, 42",
+  "confidence": "medium",
+  "confidence_note": "The situation is our own; the ideas are from the book's sections on horizontal projection and air resistance.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-013",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Elastic collision in one dimension",
+  "slo_id": "P-11-B-12",
+  "slo": "Predict and analyse motion for elastic collisions",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Two balls collide elastically along a straight line. Show that their relative speed of approach is equal to their relative speed of separation.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Conservation of momentum: m₁(u₁ - v₁) = m₂(v₂ - u₂) ... (1)",
+      "marks": 1
+     },
+     {
+      "text": "Conservation of kinetic energy: m₁(u₁² - v₁²) = m₂(v₂² - u₂²) ... (2)",
+      "marks": 1
+     },
+     {
+      "text": "Factorising (2) and dividing it by (1): u₁ + v₁ = v₂ + u₂.",
+      "marks": 1
+     },
+     {
+      "text": "So u₁ - u₂ = v₂ - v₁: relative speed of approach = relative speed of separation.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Conservation of momentum: m₁(u₁ - v₁) = m₂(v₂ - u₂) ... (1)",
+   "Conservation of kinetic energy: m₁(u₁² - v₁²) = m₂(v₂² - u₂²) ... (2)",
+   "Factorising (2) and dividing it by (1): u₁ + v₁ = v₂ + u₂.",
+   "So u₁ - u₂ = v₂ - v₁: relative speed of approach = relative speed of separation."
+  ],
+  "pages": [
+   47
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.47",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-014",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Elastic collision",
+  "slo_id": "P-11-B-12",
+  "slo": "Predict and analyse motion for elastic collisions",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A 2.0 kg ball moving at 6.0 m s⁻¹ makes a head-on elastic collision with a 1.0 kg ball at rest. Find the velocities of both balls after the collision.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "v₁ = [(m₁ - m₂)/(m₁ + m₂)]u₁ = [(2.0 - 1.0)/3.0](6.0).",
+      "marks": 1
+     },
+     {
+      "text": "v₁ = 2.0 m s⁻¹, in the original direction.",
+      "marks": 1
+     },
+     {
+      "text": "v₂ = [2m₁/(m₁ + m₂)]u₁ = (4.0/3.0)(6.0).",
+      "marks": 1
+     },
+     {
+      "text": "v₂ = 8.0 m s⁻¹, in the same direction.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "v₁ = [(m₁ - m₂)/(m₁ + m₂)]u₁ = [(2.0 - 1.0)/3.0](6.0).",
+   "v₁ = 2.0 m s⁻¹, in the original direction.",
+   "v₂ = [2m₁/(m₁ + m₂)]u₁ = (4.0/3.0)(6.0).",
+   "v₂ = 8.0 m s⁻¹, in the same direction."
+  ],
+  "pages": [
+   47,
+   48
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.47, 48",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-015",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Special cases of elastic collision",
+  "slo_id": "P-11-B-12",
+  "slo": "Predict and analyse motion for elastic collisions",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Predict the motion of both bodies after a head-on elastic collision when (a) a carrom striker hits an identical one at rest, and (b) a tennis ball hits a massive wall. Explain with the results of elastic collision.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(a) The first striker stops (v₁ = 0).",
+      "marks": 1
+     },
+     {
+      "text": "The second moves off with the velocity of the first (v₂ = u₁), because bodies of equal mass exchange velocities.",
+      "marks": 1
+     },
+     {
+      "text": "(b) The ball rebounds with almost the same speed in the opposite direction (v₁ = -u₁).",
+      "marks": 1
+     },
+     {
+      "text": "The wall stays at rest (v₂ = 0), because m₂ is very large compared with m₁.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(a) The first striker stops (v₁ = 0).",
+   "The second moves off with the velocity of the first (v₂ = u₁), because bodies of equal mass exchange velocities.",
+   "(b) The ball rebounds with almost the same speed in the opposite direction (v₁ = -u₁).",
+   "The wall stays at rest (v₂ = 0), because m₂ is very large compared with m₁."
+  ],
+  "pages": [
+   48
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.48",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-016",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Momentum and kinetic energy in collisions",
+  "slo_id": "P-11-B-13",
+  "slo": "Justify why momentum of a closed system is conserved although some kinetic energy may change",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two lumps of clay moving towards each other collide, stick together and stop. Is momentum conserved? What happens to their kinetic energy? Justify.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Momentum is conserved, because no net external force acts on the system.",
+      "marks": 1
+     },
+     {
+      "text": "Before the collision the two momenta were equal and opposite, so the total was zero, and it is still zero when they stop.",
+      "marks": 1
+     },
+     {
+      "text": "The kinetic energy is not conserved: it becomes zero, so the collision is inelastic.",
+      "marks": 1
+     },
+     {
+      "text": "It changes into heat, sound and the work of deforming the clay. The total energy is conserved.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Momentum is conserved, because no net external force acts on the system.",
+   "Before the collision the two momenta were equal and opposite, so the total was zero, and it is still zero when they stop.",
+   "The kinetic energy is not conserved: it becomes zero, so the collision is inelastic.",
+   "It changes into heat, sound and the work of deforming the clay. The total energy is conserved."
+  ],
+  "pages": [
+   44,
+   46
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.44, 46",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH03-017",
+  "chapter": 3,
+  "chapter_title": "Translatory Motion",
+  "topic": "Momentum and kinetic energy in collisions",
+  "slo_id": "P-11-B-13",
+  "slo": "Justify why momentum of a closed system is conserved although some kinetic energy may change",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A 3.0 kg trolley moving at 4.0 m s⁻¹ hits a 1.0 kg trolley at rest and they move on together. Show by calculation that momentum is conserved but kinetic energy is not. Where does the lost energy go?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Common velocity: 3.0 × 4.0 = (3.0 + 1.0)v, so v = 3.0 m s⁻¹. The momentum is 12 kg m s⁻¹ before and after.",
+      "marks": 1
+     },
+     {
+      "text": "Kinetic energy before = ½(3.0)(4.0)² = 24 J.",
+      "marks": 1
+     },
+     {
+      "text": "Kinetic energy after = ½(4.0)(3.0)² = 18 J, so 6 J is lost.",
+      "marks": 1
+     },
+     {
+      "text": "The lost 6 J changes into heat, sound and deformation of the trolleys.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Common velocity: 3.0 × 4.0 = (3.0 + 1.0)v, so v = 3.0 m s⁻¹. The momentum is 12 kg m s⁻¹ before and after.",
+   "Kinetic energy before = ½(3.0)(4.0)² = 24 J.",
+   "Kinetic energy after = ½(4.0)(3.0)² = 18 J, so 6 J is lost.",
+   "The lost 6 J changes into heat, sound and deformation of the trolleys."
+  ],
+  "pages": [
+   44,
+   46
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.44, 46",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

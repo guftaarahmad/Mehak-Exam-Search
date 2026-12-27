@@ -1,0 +1,659 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH13-001",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Frames of reference",
+  "slo_id": "P-11-F-01",
+  "slo": "Distinguish between inertial and non-inertial frames",
+  "level": "Understanding",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Say whether each of these is an inertial or a non-inertial frame of reference, and give the reason: (a) a lift moving upward at a steady speed, (b) a car going round a bend at a steady speed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(a) The lift is an inertial frame.",
+      "marks": 1
+     },
+     {
+      "text": "It moves with uniform velocity in a straight line, so it has no acceleration and Newton's laws hold in it.",
+      "marks": 1
+     },
+     {
+      "text": "(b) The car is a non-inertial frame.",
+      "marks": 1
+     },
+     {
+      "text": "Its direction is changing, so its velocity changes and it is accelerating; Newton's laws do not hold in it.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(a) The lift is an inertial frame.",
+   "It moves with uniform velocity in a straight line, so it has no acceleration and Newton's laws hold in it.",
+   "(b) The car is a non-inertial frame.",
+   "Its direction is changing, so its velocity changes and it is accelerating; Newton's laws do not hold in it."
+  ],
+  "pages": [
+   248
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.248",
+  "confidence": "medium",
+  "confidence_note": "The lift and the bend are our examples; the book uses a car at constant velocity and an accelerating car.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-002",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Frames of reference",
+  "slo_id": "P-11-F-01",
+  "slo": "Distinguish between inertial and non-inertial frames",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A ball lies at rest on the smooth floor of a bus. It suddenly rolls backward although nobody pushes it. What can be said about the motion and the frame of the bus? What would the ball do if the bus moved at constant velocity?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The bus is accelerating (speeding up) in the forward direction.",
+      "marks": 1
+     },
+     {
+      "text": "It is a non-inertial frame, because an object in it accelerates without any applied force.",
+      "marks": 1
+     },
+     {
+      "text": "At constant velocity the ball would stay at rest on the floor.",
+      "marks": 1
+     },
+     {
+      "text": "The bus would then be an inertial frame, in which Newton's first law holds.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The bus is accelerating (speeding up) in the forward direction.",
+   "It is a non-inertial frame, because an object in it accelerates without any applied force.",
+   "At constant velocity the ball would stay at rest on the floor.",
+   "The bus would then be an inertial frame, in which Newton's first law holds."
+  ],
+  "pages": [
+   248,
+   249
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.248, 249",
+  "confidence": "medium",
+  "confidence_note": "The ball is our example; the book gives an accelerating car.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-003",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Constancy of the speed of light",
+  "slo_id": "P-11-F-02",
+  "slo": "Describe the significance of the constancy of the speed of light",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State the principle of constancy of the speed of light. A spaceship moving at 0.6c towards the Earth sends a light signal ahead. What speed of the signal is measured on the Earth, and how does this differ from the Newtonian idea?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The speed of light in vacuum is the same for all observers, whatever the relative velocity of the source and the observer.",
+      "marks": 1
+     },
+     {
+      "text": "Its value is c = 3 × 10⁸ m s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "The Earth observer measures the speed c.",
+      "marks": 1
+     },
+     {
+      "text": "By Newtonian addition of velocities it would be 0.6c + c = 1.6c, which is not observed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The speed of light in vacuum is the same for all observers, whatever the relative velocity of the source and the observer.",
+   "Its value is c = 3 × 10⁸ m s⁻¹.",
+   "The Earth observer measures the speed c.",
+   "By Newtonian addition of velocities it would be 0.6c + c = 1.6c, which is not observed."
+  ],
+  "pages": [
+   249
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.249",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-004",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Constancy of the speed of light",
+  "slo_id": "P-11-F-02",
+  "slo": "Describe the significance of the constancy of the speed of light",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A person sits in a train moving at almost the speed of light and holds a mirror in front of their face. Will they see their own reflection? Explain with the postulates of special relativity.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Yes, the person sees the reflection as usual.",
+      "marks": 1
+     },
+     {
+      "text": "By the second postulate, light moves at c relative to the person and the mirror, whatever the speed of the train.",
+      "marks": 1
+     },
+     {
+      "text": "So the light reaches the mirror and returns to the eyes.",
+      "marks": 1
+     },
+     {
+      "text": "By the first postulate, the laws of physics are the same in the uniformly moving train; a missing reflection would show that the train is moving, which is not possible.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Yes, the person sees the reflection as usual.",
+   "By the second postulate, light moves at c relative to the person and the mirror, whatever the speed of the train.",
+   "So the light reaches the mirror and returns to the eyes.",
+   "By the first postulate, the laws of physics are the same in the uniformly moving train; a missing reflection would show that the train is moving, which is not possible."
+  ],
+  "pages": [
+   250
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.250",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-005",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Space and time are relative",
+  "slo_id": "P-11-F-03",
+  "slo": "Describe that if c is constant then space and time become relative",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "\"If the speed of light is the same for all observers, then time and length cannot be the same for all.\" Explain this statement.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Speed = distance/time, and observers in relative motion must all get the same value c for light.",
+      "marks": 1
+     },
+     {
+      "text": "This is possible only if they measure different distances and different times for the same events.",
+      "marks": 1
+     },
+     {
+      "text": "So a moving clock is observed to run slow (time dilation).",
+      "marks": 1
+     },
+     {
+      "text": "A moving object is observed to be shorter in the direction of motion (length contraction).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Speed = distance/time, and observers in relative motion must all get the same value c for light.",
+   "This is possible only if they measure different distances and different times for the same events.",
+   "So a moving clock is observed to run slow (time dilation).",
+   "A moving object is observed to be shorter in the direction of motion (length contraction)."
+  ],
+  "pages": [
+   249,
+   250,
+   251
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.249, 250, 251",
+  "confidence": "medium",
+  "confidence_note": "The first two points put together the book's statements that time itself is relative.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-006",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Relativity of simultaneity",
+  "slo_id": "P-11-F-03",
+  "slo": "Describe that if c is constant then space and time become relative",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Lightning strikes two trees at the same instant for a person standing midway between them beside a railway track. Will a passenger in a very fast train, who is also midway at that instant, agree? Explain what this shows about time.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "No, the passenger does not find the two strikes simultaneous.",
+      "marks": 1
+     },
+     {
+      "text": "The passenger moves towards one flash and away from the other, so the light from the one ahead arrives first.",
+      "marks": 1
+     },
+     {
+      "text": "As the speed of light is the same for both observers, the passenger must conclude that the strike ahead took place earlier.",
+      "marks": 1
+     },
+     {
+      "text": "So simultaneity, and time itself, is not absolute: it depends on the motion of the observer.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "No, the passenger does not find the two strikes simultaneous.",
+   "The passenger moves towards one flash and away from the other, so the light from the one ahead arrives first.",
+   "As the speed of light is the same for both observers, the passenger must conclude that the strike ahead took place earlier.",
+   "So simultaneity, and time itself, is not absolute: it depends on the motion of the observer."
+  ],
+  "pages": [
+   250,
+   251
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.250, 251",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-007",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Postulates of special relativity",
+  "slo_id": "P-11-F-04",
+  "slo": "State the postulates of special relativity",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State the two postulates of the special theory of relativity and say what each one means in simple words.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "First postulate: the laws of physics are the same for all observers in inertial frames of reference.",
+      "marks": 1
+     },
+     {
+      "text": "So no experiment done inside can tell whether the frame is at rest or moving uniformly.",
+      "marks": 1
+     },
+     {
+      "text": "Second postulate: the speed of light in vacuum is constant for all observers.",
+      "marks": 1
+     },
+     {
+      "text": "It does not depend on the motion of the source or of the observer.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "First postulate: the laws of physics are the same for all observers in inertial frames of reference.",
+   "So no experiment done inside can tell whether the frame is at rest or moving uniformly.",
+   "Second postulate: the speed of light in vacuum is constant for all observers.",
+   "It does not depend on the motion of the source or of the observer."
+  ],
+  "pages": [
+   248,
+   249
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.248, 249",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-008",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Time dilation",
+  "slo_id": "P-11-F-05",
+  "slo": "Explain the consequences of special relativity (simultaneity, mass-energy, length, time, mass)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The clock on a spaceship moving at 0.80c shows that a journey took 6.0 years. How long did it take for an observer on the Earth? Which of the two times is the proper time and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "t = t₀/√(1 - v²/c²) = 6.0/√(1 - 0.64) = 6.0/0.60.",
+      "marks": 1
+     },
+     {
+      "text": "t = 10 years.",
+      "marks": 1
+     },
+     {
+      "text": "The 6.0 years on the spaceship clock is the proper time.",
+      "marks": 1
+     },
+     {
+      "text": "This clock is at rest with respect to the events (it is in their rest frame).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "t = t₀/√(1 - v²/c²) = 6.0/√(1 - 0.64) = 6.0/0.60.",
+   "t = 10 years.",
+   "The 6.0 years on the spaceship clock is the proper time.",
+   "This clock is at rest with respect to the events (it is in their rest frame)."
+  ],
+  "pages": [
+   251
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.251",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-009",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Length contraction",
+  "slo_id": "P-11-F-05",
+  "slo": "Explain the consequences of special relativity (simultaneity, mass-energy, length, time, mass)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A rocket is 50 m long when at rest. Find its length measured by an observer when it moves past at 0.60c. What does the pilot inside the rocket measure?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "L = L₀√(1 - v²/c²).",
+      "marks": 1
+     },
+     {
+      "text": "L = 50 × √(1 - 0.36) = 50 × 0.80.",
+      "marks": 1
+     },
+     {
+      "text": "L = 40 m.",
+      "marks": 1
+     },
+     {
+      "text": "The pilot measures 50 m, because the rocket is at rest relative to the pilot.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "L = L₀√(1 - v²/c²).",
+   "L = 50 × √(1 - 0.36) = 50 × 0.80.",
+   "L = 40 m.",
+   "The pilot measures 50 m, because the rocket is at rest relative to the pilot."
+  ],
+  "pages": [
+   251
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.251",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-010",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Mass-energy equivalence",
+  "slo_id": "P-11-F-05",
+  "slo": "Explain the consequences of special relativity (simultaneity, mass-energy, length, time, mass)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write Einstein's mass-energy relation. How much energy is released when 2.0 g of matter is completely changed into energy? What does the answer show? (c = 3.0 × 10⁸ m s⁻¹)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "E = mc², where m is the mass and c is the speed of light.",
+      "marks": 1
+     },
+     {
+      "text": "E = 2.0 × 10⁻³ × (3.0 × 10⁸)².",
+      "marks": 1
+     },
+     {
+      "text": "E = 1.8 × 10¹⁴ J.",
+      "marks": 1
+     },
+     {
+      "text": "A very small mass is equal to a very large amount of energy, because c² is very large.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "E = mc², where m is the mass and c is the speed of light.",
+   "E = 2.0 × 10⁻³ × (3.0 × 10⁸)².",
+   "E = 1.8 × 10¹⁴ J.",
+   "A very small mass is equal to a very large amount of energy, because c² is very large."
+  ],
+  "pages": [
+   251
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.251",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-011",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Mass variation",
+  "slo_id": "P-11-F-05",
+  "slo": "Explain the consequences of special relativity (simultaneity, mass-energy, length, time, mass)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does the mass of an object change as its speed gets close to the speed of light? Use this to explain why no material object can reach the speed of light.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The mass increases with speed: m = m₀/√(1 - v²/c²).",
+      "marks": 1
+     },
+     {
+      "text": "The change is noticeable only at speeds close to c.",
+      "marks": 1
+     },
+     {
+      "text": "As v approaches c, the mass becomes larger and larger, so more and more energy is needed to accelerate the object further.",
+      "marks": 1
+     },
+     {
+      "text": "To reach c an infinite amount of energy would be needed, which is impossible.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The mass increases with speed: m = m₀/√(1 - v²/c²).",
+   "The change is noticeable only at speeds close to c.",
+   "As v approaches c, the mass becomes larger and larger, so more and more energy is needed to accelerate the object further.",
+   "To reach c an infinite amount of energy would be needed, which is impossible."
+  ],
+  "pages": [
+   252
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.252",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH13-012",
+  "chapter": 13,
+  "chapter_title": "Relativity",
+  "topic": "Consequences of special relativity",
+  "slo_id": "P-11-F-05",
+  "slo": "Explain the consequences of special relativity (simultaneity, mass-energy, length, time, mass)",
+  "level": "Understanding",
+  "task": "data",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The table shows the mass of a body, whose rest mass is 1.00 kg, at different speeds. Describe the trend, and explain why Newtonian mechanics works well for cars and aeroplanes.",
+  "table": [
+   [
+    "Speed v",
+    "0.10c",
+    "0.50c",
+    "0.90c",
+    "0.99c"
+   ],
+   [
+    "Mass (kg)",
+    "1.005",
+    "1.15",
+    "2.29",
+    "7.09"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The mass increases as the speed increases.",
+      "marks": 1
+     },
+     {
+      "text": "The rise is very small at low speed but becomes very steep close to the speed of light.",
+      "marks": 1
+     },
+     {
+      "text": "Cars and aeroplanes move at speeds that are a tiny fraction of c.",
+      "marks": 1
+     },
+     {
+      "text": "So v²/c² is almost zero, the changes in mass, length and time are too small to notice, and Newtonian mechanics gives correct results.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The mass increases as the speed increases.",
+   "The rise is very small at low speed but becomes very steep close to the speed of light.",
+   "Cars and aeroplanes move at speeds that are a tiny fraction of c.",
+   "So v²/c² is almost zero, the changes in mass, length and time are too small to notice, and Newtonian mechanics gives correct results."
+  ],
+  "pages": [
+   251,
+   252
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.251, 252",
+  "confidence": "medium",
+  "confidence_note": "The table was worked out by us from the book's formula m = m₀/√(1 - v²/c²).",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

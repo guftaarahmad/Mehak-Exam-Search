@@ -71,7 +71,7 @@
           </span>
           <span class="choice-body">
             <strong>Advanced Short Question Test</strong>
-            <span>Biology only for now. Write 4-mark answers in the 2027 pattern, then mark them yourself against the answer points. Generated practice questions, not past papers.</span>
+            <span>Biology and Physics for now. Write 4-mark answers in the 2027 pattern, then mark them yourself against the answer points. Generated practice questions, not past papers.</span>
           </span>
           <span class="choice-go" aria-hidden="true">&rarr;</span>
         </a>
@@ -93,6 +93,8 @@
         document.getElementById("goSearch").href = `search.html${q}`;
         document.getElementById("goTest").href = `test.html${q}`;
         document.getElementById("goPractice").href = `practice.html${q}`;
+        // The short question test has no Chemistry yet, so it opens on its first subject.
+        document.getElementById("goShort").href = `short.html${name === "chemistry" ? "" : q}`;
         buttons.forEach((b) => {
           const on = b.dataset.subject === name;
           b.classList.toggle("active", on);

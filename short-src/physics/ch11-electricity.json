@@ -1,0 +1,1526 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH11-001",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Current and drift velocity",
+  "slo_id": "P-09-E-10",
+  "slo": "Use I = Anvq for a current-carrying conductor",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Derive I = Anvq for a wire of cross-sectional area A that has n charge carriers per unit volume, each of charge q, drifting with velocity v.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Take a length L of the wire: its volume is AL and it contains nAL charge carriers.",
+      "marks": 1
+     },
+     {
+      "text": "Total charge: Q = nALq.",
+      "marks": 1
+     },
+     {
+      "text": "This charge passes through the end of the length in time t = L/v.",
+      "marks": 1
+     },
+     {
+      "text": "I = Q/t = nALq/(L/v) = Anvq.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Take a length L of the wire: its volume is AL and it contains nAL charge carriers.",
+   "Total charge: Q = nALq.",
+   "This charge passes through the end of the length in time t = L/v.",
+   "I = Q/t = nALq/(L/v) = Anvq."
+  ],
+  "pages": [
+   199
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.199",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-002",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Current and drift velocity",
+  "slo_id": "P-09-E-10",
+  "slo": "Use I = Anvq for a current-carrying conductor",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A wire of cross-sectional area 2.0 × 10⁻⁶ m² carries a current of 1.6 A. It has 5.0 × 10²⁸ free electrons per cubic metre. Calculate the drift velocity. How would the drift velocity change in a thinner wire with the same current? (e = 1.6 × 10⁻¹⁹ C)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "I = Anvq, so v = I/(Anq).",
+      "marks": 1
+     },
+     {
+      "text": "v = 1.6/(2.0 × 10⁻⁶ × 5.0 × 10²⁸ × 1.6 × 10⁻¹⁹).",
+      "marks": 1
+     },
+     {
+      "text": "v = 1.0 × 10⁻⁴ m s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "It would be greater, because v is inversely proportional to A for the same current.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "I = Anvq, so v = I/(Anq).",
+   "v = 1.6/(2.0 × 10⁻⁶ × 5.0 × 10²⁸ × 1.6 × 10⁻¹⁹).",
+   "v = 1.0 × 10⁻⁴ m s⁻¹.",
+   "It would be greater, because v is inversely proportional to A for the same current."
+  ],
+  "pages": [
+   199,
+   200
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.199, 200",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-003",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Potential difference",
+  "slo_id": "P-09-E-11",
+  "slo": "State and use V = W/Q",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define potential difference between two points of a circuit. A cell moves 40 C of charge through a lamp and 480 J of energy is changed into light and heat. Find the potential difference across the lamp.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Potential difference is the work done (energy changed) per unit charge in moving charge between the two points.",
+      "marks": 1
+     },
+     {
+      "text": "V = W/Q, and its unit is the volt (J C⁻¹).",
+      "marks": 1
+     },
+     {
+      "text": "V = 480/40.",
+      "marks": 1
+     },
+     {
+      "text": "V = 12 V.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Potential difference is the work done (energy changed) per unit charge in moving charge between the two points.",
+   "V = W/Q, and its unit is the volt (J C⁻¹).",
+   "V = 480/40.",
+   "V = 12 V."
+  ],
+  "pages": [
+   201,
+   202
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.201, 202",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-004",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Electric power",
+  "slo_id": "P-09-E-12",
+  "slo": "State and use P = IV, P = I²R and P = V²/R",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A heater is marked 1100 W, 220 V. Find its working current and its resistance.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "P = IV, so I = P/V = 1100/220.",
+      "marks": 1
+     },
+     {
+      "text": "I = 5.0 A.",
+      "marks": 1
+     },
+     {
+      "text": "R = V²/P (or V/I) = 220²/1100.",
+      "marks": 1
+     },
+     {
+      "text": "R = 44 Ω.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "P = IV, so I = P/V = 1100/220.",
+   "I = 5.0 A.",
+   "R = V²/P (or V/I) = 220²/1100.",
+   "R = 44 Ω."
+  ],
+  "pages": [
+   206,
+   207
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.206, 207",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-005",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Electric power",
+  "slo_id": "P-09-E-12",
+  "slo": "State and use P = IV, P = I²R and P = V²/R",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A 10 Ω and a 20 Ω resistor are connected first in series and then in parallel with the same battery. Which resistor gives more heat per second in each case? Justify with a suitable formula.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In series the current is the same in both, and P = I²R, so P is proportional to R.",
+      "marks": 1
+     },
+     {
+      "text": "The 20 Ω resistor gives more heat per second.",
+      "marks": 1
+     },
+     {
+      "text": "In parallel the voltage is the same across both, and P = V²/R, so P is inversely proportional to R.",
+      "marks": 1
+     },
+     {
+      "text": "The 10 Ω resistor gives more heat per second.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In series the current is the same in both, and P = I²R, so P is proportional to R.",
+   "The 20 Ω resistor gives more heat per second.",
+   "In parallel the voltage is the same across both, and P = V²/R, so P is inversely proportional to R.",
+   "The 10 Ω resistor gives more heat per second."
+  ],
+  "pages": [
+   206,
+   207
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.206, 207",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-006",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Electrical energy",
+  "slo_id": "P-09-E-12",
+  "slo": "State and use P = IV, P = I²R and P = V²/R",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A 2.0 kW geyser runs for 1.5 hours a day. Find the energy used in 30 days in kWh and its cost at Rs. 40 per unit. Why is the kWh, and not the joule, used for this purpose?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Energy = power × time = 2.0 kW × 1.5 h × 30.",
+      "marks": 1
+     },
+     {
+      "text": "Energy = 90 kWh (90 units).",
+      "marks": 1
+     },
+     {
+      "text": "Cost = 90 × 40 = Rs. 3600.",
+      "marks": 1
+     },
+     {
+      "text": "The joule is very small (1 kWh = 3.6 × 10⁶ J), so the numbers in a bill would be very large.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Energy = power × time = 2.0 kW × 1.5 h × 30.",
+   "Energy = 90 kWh (90 units).",
+   "Cost = 90 × 40 = Rs. 3600.",
+   "The joule is very small (1 kWh = 3.6 × 10⁶ J), so the numbers in a bill would be very large."
+  ],
+  "pages": [
+   207
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.207",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-007",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Resistance and resistivity",
+  "slo_id": "P-09-E-13",
+  "slo": "State and use R = ρL/A",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A wire 5.0 m long and 1.0 mm in diameter has a resistance of 0.11 Ω. Calculate the resistivity of its material.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "R = ρL/A, so ρ = RA/L.",
+      "marks": 1
+     },
+     {
+      "text": "A = πr² = π(0.50 × 10⁻³)² = 7.85 × 10⁻⁷ m².",
+      "marks": 1
+     },
+     {
+      "text": "ρ = 0.11 × 7.85 × 10⁻⁷/5.0.",
+      "marks": 1
+     },
+     {
+      "text": "ρ = 1.7 × 10⁻⁸ Ω m.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "R = ρL/A, so ρ = RA/L.",
+   "A = πr² = π(0.50 × 10⁻³)² = 7.85 × 10⁻⁷ m².",
+   "ρ = 0.11 × 7.85 × 10⁻⁷/5.0.",
+   "ρ = 1.7 × 10⁻⁸ Ω m."
+  ],
+  "pages": [
+   203,
+   204,
+   205
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.203, 204, 205",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-008",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Resistance and resistivity",
+  "slo_id": "P-09-E-13",
+  "slo": "State and use R = ρL/A",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A wire of resistance 12 Ω is cut into two equal halves, and the halves are twisted together side by side along their length. Find the resistance of the double wire. Does its resistivity change? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The length becomes half and the total area becomes double, and R = ρL/A.",
+      "marks": 1
+     },
+     {
+      "text": "R' = ρ(L/2)/(2A) = R/4 = 3.0 Ω.",
+      "marks": 1
+     },
+     {
+      "text": "The resistivity does not change.",
+      "marks": 1
+     },
+     {
+      "text": "It is a property of the material and does not depend on the dimensions of the wire.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The length becomes half and the total area becomes double, and R = ρL/A.",
+   "R' = ρ(L/2)/(2A) = R/4 = 3.0 Ω.",
+   "The resistivity does not change.",
+   "It is a property of the material and does not depend on the dimensions of the wire."
+  ],
+  "pages": [
+   203,
+   204
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.203, 204",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-009",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Light-dependent resistor",
+  "slo_id": "P-09-E-14",
+  "slo": "State that LDR resistance decreases as light intensity increases",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does the resistance of an LDR depend on the intensity of light? Explain how this helps to switch on street lights automatically.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The resistance of an LDR decreases as the light intensity increases.",
+      "marks": 1
+     },
+     {
+      "text": "It is very high (about megaohms) in the dark and only a few hundred ohms in bright light.",
+      "marks": 1
+     },
+     {
+      "text": "In the evening the light falls, so the resistance of the LDR rises.",
+      "marks": 1
+     },
+     {
+      "text": "The change of voltage in its circuit is used to switch the street lights on; in the morning the opposite happens.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The resistance of an LDR decreases as the light intensity increases.",
+   "It is very high (about megaohms) in the dark and only a few hundred ohms in bright light.",
+   "In the evening the light falls, so the resistance of the LDR rises.",
+   "The change of voltage in its circuit is used to switch the street lights on; in the morning the opposite happens."
+  ],
+  "pages": [
+   205,
+   206
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.205, 206",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-010",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Electromotive force",
+  "slo_id": "P-09-E-15",
+  "slo": "Define and use electromotive force",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define the e.m.f. of a source. A battery supplies 5400 J of energy while a current of 2.0 A flows for 5.0 minutes. Find its e.m.f.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "E.m.f. is the energy given by the source to each unit of charge in driving it around a complete circuit.",
+      "marks": 1
+     },
+     {
+      "text": "Q = It = 2.0 × 300 = 600 C.",
+      "marks": 1
+     },
+     {
+      "text": "E.m.f. = W/Q = 5400/600.",
+      "marks": 1
+     },
+     {
+      "text": "E.m.f. = 9.0 V.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "E.m.f. is the energy given by the source to each unit of charge in driving it around a complete circuit.",
+   "Q = It = 2.0 × 300 = 600 C.",
+   "E.m.f. = W/Q = 5400/600.",
+   "E.m.f. = 9.0 V."
+  ],
+  "pages": [
+   202
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.202",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-011",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "E.m.f. and potential difference",
+  "slo_id": "P-09-E-16",
+  "slo": "Distinguish between e.m.f. and potential difference",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Distinguish between e.m.f. and potential difference on the basis of energy change, part of the circuit, cause and effect, and value when a cell drives a current.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "E.m.f.: other energy (chemical) is changed into electrical energy. P.d.: electrical energy is changed into other forms.",
+      "marks": 1
+     },
+     {
+      "text": "E.m.f. is for the complete circuit through the source. P.d. is between any two points of the circuit.",
+      "marks": 1
+     },
+     {
+      "text": "E.m.f. is the cause. P.d. is its effect.",
+      "marks": 1
+     },
+     {
+      "text": "When the cell gives a current, the terminal p.d. is less than the e.m.f. (V = ε - Ir).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "E.m.f.: other energy (chemical) is changed into electrical energy. P.d.: electrical energy is changed into other forms.",
+   "E.m.f. is for the complete circuit through the source. P.d. is between any two points of the circuit.",
+   "E.m.f. is the cause. P.d. is its effect.",
+   "When the cell gives a current, the terminal p.d. is less than the e.m.f. (V = ε - Ir)."
+  ],
+  "pages": [
+   199,
+   202
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.199, 202",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-012",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Internal resistance",
+  "slo_id": "P-09-E-17",
+  "slo": "Explain the effect of internal resistance on terminal potential difference",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A cell of e.m.f. 1.5 V and internal resistance 0.50 Ω is joined to a 2.5 Ω resistor. Find the current and the terminal potential difference.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "I = ε/(R + r) = 1.5/(2.5 + 0.50).",
+      "marks": 1
+     },
+     {
+      "text": "I = 0.50 A.",
+      "marks": 1
+     },
+     {
+      "text": "V = ε - Ir = 1.5 - 0.50 × 0.50.",
+      "marks": 1
+     },
+     {
+      "text": "V = 1.25 V.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "I = ε/(R + r) = 1.5/(2.5 + 0.50).",
+   "I = 0.50 A.",
+   "V = ε - Ir = 1.5 - 0.50 × 0.50.",
+   "V = 1.25 V."
+  ],
+  "pages": [
+   202
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.202",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-013",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Internal resistance",
+  "slo_id": "P-09-E-17",
+  "slo": "Explain the effect of internal resistance on terminal potential difference",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why does the terminal potential difference of a battery fall when it supplies a large current? When is it equal to the e.m.f.?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The battery has an internal resistance r, and a part Ir of the e.m.f. is used in driving the current through it.",
+      "marks": 1
+     },
+     {
+      "text": "V = ε - Ir, so a larger current gives a larger drop Ir and a smaller V.",
+      "marks": 1
+     },
+     {
+      "text": "V is equal to the e.m.f. when no current is drawn (open circuit).",
+      "marks": 1
+     },
+     {
+      "text": "Then I = 0, so Ir = 0.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The battery has an internal resistance r, and a part Ir of the e.m.f. is used in driving the current through it.",
+   "V = ε - Ir, so a larger current gives a larger drop Ir and a smaller V.",
+   "V is equal to the e.m.f. when no current is drawn (open circuit).",
+   "Then I = 0, so Ir = 0."
+  ],
+  "pages": [
+   202
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.202",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-014",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Internal resistance and the outside circuit",
+  "slo_id": "P-09-E-26",
+  "slo": "Explain internal resistance and its consequences for external circuits",
+  "level": "Application",
+  "task": "data",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A battery is connected to different load resistors R and the readings are given below. Find its e.m.f. and internal resistance. For which load is the most power given out?",
+  "table": [
+   [
+    "Load R (Ω)",
+    "2.0",
+    "4.0",
+    "20"
+   ],
+   [
+    "Current I (A)",
+    "2.0",
+    "1.5",
+    "0.50"
+   ],
+   [
+    "Terminal p.d. V (V)",
+    "4.0",
+    "6.0",
+    "10"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "From V = ε - Ir for the first two loads: 4.0 = ε - 2.0r and 6.0 = ε - 1.5r, so 0.5r = 2.0 and r = 4.0 Ω.",
+      "marks": 1
+     },
+     {
+      "text": "ε = 6.0 + 1.5 × 4.0 = 12 V.",
+      "marks": 1
+     },
+     {
+      "text": "Power given out is VI: 8.0 W, 9.0 W and 5.0 W, so it is greatest for the 4.0 Ω load.",
+      "marks": 1
+     },
+     {
+      "text": "This agrees with the maximum power transfer theorem: output power is maximum when R = r.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "From V = ε - Ir for the first two loads: 4.0 = ε - 2.0r and 6.0 = ε - 1.5r, so 0.5r = 2.0 and r = 4.0 Ω.",
+   "ε = 6.0 + 1.5 × 4.0 = 12 V.",
+   "Power given out is VI: 8.0 W, 9.0 W and 5.0 W, so it is greatest for the 4.0 Ω load.",
+   "This agrees with the maximum power transfer theorem: output power is maximum when R = r."
+  ],
+  "pages": [
+   202,
+   203
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.202, 203",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-015",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Kirchhoff's first law",
+  "slo_id": "P-09-E-18",
+  "slo": "State Kirchhoff's first law as conservation of charge",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State Kirchhoff's first law. Three wires meet at a junction. Currents of 2.5 A and 1.2 A enter through two of them. Find the current in the third and explain the law it follows from.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The sum of the currents entering a junction is equal to the sum of the currents leaving it (ΣI = 0).",
+      "marks": 1
+     },
+     {
+      "text": "Current in the third wire = 2.5 + 1.2 = 3.7 A, leaving the junction.",
+      "marks": 1
+     },
+     {
+      "text": "The law follows from the conservation of charge.",
+      "marks": 1
+     },
+     {
+      "text": "Charge is neither created nor destroyed at the junction, so what enters each second must leave each second.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The sum of the currents entering a junction is equal to the sum of the currents leaving it (ΣI = 0).",
+   "Current in the third wire = 2.5 + 1.2 = 3.7 A, leaving the junction.",
+   "The law follows from the conservation of charge.",
+   "Charge is neither created nor destroyed at the junction, so what enters each second must leave each second."
+  ],
+  "pages": [
+   208
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.208",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-016",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Kirchhoff's second law",
+  "slo_id": "P-09-E-19",
+  "slo": "State Kirchhoff's second law as conservation of energy",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A 9.0 V cell of negligible internal resistance drives current through two resistors in one loop. The voltage across the first is 5.5 V. Use Kirchhoff's second law to find the voltage across the other. Which conservation law is behind this rule, and how?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The algebraic sum of all the changes in potential around a closed loop is zero: 9.0 - 5.5 - V₂ = 0.",
+      "marks": 1
+     },
+     {
+      "text": "V₂ = 3.5 V.",
+      "marks": 1
+     },
+     {
+      "text": "It follows from the conservation of energy.",
+      "marks": 1
+     },
+     {
+      "text": "Voltage is energy per unit charge, so the energy a charge gains in the cell equals the energy it loses in the resistors as it goes once round the loop.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The algebraic sum of all the changes in potential around a closed loop is zero: 9.0 - 5.5 - V₂ = 0.",
+   "V₂ = 3.5 V.",
+   "It follows from the conservation of energy.",
+   "Voltage is energy per unit charge, so the energy a charge gains in the cell equals the energy it loses in the resistors as it goes once round the loop."
+  ],
+  "pages": [
+   208,
+   209
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.208, 209",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-017",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Resistors in series",
+  "slo_id": "P-09-E-20",
+  "slo": "Derive the combined resistance of resistors in series",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Two resistors R₁ and R₂ are joined end to end across a battery. Starting from Kirchhoff's laws, show that they act as a single resistor R₁ + R₂. How many 15 Ω resistors in series are needed to replace a 60 Ω resistor?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "First law: there is no junction, so the same current I flows through both resistors.",
+      "marks": 1
+     },
+     {
+      "text": "Second law: the applied voltage is the sum of the voltages, V = V₁ + V₂, so IR = IR₁ + IR₂ by Ohm's law.",
+      "marks": 1
+     },
+     {
+      "text": "Dividing by I: R = R₁ + R₂.",
+      "marks": 1
+     },
+     {
+      "text": "R = 15n = 60, so n = 4 resistors.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "First law: there is no junction, so the same current I flows through both resistors.",
+   "Second law: the applied voltage is the sum of the voltages, V = V₁ + V₂, so IR = IR₁ + IR₂ by Ohm's law.",
+   "Dividing by I: R = R₁ + R₂.",
+   "R = 15n = 60, so n = 4 resistors."
+  ],
+  "pages": [
+   210
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.210",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-018",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Resistors in parallel",
+  "slo_id": "P-09-E-21",
+  "slo": "Derive and apply the combined resistance of resistors in parallel",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Start from Kirchhoff's laws to show that two resistors joined between the same two points of a circuit have a combined resistance smaller than either of them.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "First law: the current divides at the junction, I = I₁ + I₂.",
+      "marks": 1
+     },
+     {
+      "text": "Second law: the potential difference V across both branches is the same.",
+      "marks": 1
+     },
+     {
+      "text": "By Ohm's law V/R = V/R₁ + V/R₂, so 1/R = 1/R₁ + 1/R₂.",
+      "marks": 1
+     },
+     {
+      "text": "So 1/R is greater than 1/R₁ and greater than 1/R₂, which means that R is smaller than both R₁ and R₂.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "First law: the current divides at the junction, I = I₁ + I₂.",
+   "Second law: the potential difference V across both branches is the same.",
+   "By Ohm's law V/R = V/R₁ + V/R₂, so 1/R = 1/R₁ + 1/R₂.",
+   "So 1/R is greater than 1/R₁ and greater than 1/R₂, which means that R is smaller than both R₁ and R₂."
+  ],
+  "pages": [
+   210,
+   211
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.210, 211",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-019",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Resistors in parallel",
+  "slo_id": "P-09-E-21",
+  "slo": "Derive and apply the combined resistance of resistors in parallel",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Resistors of 6.0 Ω and 12 Ω are in parallel, and the pair is in series with a 2.0 Ω resistor and a 9.0 V battery of negligible internal resistance. Find the current from the battery and the current in the 6.0 Ω resistor.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Parallel pair: 1/R = 1/6.0 + 1/12, so R = 4.0 Ω; total resistance = 4.0 + 2.0 = 6.0 Ω.",
+      "marks": 1
+     },
+     {
+      "text": "Current from the battery = 9.0/6.0 = 1.5 A.",
+      "marks": 1
+     },
+     {
+      "text": "Voltage across the pair = 1.5 × 4.0 = 6.0 V.",
+      "marks": 1
+     },
+     {
+      "text": "Current in the 6.0 Ω resistor = 6.0/6.0 = 1.0 A.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Parallel pair: 1/R = 1/6.0 + 1/12, so R = 4.0 Ω; total resistance = 4.0 + 2.0 = 6.0 Ω.",
+   "Current from the battery = 9.0/6.0 = 1.5 A.",
+   "Voltage across the pair = 1.5 × 4.0 = 6.0 V.",
+   "Current in the 6.0 Ω resistor = 6.0/6.0 = 1.0 A."
+  ],
+  "pages": [
+   210,
+   211
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.210, 211",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-020",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Kirchhoff's laws in a loop",
+  "slo_id": "P-09-E-22",
+  "slo": "Use Kirchhoff's laws to solve simple circuit problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Two batteries of 12 V and 6.0 V with internal resistances of 1.0 Ω and 0.50 Ω are connected in one loop with a 4.5 Ω resistor, so that they oppose each other. Use Kirchhoff's second law to find the current and its direction.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Going round the loop in the direction in which the 12 V battery drives current:",
+      "marks": 1
+     },
+     {
+      "text": "12 - 1.0I - 4.5I - 6.0 - 0.50I = 0.",
+      "marks": 1
+     },
+     {
+      "text": "6.0 = 6.0I, so I = 1.0 A.",
+      "marks": 1
+     },
+     {
+      "text": "I is positive, so the current flows in the direction in which the 12 V battery drives it.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Going round the loop in the direction in which the 12 V battery drives current:",
+   "12 - 1.0I - 4.5I - 6.0 - 0.50I = 0.",
+   "6.0 = 6.0I, so I = 1.0 A.",
+   "I is positive, so the current flows in the direction in which the 12 V battery drives it."
+  ],
+  "pages": [
+   208,
+   209
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.208, 209",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-021",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Kirchhoff's laws in two loops",
+  "slo_id": "P-09-E-22",
+  "slo": "Use Kirchhoff's laws to solve simple circuit problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "In a circuit, a 10 V cell in series with R₁ = 2.0 Ω and an 8.0 V cell in series with R₂ = 2.0 Ω both send current through the same resistor R₃ = 4.0 Ω. The cells have no internal resistance. Write Kirchhoff's equations and find the three currents.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "First loop: 10 - 2.0I₁ - 4.0(I₁ + I₂) = 0, or 6.0I₁ + 4.0I₂ = 10.",
+      "marks": 1
+     },
+     {
+      "text": "Second loop: 8.0 - 2.0I₂ - 4.0(I₁ + I₂) = 0, or 4.0I₁ + 6.0I₂ = 8.0.",
+      "marks": 1
+     },
+     {
+      "text": "Solving: I₁ = 1.4 A and I₂ = 0.40 A.",
+      "marks": 1
+     },
+     {
+      "text": "Current in R₃ = I₁ + I₂ = 1.8 A.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "First loop: 10 - 2.0I₁ - 4.0(I₁ + I₂) = 0, or 6.0I₁ + 4.0I₂ = 10.",
+   "Second loop: 8.0 - 2.0I₂ - 4.0(I₁ + I₂) = 0, or 4.0I₁ + 6.0I₂ = 8.0.",
+   "Solving: I₁ = 1.4 A and I₂ = 0.40 A.",
+   "Current in R₃ = I₁ + I₂ = 1.8 A."
+  ],
+  "pages": [
+   209,
+   210,
+   211
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.209, 210, 211",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-022",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Potentiometer",
+  "slo_id": "P-09-E-23",
+  "slo": "State and use the principle of the potentiometer",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State the principle of a potentiometer. Explain how it is used to compare the e.m.fs of two cells.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "An unknown e.m.f. or p.d. is balanced against a known potential difference along a uniform wire, so that no current flows in the galvanometer.",
+      "marks": 1
+     },
+     {
+      "text": "The first cell is connected and the slider is moved until the galvanometer reads zero at length ℓ₁, so ε₁ is proportional to ℓ₁.",
+      "marks": 1
+     },
+     {
+      "text": "The second cell is connected in its place and the new balance length ℓ₂ is found, so ε₂ is proportional to ℓ₂.",
+      "marks": 1
+     },
+     {
+      "text": "Dividing: ε₂/ε₁ = ℓ₂/ℓ₁.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "An unknown e.m.f. or p.d. is balanced against a known potential difference along a uniform wire, so that no current flows in the galvanometer.",
+   "The first cell is connected and the slider is moved until the galvanometer reads zero at length ℓ₁, so ε₁ is proportional to ℓ₁.",
+   "The second cell is connected in its place and the new balance length ℓ₂ is found, so ε₂ is proportional to ℓ₂.",
+   "Dividing: ε₂/ε₁ = ℓ₂/ℓ₁."
+  ],
+  "pages": [
+   212,
+   213
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.212, 213",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-023",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Potentiometer",
+  "slo_id": "P-09-E-23",
+  "slo": "State and use the principle of the potentiometer",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A standard cell of e.m.f. 1.02 V balances at 34.0 cm on a potentiometer wire. Another cell balances at 50.0 cm. Find its e.m.f. Why is a potentiometer better than a voltmeter for this purpose?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ε₂ = ε₁ℓ₂/ℓ₁ = 1.02 × 50.0/34.0.",
+      "marks": 1
+     },
+     {
+      "text": "ε₂ = 1.50 V.",
+      "marks": 1
+     },
+     {
+      "text": "At balance the potentiometer draws no current from the cell.",
+      "marks": 1
+     },
+     {
+      "text": "So there is no drop across the internal resistance, and it gives the true e.m.f.; a voltmeter draws some current and reads less.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ε₂ = ε₁ℓ₂/ℓ₁ = 1.02 × 50.0/34.0.",
+   "ε₂ = 1.50 V.",
+   "At balance the potentiometer draws no current from the cell.",
+   "So there is no drop across the internal resistance, and it gives the true e.m.f.; a voltmeter draws some current and reads less."
+  ],
+  "pages": [
+   212,
+   213
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.212, 213",
+  "confidence": "medium",
+  "confidence_note": "The book says only that a potentiometer gives a better result than a voltmeter; the reason is standard.",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-024",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Null methods",
+  "slo_id": "P-09-E-24",
+  "slo": "Explain the use of a galvanometer in null methods",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is a null method of measurement? Explain the use of the galvanometer in a balanced Wheatstone bridge and write the balance condition.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In a null method the unknown quantity is adjusted against a known one until the galvanometer shows zero deflection.",
+      "marks": 1
+     },
+     {
+      "text": "The galvanometer only detects whether a current is flowing; its reading itself is not used as a measurement.",
+      "marks": 1
+     },
+     {
+      "text": "When the bridge is balanced there is no current in the galvanometer, so the points it joins are at the same potential.",
+      "marks": 1
+     },
+     {
+      "text": "Then P/Q = R/S, and the unknown resistance can be found from the other three.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In a null method the unknown quantity is adjusted against a known one until the galvanometer shows zero deflection.",
+   "The galvanometer only detects whether a current is flowing; its reading itself is not used as a measurement.",
+   "When the bridge is balanced there is no current in the galvanometer, so the points it joins are at the same potential.",
+   "Then P/Q = R/S, and the unknown resistance can be found from the other three."
+  ],
+  "pages": [
+   212
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.212",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-025",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Null methods",
+  "slo_id": "P-09-E-24",
+  "slo": "Explain the use of a galvanometer in null methods",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "In a Wheatstone bridge P = 100 Ω, Q = 250 Ω and R = 60 Ω, where P and R meet at one end of the battery and Q and S at the other end. Find S for zero deflection. What happens in the galvanometer if S is made larger?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At balance the points across the galvanometer are at the same potential, so P/Q = R/S.",
+      "marks": 1
+     },
+     {
+      "text": "S = RQ/P = 60 × 250/100.",
+      "marks": 1
+     },
+     {
+      "text": "S = 150 Ω.",
+      "marks": 1
+     },
+     {
+      "text": "The bridge is no longer balanced, so a current flows and the galvanometer shows a deflection.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At balance the points across the galvanometer are at the same potential, so P/Q = R/S.",
+   "S = RQ/P = 60 × 250/100.",
+   "S = 150 Ω.",
+   "The bridge is no longer balanced, so a current flows and the galvanometer shows a deflection."
+  ],
+  "pages": [
+   212
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.212",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-026",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "LDR in a potential divider",
+  "slo_id": "P-09-E-25",
+  "slo": "Explain the use of thermistors and LDRs in potential dividers",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An LDR and a fixed resistor are in series across a 6 V supply, and the output is taken across the LDR. What happens to the output when a lamp is brought near it? Explain. Give one use.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The resistance of the LDR falls as the light intensity increases.",
+      "marks": 1
+     },
+     {
+      "text": "So the LDR gets a smaller share of the 6 V, and the output voltage falls.",
+      "marks": 1
+     },
+     {
+      "text": "In the dark its resistance is large, so the output is high.",
+      "marks": 1
+     },
+     {
+      "text": "Use: switching on lights automatically at sunset (or a burglar alarm, or a light meter).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The resistance of the LDR falls as the light intensity increases.",
+   "So the LDR gets a smaller share of the 6 V, and the output voltage falls.",
+   "In the dark its resistance is large, so the output is high.",
+   "Use: switching on lights automatically at sunset (or a burglar alarm, or a light meter)."
+  ],
+  "pages": [
+   205,
+   206
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.205, 206",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-027",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Thermistor in a potential divider",
+  "slo_id": "P-09-E-25",
+  "slo": "Explain the use of thermistors and LDRs in potential dividers",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "An NTC thermistor and a 2.0 kΩ resistor are in series across 9.0 V. The thermistor has a resistance of 4.0 kΩ at 20 °C and 1.0 kΩ at 60 °C. Find the voltage across the thermistor at each temperature. What does this voltage do as it gets hotter?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "V = 9.0 × R_T/(R_T + 2.0 kΩ).",
+      "marks": 1
+     },
+     {
+      "text": "At 20 °C: V = 9.0 × 4.0/6.0 = 6.0 V.",
+      "marks": 1
+     },
+     {
+      "text": "At 60 °C: V = 9.0 × 1.0/3.0 = 3.0 V.",
+      "marks": 1
+     },
+     {
+      "text": "It falls as the temperature rises, because the resistance of an NTC thermistor decreases.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "V = 9.0 × R_T/(R_T + 2.0 kΩ).",
+   "At 20 °C: V = 9.0 × 4.0/6.0 = 6.0 V.",
+   "At 60 °C: V = 9.0 × 1.0/3.0 = 3.0 V.",
+   "It falls as the temperature rises, because the resistance of an NTC thermistor decreases."
+  ],
+  "pages": [
+   213,
+   214
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.213, 214",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH11-028",
+  "chapter": 11,
+  "chapter_title": "Electricity",
+  "topic": "Carbon fibres in a concrete bridge",
+  "slo_id": "P-09-E-27",
+  "slo": "Explain how carbon fibres let inspectors check a concrete bridge",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why are carbon fibres added to the concrete of a bridge? How can an inspector use them to detect cracks inside it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "They increase the strength of the concrete and reduce the width of cracks.",
+      "marks": 1
+     },
+     {
+      "text": "They also conduct electricity.",
+      "marks": 1
+     },
+     {
+      "text": "The inspector measures the electrical resistance of the fibres with a sensor.",
+      "marks": 1
+     },
+     {
+      "text": "If the resistance increases with time, the fibres are separating because of cracks in the concrete.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "They increase the strength of the concrete and reduce the width of cracks.",
+   "They also conduct electricity.",
+   "The inspector measures the electrical resistance of the fibres with a sensor.",
+   "If the resistance increases with time, the fibres are separating because of cracks in the concrete."
+  ],
+  "pages": [
+   214,
+   215
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.214, 215",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]
