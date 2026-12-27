@@ -1,0 +1,1001 @@
+{
+ "source": "FBISE Assessment Framework, Physics XI (HSSC-I), read December 2026. Texts are shortened. \"form\" is the framework's own Summative / Formative label.",
+ "slos": [
+  {
+   "id": "P-11-A-01",
+   "form": "formative",
+   "pba": false,
+   "text": "Make reasonable estimates of physical quantities"
+  },
+  {
+   "id": "P-11-A-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Express derived units as products or quotients of SI base units"
+  },
+  {
+   "id": "P-11-A-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Analyse the homogeneity of physical equations through dimensional analysis"
+  },
+  {
+   "id": "P-11-A-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Derive formulae in simple cases using dimensional analysis"
+  },
+  {
+   "id": "P-11-A-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Analyse the accuracy and precision of data collected by measuring instruments"
+  },
+  {
+   "id": "P-11-A-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Assess the uncertainty in a derived quantity (absolute, fractional or percentage)"
+  },
+  {
+   "id": "P-11-A-07",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify why all measurements contain some uncertainty"
+  },
+  {
+   "id": "P-11-B-01",
+   "form": "summative",
+   "pba": false,
+   "text": "Represent a vector in 2-D as two perpendicular components"
+  },
+  {
+   "id": "P-11-B-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the product of two vectors (dot and cross product) and their properties"
+  },
+  {
+   "id": "P-11-B-03",
+   "form": "formative",
+   "pba": false,
+   "text": "Derive the equations of motion (from definitions and graphically)"
+  },
+  {
+   "id": "P-11-B-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Solve problems using the equations of motion, including free fall"
+  },
+  {
+   "id": "P-11-B-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Evaluate and analyse projectile motion in the absence of air resistance"
+  },
+  {
+   "id": "P-11-B-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Predict qualitatively how air resistance affects projectile motion"
+  },
+  {
+   "id": "P-11-B-11",
+   "form": "formative",
+   "pba": false,
+   "text": "Apply conservation of momentum to solve simple problems (karate chops, car crashes, ball and bat, rockets)"
+  },
+  {
+   "id": "P-11-B-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Predict and analyse motion for elastic collisions"
+  },
+  {
+   "id": "P-11-B-13",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify why momentum of a closed system is conserved although some kinetic energy may change"
+  },
+  {
+   "id": "P-11-B-07",
+   "form": "summative",
+   "pba": false,
+   "text": "Express angles in radians"
+  },
+  {
+   "id": "P-11-B-08",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and calculate angular displacement, angular velocity and angular acceleration"
+  },
+  {
+   "id": "P-11-B-09",
+   "form": "summative",
+   "pba": false,
+   "text": "Use equations of angular motion to solve problems"
+  },
+  {
+   "id": "P-11-B-10",
+   "form": "summative",
+   "pba": false,
+   "text": "Analyse qualitatively motion in a curved path due to a perpendicular force"
+  },
+  {
+   "id": "P-11-B-14",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and calculate centripetal force"
+  },
+  {
+   "id": "P-11-B-15",
+   "form": "summative",
+   "pba": false,
+   "text": "Analyse circular motion in terms of centripetal force (tension, friction, gravity, normal force)"
+  },
+  {
+   "id": "P-11-B-16",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain why objects in orbiting satellites appear weightless"
+  },
+  {
+   "id": "P-11-B-17",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe how artificial gravity is created to counter weightlessness"
+  },
+  {
+   "id": "P-11-B-18",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and calculate moment of inertia and angular momentum"
+  },
+  {
+   "id": "P-11-B-19",
+   "form": "summative",
+   "pba": false,
+   "text": "Derive and apply the relation between torque, moment of inertia and angular acceleration"
+  },
+  {
+   "id": "P-11-B-20",
+   "form": "summative",
+   "pba": false,
+   "text": "State and apply the law of conservation of angular momentum (flywheels, gyroscopes, ice skaters)"
+  },
+  {
+   "id": "P-11-B-21",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify how a centrifuge separates materials using centripetal force"
+  },
+  {
+   "id": "P-11-B-29",
+   "form": "summative",
+   "pba": false,
+   "text": "Derive the formula for kinetic energy using the equations of motion"
+  },
+  {
+   "id": "P-11-B-30",
+   "form": "summative",
+   "pba": false,
+   "text": "Deduce the work done from a force-displacement graph"
+  },
+  {
+   "id": "P-11-B-31",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between conservative and non-conservative forces"
+  },
+  {
+   "id": "P-11-B-32",
+   "form": "summative",
+   "pba": false,
+   "text": "Use the work-energy theorem in a resistive medium to solve problems"
+  },
+  {
+   "id": "P-11-B-33",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify and use Archimedes' principle of flotation"
+  },
+  {
+   "id": "P-11-B-34",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify how ships are engineered to float in the sea"
+  },
+  {
+   "id": "P-11-B-35",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and apply steady, incompressible and non-viscous flow for an ideal fluid"
+  },
+  {
+   "id": "P-11-B-36",
+   "form": "summative",
+   "pba": false,
+   "text": "Use the equation of continuity to solve problems"
+  },
+  {
+   "id": "P-11-B-37",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that squeezing the end of a rubber pipe increases the flow velocity"
+  },
+  {
+   "id": "P-11-B-38",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify that continuity is a form of conservation of mass"
+  },
+  {
+   "id": "P-11-B-39",
+   "form": "formative",
+   "pba": false,
+   "text": "Justify that a pressure difference can arise from different rates of flow of a fluid (Bernoulli effect)"
+  },
+  {
+   "id": "P-11-B-40",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain and apply Bernoulli's equation for horizontal and vertical fluid flow"
+  },
+  {
+   "id": "P-11-B-41",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain why real fluids are viscous fluids"
+  },
+  {
+   "id": "P-11-B-42",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe how viscous forces cause a retarding force on an object moving through a fluid"
+  },
+  {
+   "id": "P-11-B-43",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe superfluidity and its implications"
+  },
+  {
+   "id": "P-11-B-44",
+   "form": "summative",
+   "pba": false,
+   "text": "Analyse real-world applications of the Bernoulli effect"
+  },
+  {
+   "id": "P-11-B-22",
+   "form": "summative",
+   "pba": false,
+   "text": "Distinguish between crystalline, glassy, amorphous and polymeric solids"
+  },
+  {
+   "id": "P-11-B-23",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe tensile and compressive deformation of solids in one dimension"
+  },
+  {
+   "id": "P-11-B-24",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and use stress, strain and the Young modulus"
+  },
+  {
+   "id": "P-11-B-25",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe an experiment to determine the Young modulus of a metal wire"
+  },
+  {
+   "id": "P-11-B-26",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe and use elastic deformation, plastic deformation and elastic limit"
+  },
+  {
+   "id": "P-11-B-27",
+   "form": "summative",
+   "pba": false,
+   "text": "Apply the fact that the area under a force-extension graph represents work done"
+  },
+  {
+   "id": "P-11-B-28",
+   "form": "summative",
+   "pba": false,
+   "text": "Determine elastic potential energy using E = ½Fx = ½kx²"
+  },
+  {
+   "id": "P-11-C-01",
+   "form": "summative",
+   "pba": false,
+   "text": "State that regions of equal temperature are in thermal equilibrium"
+  },
+  {
+   "id": "P-11-C-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Relate a rise in temperature of an object to an increase in its internal energy"
+  },
+  {
+   "id": "P-11-C-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Apply the equation of state for an ideal gas (pV = nRT, pV = NkT)"
+  },
+  {
+   "id": "P-11-C-04",
+   "form": "summative",
+   "pba": false,
+   "text": "State that the Boltzmann constant k = R/NA"
+  },
+  {
+   "id": "P-11-C-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the basic assumptions of the kinetic theory and when a real gas is nearly ideal"
+  },
+  {
+   "id": "P-11-C-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Use W = pΔV for the work done at constant pressure"
+  },
+  {
+   "id": "P-11-C-07",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the difference between work done by a gas and work done on a gas"
+  },
+  {
+   "id": "P-11-C-08",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and use the first law of thermodynamics"
+  },
+  {
+   "id": "P-11-C-09",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain in terms of particles the relationship between pressure, temperature and volume of a gas"
+  },
+  {
+   "id": "P-11-C-10",
+   "form": "summative",
+   "pba": false,
+   "text": "Use pV = constant, including graphs, for a gas at constant temperature"
+  },
+  {
+   "id": "P-11-C-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Justify how the first law expresses conservation of energy"
+  },
+  {
+   "id": "P-11-C-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Relate a rise in temperature of a body to an increase in its internal energy"
+  },
+  {
+   "id": "P-11-C-13",
+   "form": "summative",
+   "pba": false,
+   "text": "State the working principle of a heat engine"
+  },
+  {
+   "id": "P-11-C-14",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe reversible and irreversible processes"
+  },
+  {
+   "id": "P-11-C-15",
+   "form": "summative",
+   "pba": false,
+   "text": "State and explain the second law of thermodynamics"
+  },
+  {
+   "id": "P-11-C-16",
+   "form": "summative",
+   "pba": false,
+   "text": "State the working principle of Carnot's engine"
+  },
+  {
+   "id": "P-11-C-17",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe that a refrigerator is a heat engine operating in reverse"
+  },
+  {
+   "id": "P-11-C-18",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that an increase in temperature increases the disorder of the system"
+  },
+  {
+   "id": "P-11-C-19",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that increase in entropy means degradation of energy"
+  },
+  {
+   "id": "P-11-C-20",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that energy is degraded during all natural processes"
+  },
+  {
+   "id": "P-11-C-21",
+   "form": "summative",
+   "pba": false,
+   "text": "Identify that a system tends to become less orderly over time"
+  },
+  {
+   "id": "P-11-C-22",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that entropy relates to the degree of disorder of the particles"
+  },
+  {
+   "id": "P-11-C-23",
+   "form": "summative",
+   "pba": false,
+   "text": "State that the Carnot cycle sets a limit on efficiency, 1 - Tc/Th"
+  },
+  {
+   "id": "P-11-D-01",
+   "form": "summative",
+   "pba": false,
+   "text": "Use intensity = power/area and intensity proportional to amplitude squared"
+  },
+  {
+   "id": "P-11-D-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the Doppler effect for a moving source and a stationary observer"
+  },
+  {
+   "id": "P-11-D-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Use fo = fs v/(v ± vs) for a moving source"
+  },
+  {
+   "id": "P-11-D-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the applications of the Doppler effect"
+  },
+  {
+   "id": "P-11-D-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that polarization is associated with transverse waves"
+  },
+  {
+   "id": "P-11-D-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and apply Malus's law"
+  },
+  {
+   "id": "P-11-D-07",
+   "form": "summative",
+   "pba": false,
+   "text": "Use the principle of superposition to solve problems"
+  },
+  {
+   "id": "P-11-D-08",
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between constructive and destructive interference"
+  },
+  {
+   "id": "P-11-D-09",
+   "form": "summative",
+   "pba": false,
+   "text": "Apply superposition to noise-cancelling headphones"
+  },
+  {
+   "id": "P-11-D-10",
+   "form": "formative",
+   "pba": false,
+   "text": "Illustrate experiments that demonstrate stationary waves"
+  },
+  {
+   "id": "P-11-D-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the formation of a stationary wave graphically"
+  },
+  {
+   "id": "P-11-D-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the formation of harmonics in stationary waves"
+  },
+  {
+   "id": "P-11-D-13",
+   "form": "summative",
+   "pba": false,
+   "text": "Analyse experiments that demonstrate diffraction (effect of gap width)"
+  },
+  {
+   "id": "P-11-D-14",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the term coherence"
+  },
+  {
+   "id": "P-11-D-15",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain beats"
+  },
+  {
+   "id": "P-11-D-16",
+   "form": "summative",
+   "pba": false,
+   "text": "Illustrate how beats are generated in musical instruments"
+  },
+  {
+   "id": "P-11-D-17",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the use of polaroids in sky photography and stress analysis"
+  },
+  {
+   "id": "P-11-D-18",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe gravitational waves qualitatively"
+  },
+  {
+   "id": "P-11-D-19",
+   "form": "formative",
+   "pba": false,
+   "text": "State that a passing gravitational wave can stretch and compress a body periodically"
+  },
+  {
+   "id": "P-11-D-20",
+   "form": "formative",
+   "pba": false,
+   "text": "State that gravitational waves pass through the Earth with very minute amplitude"
+  },
+  {
+   "id": "P-11-D-21",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the use of interferometers in detecting gravitational waves"
+  },
+  {
+   "id": "P-11-E-01",
+   "form": "summative",
+   "pba": false,
+   "text": "State that an electric field is an example of a field of force"
+  },
+  {
+   "id": "P-11-E-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and calculate electric field strength (F = qE, E = ΔV/Δd)"
+  },
+  {
+   "id": "P-11-E-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Represent an electric field by field lines"
+  },
+  {
+   "id": "P-11-E-04",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the effect of a uniform electric field on the motion of charged particles"
+  },
+  {
+   "id": "P-11-E-05",
+   "form": "summative",
+   "pba": false,
+   "text": "State that a charged spherical conductor acts as a point charge at its centre for outside points"
+  },
+  {
+   "id": "P-11-E-06",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain how a Faraday cage works"
+  },
+  {
+   "id": "P-11-E-07",
+   "form": "summative",
+   "pba": false,
+   "text": "State and apply Coulomb's law"
+  },
+  {
+   "id": "P-11-E-08",
+   "form": "summative",
+   "pba": false,
+   "text": "Use E = kQ/r² for a point charge"
+  },
+  {
+   "id": "P-09-E-09",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe how ferrofluids work"
+  },
+  {
+   "id": "P-09-E-10",
+   "form": "summative",
+   "pba": false,
+   "text": "Use I = Anvq for a current-carrying conductor"
+  },
+  {
+   "id": "P-09-E-11",
+   "form": "summative",
+   "pba": false,
+   "text": "State and use V = W/Q"
+  },
+  {
+   "id": "P-09-E-12",
+   "form": "summative",
+   "pba": false,
+   "text": "State and use P = IV, P = I²R and P = V²/R"
+  },
+  {
+   "id": "P-09-E-13",
+   "form": "summative",
+   "pba": false,
+   "text": "State and use R = ρL/A"
+  },
+  {
+   "id": "P-09-E-14",
+   "form": "summative",
+   "pba": false,
+   "text": "State that LDR resistance decreases as light intensity increases"
+  },
+  {
+   "id": "P-09-E-15",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and use electromotive force"
+  },
+  {
+   "id": "P-09-E-16",
+   "form": "summative",
+   "pba": false,
+   "text": "Distinguish between e.m.f. and potential difference"
+  },
+  {
+   "id": "P-09-E-17",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the effect of internal resistance on terminal potential difference"
+  },
+  {
+   "id": "P-09-E-18",
+   "form": "summative",
+   "pba": false,
+   "text": "State Kirchhoff's first law as conservation of charge"
+  },
+  {
+   "id": "P-09-E-19",
+   "form": "summative",
+   "pba": false,
+   "text": "State Kirchhoff's second law as conservation of energy"
+  },
+  {
+   "id": "P-09-E-20",
+   "form": "summative",
+   "pba": false,
+   "text": "Derive the combined resistance of resistors in series"
+  },
+  {
+   "id": "P-09-E-21",
+   "form": "summative",
+   "pba": false,
+   "text": "Derive and apply the combined resistance of resistors in parallel"
+  },
+  {
+   "id": "P-09-E-22",
+   "form": "summative",
+   "pba": false,
+   "text": "Use Kirchhoff's laws to solve simple circuit problems"
+  },
+  {
+   "id": "P-09-E-23",
+   "form": "summative",
+   "pba": false,
+   "text": "State and use the principle of the potentiometer"
+  },
+  {
+   "id": "P-09-E-24",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the use of a galvanometer in null methods"
+  },
+  {
+   "id": "P-09-E-25",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the use of thermistors and LDRs in potential dividers"
+  },
+  {
+   "id": "P-09-E-26",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain internal resistance and its consequences for external circuits"
+  },
+  {
+   "id": "P-09-E-27",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain how carbon fibres let inspectors check a concrete bridge"
+  },
+  {
+   "id": "P-09-E-28",
+   "form": "summative",
+   "pba": false,
+   "text": "Define and explain magnetic fields"
+  },
+  {
+   "id": "P-09-E-29",
+   "form": "summative",
+   "pba": false,
+   "text": "State that a force may act on a current-carrying conductor in a magnetic field"
+  },
+  {
+   "id": "P-09-E-30",
+   "form": "summative",
+   "pba": false,
+   "text": "Use F = BIL sinθ with Fleming's left-hand rule"
+  },
+  {
+   "id": "P-09-E-31",
+   "form": "summative",
+   "pba": false,
+   "text": "Define magnetic flux density"
+  },
+  {
+   "id": "P-09-E-32",
+   "form": "summative",
+   "pba": false,
+   "text": "Use F = BqV sinθ"
+  },
+  {
+   "id": "P-09-E-33",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the motion of a charged particle in a uniform magnetic field"
+  },
+  {
+   "id": "P-09-E-34",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain velocity selection by electric and magnetic fields"
+  },
+  {
+   "id": "P-09-E-35",
+   "form": "summative",
+   "pba": false,
+   "text": "Sketch field patterns of a straight wire, flat coil and solenoid"
+  },
+  {
+   "id": "P-09-E-36",
+   "form": "summative",
+   "pba": false,
+   "text": "State that a ferrous core increases the field of a solenoid"
+  },
+  {
+   "id": "P-09-E-37",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the forces between current-carrying conductors"
+  },
+  {
+   "id": "P-09-E-38",
+   "form": "summative",
+   "pba": false,
+   "text": "Define magnetic flux"
+  },
+  {
+   "id": "P-09-E-39",
+   "form": "summative",
+   "pba": false,
+   "text": "Use Φ = BA"
+  },
+  {
+   "id": "P-09-E-40",
+   "form": "summative",
+   "pba": false,
+   "text": "Use the concept of magnetic flux linkage"
+  },
+  {
+   "id": "P-09-E-41",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain experiments that demonstrate Faraday's and Lenz's laws"
+  },
+  {
+   "id": "P-09-E-42",
+   "form": "summative",
+   "pba": false,
+   "text": "Use Faraday's and Lenz's laws to solve problems"
+  },
+  {
+   "id": "P-09-E-43",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain how seismometers use electromagnetic induction"
+  },
+  {
+   "id": "P-11-F-01",
+   "form": "summative",
+   "pba": false,
+   "text": "Distinguish between inertial and non-inertial frames"
+  },
+  {
+   "id": "P-11-F-02",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the significance of the constancy of the speed of light"
+  },
+  {
+   "id": "P-11-F-03",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe that if c is constant then space and time become relative"
+  },
+  {
+   "id": "P-11-F-04",
+   "form": "summative",
+   "pba": false,
+   "text": "State the postulates of special relativity"
+  },
+  {
+   "id": "P-11-F-05",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the consequences of special relativity (simultaneity, mass-energy, length, time, mass)"
+  },
+  {
+   "id": "P-11-F-06",
+   "form": "formative",
+   "pba": false,
+   "text": "State that spacetime is a model with time as a fourth dimension"
+  },
+  {
+   "id": "P-11-F-07",
+   "form": "summative",
+   "pba": false,
+   "text": "State that nucleon number and charge are conserved in nuclear processes"
+  },
+  {
+   "id": "P-11-F-08",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the composition, mass and charge of α, β and γ radiations"
+  },
+  {
+   "id": "P-11-F-09",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that an antiparticle has the same mass but opposite charge"
+  },
+  {
+   "id": "P-11-F-10",
+   "form": "summative",
+   "pba": false,
+   "text": "State that antineutrinos are produced in β⁻ decay and neutrinos in β⁺ decay"
+  },
+  {
+   "id": "P-11-F-11",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain discrete α energies and continuous β energies"
+  },
+  {
+   "id": "P-11-F-12",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe quarks and antiquarks and the six flavours"
+  },
+  {
+   "id": "P-11-F-13",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe protons and neutrons in terms of quarks"
+  },
+  {
+   "id": "P-11-F-14",
+   "form": "summative",
+   "pba": false,
+   "text": "State that a hadron is a baryon (three quarks) or a meson (quark and antiquark)"
+  },
+  {
+   "id": "P-11-F-15",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the change in quark composition during β⁻ and β⁺ decay"
+  },
+  {
+   "id": "P-11-F-16",
+   "form": "summative",
+   "pba": false,
+   "text": "State that electrons and neutrinos are leptons"
+  },
+  {
+   "id": "P-11-F-17",
+   "form": "summative",
+   "pba": false,
+   "text": "State W, Z, gluon and photon as exchange particles"
+  },
+  {
+   "id": "P-11-F-18",
+   "form": "summative",
+   "pba": false,
+   "text": "State the Higgs boson as responsible for particle mass"
+  },
+  {
+   "id": "P-11-F-19",
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that every subatomic particle has an antiparticle"
+  },
+  {
+   "id": "P-11-F-20",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe protons and neutrons in terms of quarks (repeat)"
+  },
+  {
+   "id": "P-11-F-21",
+   "form": "summative",
+   "pba": false,
+   "text": "State that a hadron may be a baryon or a meson (repeat)"
+  },
+  {
+   "id": "P-11-F-22",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain contending theories about the origin of mass and force"
+  },
+  {
+   "id": "P-11-F-23",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the working principle and uses of particle accelerators"
+  },
+  {
+   "id": "P-11-F-24",
+   "form": "formative",
+   "pba": false,
+   "text": "Explain that antimatter is the counterpart of matter"
+  },
+  {
+   "id": "P-11-F-25",
+   "form": "formative",
+   "pba": false,
+   "text": "Illustrate that antiparticles have the same weight but opposite charge"
+  },
+  {
+   "id": "P-11-F-26",
+   "form": "formative",
+   "pba": false,
+   "text": "State that most of the observable universe is matter"
+  },
+  {
+   "id": "P-11-F-27",
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the asymmetry of matter and antimatter"
+  },
+  {
+   "id": "P-11-F-28",
+   "form": "summative",
+   "pba": false,
+   "text": "Describe annihilation reactions"
+  }
+ ]
+}

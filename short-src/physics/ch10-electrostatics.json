@@ -1,0 +1,867 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH10-001",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Electric field as a field of force",
+  "slo_id": "P-11-E-01",
+  "slo": "State that an electric field is an example of a field of force",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define an electric field. Why is the electric force called a field force? State one difference between it and the gravitational force.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "An electric field is the region around a charge in which a test charge feels an electric force.",
+      "marks": 1
+     },
+     {
+      "text": "It acts at a distance, without direct contact between the charges, so it is called a field force.",
+      "marks": 1
+     },
+     {
+      "text": "The electric force can be attractive or repulsive.",
+      "marks": 1
+     },
+     {
+      "text": "The gravitational force is always attractive (or: the electric force between elementary particles is far stronger).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "An electric field is the region around a charge in which a test charge feels an electric force.",
+   "It acts at a distance, without direct contact between the charges, so it is called a field force.",
+   "The electric force can be attractive or repulsive.",
+   "The gravitational force is always attractive (or: the electric force between elementary particles is far stronger)."
+  ],
+  "pages": [
+   187,
+   188
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.187, 188",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-002",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Coulomb's law",
+  "slo_id": "P-11-E-07",
+  "slo": "State and apply Coulomb's law",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Two small spheres with charges of +4.0 μC and -6.0 μC are 0.30 m apart in vacuum. Find the force between them and state its nature. (k = 9 × 10⁹ N m² C⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "F = kq₁q₂/r².",
+      "marks": 1
+     },
+     {
+      "text": "F = (9 × 10⁹ × 4.0 × 10⁻⁶ × 6.0 × 10⁻⁶)/(0.30)².",
+      "marks": 1
+     },
+     {
+      "text": "F = 2.4 N.",
+      "marks": 1
+     },
+     {
+      "text": "The force is attractive, because the charges are of opposite sign.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "F = kq₁q₂/r².",
+   "F = (9 × 10⁹ × 4.0 × 10⁻⁶ × 6.0 × 10⁻⁶)/(0.30)².",
+   "F = 2.4 N.",
+   "The force is attractive, because the charges are of opposite sign."
+  ],
+  "pages": [
+   185,
+   186
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.185, 186",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-003",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Coulomb's law",
+  "slo_id": "P-11-E-07",
+  "slo": "State and apply Coulomb's law",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State Coulomb's law. If each of two point charges is made three times as large and their separation is made three times as large, what happens to the force between them? Prove it.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The force between two point charges is directly proportional to the product of their magnitudes",
+      "marks": 1
+     },
+     {
+      "text": "and inversely proportional to the square of the distance between them: F = kq₁q₂/r².",
+      "marks": 1
+     },
+     {
+      "text": "F' = k(3q₁)(3q₂)/(3r)² = 9kq₁q₂/9r².",
+      "marks": 1
+     },
+     {
+      "text": "F' = F, so the force does not change.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The force between two point charges is directly proportional to the product of their magnitudes",
+   "and inversely proportional to the square of the distance between them: F = kq₁q₂/r².",
+   "F' = k(3q₁)(3q₂)/(3r)² = 9kq₁q₂/9r².",
+   "F' = F, so the force does not change."
+  ],
+  "pages": [
+   185,
+   186
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.185, 186",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-004",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Superposition of electric forces",
+  "slo_id": "P-11-E-07",
+  "slo": "State and apply Coulomb's law",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Three charges lie on a straight line: +2.0 μC at x = 0, +1.0 μC at x = 0.20 m and +2.0 μC at x = 0.50 m. Find the net force on the middle charge and its direction. (k = 9 × 10⁹ N m² C⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Force from the left charge: F₁ = 9 × 10⁹ × 2.0 × 10⁻⁶ × 1.0 × 10⁻⁶/(0.20)² = 0.45 N, to the right.",
+      "marks": 1
+     },
+     {
+      "text": "Force from the right charge: F₂ = 9 × 10⁹ × 2.0 × 10⁻⁶ × 1.0 × 10⁻⁶/(0.30)² = 0.20 N, to the left.",
+      "marks": 1
+     },
+     {
+      "text": "By superposition, the net force = 0.45 - 0.20 = 0.25 N.",
+      "marks": 1
+     },
+     {
+      "text": "It acts to the right (along +x, away from the nearer charge).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Force from the left charge: F₁ = 9 × 10⁹ × 2.0 × 10⁻⁶ × 1.0 × 10⁻⁶/(0.20)² = 0.45 N, to the right.",
+   "Force from the right charge: F₂ = 9 × 10⁹ × 2.0 × 10⁻⁶ × 1.0 × 10⁻⁶/(0.30)² = 0.20 N, to the left.",
+   "By superposition, the net force = 0.45 - 0.20 = 0.25 N.",
+   "It acts to the right (along +x, away from the nearer charge)."
+  ],
+  "pages": [
+   186,
+   187,
+   188
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.186, 187, 188",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-005",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Electric field strength",
+  "slo_id": "P-11-E-02",
+  "slo": "Define and calculate electric field strength (F = qE, E = ΔV/Δd)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define electric field strength and give its unit. Why must the test charge be very small and positive?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the electric force per unit positive charge on a test charge at a point: E = F/q.",
+      "marks": 1
+     },
+     {
+      "text": "Its SI unit is N C⁻¹ (or V m⁻¹).",
+      "marks": 1
+     },
+     {
+      "text": "The test charge is very small so that it does not disturb the field of the source charge.",
+      "marks": 1
+     },
+     {
+      "text": "It is positive because the direction of E is taken as the direction of the force on a positive charge.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the electric force per unit positive charge on a test charge at a point: E = F/q.",
+   "Its SI unit is N C⁻¹ (or V m⁻¹).",
+   "The test charge is very small so that it does not disturb the field of the source charge.",
+   "It is positive because the direction of E is taken as the direction of the force on a positive charge."
+  ],
+  "pages": [
+   188,
+   189
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.188, 189",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-006",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Electric field between plates",
+  "slo_id": "P-11-E-02",
+  "slo": "Define and calculate electric field strength (F = qE, E = ΔV/Δd)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two parallel plates 5.0 mm apart have a potential difference of 200 V. Find the electric field strength between them and the force on a charge of 3.2 × 10⁻¹⁹ C placed there.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "E = ΔV/Δd = 200/(5.0 × 10⁻³).",
+      "marks": 1
+     },
+     {
+      "text": "E = 4.0 × 10⁴ V m⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "F = qE = 3.2 × 10⁻¹⁹ × 4.0 × 10⁴.",
+      "marks": 1
+     },
+     {
+      "text": "F = 1.3 × 10⁻¹⁴ N.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "E = ΔV/Δd = 200/(5.0 × 10⁻³).",
+   "E = 4.0 × 10⁴ V m⁻¹.",
+   "F = qE = 3.2 × 10⁻¹⁹ × 4.0 × 10⁴.",
+   "F = 1.3 × 10⁻¹⁴ N."
+  ],
+  "pages": [
+   189,
+   191,
+   192
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.189, 191, 192",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-007",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Potential gradient",
+  "slo_id": "P-11-E-02",
+  "slo": "Define and calculate electric field strength (F = qE, E = ΔV/Δd)",
+  "level": "Application",
+  "task": "derive",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Show that the strength of a uniform electric field is equal to the potential gradient, and explain the negative sign in E = -ΔV/Δr.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The force on a charge q in the field is F = qE, so the work done over a small distance Δr is W = qEΔr.",
+      "marks": 1
+     },
+     {
+      "text": "The same work equals the decrease in electric potential energy, W = -qΔV.",
+      "marks": 1
+     },
+     {
+      "text": "So qEΔr = -qΔV, which gives E = -ΔV/Δr.",
+      "marks": 1
+     },
+     {
+      "text": "The negative sign shows that the potential increases in the direction opposite to the electric field.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The force on a charge q in the field is F = qE, so the work done over a small distance Δr is W = qEΔr.",
+   "The same work equals the decrease in electric potential energy, W = -qΔV.",
+   "So qEΔr = -qΔV, which gives E = -ΔV/Δr.",
+   "The negative sign shows that the potential increases in the direction opposite to the electric field."
+  ],
+  "pages": [
+   191,
+   192
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.191, 192",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-008",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Electric field of a point charge",
+  "slo_id": "P-11-E-08",
+  "slo": "Use E = kQ/r² for a point charge",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Find the electric field strength 0.20 m from a point charge of +8.0 nC in vacuum. At what distance does the field fall to one quarter of this value? (k = 9 × 10⁹ N m² C⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "E = kQ/r² = 9 × 10⁹ × 8.0 × 10⁻⁹/(0.20)².",
+      "marks": 1
+     },
+     {
+      "text": "E = 1800 N C⁻¹, directed away from the charge.",
+      "marks": 1
+     },
+     {
+      "text": "E is proportional to 1/r², so for one quarter of the field the distance is doubled.",
+      "marks": 1
+     },
+     {
+      "text": "r = 0.40 m.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "E = kQ/r² = 9 × 10⁹ × 8.0 × 10⁻⁹/(0.20)².",
+   "E = 1800 N C⁻¹, directed away from the charge.",
+   "E is proportional to 1/r², so for one quarter of the field the distance is doubled.",
+   "r = 0.40 m."
+  ],
+  "pages": [
+   189
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.189",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-009",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Electric field lines",
+  "slo_id": "P-11-E-03",
+  "slo": "Represent an electric field by field lines",
+  "level": "Understanding",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write any four properties of electric field lines.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": true,
+    "points": [
+     {
+      "text": "They start from a positive charge and end at a negative charge.",
+      "marks": 1
+     },
+     {
+      "text": "They never cross (intersect) each other.",
+      "marks": 1
+     },
+     {
+      "text": "The tangent to a line at any point gives the direction of the electric field there.",
+      "marks": 1
+     },
+     {
+      "text": "They are close together where the field is strong and far apart where it is weak.",
+      "marks": 1
+     },
+     {
+      "text": "The strength of the field is proportional to the number of lines per unit area.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "They start from a positive charge and end at a negative charge.",
+   "They never cross (intersect) each other.",
+   "The tangent to a line at any point gives the direction of the electric field there.",
+   "They are close together where the field is strong and far apart where it is weak."
+  ],
+  "pages": [
+   190,
+   191
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.190, 191",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-010",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Electric field lines",
+  "slo_id": "P-11-E-03",
+  "slo": "Represent an electric field by field lines",
+  "level": "Understanding",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Draw the electric field lines between two oppositely charged parallel plates. How does the drawing show that the field is uniform, and where is it not uniform?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Straight parallel lines, equally spaced, between the plates.",
+      "marks": 1
+     },
+     {
+      "text": "Arrows from the positive plate to the negative plate.",
+      "marks": 1
+     },
+     {
+      "text": "Equal spacing of the lines shows that the field has the same strength everywhere between the plates.",
+      "marks": 1
+     },
+     {
+      "text": "Near the ends of the plates the lines curve (fringing field), so the field is not uniform there.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Straight parallel lines, equally spaced, between the plates.",
+   "Arrows from the positive plate to the negative plate.",
+   "Equal spacing of the lines shows that the field has the same strength everywhere between the plates.",
+   "Near the ends of the plates the lines curve (fringing field), so the field is not uniform there."
+  ],
+  "pages": [
+   190,
+   191
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.190, 191",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-011",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Charge in a uniform electric field",
+  "slo_id": "P-11-E-04",
+  "slo": "Describe the effect of a uniform electric field on the motion of charged particles",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A proton is released from rest near the positive plate, in the uniform field between two charged plates. Describe its motion and energy change. How would the motion of an electron released there differ?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A constant force F = qE acts on the proton, along the field.",
+      "marks": 1
+     },
+     {
+      "text": "It moves towards the negative plate with uniform acceleration.",
+      "marks": 1
+     },
+     {
+      "text": "Its electric potential energy decreases and its kinetic energy increases by the same amount.",
+      "marks": 1
+     },
+     {
+      "text": "The electron has negative charge, so the force on it is opposite to the field; it is held near the positive plate and does not move to the negative plate.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A constant force F = qE acts on the proton, along the field.",
+   "It moves towards the negative plate with uniform acceleration.",
+   "Its electric potential energy decreases and its kinetic energy increases by the same amount.",
+   "The electron has negative charge, so the force on it is opposite to the field; it is held near the positive plate and does not move to the negative plate."
+  ],
+  "pages": [
+   193
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.193",
+  "confidence": "medium",
+  "confidence_note": "The book describes only a positive charge; the electron follows from the sign of the charge.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-012",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Charge in a uniform electric field",
+  "slo_id": "P-11-E-04",
+  "slo": "Describe the effect of a uniform electric field on the motion of charged particles",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "An electron is in a uniform electric field of 5.0 × 10³ N C⁻¹. Find the force on it and its acceleration, and state the direction of its acceleration. (e = 1.6 × 10⁻¹⁹ C, mass of electron = 9.1 × 10⁻³¹ kg)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "F = eE = 1.6 × 10⁻¹⁹ × 5.0 × 10³ = 8.0 × 10⁻¹⁶ N.",
+      "marks": 1
+     },
+     {
+      "text": "a = F/m = 8.0 × 10⁻¹⁶/(9.1 × 10⁻³¹).",
+      "marks": 1
+     },
+     {
+      "text": "a = 8.8 × 10¹⁴ m s⁻².",
+      "marks": 1
+     },
+     {
+      "text": "The acceleration is opposite to the direction of the electric field.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "F = eE = 1.6 × 10⁻¹⁹ × 5.0 × 10³ = 8.0 × 10⁻¹⁶ N.",
+   "a = F/m = 8.0 × 10⁻¹⁶/(9.1 × 10⁻³¹).",
+   "a = 8.8 × 10¹⁴ m s⁻².",
+   "The acceleration is opposite to the direction of the electric field."
+  ],
+  "pages": [
+   189,
+   193
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.189, 193",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-013",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Charged spherical conductor",
+  "slo_id": "P-11-E-05",
+  "slo": "State that a charged spherical conductor acts as a point charge at its centre for outside points",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "For what points can a charged spherical conductor be treated as a point charge, and where is that charge taken to be? Under what condition does this stop being true?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For points outside the sphere, all its charge can be taken as a point charge.",
+      "marks": 1
+     },
+     {
+      "text": "The charge is taken to be at the centre of the sphere.",
+      "marks": 1
+     },
+     {
+      "text": "It is true only if the sphere is isolated.",
+      "marks": 1
+     },
+     {
+      "text": "If another charged body is brought near, the charge on the surface no longer has spherical symmetry.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For points outside the sphere, all its charge can be taken as a point charge.",
+   "The charge is taken to be at the centre of the sphere.",
+   "It is true only if the sphere is isolated.",
+   "If another charged body is brought near, the charge on the surface no longer has spherical symmetry."
+  ],
+  "pages": [
+   186
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.186",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-014",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Charged spherical conductor",
+  "slo_id": "P-11-E-05",
+  "slo": "State that a charged spherical conductor acts as a point charge at its centre for outside points",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "An isolated metal sphere of radius 10 cm carries a charge of +2.0 μC. Find the electric field at a point 20 cm from its surface. What assumption is used? (k = 9 × 10⁹ N m² C⁻²)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Distance from the centre: r = 10 + 20 = 30 cm = 0.30 m.",
+      "marks": 1
+     },
+     {
+      "text": "E = kQ/r² = 9 × 10⁹ × 2.0 × 10⁻⁶/(0.30)².",
+      "marks": 1
+     },
+     {
+      "text": "E = 2.0 × 10⁵ N C⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Assumption: for an outside point, the sphere behaves as a point charge placed at its centre.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Distance from the centre: r = 10 + 20 = 30 cm = 0.30 m.",
+   "E = kQ/r² = 9 × 10⁹ × 2.0 × 10⁻⁶/(0.30)².",
+   "E = 2.0 × 10⁵ N C⁻¹.",
+   "Assumption: for an outside point, the sphere behaves as a point charge placed at its centre."
+  ],
+  "pages": [
+   186,
+   189
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.186, 189",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-015",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Faraday cage",
+  "slo_id": "P-11-E-06",
+  "slo": "Explain how a Faraday cage works",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is a Faraday cage? Explain why the electric field inside it is zero.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is a hollow cage made of a conducting material.",
+      "marks": 1
+     },
+     {
+      "text": "It is used to shield things placed inside it from outside electric fields.",
+      "marks": 1
+     },
+     {
+      "text": "The charge stays on the outer surface of the cage.",
+      "marks": 1
+     },
+     {
+      "text": "The field of this charge cancels the external field inside the conductor, so the net field inside is zero.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is a hollow cage made of a conducting material.",
+   "It is used to shield things placed inside it from outside electric fields.",
+   "The charge stays on the outer surface of the cage.",
+   "The field of this charge cancels the external field inside the conductor, so the net field inside is zero."
+  ],
+  "pages": [
+   194
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.194",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH10-016",
+  "chapter": 10,
+  "chapter_title": "Electrostatics",
+  "topic": "Faraday cage",
+  "slo_id": "P-11-E-06",
+  "slo": "Explain how a Faraday cage works",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A mobile phone often loses its signal inside a metal lift. Use the idea of a Faraday cage to explain this. Would the same happen inside a wooden cabin?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The metal walls of the lift act as a hollow conductor, that is a Faraday cage.",
+      "marks": 1
+     },
+     {
+      "text": "Charges on its outer surface cancel the electric field of the radio waves, so very little signal gets inside.",
+      "marks": 1
+     },
+     {
+      "text": "No, a wooden cabin would not block the signal in this way.",
+      "marks": 1
+     },
+     {
+      "text": "Wood is not a conductor, so it has no free charges to cancel the field.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The metal walls of the lift act as a hollow conductor, that is a Faraday cage.",
+   "Charges on its outer surface cancel the electric field of the radio waves, so very little signal gets inside.",
+   "No, a wooden cabin would not block the signal in this way.",
+   "Wood is not a conductor, so it has no free charges to cancel the field."
+  ],
+  "pages": [
+   194
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.194",
+  "confidence": "medium",
+  "confidence_note": "The lift is our example; the book gives only the principle.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

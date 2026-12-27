@@ -1,0 +1,1460 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH04-001",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Radian",
+  "slo_id": "P-11-B-07",
+  "slo": "Express angles in radians",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define the radian. Use the relation S = rθ to show that one complete revolution is equal to 2π radians.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "One radian is the angle at the centre of a circle made by an arc whose length is equal to the radius.",
+      "marks": 1
+     },
+     {
+      "text": "From S = rθ, the angle in radians is θ = S/r.",
+      "marks": 1
+     },
+     {
+      "text": "For one complete revolution the arc is the circumference, S = 2πr.",
+      "marks": 1
+     },
+     {
+      "text": "So θ = 2πr/r = 2π rad, which is equal to 360°.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "One radian is the angle at the centre of a circle made by an arc whose length is equal to the radius.",
+   "From S = rθ, the angle in radians is θ = S/r.",
+   "For one complete revolution the arc is the circumference, S = 2πr.",
+   "So θ = 2πr/r = 2π rad, which is equal to 360°."
+  ],
+  "pages": [
+   54,
+   55
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.54, 55",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-002",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Radian",
+  "slo_id": "P-11-B-07",
+  "slo": "Express angles in radians",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A Ferris wheel turns through 150°. Express this angle in radians. How far does a seat 8.0 m from the axis move along the circle?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "360° = 2π rad, so θ = 150 × π/180.",
+      "marks": 1
+     },
+     {
+      "text": "θ = 2.62 rad.",
+      "marks": 1
+     },
+     {
+      "text": "S = rθ, with θ in radians, = (8.0)(2.62).",
+      "marks": 1
+     },
+     {
+      "text": "S = 20.9 m.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "360° = 2π rad, so θ = 150 × π/180.",
+   "θ = 2.62 rad.",
+   "S = rθ, with θ in radians, = (8.0)(2.62).",
+   "S = 20.9 m."
+  ],
+  "pages": [
+   55
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.55",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-003",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Angular and linear velocity",
+  "slo_id": "P-11-B-08",
+  "slo": "Define and calculate angular displacement, angular velocity and angular acceleration",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A ceiling fan makes 240 revolutions per minute. Find its angular velocity, and the linear speed of the tip of a blade 0.60 m from the axis.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ω = 240 × 2π/60 rad s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "ω = 25.1 rad s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "v = rω = (0.60)(25.1).",
+      "marks": 1
+     },
+     {
+      "text": "v = 15.1 m s⁻¹.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ω = 240 × 2π/60 rad s⁻¹.",
+   "ω = 25.1 rad s⁻¹.",
+   "v = rω = (0.60)(25.1).",
+   "v = 15.1 m s⁻¹."
+  ],
+  "pages": [
+   55,
+   57
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.55, 57",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-004",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Angular velocity and angular acceleration",
+  "slo_id": "P-11-B-08",
+  "slo": "Define and calculate angular displacement, angular velocity and angular acceleration",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define angular velocity and angular acceleration with their formulas and SI units. When is angular acceleration taken as negative?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Angular velocity is the time rate of change of angular displacement: ω = Δθ/Δt, in rad s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Angular acceleration is the time rate of change of angular velocity: α = Δω/Δt, in rad s⁻².",
+      "marks": 1
+     },
+     {
+      "text": "Angular acceleration is negative when the angular velocity is decreasing.",
+      "marks": 1
+     },
+     {
+      "text": "The vectors ω and α then have opposite directions (anti-parallel).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Angular velocity is the time rate of change of angular displacement: ω = Δθ/Δt, in rad s⁻¹.",
+   "Angular acceleration is the time rate of change of angular velocity: α = Δω/Δt, in rad s⁻².",
+   "Angular acceleration is negative when the angular velocity is decreasing.",
+   "The vectors ω and α then have opposite directions (anti-parallel)."
+  ],
+  "pages": [
+   55,
+   56
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.55, 56",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-005",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Angular and linear quantities",
+  "slo_id": "P-11-B-08",
+  "slo": "Define and calculate angular displacement, angular velocity and angular acceleration",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two children sit on a merry-go-round, one near the edge and one near the centre. Compare their angular velocities and their linear speeds. Give a reason in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Their angular velocities are equal.",
+      "marks": 1
+     },
+     {
+      "text": "The merry-go-round is a rigid body, so all its points turn through the same angle in the same time.",
+      "marks": 1
+     },
+     {
+      "text": "The child near the edge has the greater linear speed.",
+      "marks": 1
+     },
+     {
+      "text": "v = rω, so with the same ω the speed is proportional to the distance from the axis.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Their angular velocities are equal.",
+   "The merry-go-round is a rigid body, so all its points turn through the same angle in the same time.",
+   "The child near the edge has the greater linear speed.",
+   "v = rω, so with the same ω the speed is proportional to the distance from the axis."
+  ],
+  "pages": [
+   57,
+   58
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.57, 58",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-006",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Equations of angular motion",
+  "slo_id": "P-11-B-09",
+  "slo": "Use equations of angular motion to solve problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A grinding wheel starts from rest and reaches 40 rad s⁻¹ in 8.0 s with uniform angular acceleration. Calculate its angular acceleration and the angle it turns through in this time.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ω_f = ω_i + αt gives α = (40 - 0)/8.0.",
+      "marks": 1
+     },
+     {
+      "text": "α = 5.0 rad s⁻².",
+      "marks": 1
+     },
+     {
+      "text": "θ = ω_i t + ½αt² = 0 + ½(5.0)(8.0)².",
+      "marks": 1
+     },
+     {
+      "text": "θ = 160 rad (about 25 revolutions).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ω_f = ω_i + αt gives α = (40 - 0)/8.0.",
+   "α = 5.0 rad s⁻².",
+   "θ = ω_i t + ½αt² = 0 + ½(5.0)(8.0)².",
+   "θ = 160 rad (about 25 revolutions)."
+  ],
+  "pages": [
+   58,
+   59
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.58, 59",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-007",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Equations of angular motion",
+  "slo_id": "P-11-B-09",
+  "slo": "Use equations of angular motion to solve problems",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A wheel rotating at 30 rad s⁻¹ is stopped by a brake after turning through 90 rad. Calculate its angular acceleration and the time it takes to stop.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "2αθ = ω_f² - ω_i².",
+      "marks": 1
+     },
+     {
+      "text": "α = (0 - 30²)/(2 × 90).",
+      "marks": 1
+     },
+     {
+      "text": "α = -5.0 rad s⁻².",
+      "marks": 1
+     },
+     {
+      "text": "t = (ω_f - ω_i)/α = (0 - 30)/(-5.0) = 6.0 s.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "2αθ = ω_f² - ω_i².",
+   "α = (0 - 30²)/(2 × 90).",
+   "α = -5.0 rad s⁻².",
+   "t = (ω_f - ω_i)/α = (0 - 30)/(-5.0) = 6.0 s."
+  ],
+  "pages": [
+   58,
+   59
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.58, 59",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-008",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Motion under a perpendicular force",
+  "slo_id": "P-11-B-10",
+  "slo": "Analyse qualitatively motion in a curved path due to a perpendicular force",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A force always acts at right angles to the velocity of a body. Explain why the body moves in a curved path, and why its speed does not change.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The force has no component along the velocity, but it changes the direction of the velocity continuously.",
+      "marks": 1
+     },
+     {
+      "text": "So the body moves along a curved path; if the force is constant in magnitude, the path is a circle with the force towards the centre.",
+      "marks": 1
+     },
+     {
+      "text": "Work done by the force is W = Fd cos 90° = 0.",
+      "marks": 1
+     },
+     {
+      "text": "With no work done, the kinetic energy and so the speed stay constant.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The force has no component along the velocity, but it changes the direction of the velocity continuously.",
+   "So the body moves along a curved path; if the force is constant in magnitude, the path is a circle with the force towards the centre.",
+   "Work done by the force is W = Fd cos 90° = 0.",
+   "With no work done, the kinetic energy and so the speed stay constant."
+  ],
+  "pages": [
+   59,
+   60,
+   61
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.59, 60, 61",
+  "confidence": "medium",
+  "confidence_note": "The idea of zero work is taken from the book's chapter on work and energy.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-009",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Motion under a perpendicular force",
+  "slo_id": "P-11-B-10",
+  "slo": "Analyse qualitatively motion in a curved path due to a perpendicular force",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A stone is whirled in a horizontal circle at constant speed. Is it accelerated? In which direction does it move just after the string breaks, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Yes, it is accelerated: its speed is constant, but the direction of its velocity changes all the time.",
+      "marks": 1
+     },
+     {
+      "text": "The acceleration is centripetal, directed towards the centre of the circle.",
+      "marks": 1
+     },
+     {
+      "text": "When the string breaks, the stone moves along the tangent at that point.",
+      "marks": 1
+     },
+     {
+      "text": "The centripetal force is no longer there, so by Newton's first law the stone goes on in the direction of its velocity at that instant.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Yes, it is accelerated: its speed is constant, but the direction of its velocity changes all the time.",
+   "The acceleration is centripetal, directed towards the centre of the circle.",
+   "When the string breaks, the stone moves along the tangent at that point.",
+   "The centripetal force is no longer there, so by Newton's first law the stone goes on in the direction of its velocity at that instant."
+  ],
+  "pages": [
+   59,
+   61
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.59, 61",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-010",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Centripetal force",
+  "slo_id": "P-11-B-14",
+  "slo": "Define and calculate centripetal force",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A 0.20 kg toy car runs on a circular track of radius 0.50 m at 3.0 m s⁻¹. Calculate the centripetal force on it. What would this force be at twice the speed?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "F = mv²/r = (0.20)(3.0)²/0.50.",
+      "marks": 1
+     },
+     {
+      "text": "F = 3.6 N, towards the centre.",
+      "marks": 1
+     },
+     {
+      "text": "F is proportional to v², so twice the speed needs four times the force.",
+      "marks": 1
+     },
+     {
+      "text": "F = 4 × 3.6 = 14.4 N.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "F = mv²/r = (0.20)(3.0)²/0.50.",
+   "F = 3.6 N, towards the centre.",
+   "F is proportional to v², so twice the speed needs four times the force.",
+   "F = 4 × 3.6 = 14.4 N."
+  ],
+  "pages": [
+   60,
+   61,
+   63
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.60, 61, 63",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-011",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Centripetal force",
+  "slo_id": "P-11-B-14",
+  "slo": "Define and calculate centripetal force",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A 0.050 kg rubber stopper on a string moves in a circle of radius 0.80 m and makes 2.0 revolutions per second. Calculate its angular velocity and the centripetal force on it.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "ω = 2πf = 2(3.14)(2.0) = 12.6 rad s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "F = mrω².",
+      "marks": 1
+     },
+     {
+      "text": "F = (0.050)(0.80)(12.6)².",
+      "marks": 1
+     },
+     {
+      "text": "F = 6.3 N.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ω = 2πf = 2(3.14)(2.0) = 12.6 rad s⁻¹.",
+   "F = mrω².",
+   "F = (0.050)(0.80)(12.6)².",
+   "F = 6.3 N."
+  ],
+  "pages": [
+   60,
+   61
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.60, 61",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-012",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Sources of centripetal force",
+  "slo_id": "P-11-B-15",
+  "slo": "Analyse circular motion in terms of centripetal force (tension, friction, gravity, normal force)",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Centripetal force is not a new kind of force. Explain this statement, and name the force that provides it for: the Moon around the Earth; a car on a flat curve.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Any net force that keeps a body moving in a circle is called centripetal force.",
+      "marks": 1
+     },
+     {
+      "text": "It is always provided by some known force, such as tension, friction, gravity or a normal force.",
+      "marks": 1
+     },
+     {
+      "text": "For the Moon it is the gravitational pull of the Earth.",
+      "marks": 1
+     },
+     {
+      "text": "For the car it is the static friction between the tyres and the road.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Any net force that keeps a body moving in a circle is called centripetal force.",
+   "It is always provided by some known force, such as tension, friction, gravity or a normal force.",
+   "For the Moon it is the gravitational pull of the Earth.",
+   "For the car it is the static friction between the tyres and the road."
+  ],
+  "pages": [
+   61,
+   62,
+   63
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.61, 62, 63",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-013",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Banked curves",
+  "slo_id": "P-11-B-15",
+  "slo": "Analyse circular motion in terms of centripetal force (tension, friction, gravity, normal force)",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why are roads banked at sharp turns? The banking relation is tan θ = v²/rg. Does a loaded truck need a different angle from a car at the same speed? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "On a banked road the normal force has a horizontal component, F_N sin θ, towards the centre of the turn.",
+      "marks": 1
+     },
+     {
+      "text": "This component provides the centripetal force, so the vehicle need not depend on friction, which may be too small on a wet road.",
+      "marks": 1
+     },
+     {
+      "text": "No, the truck and the car need the same angle.",
+      "marks": 1
+     },
+     {
+      "text": "The relation contains only v, r and g; the mass cancels out.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "On a banked road the normal force has a horizontal component, F_N sin θ, towards the centre of the turn.",
+   "This component provides the centripetal force, so the vehicle need not depend on friction, which may be too small on a wet road.",
+   "No, the truck and the car need the same angle.",
+   "The relation contains only v, r and g; the mass cancels out."
+  ],
+  "pages": [
+   61,
+   62
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.61, 62",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-014",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Friction as centripetal force",
+  "slo_id": "P-11-B-15",
+  "slo": "Analyse circular motion in terms of centripetal force (tension, friction, gravity, normal force)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A 1000 kg car takes a flat curve of radius 50 m at 10 m s⁻¹. What frictional force is needed? The greatest friction on a wet day is 1500 N. What will happen, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Friction provides the centripetal force: F = mv²/r.",
+      "marks": 1
+     },
+     {
+      "text": "F = (1000)(10)²/50.",
+      "marks": 1
+     },
+     {
+      "text": "F = 2000 N.",
+      "marks": 1
+     },
+     {
+      "text": "The needed 2000 N is more than 1500 N, so the car cannot follow the curve and skids outward.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Friction provides the centripetal force: F = mv²/r.",
+   "F = (1000)(10)²/50.",
+   "F = 2000 N.",
+   "The needed 2000 N is more than 1500 N, so the car cannot follow the curve and skids outward."
+  ],
+  "pages": [
+   61,
+   62
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.61, 62",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-015",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Weightlessness in satellites",
+  "slo_id": "P-11-B-16",
+  "slo": "Explain why objects in orbiting satellites appear weightless",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "An astronaut in an orbiting satellite floats although gravity there is still strong. Explain why the astronaut appears weightless.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At the height of a space station gravity is still about 95% of its value on the Earth, so weightlessness is not due to absence of gravity.",
+      "marks": 1
+     },
+     {
+      "text": "The satellite is in continuous free fall towards the Earth while it moves round its orbit.",
+      "marks": 1
+     },
+     {
+      "text": "The astronaut and all objects inside fall freely with the same acceleration as the satellite.",
+      "marks": 1
+     },
+     {
+      "text": "So the floor exerts no supporting force on the astronaut; the apparent weight is zero.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At the height of a space station gravity is still about 95% of its value on the Earth, so weightlessness is not due to absence of gravity.",
+   "The satellite is in continuous free fall towards the Earth while it moves round its orbit.",
+   "The astronaut and all objects inside fall freely with the same acceleration as the satellite.",
+   "So the floor exerts no supporting force on the astronaut; the apparent weight is zero."
+  ],
+  "pages": [
+   71
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.71",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-016",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Weightlessness in satellites",
+  "slo_id": "P-11-B-16",
+  "slo": "Explain why objects in orbiting satellites appear weightless",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Would a spring balance show the weight of an apple hanging from it inside an orbiting satellite? Does the apple still have mass? Explain both answers.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The balance would read zero.",
+      "marks": 1
+     },
+     {
+      "text": "The balance and the apple fall freely together with the same acceleration, so the apple does not pull on the spring.",
+      "marks": 1
+     },
+     {
+      "text": "Yes, the apple still has the same mass.",
+      "marks": 1
+     },
+     {
+      "text": "It still has inertia: it keeps its state of motion, and a force is needed to change it.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The balance would read zero.",
+   "The balance and the apple fall freely together with the same acceleration, so the apple does not pull on the spring.",
+   "Yes, the apple still has the same mass.",
+   "It still has inertia: it keeps its state of motion, and a force is needed to change it."
+  ],
+  "pages": [
+   71,
+   72
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.71, 72",
+  "confidence": "medium",
+  "confidence_note": "The spring balance is our own example of the book's idea.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-017",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Artificial gravity",
+  "slo_id": "P-11-B-17",
+  "slo": "Describe how artificial gravity is created to counter weightlessness",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is artificial gravity? Explain how it is produced in a space station.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Artificial gravity is a gravity-like effect created in a satellite to counter weightlessness.",
+      "marks": 1
+     },
+     {
+      "text": "The space station is rotated about its own axis.",
+      "marks": 1
+     },
+     {
+      "text": "The outer rim pushes on the astronauts and provides the centripetal force that keeps them moving in a circle.",
+      "marks": 1
+     },
+     {
+      "text": "When the centripetal acceleration v²/R (or Rω²) equals g, the astronauts feel their normal weight.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Artificial gravity is a gravity-like effect created in a satellite to counter weightlessness.",
+   "The space station is rotated about its own axis.",
+   "The outer rim pushes on the astronauts and provides the centripetal force that keeps them moving in a circle.",
+   "When the centripetal acceleration v²/R (or Rω²) equals g, the astronauts feel their normal weight."
+  ],
+  "pages": [
+   72
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.72",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-018",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Artificial gravity",
+  "slo_id": "P-11-B-17",
+  "slo": "Describe how artificial gravity is created to counter weightlessness",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A ring-shaped space station has a radius of 90 m. Find the angular velocity needed to produce artificial gravity of 9.8 m s⁻² at its rim, and the time of one rotation.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Centripetal acceleration must equal g: Rω² = g.",
+      "marks": 1
+     },
+     {
+      "text": "ω = √(g/R) = √(9.8/90).",
+      "marks": 1
+     },
+     {
+      "text": "ω = 0.33 rad s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "T = 2π/ω = 2(3.14)/0.33 = 19 s.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Centripetal acceleration must equal g: Rω² = g.",
+   "ω = √(g/R) = √(9.8/90).",
+   "ω = 0.33 rad s⁻¹.",
+   "T = 2π/ω = 2(3.14)/0.33 = 19 s."
+  ],
+  "pages": [
+   72,
+   73
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.72, 73",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-019",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Moment of inertia and angular momentum",
+  "slo_id": "P-11-B-18",
+  "slo": "Define and calculate moment of inertia and angular momentum",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A solid disc of mass 4.0 kg and radius 0.30 m rotates at 20 rad s⁻¹ about its axis. Calculate its moment of inertia and its angular momentum.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For a solid disc, I = ½MR² = ½(4.0)(0.30)².",
+      "marks": 1
+     },
+     {
+      "text": "I = 0.18 kg m².",
+      "marks": 1
+     },
+     {
+      "text": "L = Iω = (0.18)(20).",
+      "marks": 1
+     },
+     {
+      "text": "L = 3.6 kg m² s⁻¹ (J s).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For a solid disc, I = ½MR² = ½(4.0)(0.30)².",
+   "I = 0.18 kg m².",
+   "L = Iω = (0.18)(20).",
+   "L = 3.6 kg m² s⁻¹ (J s)."
+  ],
+  "pages": [
+   64,
+   65,
+   70
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.64, 65, 70",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-020",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Moment of inertia",
+  "slo_id": "P-11-B-18",
+  "slo": "Define and calculate moment of inertia and angular momentum",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is moment of inertia? A ring and a solid disc have the same mass and radius. Which is harder to set into rotation, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moment of inertia is the property of a body by which it resists a change in its state of rest or uniform rotation. It is the rotational equivalent of mass.",
+      "marks": 1
+     },
+     {
+      "text": "For a small mass m at distance r from the axis it is I = mr², in kg m².",
+      "marks": 1
+     },
+     {
+      "text": "The ring is harder to rotate.",
+      "marks": 1
+     },
+     {
+      "text": "All the mass of the ring is at distance R from the axis, so I = MR², which is twice the ½MR² of the disc.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moment of inertia is the property of a body by which it resists a change in its state of rest or uniform rotation. It is the rotational equivalent of mass.",
+   "For a small mass m at distance r from the axis it is I = mr², in kg m².",
+   "The ring is harder to rotate.",
+   "All the mass of the ring is at distance R from the axis, so I = MR², which is twice the ½MR² of the disc."
+  ],
+  "pages": [
+   64
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.64",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-021",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Torque and angular acceleration",
+  "slo_id": "P-11-B-19",
+  "slo": "Derive and apply the relation between torque, moment of inertia and angular acceleration",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A force of 15 N acts tangentially at the rim of a wheel of radius 0.40 m and moment of inertia 1.2 kg m². Calculate the torque and the angular acceleration.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "τ = rF = (0.40)(15).",
+      "marks": 1
+     },
+     {
+      "text": "τ = 6.0 N m.",
+      "marks": 1
+     },
+     {
+      "text": "τ = Iα, so α = τ/I.",
+      "marks": 1
+     },
+     {
+      "text": "α = 6.0/1.2 = 5.0 rad s⁻².",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "τ = rF = (0.40)(15).",
+   "τ = 6.0 N m.",
+   "τ = Iα, so α = τ/I.",
+   "α = 6.0/1.2 = 5.0 rad s⁻²."
+  ],
+  "pages": [
+   70,
+   71
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.70, 71",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-022",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Torque and angular acceleration",
+  "slo_id": "P-11-B-19",
+  "slo": "Derive and apply the relation between torque, moment of inertia and angular acceleration",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A flywheel of moment of inertia 0.50 kg m² rotating at 60 rad s⁻¹ is to be stopped in 12 s. What torque is needed? What does the sign of the answer show?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "α = (ω_f - ω_i)/t = (0 - 60)/12 = -5.0 rad s⁻².",
+      "marks": 1
+     },
+     {
+      "text": "τ = Iα = (0.50)(-5.0).",
+      "marks": 1
+     },
+     {
+      "text": "τ = -2.5 N m.",
+      "marks": 1
+     },
+     {
+      "text": "The negative sign shows that the torque acts opposite to the rotation.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "α = (ω_f - ω_i)/t = (0 - 60)/12 = -5.0 rad s⁻².",
+   "τ = Iα = (0.50)(-5.0).",
+   "τ = -2.5 N m.",
+   "The negative sign shows that the torque acts opposite to the rotation."
+  ],
+  "pages": [
+   58,
+   70,
+   71
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.58, 70, 71",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-023",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Conservation of angular momentum",
+  "slo_id": "P-11-B-20",
+  "slo": "State and apply the law of conservation of angular momentum (flywheels, gyroscopes, ice skaters)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State the law of conservation of angular momentum. Use it to explain why an ice skater spins faster on pulling in the arms.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "If no external torque acts on a system, its total angular momentum remains constant.",
+      "marks": 1
+     },
+     {
+      "text": "So I₁ω₁ = I₂ω₂.",
+      "marks": 1
+     },
+     {
+      "text": "Pulling in the arms brings the mass closer to the axis, so the moment of inertia I decreases.",
+      "marks": 1
+     },
+     {
+      "text": "As Iω stays constant, the angular velocity ω increases.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "If no external torque acts on a system, its total angular momentum remains constant.",
+   "So I₁ω₁ = I₂ω₂.",
+   "Pulling in the arms brings the mass closer to the axis, so the moment of inertia I decreases.",
+   "As Iω stays constant, the angular velocity ω increases."
+  ],
+  "pages": [
+   67,
+   68
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.67, 68",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-024",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Conservation of angular momentum",
+  "slo_id": "P-11-B-20",
+  "slo": "State and apply the law of conservation of angular momentum (flywheels, gyroscopes, ice skaters)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A student on a freely rotating stool spins at 2.0 rad s⁻¹ with arms stretched, when the moment of inertia is 6.0 kg m². On folding the arms it becomes 4.0 kg m². Find the new angular velocity. Name the law used.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "With no external torque, I₁ω₁ = I₂ω₂.",
+      "marks": 1
+     },
+     {
+      "text": "(6.0)(2.0) = (4.0)ω₂.",
+      "marks": 1
+     },
+     {
+      "text": "ω₂ = 3.0 rad s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Law of conservation of angular momentum.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "With no external torque, I₁ω₁ = I₂ω₂.",
+   "(6.0)(2.0) = (4.0)ω₂.",
+   "ω₂ = 3.0 rad s⁻¹.",
+   "Law of conservation of angular momentum."
+  ],
+  "pages": [
+   67,
+   68
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.67, 68",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-025",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Applications of angular momentum",
+  "slo_id": "P-11-B-20",
+  "slo": "State and apply the law of conservation of angular momentum (flywheels, gyroscopes, ice skaters)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Describe how a flywheel and a gyroscope make use of rotational motion. Give one use of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Flywheel: a heavy wheel that stores energy as kinetic energy of rotation when a torque speeds it up, and gives it back when needed.",
+      "marks": 1
+     },
+     {
+      "text": "Use: smoothing the power of an engine, or back-up power for machines.",
+      "marks": 1
+     },
+     {
+      "text": "Gyroscope: a spinning wheel whose large angular momentum keeps the direction of its axis; a torque is needed to change this direction.",
+      "marks": 1
+     },
+     {
+      "text": "Use: keeping direction in the navigation systems of aeroplanes and ships.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Flywheel: a heavy wheel that stores energy as kinetic energy of rotation when a torque speeds it up, and gives it back when needed.",
+   "Use: smoothing the power of an engine, or back-up power for machines.",
+   "Gyroscope: a spinning wheel whose large angular momentum keeps the direction of its axis; a torque is needed to change this direction.",
+   "Use: keeping direction in the navigation systems of aeroplanes and ships."
+  ],
+  "pages": [
+   68,
+   69
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.68, 69",
+  "confidence": "medium",
+  "confidence_note": "Navigation as the use of the gyroscope is from the FBISE SLO and the book's exercise question on aeroplanes.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-026",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Centrifuge",
+  "slo_id": "P-11-B-21",
+  "slo": "Justify how a centrifuge separates materials using centripetal force",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Explain how a centrifuge separates small denser particles from a liquid. Name one household device that works on the same principle.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The sample is spun very quickly around an axle in a test tube.",
+      "marks": 1
+     },
+     {
+      "text": "Denser particles tend to go on moving in a straight line by Newton's first law, so they move outward through the liquid.",
+      "marks": 1
+     },
+     {
+      "text": "The liquid cannot give them enough centripetal force to stay in their circle, so they collect at the bottom of the tube.",
+      "marks": 1
+     },
+     {
+      "text": "A washing machine dryer (or a cream separator) works on the same principle.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The sample is spun very quickly around an axle in a test tube.",
+   "Denser particles tend to go on moving in a straight line by Newton's first law, so they move outward through the liquid.",
+   "The liquid cannot give them enough centripetal force to stay in their circle, so they collect at the bottom of the tube.",
+   "A washing machine dryer (or a cream separator) works on the same principle."
+  ],
+  "pages": [
+   63
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.63",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH04-027",
+  "chapter": 4,
+  "chapter_title": "Rotational and Circular Motion",
+  "topic": "Centrifuge",
+  "slo_id": "P-11-B-21",
+  "slo": "Justify how a centrifuge separates materials using centripetal force",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In a cream separator, milk is spun at high speed. Which part collects near the axis and which part near the wall? Why must the speed be high? Use the formula for centripetal force.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Cream, which is less dense, collects near the axis.",
+      "marks": 1
+     },
+     {
+      "text": "The denser skimmed milk moves outward to the wall.",
+      "marks": 1
+     },
+     {
+      "text": "The centripetal force needed is F = mrω², which increases with the square of the angular velocity.",
+      "marks": 1
+     },
+     {
+      "text": "At high speed the needed force is large and differs more for denser and lighter parts, so they separate quickly.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Cream, which is less dense, collects near the axis.",
+   "The denser skimmed milk moves outward to the wall.",
+   "The centripetal force needed is F = mrω², which increases with the square of the angular velocity.",
+   "At high speed the needed force is large and differs more for denser and lighter parts, so they separate quickly."
+  ],
+  "pages": [
+   60,
+   63
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.60, 63",
+  "confidence": "medium",
+  "confidence_note": "The book names the cream separator only; the positions of cream and skimmed milk are standard physics.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

@@ -1,0 +1,1365 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH14-001",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Conservation of charge and nucleon number",
+  "slo_id": "P-11-F-07",
+  "slo": "State that nucleon number and charge are conserved in nuclear processes",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Name two quantities that are conserved in every nuclear process and state what each conservation law means.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Charge is conserved.",
+      "marks": 1
+     },
+     {
+      "text": "The total charge before the process is equal to the total charge after it.",
+      "marks": 1
+     },
+     {
+      "text": "Nucleon number is conserved.",
+      "marks": 1
+     },
+     {
+      "text": "The total number of nucleons (protons and neutrons) before and after the process is the same.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Charge is conserved.",
+   "The total charge before the process is equal to the total charge after it.",
+   "Nucleon number is conserved.",
+   "The total number of nucleons (protons and neutrons) before and after the process is the same."
+  ],
+  "pages": [
+   258,
+   259
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.258, 259",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-002",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Conservation of charge and nucleon number",
+  "slo_id": "P-11-F-07",
+  "slo": "State that nucleon number and charge are conserved in nuclear processes",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A thorium-232 nucleus (proton number 90) emits an α particle and becomes nucleus X. X then emits a β⁻ particle and becomes nucleus Y. Find the nucleon number and the proton number of X and Y, and state the rules used.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Rules: the total nucleon number and the total charge are the same before and after each decay.",
+      "marks": 1
+     },
+     {
+      "text": "α particle: nucleon number 4, proton number 2; β⁻ particle: nucleon number 0, charge -1.",
+      "marks": 1
+     },
+     {
+      "text": "X: nucleon number 232 - 4 = 228, proton number 90 - 2 = 88.",
+      "marks": 1
+     },
+     {
+      "text": "Y: nucleon number 228, proton number 88 + 1 = 89.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Rules: the total nucleon number and the total charge are the same before and after each decay.",
+   "α particle: nucleon number 4, proton number 2; β⁻ particle: nucleon number 0, charge -1.",
+   "X: nucleon number 232 - 4 = 228, proton number 90 - 2 = 88.",
+   "Y: nucleon number 228, proton number 88 + 1 = 89."
+  ],
+  "pages": [
+   258,
+   259,
+   260
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.258, 259, 260",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-003",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Alpha, beta and gamma radiation",
+  "slo_id": "P-11-F-08",
+  "slo": "Describe the composition, mass and charge of α, β and γ radiations",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Compare α, β⁻ and γ radiations in terms of composition, mass and charge.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Composition: α is two protons and two neutrons bound together; β⁻ is a fast electron.",
+      "marks": 1
+     },
+     {
+      "text": "γ is an electromagnetic wave made of photons.",
+      "marks": 1
+     },
+     {
+      "text": "Mass: α about 4 u (6.64 × 10⁻²⁷ kg); β⁻ 9.11 × 10⁻³¹ kg; γ has no mass.",
+      "marks": 1
+     },
+     {
+      "text": "Charge: α +2e; β⁻ -1e; γ zero.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Composition: α is two protons and two neutrons bound together; β⁻ is a fast electron.",
+   "γ is an electromagnetic wave made of photons.",
+   "Mass: α about 4 u (6.64 × 10⁻²⁷ kg); β⁻ 9.11 × 10⁻³¹ kg; γ has no mass.",
+   "Charge: α +2e; β⁻ -1e; γ zero."
+  ],
+  "pages": [
+   259
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.259",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-004",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Alpha, beta and gamma radiation",
+  "slo_id": "P-11-F-08",
+  "slo": "Describe the composition, mass and charge of α, β and γ radiations",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A narrow beam holding α, β⁻ and γ radiation passes between two charged plates. Which radiation bends towards the positive plate, which towards the negative plate, and which goes straight? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "β⁻ bends towards the positive plate, because it is negatively charged (-e).",
+      "marks": 1
+     },
+     {
+      "text": "α bends towards the negative plate, because it is positively charged (+2e).",
+      "marks": 1
+     },
+     {
+      "text": "γ goes straight.",
+      "marks": 1
+     },
+     {
+      "text": "It has no charge, so no electric force acts on it.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "β⁻ bends towards the positive plate, because it is negatively charged (-e).",
+   "α bends towards the negative plate, because it is positively charged (+2e).",
+   "γ goes straight.",
+   "It has no charge, so no electric force acts on it."
+  ],
+  "pages": [
+   259
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.259",
+  "confidence": "medium",
+  "confidence_note": "The book gives the charges; the bending in an electric field follows from them.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-005",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Antiparticles",
+  "slo_id": "P-11-F-09",
+  "slo": "Explain that an antiparticle has the same mass but opposite charge",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is an antiparticle? Compare a proton with an antiproton in mass and charge.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "An antiparticle has the same mass as its particle.",
+      "marks": 1
+     },
+     {
+      "text": "It has an equal but opposite charge.",
+      "marks": 1
+     },
+     {
+      "text": "Mass: both have 1.67 × 10⁻²⁷ kg.",
+      "marks": 1
+     },
+     {
+      "text": "Charge: proton +1e, antiproton -1e.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "An antiparticle has the same mass as its particle.",
+   "It has an equal but opposite charge.",
+   "Mass: both have 1.67 × 10⁻²⁷ kg.",
+   "Charge: proton +1e, antiproton -1e."
+  ],
+  "pages": [
+   259,
+   260
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.259, 260",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-006",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Particles and antiparticles",
+  "slo_id": "P-11-F-19",
+  "slo": "Explain that every subatomic particle has an antiparticle",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Does every subatomic particle have an antiparticle? Name the antiparticles of the electron and the neutron. How can a neutron differ from its antiparticle when both have zero charge?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Yes, every particle has a corresponding antiparticle with the same mass.",
+      "marks": 1
+     },
+     {
+      "text": "The antiparticle of the electron is the positron and that of the neutron is the antineutron.",
+      "marks": 1
+     },
+     {
+      "text": "They are made of different quarks: the neutron has one up and two down quarks (udd).",
+      "marks": 1
+     },
+     {
+      "text": "The antineutron has the matching antiquarks (one anti-up and two anti-down), so the charges still add up to zero.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Yes, every particle has a corresponding antiparticle with the same mass.",
+   "The antiparticle of the electron is the positron and that of the neutron is the antineutron.",
+   "They are made of different quarks: the neutron has one up and two down quarks (udd).",
+   "The antineutron has the matching antiquarks (one anti-up and two anti-down), so the charges still add up to zero."
+  ],
+  "pages": [
+   260,
+   263,
+   269
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.260, 263, 269",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-007",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Uses of antiparticles",
+  "slo_id": "P-11-F-19",
+  "slo": "Explain that every subatomic particle has an antiparticle",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Explain how positrons are used in a PET scan to make an image of an organ.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Positrons are emitted inside the body by the decay of a radioactive substance.",
+      "marks": 1
+     },
+     {
+      "text": "A positron meets an electron and the pair is changed into energy (annihilation).",
+      "marks": 1
+     },
+     {
+      "text": "This gives photons that move apart at 180° to each other.",
+      "marks": 1
+     },
+     {
+      "text": "A scanner detects these photons and uses them to form an image of the organ.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Positrons are emitted inside the body by the decay of a radioactive substance.",
+   "A positron meets an electron and the pair is changed into energy (annihilation).",
+   "This gives photons that move apart at 180° to each other.",
+   "A scanner detects these photons and uses them to form an image of the organ."
+  ],
+  "pages": [
+   263
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.263",
+  "confidence": "medium",
+  "confidence_note": "The PET scan is used here to show the idea of an antiparticle.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-008",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Beta decay and neutrinos",
+  "slo_id": "P-11-F-10",
+  "slo": "State that antineutrinos are produced in β⁻ decay and neutrinos in β⁺ decay",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Write the equation of β⁻ decay and of β⁺ decay of a nucleon, and name the neutral particle produced in each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "β⁻ decay: n → p + β⁻ + antineutrino.",
+      "marks": 1
+     },
+     {
+      "text": "The neutral particle is an (electron) antineutrino.",
+      "marks": 1
+     },
+     {
+      "text": "β⁺ decay: p → n + β⁺ + neutrino.",
+      "marks": 1
+     },
+     {
+      "text": "The neutral particle is an (electron) neutrino.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "β⁻ decay: n → p + β⁻ + antineutrino.",
+   "The neutral particle is an (electron) antineutrino.",
+   "β⁺ decay: p → n + β⁺ + neutrino.",
+   "The neutral particle is an (electron) neutrino."
+  ],
+  "pages": [
+   260,
+   261
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.260, 261",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-009",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Beta decay",
+  "slo_id": "P-11-F-10",
+  "slo": "State that antineutrinos are produced in β⁻ decay and neutrinos in β⁺ decay",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What happens to the proton number and the nucleon number of a nucleus in β⁺ decay? Explain. Which force is responsible for this decay?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The proton number decreases by 1.",
+      "marks": 1
+     },
+     {
+      "text": "A proton in the nucleus changes into a neutron, and a positron and a neutrino leave the nucleus.",
+      "marks": 1
+     },
+     {
+      "text": "The nucleon number does not change, because the new neutron stays in the nucleus.",
+      "marks": 1
+     },
+     {
+      "text": "The weak nuclear force is responsible.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The proton number decreases by 1.",
+   "A proton in the nucleus changes into a neutron, and a positron and a neutrino leave the nucleus.",
+   "The nucleon number does not change, because the new neutron stays in the nucleus.",
+   "The weak nuclear force is responsible."
+  ],
+  "pages": [
+   260,
+   261
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.260, 261",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-010",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Energies of alpha and beta particles",
+  "slo_id": "P-11-F-11",
+  "slo": "Explain discrete α energies and continuous β energies",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "α particles from one kind of nucleus have definite energies, but β particles have a continuous range of energies. Explain why.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Nucleons occupy definite (quantized) energy levels in the nucleus.",
+      "marks": 1
+     },
+     {
+      "text": "So the energy released in α decay is a fixed difference between the levels, and it is carried almost wholly by the α particle.",
+      "marks": 1
+     },
+     {
+      "text": "In β decay a neutrino or antineutrino is also emitted.",
+      "marks": 1
+     },
+     {
+      "text": "The energy is shared between the β particle and the neutrino in any proportion, so β particles can have any energy up to a maximum.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Nucleons occupy definite (quantized) energy levels in the nucleus.",
+   "So the energy released in α decay is a fixed difference between the levels, and it is carried almost wholly by the α particle.",
+   "In β decay a neutrino or antineutrino is also emitted.",
+   "The energy is shared between the β particle and the neutrino in any proportion, so β particles can have any energy up to a maximum."
+  ],
+  "pages": [
+   261,
+   262
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.261, 262",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-011",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Quarks",
+  "slo_id": "P-11-F-12",
+  "slo": "Describe quarks and antiquarks and the six flavours",
+  "level": "Understanding",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What are quarks? Name the six flavours of quarks and give the charges they can have.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Quarks are elementary particles that make up hadrons such as protons and neutrons.",
+      "marks": 1
+     },
+     {
+      "text": "The six flavours are up, down, charm, strange, top and bottom.",
+      "marks": 1
+     },
+     {
+      "text": "Up, charm and top quarks have a charge of +⅔e.",
+      "marks": 1
+     },
+     {
+      "text": "Down, strange and bottom quarks have a charge of -⅓e.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Quarks are elementary particles that make up hadrons such as protons and neutrons.",
+   "The six flavours are up, down, charm, strange, top and bottom.",
+   "Up, charm and top quarks have a charge of +⅔e.",
+   "Down, strange and bottom quarks have a charge of -⅓e."
+  ],
+  "pages": [
+   266,
+   267
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.266, 267",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-012",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Quarks and antiquarks",
+  "slo_id": "P-11-F-12",
+  "slo": "Describe quarks and antiquarks and the six flavours",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does an antiquark differ from its quark? State the charge of an anti-up and of an anti-strange quark. Which is the heaviest quark?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "An antiquark has the same mass and properties as its quark but opposite charge.",
+      "marks": 1
+     },
+     {
+      "text": "The anti-up quark has a charge of -⅔e.",
+      "marks": 1
+     },
+     {
+      "text": "The anti-strange quark has a charge of +⅓e.",
+      "marks": 1
+     },
+     {
+      "text": "The top quark is the heaviest.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "An antiquark has the same mass and properties as its quark but opposite charge.",
+   "The anti-up quark has a charge of -⅔e.",
+   "The anti-strange quark has a charge of +⅓e.",
+   "The top quark is the heaviest."
+  ],
+  "pages": [
+   266,
+   267
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.266, 267",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-013",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Quark composition of nucleons",
+  "slo_id": "P-11-F-13",
+  "slo": "Describe protons and neutrons in terms of quarks",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Give the quark composition of a proton and of a neutron, and show from the charges of the quarks that their total charges are correct.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Proton: two up quarks and one down quark (uud).",
+      "marks": 1
+     },
+     {
+      "text": "Charge = +⅔e + ⅔e - ⅓e = +e.",
+      "marks": 1
+     },
+     {
+      "text": "Neutron: one up quark and two down quarks (udd).",
+      "marks": 1
+     },
+     {
+      "text": "Charge = +⅔e - ⅓e - ⅓e = 0.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Proton: two up quarks and one down quark (uud).",
+   "Charge = +⅔e + ⅔e - ⅓e = +e.",
+   "Neutron: one up quark and two down quarks (udd).",
+   "Charge = +⅔e - ⅓e - ⅓e = 0."
+  ],
+  "pages": [
+   268,
+   269
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.268, 269",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-014",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Quark composition of nucleons",
+  "slo_id": "P-11-F-20",
+  "slo": "Describe protons and neutrons in terms of quarks (repeat)",
+  "level": "Understanding",
+  "task": "data",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Three groups of quarks are given in the table. Find the total charge of each. Which one is a proton, which is a neutron, and which cannot be either? Give the reason.",
+  "table": [
+   [
+    "Group",
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "Quarks",
+    "u d d",
+    "u u u",
+    "u u d"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Charges: A = +⅔e - ⅓e - ⅓e = 0; C = +⅔e + ⅔e - ⅓e = +e.",
+      "marks": 1
+     },
+     {
+      "text": "B = 3 × (+⅔e) = +2e.",
+      "marks": 1
+     },
+     {
+      "text": "A is a neutron and C is a proton.",
+      "marks": 1
+     },
+     {
+      "text": "B cannot be either, because its charge is +2e and it has no down quark.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Charges: A = +⅔e - ⅓e - ⅓e = 0; C = +⅔e + ⅔e - ⅓e = +e.",
+   "B = 3 × (+⅔e) = +2e.",
+   "A is a neutron and C is a proton.",
+   "B cannot be either, because its charge is +2e and it has no down quark."
+  ],
+  "pages": [
+   266,
+   268,
+   269
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.266, 268, 269",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-015",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Baryons and mesons",
+  "slo_id": "P-11-F-14",
+  "slo": "State that a hadron is a baryon (three quarks) or a meson (quark and antiquark)",
+  "level": "Knowledge",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is a hadron? Distinguish between baryons and mesons by their quark content and give one example of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A hadron is a particle made of quarks (or quarks and antiquarks) held together by the strong force.",
+      "marks": 1
+     },
+     {
+      "text": "Hadrons are of two kinds: baryons and mesons.",
+      "marks": 1
+     },
+     {
+      "text": "A baryon has three quarks, e.g. proton or neutron.",
+      "marks": 1
+     },
+     {
+      "text": "A meson has one quark and one antiquark, e.g. pion or kaon.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A hadron is a particle made of quarks (or quarks and antiquarks) held together by the strong force.",
+   "Hadrons are of two kinds: baryons and mesons.",
+   "A baryon has three quarks, e.g. proton or neutron.",
+   "A meson has one quark and one antiquark, e.g. pion or kaon."
+  ],
+  "pages": [
+   267,
+   268
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.267, 268",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-016",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Baryons and mesons",
+  "slo_id": "P-11-F-21",
+  "slo": "State that a hadron may be a baryon or a meson (repeat)",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A particle is made of an up quark and an anti-down quark. Is it a baryon or a meson? Find its charge and its baryon number. Which common particle is it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is a meson, because it is made of a quark and an antiquark.",
+      "marks": 1
+     },
+     {
+      "text": "Charge = +⅔e + ⅓e = +e.",
+      "marks": 1
+     },
+     {
+      "text": "Its baryon number is 0.",
+      "marks": 1
+     },
+     {
+      "text": "It is the pion, π⁺ (or the rho particle, ρ⁺).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is a meson, because it is made of a quark and an antiquark.",
+   "Charge = +⅔e + ⅓e = +e.",
+   "Its baryon number is 0.",
+   "It is the pion, π⁺ (or the rho particle, ρ⁺)."
+  ],
+  "pages": [
+   267,
+   268
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.267, 268",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-017",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Quark changes in beta decay",
+  "slo_id": "P-11-F-15",
+  "slo": "Describe the change in quark composition during β⁻ and β⁺ decay",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Describe the change in quark composition during β⁻ decay and during β⁺ decay.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In β⁻ decay a neutron (udd) becomes a proton (uud).",
+      "marks": 1
+     },
+     {
+      "text": "One down quark changes into an up quark.",
+      "marks": 1
+     },
+     {
+      "text": "In β⁺ decay a proton (uud) becomes a neutron (udd).",
+      "marks": 1
+     },
+     {
+      "text": "One up quark changes into a down quark.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In β⁻ decay a neutron (udd) becomes a proton (uud).",
+   "One down quark changes into an up quark.",
+   "In β⁺ decay a proton (uud) becomes a neutron (udd).",
+   "One up quark changes into a down quark."
+  ],
+  "pages": [
+   269,
+   270
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.269, 270",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-018",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Quark changes in beta decay",
+  "slo_id": "P-11-F-15",
+  "slo": "Describe the change in quark composition during β⁻ and β⁺ decay",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A down quark in a nucleus changes into an up quark. Name the decay and the short-lived particle that is produced first, and show that charge is conserved in d → u + β⁻ + antineutrino.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is β⁻ decay: a neutron changes into a proton.",
+      "marks": 1
+     },
+     {
+      "text": "A W⁻ boson is produced first; it quickly decays into an electron and an antineutrino.",
+      "marks": 1
+     },
+     {
+      "text": "Charge before the decay = -⅓e.",
+      "marks": 1
+     },
+     {
+      "text": "Charge after = +⅔e - e + 0 = -⅓e, so charge is conserved.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is β⁻ decay: a neutron changes into a proton.",
+   "A W⁻ boson is produced first; it quickly decays into an electron and an antineutrino.",
+   "Charge before the decay = -⅓e.",
+   "Charge after = +⅔e - e + 0 = -⅓e, so charge is conserved."
+  ],
+  "pages": [
+   269,
+   270
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.269, 270",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-019",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Leptons",
+  "slo_id": "P-11-F-16",
+  "slo": "State that electrons and neutrinos are leptons",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What are leptons? Name two leptons. State two properties that make them different from hadrons.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Leptons are elementary particles; they are not made of other particles.",
+      "marks": 1
+     },
+     {
+      "text": "Examples: electron and neutrino (also muon and tau).",
+      "marks": 1
+     },
+     {
+      "text": "Leptons do not take part in the strong interaction, but hadrons do.",
+      "marks": 1
+     },
+     {
+      "text": "Leptons contain no quarks, but hadrons are made of quarks.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Leptons are elementary particles; they are not made of other particles.",
+   "Examples: electron and neutrino (also muon and tau).",
+   "Leptons do not take part in the strong interaction, but hadrons do.",
+   "Leptons contain no quarks, but hadrons are made of quarks."
+  ],
+  "pages": [
+   270,
+   271
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.270, 271",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-020",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Lepton number",
+  "slo_id": "P-11-F-16",
+  "slo": "State that electrons and neutrinos are leptons",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is the lepton number of an electron and of an antineutrino? Show that lepton number is conserved in the decay of a neutron: n → p + e⁻ + antineutrino.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Electron: +1.",
+      "marks": 1
+     },
+     {
+      "text": "Antineutrino: -1, because it is an antilepton.",
+      "marks": 1
+     },
+     {
+      "text": "Before the decay: the lepton number of the neutron is 0.",
+      "marks": 1
+     },
+     {
+      "text": "After the decay: 0 + 1 + (-1) = 0, so lepton number is conserved.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Electron: +1.",
+   "Antineutrino: -1, because it is an antilepton.",
+   "Before the decay: the lepton number of the neutron is 0.",
+   "After the decay: 0 + 1 + (-1) = 0, so lepton number is conserved."
+  ],
+  "pages": [
+   270,
+   271,
+   272
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.270, 271, 272",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-021",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Exchange particles",
+  "slo_id": "P-11-F-17",
+  "slo": "State W, Z, gluon and photon as exchange particles",
+  "level": "Knowledge",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the exchange particle(s) of the electromagnetic, strong and weak forces. Which of these particles have a large mass?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Electromagnetic force: photon.",
+      "marks": 1
+     },
+     {
+      "text": "Strong force: gluon.",
+      "marks": 1
+     },
+     {
+      "text": "Weak force: W and Z bosons.",
+      "marks": 1
+     },
+     {
+      "text": "W and Z bosons have a large mass; photons and gluons have no rest mass.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Electromagnetic force: photon.",
+   "Strong force: gluon.",
+   "Weak force: W and Z bosons.",
+   "W and Z bosons have a large mass; photons and gluons have no rest mass."
+  ],
+  "pages": [
+   272,
+   273
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.272, 273",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-022",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Exchange particles",
+  "slo_id": "P-11-F-17",
+  "slo": "State W, Z, gluon and photon as exchange particles",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is an exchange particle? Describe how two electrons repel each other according to this idea.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is a particle (boson) that is exchanged between two matter particles when they exert a force on each other.",
+      "marks": 1
+     },
+     {
+      "text": "It is also called a force carrier or mediator.",
+      "marks": 1
+     },
+     {
+      "text": "One electron emits a photon and the other electron absorbs it.",
+      "marks": 1
+     },
+     {
+      "text": "The photon carries the electromagnetic force between them, so they move apart.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is a particle (boson) that is exchanged between two matter particles when they exert a force on each other.",
+   "It is also called a force carrier or mediator.",
+   "One electron emits a photon and the other electron absorbs it.",
+   "The photon carries the electromagnetic force between them, so they move apart."
+  ],
+  "pages": [
+   272,
+   273
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.272, 273",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-023",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Higgs boson",
+  "slo_id": "P-11-F-18",
+  "slo": "State the Higgs boson as responsible for particle mass",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is the role of the Higgs boson and the Higgs field? Why does a photon have no mass while a quark has a large mass?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The Higgs boson is linked with the Higgs field, which fills the whole universe.",
+      "marks": 1
+     },
+     {
+      "text": "This field gives mass to the elementary particles.",
+      "marks": 1
+     },
+     {
+      "text": "A photon does not interact with the Higgs field, so it has no mass.",
+      "marks": 1
+     },
+     {
+      "text": "A quark interacts strongly with the field, so it gains a relatively large mass.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The Higgs boson is linked with the Higgs field, which fills the whole universe.",
+   "This field gives mass to the elementary particles.",
+   "A photon does not interact with the Higgs field, so it has no mass.",
+   "A quark interacts strongly with the field, so it gains a relatively large mass."
+  ],
+  "pages": [
+   274
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.274",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-024",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Annihilation of matter and antimatter",
+  "slo_id": "P-11-F-28",
+  "slo": "Describe annihilation reactions",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What happens when an electron meets a positron? Write the equation. Why must at least two photons be produced?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "They annihilate each other: their mass is changed into energy in the form of gamma-ray photons (E = mc²).",
+      "marks": 1
+     },
+     {
+      "text": "e⁻ + e⁺ → γ + γ.",
+      "marks": 1
+     },
+     {
+      "text": "The total momentum before and after must be the same (nearly zero for slow particles).",
+      "marks": 1
+     },
+     {
+      "text": "A single photon always has momentum; two photons moving in opposite directions have zero total momentum.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "They annihilate each other: their mass is changed into energy in the form of gamma-ray photons (E = mc²).",
+   "e⁻ + e⁺ → γ + γ.",
+   "The total momentum before and after must be the same (nearly zero for slow particles).",
+   "A single photon always has momentum; two photons moving in opposite directions have zero total momentum."
+  ],
+  "pages": [
+   275
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.275",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH14-025",
+  "chapter": 14,
+  "chapter_title": "Particle Physics",
+  "topic": "Annihilation of matter and antimatter",
+  "slo_id": "P-11-F-28",
+  "slo": "Describe annihilation reactions",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An electron and a positron, both nearly at rest, annihilate and form two photons. Calculate the total energy released and the energy of each photon. (mass of each = 9.1 × 10⁻³¹ kg, c = 3.0 × 10⁸ m s⁻¹)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "E = 2mc² = 2 × 9.1 × 10⁻³¹ × (3.0 × 10⁸)².",
+      "marks": 1
+     },
+     {
+      "text": "E = 1.6 × 10⁻¹³ J.",
+      "marks": 1
+     },
+     {
+      "text": "The two photons share the energy equally, because their momenta are equal and opposite.",
+      "marks": 1
+     },
+     {
+      "text": "Energy of each photon = 8.2 × 10⁻¹⁴ J (about 0.51 MeV).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "E = 2mc² = 2 × 9.1 × 10⁻³¹ × (3.0 × 10⁸)².",
+   "E = 1.6 × 10⁻¹³ J.",
+   "The two photons share the energy equally, because their momenta are equal and opposite.",
+   "Energy of each photon = 8.2 × 10⁻¹⁴ J (about 0.51 MeV)."
+  ],
+  "pages": [
+   251,
+   259,
+   275
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.251, 259, 275",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

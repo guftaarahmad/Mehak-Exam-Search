@@ -1,0 +1,811 @@
+[
+ {
+  "id": "GEN-PHY11-SQ-CH07-001",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Types of solids",
+  "slo_id": "P-11-B-22",
+  "slo": "Distinguish between crystalline, glassy, amorphous and polymeric solids",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Compare crystalline, polymeric (polycrystalline) and amorphous (glassy) solids by the arrangement of their particles, and give one example of each. Which of them has a sharp melting point?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Crystalline: regular, well-defined arrangement of particles; e.g. sodium chloride, copper or diamond.",
+      "marks": 1
+     },
+     {
+      "text": "Polymeric: structure between order and disorder, made of long chains or small crystals in random directions; e.g. polythene.",
+      "marks": 1
+     },
+     {
+      "text": "Amorphous or glassy: particles arranged at random, like a frozen liquid; e.g. glass.",
+      "marks": 1
+     },
+     {
+      "text": "Only crystalline solids have a sharp melting point.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Crystalline: regular, well-defined arrangement of particles; e.g. sodium chloride, copper or diamond.",
+   "Polymeric: structure between order and disorder, made of long chains or small crystals in random directions; e.g. polythene.",
+   "Amorphous or glassy: particles arranged at random, like a frozen liquid; e.g. glass.",
+   "Only crystalline solids have a sharp melting point."
+  ],
+  "pages": [
+   113,
+   114,
+   115
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.113, 114, 115",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-002",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Types of solids",
+  "slo_id": "P-11-B-22",
+  "slo": "Distinguish between crystalline, glassy, amorphous and polymeric solids",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "When heated, solid A melts suddenly at 801 °C, but solid B softens slowly over a range of temperature. What type of solid is each? Explain the difference from their structure.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A is a crystalline solid.",
+      "marks": 1
+     },
+     {
+      "text": "B is an amorphous (glassy) solid.",
+      "marks": 1
+     },
+     {
+      "text": "In A the arrangement is regular, so all the bonds are alike and break at the same temperature.",
+      "marks": 1
+     },
+     {
+      "text": "In B the arrangement is irregular, so bonds of different strength break at different temperatures.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A is a crystalline solid.",
+   "B is an amorphous (glassy) solid.",
+   "In A the arrangement is regular, so all the bonds are alike and break at the same temperature.",
+   "In B the arrangement is irregular, so bonds of different strength break at different temperatures."
+  ],
+  "pages": [
+   113,
+   114
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.113, 114",
+  "confidence": "medium",
+  "confidence_note": "The book gives the melting behaviour; the explanation by bond strength is standard physics.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-003",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Tensile and compressive deformation",
+  "slo_id": "P-11-B-23",
+  "slo": "Describe tensile and compressive deformation of solids in one dimension",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is deformation of a solid? Distinguish between tensile and compressive deformation in one dimension, with an example of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Deformation is the change in shape, length or volume of a solid caused by an external force.",
+      "marks": 1
+     },
+     {
+      "text": "In one dimension the force acts along the length of the body.",
+      "marks": 1
+     },
+     {
+      "text": "Tensile: the forces pull outwards and the length increases, e.g. a wire holding a hanging load.",
+      "marks": 1
+     },
+     {
+      "text": "Compressive: the forces push inwards and the length decreases, e.g. a pillar holding up a roof.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Deformation is the change in shape, length or volume of a solid caused by an external force.",
+   "In one dimension the force acts along the length of the body.",
+   "Tensile: the forces pull outwards and the length increases, e.g. a wire holding a hanging load.",
+   "Compressive: the forces push inwards and the length decreases, e.g. a pillar holding up a roof."
+  ],
+  "pages": [
+   116,
+   117,
+   118
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.116, 117, 118",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-004",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Tensile and compressive deformation",
+  "slo_id": "P-11-B-23",
+  "slo": "Describe tensile and compressive deformation of solids in one dimension",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A long wooden shelf is loaded with heavy books and sags in the middle. What type of deformation is there at its top surface and at its bottom surface? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The top surface is under compression.",
+      "marks": 1
+     },
+     {
+      "text": "When the shelf bends, the top surface is shortened, so its particles are pushed closer together.",
+      "marks": 1
+     },
+     {
+      "text": "The bottom surface is under tension.",
+      "marks": 1
+     },
+     {
+      "text": "It is lengthened by the bending, so its particles are pulled apart.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The top surface is under compression.",
+   "When the shelf bends, the top surface is shortened, so its particles are pushed closer together.",
+   "The bottom surface is under tension.",
+   "It is lengthened by the bending, so its particles are pulled apart."
+  ],
+  "pages": [
+   117,
+   118
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.117, 118",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-005",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Stress, strain and Young's modulus",
+  "slo_id": "P-11-B-24",
+  "slo": "Define and use stress, strain and the Young modulus",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A metal rod 2.0 m long with a cross-sectional area of 1.0 × 10⁻⁴ m² stretches by 0.50 mm when pulled with a force of 5000 N. Calculate the stress, the strain and Young's modulus of the metal.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Stress = F/A = 5000/(1.0 × 10⁻⁴) = 5.0 × 10⁷ Pa.",
+      "marks": 1
+     },
+     {
+      "text": "Strain = ΔL/L = (0.50 × 10⁻³)/2.0 = 2.5 × 10⁻⁴ (no unit).",
+      "marks": 1
+     },
+     {
+      "text": "Y = stress/strain = (5.0 × 10⁷)/(2.5 × 10⁻⁴).",
+      "marks": 1
+     },
+     {
+      "text": "Y = 2.0 × 10¹¹ Pa.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Stress = F/A = 5000/(1.0 × 10⁻⁴) = 5.0 × 10⁷ Pa.",
+   "Strain = ΔL/L = (0.50 × 10⁻³)/2.0 = 2.5 × 10⁻⁴ (no unit).",
+   "Y = stress/strain = (5.0 × 10⁷)/(2.5 × 10⁻⁴).",
+   "Y = 2.0 × 10¹¹ Pa."
+  ],
+  "pages": [
+   117,
+   118
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.117, 118",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-006",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Young's modulus",
+  "slo_id": "P-11-B-24",
+  "slo": "Define and use stress, strain and the Young modulus",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A wire of length 3.0 m and area 2.0 × 10⁻⁶ m² is made of a metal with Y = 1.2 × 10¹¹ Pa. Find its extension under a load of 80 N. How would the extension change for a wire of twice the area?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Y = FL/(A ΔL), so ΔL = FL/(AY).",
+      "marks": 1
+     },
+     {
+      "text": "ΔL = (80 × 3.0)/(2.0 × 10⁻⁶ × 1.2 × 10¹¹).",
+      "marks": 1
+     },
+     {
+      "text": "ΔL = 1.0 × 10⁻³ m = 1.0 mm.",
+      "marks": 1
+     },
+     {
+      "text": "ΔL is inversely proportional to A, so with twice the area it becomes half, 0.50 mm.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Y = FL/(A ΔL), so ΔL = FL/(AY).",
+   "ΔL = (80 × 3.0)/(2.0 × 10⁻⁶ × 1.2 × 10¹¹).",
+   "ΔL = 1.0 × 10⁻³ m = 1.0 mm.",
+   "ΔL is inversely proportional to A, so with twice the area it becomes half, 0.50 mm."
+  ],
+  "pages": [
+   117,
+   118
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.117, 118",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-007",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Stress and strain",
+  "slo_id": "P-11-B-24",
+  "slo": "Define and use stress, strain and the Young modulus",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why has strain no unit while Young's modulus has the unit of stress? Two wires of the same metal have different lengths. Do they have the same Young's modulus? Justify.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Strain = change in length/original length, a ratio of two lengths, so the units cancel.",
+      "marks": 1
+     },
+     {
+      "text": "Young's modulus = stress/strain, so its unit is that of stress, N m⁻² (Pa).",
+      "marks": 1
+     },
+     {
+      "text": "Yes, both wires have the same Young's modulus.",
+      "marks": 1
+     },
+     {
+      "text": "It is a property of the material. A longer wire stretches more under the same stress, but the strain is the same.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Strain = change in length/original length, a ratio of two lengths, so the units cancel.",
+   "Young's modulus = stress/strain, so its unit is that of stress, N m⁻² (Pa).",
+   "Yes, both wires have the same Young's modulus.",
+   "It is a property of the material. A longer wire stretches more under the same stress, but the strain is the same."
+  ],
+  "pages": [
+   117,
+   118
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.117, 118",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-008",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Experiment for Young's modulus",
+  "slo_id": "P-11-B-25",
+  "slo": "Describe an experiment to determine the Young modulus of a metal wire",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Describe an experiment to find Young's modulus of a metal wire. Name the quantities measured and the formula used.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Hang the test wire from a support next to a reference wire that carries a scale; the test wire carries a vernier scale and a load hanger.",
+      "marks": 1
+     },
+     {
+      "text": "Measure the original length L, and the diameter of the wire to find its area of cross-section A.",
+      "marks": 1
+     },
+     {
+      "text": "Add loads in steps and read the extension ΔL on the vernier for each load F.",
+      "marks": 1
+     },
+     {
+      "text": "Calculate Y = FL/(A ΔL), using the average force and extension.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Hang the test wire from a support next to a reference wire that carries a scale; the test wire carries a vernier scale and a load hanger.",
+   "Measure the original length L, and the diameter of the wire to find its area of cross-section A.",
+   "Add loads in steps and read the extension ΔL on the vernier for each load F.",
+   "Calculate Y = FL/(A ΔL), using the average force and extension."
+  ],
+  "pages": [
+   122
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.122",
+  "confidence": "medium",
+  "confidence_note": "Finding the area from the measured diameter is added by us; the book says only that the area is measured.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-009",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Experiment for Young's modulus",
+  "slo_id": "P-11-B-25",
+  "slo": "Describe an experiment to determine the Young modulus of a metal wire",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In the experiment for Young's modulus of a wire, why is (a) a second reference wire used and (b) the load kept within the elastic limit?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(a) The extension of the test wire is measured against the scale on the reference wire.",
+      "marks": 1
+     },
+     {
+      "text": "So any sagging of the support or expansion by heat affects both wires equally and does not cause an error.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Within the limit of proportionality, stress is proportional to strain, so their ratio Y is constant.",
+      "marks": 1
+     },
+     {
+      "text": "Beyond the elastic limit the wire is deformed permanently, and the formula Y = FL/(A ΔL) does not apply.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(a) The extension of the test wire is measured against the scale on the reference wire.",
+   "So any sagging of the support or expansion by heat affects both wires equally and does not cause an error.",
+   "(b) Within the limit of proportionality, stress is proportional to strain, so their ratio Y is constant.",
+   "Beyond the elastic limit the wire is deformed permanently, and the formula Y = FL/(A ΔL) does not apply."
+  ],
+  "pages": [
+   120,
+   121,
+   122
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.120, 121, 122",
+  "confidence": "medium",
+  "confidence_note": "The book mentions the reference wire only for precise measurement; the reason in the second point is standard practice.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-010",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Stress-strain curve",
+  "slo_id": "P-11-B-26",
+  "slo": "Describe and use elastic deformation, plastic deformation and elastic limit",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Sketch the stress-strain curve of a ductile material. Mark the proportional limit, the elastic limit, the ultimate tensile strength and the fracture point, and say what each means.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Proportional limit (end of the straight line): up to this point stress is proportional to strain.",
+      "marks": 1
+     },
+     {
+      "text": "Elastic limit or yield point (just after it): up to here the body regains its original shape when the stress is removed.",
+      "marks": 1
+     },
+     {
+      "text": "Ultimate tensile strength (highest point of the curve): the greatest stress the material can withstand.",
+      "marks": 1
+     },
+     {
+      "text": "Fracture point (end of the curve): the stress at which the material breaks.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Proportional limit (end of the straight line): up to this point stress is proportional to strain.",
+   "Elastic limit or yield point (just after it): up to here the body regains its original shape when the stress is removed.",
+   "Ultimate tensile strength (highest point of the curve): the greatest stress the material can withstand.",
+   "Fracture point (end of the curve): the stress at which the material breaks."
+  ],
+  "pages": [
+   120,
+   121
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.120, 121",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-011",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Elastic and plastic deformation",
+  "slo_id": "P-11-B-26",
+  "slo": "Describe and use elastic deformation, plastic deformation and elastic limit",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A spring stretched by a small load returns to its length, but after a very heavy load it stays longer. Name the type of deformation in each case and explain with reference to the elastic limit.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "With the small load the deformation is elastic.",
+      "marks": 1
+     },
+     {
+      "text": "The stress is below the elastic limit, so the spring regains its original shape when the load is removed.",
+      "marks": 1
+     },
+     {
+      "text": "With the heavy load the deformation is plastic.",
+      "marks": 1
+     },
+     {
+      "text": "The stress has crossed the elastic limit, so some strain remains even when the stress is zero.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "With the small load the deformation is elastic.",
+   "The stress is below the elastic limit, so the spring regains its original shape when the load is removed.",
+   "With the heavy load the deformation is plastic.",
+   "The stress has crossed the elastic limit, so some strain remains even when the stress is zero."
+  ],
+  "pages": [
+   121
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.121",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-012",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Work from a force-extension graph",
+  "slo_id": "P-11-B-27",
+  "slo": "Apply the fact that the area under a force-extension graph represents work done",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Justify that the area under the force-extension graph of a wire, within the elastic limit, is equal to the work done in stretching it.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "As the load rises from 0 to F, the extension rises uniformly from 0 to x, so the graph is a straight line through the origin.",
+      "marks": 1
+     },
+     {
+      "text": "The average force is (0 + F)/2 = ½F.",
+      "marks": 1
+     },
+     {
+      "text": "Work done = average force × extension = ½Fx.",
+      "marks": 1
+     },
+     {
+      "text": "The area of the triangle under the graph is ½ × base × height = ½xF, the same as the work done.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "As the load rises from 0 to F, the extension rises uniformly from 0 to x, so the graph is a straight line through the origin.",
+   "The average force is (0 + F)/2 = ½F.",
+   "Work done = average force × extension = ½Fx.",
+   "The area of the triangle under the graph is ½ × base × height = ½xF, the same as the work done."
+  ],
+  "pages": [
+   122,
+   123
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.122, 123",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-013",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Work from a force-extension graph",
+  "slo_id": "P-11-B-27",
+  "slo": "Apply the fact that the area under a force-extension graph represents work done",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The force-extension graph of a wire is a straight line from the origin to the point (4.0 mm, 60 N). Find the work done in stretching the wire by 4.0 mm. How much of this was done in the first 2.0 mm?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Work done = area under the graph = ½ × 60 × (4.0 × 10⁻³).",
+      "marks": 1
+     },
+     {
+      "text": "W = 0.12 J.",
+      "marks": 1
+     },
+     {
+      "text": "At 2.0 mm the force is 30 N, as the graph is a straight line.",
+      "marks": 1
+     },
+     {
+      "text": "W = ½ × 30 × (2.0 × 10⁻³) = 0.030 J, one quarter of the total.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Work done = area under the graph = ½ × 60 × (4.0 × 10⁻³).",
+   "W = 0.12 J.",
+   "At 2.0 mm the force is 30 N, as the graph is a straight line.",
+   "W = ½ × 30 × (2.0 × 10⁻³) = 0.030 J, one quarter of the total."
+  ],
+  "pages": [
+   122,
+   123
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.122, 123",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-014",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Elastic potential energy",
+  "slo_id": "P-11-B-28",
+  "slo": "Determine elastic potential energy using E = ½Fx = ½kx²",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A spring extends by 5.0 cm under a force of 20 N. Calculate its spring constant and the elastic potential energy stored in it.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "k = F/x = 20/0.050.",
+      "marks": 1
+     },
+     {
+      "text": "k = 400 N m⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "E = ½Fx (or ½kx²) = ½(20)(0.050).",
+      "marks": 1
+     },
+     {
+      "text": "E = 0.50 J.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "k = F/x = 20/0.050.",
+   "k = 400 N m⁻¹.",
+   "E = ½Fx (or ½kx²) = ½(20)(0.050).",
+   "E = 0.50 J."
+  ],
+  "pages": [
+   123
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.123",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-PHY11-SQ-CH07-015",
+  "chapter": 7,
+  "chapter_title": "Physics of Solids",
+  "topic": "Elastic potential energy",
+  "slo_id": "P-11-B-28",
+  "slo": "Determine elastic potential energy using E = ½Fx = ½kx²",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The extension of a spring is increased from x to 3x within the limit of proportionality. How do the force and the stored energy change? Explain with formulas.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "By Hooke's law F = kx, so the force is proportional to the extension.",
+      "marks": 1
+     },
+     {
+      "text": "The force becomes 3 times.",
+      "marks": 1
+     },
+     {
+      "text": "The stored energy is E = ½kx², proportional to the square of the extension.",
+      "marks": 1
+     },
+     {
+      "text": "The energy becomes 3² = 9 times.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "By Hooke's law F = kx, so the force is proportional to the extension.",
+   "The force becomes 3 times.",
+   "The stored energy is E = ½kx², proportional to the square of the extension.",
+   "The energy becomes 3² = 9 times."
+  ],
+  "pages": [
+   123
+  ],
+  "source": "NBF Physics Grade 11 (2nd Ed. 2025), PDF p.123",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]
