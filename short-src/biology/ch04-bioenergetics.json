@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH04-001",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Role of water in photosynthesis",
+  "slo_id": "B-11-F-15",
+  "slo": "Explain the role of light, carbon dioxide and water in photosynthesis",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A green alga is given water containing heavy oxygen (18O) and ordinary carbon dioxide. In which product will the 18O be found? What does this prove? State two other uses of water in photosynthesis.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The 18O is found in the oxygen gas that is released.",
+      "marks": 1
+     },
+     {
+      "text": "It proves that the oxygen of photosynthesis comes from water and not from carbon dioxide.",
+      "marks": 1
+     },
+     {
+      "text": "Water supplies electrons that fill the electron holes of photosystem II (P680).",
+      "marks": 1
+     },
+     {
+      "text": "Water supplies hydrogen ions that are used to form NADPH.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The 18O is found in the oxygen gas that is released.",
+   "It proves that the oxygen of photosynthesis comes from water and not from carbon dioxide.",
+   "Water supplies electrons that fill the electron holes of photosystem II (P680).",
+   "Water supplies hydrogen ions that are used to form NADPH."
+  ],
+  "pages": [
+   103,
+   104
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.103, 104",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-002",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Role of light and carbon dioxide",
+  "slo_id": "B-11-F-15",
+  "slo": "Explain the role of light, carbon dioxide and water in photosynthesis",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A gardener raises the carbon dioxide of a greenhouse from 0.04% to 0.1% and later to 2%. Predict and explain the effect on the rate of photosynthesis in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At 0.1% the rate of photosynthesis increases.",
+      "marks": 1
+     },
+     {
+      "text": "Carbon dioxide is the raw material and carbon source of the Calvin cycle, so more of it is fixed into sugar.",
+      "marks": 1
+     },
+     {
+      "text": "At 2% the rate falls.",
+      "marks": 1
+     },
+     {
+      "text": "Above 1% carbon dioxide the stomata close, which slows photosynthesis.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At 0.1% the rate of photosynthesis increases.",
+   "Carbon dioxide is the raw material and carbon source of the Calvin cycle, so more of it is fixed into sugar.",
+   "At 2% the rate falls.",
+   "Above 1% carbon dioxide the stomata close, which slows photosynthesis."
+  ],
+  "pages": [
+   103
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.103",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-003",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Photosynthetic pigments",
+  "slo_id": "B-11-F-17",
+  "slo": "Describe the roles of photosynthetic pigments in the absorption and conversion of light energy",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why are chlorophyll b and carotenoids called accessory pigments? State one further role of carotenoids in the leaf.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "They absorb light energy but cannot themselves convert it into chemical energy.",
+      "marks": 1
+     },
+     {
+      "text": "They absorb wavelengths that chlorophyll a absorbs poorly.",
+      "marks": 1
+     },
+     {
+      "text": "They pass the absorbed energy to chlorophyll a of the reaction centre, so more of the spectrum is used.",
+      "marks": 1
+     },
+     {
+      "text": "Some carotenoids protect chlorophyll from intense light by absorbing and dispersing the extra energy.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "They absorb light energy but cannot themselves convert it into chemical energy.",
+   "They absorb wavelengths that chlorophyll a absorbs poorly.",
+   "They pass the absorbed energy to chlorophyll a of the reaction centre, so more of the spectrum is used.",
+   "Some carotenoids protect chlorophyll from intense light by absorbing and dispersing the extra energy."
+  ],
+  "pages": [
+   104,
+   106,
+   107
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.104, 106, 107",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-004",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Photosystem",
+  "slo_id": "B-11-F-17",
+  "slo": "Describe the roles of photosynthetic pigments in the absorption and conversion of light energy",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Draw a labelled diagram of a photosystem and explain how light energy is passed on in it until an electron is lost.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Diagram: a cluster of pigments in the thylakoid membrane with the antenna complex labelled (chlorophyll b and carotenoids).",
+      "marks": 1
+     },
+     {
+      "text": "Diagram: the reaction centre labelled in the middle with chlorophyll a and proteins.",
+      "marks": 1
+     },
+     {
+      "text": "Antenna pigments absorb light of different wavelengths and pass the energy from one to the next until it reaches the reaction centre.",
+      "marks": 1
+     },
+     {
+      "text": "Electrons of chlorophyll a become excited and are taken by a primary electron acceptor, so chlorophyll a is oxidized.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Diagram: a cluster of pigments in the thylakoid membrane with the antenna complex labelled (chlorophyll b and carotenoids).",
+   "Diagram: the reaction centre labelled in the middle with chlorophyll a and proteins.",
+   "Antenna pigments absorb light of different wavelengths and pass the energy from one to the next until it reaches the reaction centre.",
+   "Electrons of chlorophyll a become excited and are taken by a primary electron acceptor, so chlorophyll a is oxidized."
+  ],
+  "pages": [
+   107
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.107",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-005",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Absorption spectra",
+  "slo_id": "B-11-F-18",
+  "slo": "Differentiate between the absorption spectra of chlorophyll „a‟ and „b‟",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Pigments X and Y were extracted from a leaf. X is bluish green and Y is yellowish green. Name both pigments. How do their absorption spectra resemble and differ from each other?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "X is chlorophyll a and Y is chlorophyll b.",
+      "marks": 1
+     },
+     {
+      "text": "Both absorb mostly in the violet-blue and orange-red regions and reflect green light.",
+      "marks": 1
+     },
+     {
+      "text": "They differ in the exact wavelengths of their peaks: chlorophyll a has its peaks nearer the two ends (violet and red), and chlorophyll b has them between these.",
+      "marks": 1
+     },
+     {
+      "text": "The difference is due to their molecular structure: chlorophyll a has a -CH3 group where chlorophyll b has a -CHO group.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "X is chlorophyll a and Y is chlorophyll b.",
+   "Both absorb mostly in the violet-blue and orange-red regions and reflect green light.",
+   "They differ in the exact wavelengths of their peaks: chlorophyll a has its peaks nearer the two ends (violet and red), and chlorophyll b has them between these.",
+   "The difference is due to their molecular structure: chlorophyll a has a -CH3 group where chlorophyll b has a -CHO group."
+  ],
+  "pages": [
+   106
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.106",
+  "confidence": "medium",
+  "confidence_note": "The book gives only a combined range (400 to 470 nm and 630 to 660 nm); the order of the peaks is read from its graph (Fig. 4.4).",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-006",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Photophosphorylation",
+  "slo_id": "B-11-F-20",
+  "slo": "Describe the events of non-cyclic photophosphorylation and cyclic photophosphorylation.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A herbicide stops the flow of electrons from photosystem II to photosystem I. State its effect on the release of oxygen and on the formation of NADPH. Can the chloroplast still make some ATP? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Release of oxygen stops, because photosystem II cannot accept more electrons from the splitting of water.",
+      "marks": 1
+     },
+     {
+      "text": "Formation of NADPH stops, because no electrons arrive from photosystem II to replace those that photosystem I gives to NADP+.",
+      "marks": 1
+     },
+     {
+      "text": "Yes, some ATP can still be made by cyclic photophosphorylation.",
+      "marks": 1
+     },
+     {
+      "text": "Electrons excited from photosystem I (P700) pass through ferredoxin and the cytochrome complex and return to photosystem I, giving ATP by chemiosmosis.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Release of oxygen stops, because photosystem II cannot accept more electrons from the splitting of water.",
+   "Formation of NADPH stops, because no electrons arrive from photosystem II to replace those that photosystem I gives to NADP+.",
+   "Yes, some ATP can still be made by cyclic photophosphorylation.",
+   "Electrons excited from photosystem I (P700) pass through ferredoxin and the cytochrome complex and return to photosystem I, giving ATP by chemiosmosis."
+  ],
+  "pages": [
+   109,
+   111
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.109, 111",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-007",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Photophosphorylation",
+  "slo_id": "B-11-F-20",
+  "slo": "Describe the events of non-cyclic photophosphorylation and cyclic photophosphorylation.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Construct a table to compare non-cyclic and cyclic photophosphorylation on the basis of photosystems used, path of electrons, photolysis of water and products.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Photosystems: non-cyclic uses both photosystem I and II; cyclic uses only photosystem I.",
+      "marks": 1
+     },
+     {
+      "text": "Path of electrons: in non-cyclic the electrons do not return and are taken by NADP+; in cyclic they return to photosystem I.",
+      "marks": 1
+     },
+     {
+      "text": "Photolysis of water: it occurs in non-cyclic and oxygen is released; it does not occur in cyclic.",
+      "marks": 1
+     },
+     {
+      "text": "Products: non-cyclic gives ATP, NADPH and oxygen; cyclic gives only ATP.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Photosystems: non-cyclic uses both photosystem I and II; cyclic uses only photosystem I.",
+   "Path of electrons: in non-cyclic the electrons do not return and are taken by NADP+; in cyclic they return to photosystem I.",
+   "Photolysis of water: it occurs in non-cyclic and oxygen is released; it does not occur in cyclic.",
+   "Products: non-cyclic gives ATP, NADPH and oxygen; cyclic gives only ATP."
+  ],
+  "pages": [
+   108,
+   109,
+   111
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.108, 109, 111",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-008",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Shift to cyclic flow",
+  "slo_id": "B-11-F-20",
+  "slo": "Describe the events of non-cyclic photophosphorylation and cyclic photophosphorylation.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Under which condition does a chloroplast shift from non-cyclic to cyclic electron flow? Why does this shift help the Calvin cycle?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The shift occurs when NADPH rises (accumulates) and ATP falls short.",
+      "marks": 1
+     },
+     {
+      "text": "Cyclic flow makes ATP but no NADPH, so it goes on until the ATP supply catches up with the demand.",
+      "marks": 1
+     },
+     {
+      "text": "The Calvin cycle needs more ATP than NADPH: nine ATP and six NADPH for one G3P.",
+      "marks": 1
+     },
+     {
+      "text": "The extra ATP from cyclic flow meets this difference, so carbon fixation can continue.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The shift occurs when NADPH rises (accumulates) and ATP falls short.",
+   "Cyclic flow makes ATP but no NADPH, so it goes on until the ATP supply catches up with the demand.",
+   "The Calvin cycle needs more ATP than NADPH: nine ATP and six NADPH for one G3P.",
+   "The extra ATP from cyclic flow meets this difference, so carbon fixation can continue."
+  ],
+  "pages": [
+   111
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.111",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-009",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Calvin cycle",
+  "slo_id": "B-11-F-21",
+  "slo": "Explain the Calvin cycle (the regeneration of RuBP should be understood in outline only.)",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Work out how many molecules of carbon dioxide, ATP and NADPH are used to make one molecule of glucose in the Calvin cycle. Show your reasoning.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "One turn-set of the cycle uses 3 CO2, 9 ATP and 6 NADPH to release one G3P.",
+      "marks": 1
+     },
+     {
+      "text": "One glucose needs two molecules of G3P.",
+      "marks": 1
+     },
+     {
+      "text": "So 6 molecules of CO2 are used.",
+      "marks": 1
+     },
+     {
+      "text": "18 molecules of ATP and 12 molecules of NADPH are used.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "One turn-set of the cycle uses 3 CO2, 9 ATP and 6 NADPH to release one G3P.",
+   "One glucose needs two molecules of G3P.",
+   "So 6 molecules of CO2 are used.",
+   "18 molecules of ATP and 12 molecules of NADPH are used."
+  ],
+  "pages": [
+   112,
+   113
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.112, 113",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-010",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Calvin cycle",
+  "slo_id": "B-11-F-21",
+  "slo": "Explain the Calvin cycle (the regeneration of RuBP should be understood in outline only.)",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "1+3",
+  "question": "Why is the Calvin cycle also called the C3 pathway? Outline its three phases.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The first stable compound formed is 3-phosphoglycerate, which has three carbon atoms.",
+      "marks": 1
+     },
+     {
+      "text": "Carbon fixation: CO2 combines with RuBP by the enzyme RuBisCO, and the unstable six-carbon product breaks into two 3-PGA.",
+      "marks": 1
+     },
+     {
+      "text": "Reduction: ATP and NADPH change 3-PGA into G3P, and one of every six G3P leaves the cycle.",
+      "marks": 1
+     },
+     {
+      "text": "Regeneration: the other five G3P are changed into RuBP with the use of ATP.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The first stable compound formed is 3-phosphoglycerate, which has three carbon atoms.",
+   "Carbon fixation: CO2 combines with RuBP by the enzyme RuBisCO, and the unstable six-carbon product breaks into two 3-PGA.",
+   "Reduction: ATP and NADPH change 3-PGA into G3P, and one of every six G3P leaves the cycle.",
+   "Regeneration: the other five G3P are changed into RuBP with the use of ATP."
+  ],
+  "pages": [
+   112,
+   113
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.112, 113",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-011",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Anaerobic respiration",
+  "slo_id": "B-11-F-22",
+  "slo": "Explain the process of anaerobic respiration in terms of glycolysis and conversion of pyruvate into lactic acid or",
+  "level": "Application",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Dough rises when yeast is added to it, but leg muscles ache after a hard sprint. Compare the anaerobic respiration of yeast and muscle cells with respect to end products, release of carbon dioxide, hydrogen acceptor and ATP gained.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "End products: yeast forms ethanol; muscle cells form lactic acid, whose accumulation causes fatigue and ache.",
+      "marks": 1
+     },
+     {
+      "text": "Carbon dioxide: yeast releases it (by decarboxylation of pyruvate), which raises the dough; muscle cells do not.",
+      "marks": 1
+     },
+     {
+      "text": "Hydrogen acceptor: in yeast NADH reduces acetaldehyde; in muscle NADH reduces pyruvate itself.",
+      "marks": 1
+     },
+     {
+      "text": "ATP: both gain only 2 ATP per glucose, made in glycolysis.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "End products: yeast forms ethanol; muscle cells form lactic acid, whose accumulation causes fatigue and ache.",
+   "Carbon dioxide: yeast releases it (by decarboxylation of pyruvate), which raises the dough; muscle cells do not.",
+   "Hydrogen acceptor: in yeast NADH reduces acetaldehyde; in muscle NADH reduces pyruvate itself.",
+   "ATP: both gain only 2 ATP per glucose, made in glycolysis."
+  ],
+  "pages": [
+   114,
+   115
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.114, 115",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-012",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Fermentation and NAD+",
+  "slo_id": "B-11-F-22",
+  "slo": "Explain the process of anaerobic respiration in terms of glycolysis and conversion of pyruvate into lactic acid or",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Fermentation itself produces no ATP after glycolysis. Why must a cell without oxygen still carry it out? State what would happen to glycolysis if pyruvate were not reduced.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Glycolysis needs NAD+ to accept hydrogen from G3P, and the cell has only a small supply of it.",
+      "marks": 1
+     },
+     {
+      "text": "Fermentation oxidizes NADH back to NAD+ by passing its hydrogen to pyruvate or acetaldehyde.",
+      "marks": 1
+     },
+     {
+      "text": "Without this step all NAD+ would stay as NADH and glycolysis would stop.",
+      "marks": 1
+     },
+     {
+      "text": "The cell would then lose even the 2 ATP per glucose that glycolysis provides.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Glycolysis needs NAD+ to accept hydrogen from G3P, and the cell has only a small supply of it.",
+   "Fermentation oxidizes NADH back to NAD+ by passing its hydrogen to pyruvate or acetaldehyde.",
+   "Without this step all NAD+ would stay as NADH and glycolysis would stop.",
+   "The cell would then lose even the 2 ATP per glucose that glycolysis provides."
+  ],
+  "pages": [
+   114,
+   115
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.114, 115",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-013",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Link reaction",
+  "slo_id": "B-11-F-23",
+  "slo": "Illustrate the links reaction as conversion of pyruvate to acetyl CoA.",
+  "level": "Application",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Illustrate with a flow chart the changes in one molecule of pyruvate from its entry into the mitochondrion to the formation of acetyl CoA.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Pyruvate enters the mitochondrion by active transport with the help of a transport protein (pyruvate translocase).",
+      "marks": 1
+     },
+     {
+      "text": "Decarboxylation: one CO2 is removed and a two-carbon compound (acetaldehyde) is left.",
+      "marks": 1
+     },
+     {
+      "text": "Oxidation: NAD+ removes hydrogen, forming NADH and an acetyl group.",
+      "marks": 1
+     },
+     {
+      "text": "The acetyl group joins coenzyme A to form acetyl CoA; the pyruvate dehydrogenase complex catalyses these steps.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Pyruvate enters the mitochondrion by active transport with the help of a transport protein (pyruvate translocase).",
+   "Decarboxylation: one CO2 is removed and a two-carbon compound (acetaldehyde) is left.",
+   "Oxidation: NAD+ removes hydrogen, forming NADH and an acetyl group.",
+   "The acetyl group joins coenzyme A to form acetyl CoA; the pyruvate dehydrogenase complex catalyses these steps."
+  ],
+  "pages": [
+   117
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.117",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-014",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Krebs cycle",
+  "slo_id": "B-11-F-24",
+  "slo": "Outline the steps of Krebs cycle.",
+  "level": "Understanding",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "For one turn of the Krebs cycle, state the number of CO2, NADH, FADH2 and ATP formed. Why must the cycle turn twice for each glucose molecule?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Two CO2 and three NADH are formed in one turn.",
+      "marks": 1
+     },
+     {
+      "text": "One FADH2 and one ATP (through GTP) are formed in one turn.",
+      "marks": 1
+     },
+     {
+      "text": "Glycolysis splits one glucose into two molecules of pyruvate.",
+      "marks": 1
+     },
+     {
+      "text": "Each pyruvate gives one acetyl CoA, and each acetyl CoA needs one turn of the cycle.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Two CO2 and three NADH are formed in one turn.",
+   "One FADH2 and one ATP (through GTP) are formed in one turn.",
+   "Glycolysis splits one glucose into two molecules of pyruvate.",
+   "Each pyruvate gives one acetyl CoA, and each acetyl CoA needs one turn of the cycle."
+  ],
+  "pages": [
+   115,
+   117,
+   118,
+   119
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.115, 117, 118, 119",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-015",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Krebs cycle",
+  "slo_id": "B-11-F-24",
+  "slo": "Outline the steps of Krebs cycle.",
+  "level": "Understanding",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "The steps below are from the Krebs cycle. Name the compound formed in each step.",
+  "table": [
+   [
+    "Step"
+   ],
+   [
+    "1. Acetyl CoA joins oxaloacetate"
+   ],
+   [
+    "2. Isocitrate loses hydrogen and CO2"
+   ],
+   [
+    "3. Succinate loses hydrogen to FAD"
+   ],
+   [
+    "4. Malate loses hydrogen to NAD+"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Step 1 forms citrate (citric acid), a six-carbon compound.",
+      "marks": 1
+     },
+     {
+      "text": "Step 2 forms alpha-ketoglutarate, a five-carbon compound.",
+      "marks": 1
+     },
+     {
+      "text": "Step 3 forms fumarate.",
+      "marks": 1
+     },
+     {
+      "text": "Step 4 forms oxaloacetate, which is ready to accept another acetyl CoA.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Step 1 forms citrate (citric acid), a six-carbon compound.",
+   "Step 2 forms alpha-ketoglutarate, a five-carbon compound.",
+   "Step 3 forms fumarate.",
+   "Step 4 forms oxaloacetate, which is ready to accept another acetyl CoA."
+  ],
+  "pages": [
+   118,
+   119
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.118, 119",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-016",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Electron transport chain",
+  "slo_id": "B-11-F-25",
+  "slo": "Trace the passage of electrons through the electron transport chain.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Trace in a flow chart the path of a pair of electrons from NADH to oxygen in the inner mitochondrial membrane.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "NADH passes its electrons to the NADH dehydrogenase complex (complex I).",
+      "marks": 1
+     },
+     {
+      "text": "Complex I passes them to coenzyme Q (ubiquinone), a mobile carrier.",
+      "marks": 1
+     },
+     {
+      "text": "Coenzyme Q passes them to the cytochrome reductase complex (III), and from there to cytochrome c.",
+      "marks": 1
+     },
+     {
+      "text": "Cytochrome c passes them to the cytochrome oxidase complex (IV), and finally oxygen accepts them and forms water with hydrogen ions.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "NADH passes its electrons to the NADH dehydrogenase complex (complex I).",
+   "Complex I passes them to coenzyme Q (ubiquinone), a mobile carrier.",
+   "Coenzyme Q passes them to the cytochrome reductase complex (III), and from there to cytochrome c.",
+   "Cytochrome c passes them to the cytochrome oxidase complex (IV), and finally oxygen accepts them and forms water with hydrogen ions."
+  ],
+  "pages": [
+   119,
+   120
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.119, 120",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-017",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "NADH and FADH2",
+  "slo_id": "B-11-F-25",
+  "slo": "Trace the passage of electrons through the electron transport chain.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "One NADH gives 3 ATP in the electron transport chain but one FADH2 gives only 2 ATP. Explain. What would happen to the chain if oxygen were absent?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "NADH gives its electrons to complex I, so protons are pumped at three sites.",
+      "marks": 1
+     },
+     {
+      "text": "FADH2 gives its electrons to coenzyme Q through complex II, which misses the first pumping site, so fewer protons are pumped.",
+      "marks": 1
+     },
+     {
+      "text": "Oxygen is the final acceptor of electrons, so without it the carriers stay reduced and the flow of electrons stops.",
+      "marks": 1
+     },
+     {
+      "text": "No proton gradient forms, and ATP synthesis by oxidative phosphorylation stops.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "NADH gives its electrons to complex I, so protons are pumped at three sites.",
+   "FADH2 gives its electrons to coenzyme Q through complex II, which misses the first pumping site, so fewer protons are pumped.",
+   "Oxygen is the final acceptor of electrons, so without it the carriers stay reduced and the flow of electrons stops.",
+   "No proton gradient forms, and ATP synthesis by oxidative phosphorylation stops."
+  ],
+  "pages": [
+   120,
+   122
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.120, 122",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-018",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Chemiosmosis",
+  "slo_id": "B-11-F-26",
+  "slo": "Describe chemiosmosis and Relate it with electron transport chain.",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A chemical makes the inner mitochondrial membrane leaky to protons. Electron transport goes on, but ATP is not formed. Explain why. How do the two parts of ATP synthase normally work?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Electron transport pumps protons into the intermembrane space, but they leak back through the membrane.",
+      "marks": 1
+     },
+     {
+      "text": "No proton gradient builds up, and this gradient is the energy source for making ATP.",
+      "marks": 1
+     },
+     {
+      "text": "The F0 part is embedded in the membrane and lets protons pass from the intermembrane space to the matrix.",
+      "marks": 1
+     },
+     {
+      "text": "The F1 part projects into the matrix and uses the energy of this flow to join ADP and Pi into ATP.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Electron transport pumps protons into the intermembrane space, but they leak back through the membrane.",
+   "No proton gradient builds up, and this gradient is the energy source for making ATP.",
+   "The F0 part is embedded in the membrane and lets protons pass from the intermembrane space to the matrix.",
+   "The F1 part projects into the matrix and uses the energy of this flow to join ADP and Pi into ATP."
+  ],
+  "pages": [
+   120,
+   121,
+   122
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.120, 121, 122",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH04-019",
+  "chapter": 4,
+  "chapter_title": "Bioenergetics",
+  "topic": "Substrate level phosphorylation",
+  "slo_id": "B-11-F-27",
+  "slo": "Explain the substrate level phosphorylation during which exergonic reactions are coupled with the synthesis of ATP.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is substrate level phosphorylation? Name the stages of aerobic respiration in which it occurs. How many of the 36 ATP from one glucose are made by it, and how are the rest made?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the direct transfer of a phosphate group by an enzyme from an organic substrate to ADP to form ATP.",
+      "marks": 1
+     },
+     {
+      "text": "It occurs in glycolysis (two steps) and in the Krebs cycle (succinyl CoA to succinate).",
+      "marks": 1
+     },
+     {
+      "text": "Four net ATP are made by it, two in glycolysis and two in the Krebs cycle.",
+      "marks": 1
+     },
+     {
+      "text": "The other 32 are made by chemiosmosis through the electron transport chain.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the direct transfer of a phosphate group by an enzyme from an organic substrate to ADP to form ATP.",
+   "It occurs in glycolysis (two steps) and in the Krebs cycle (succinyl CoA to succinate).",
+   "Four net ATP are made by it, two in glycolysis and two in the Krebs cycle.",
+   "The other 32 are made by chemiosmosis through the electron transport chain."
+  ],
+  "pages": [
+   122,
+   123,
+   124
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.122, 123, 124",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

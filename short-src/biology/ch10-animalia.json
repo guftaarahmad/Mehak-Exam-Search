@@ -1,0 +1,696 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH10-001",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Invertebrates and vertebrates",
+  "slo_id": "B-11-B-19",
+  "slo": "Identify that animals are divided into two major groups as invertebrate and vertebrate",
+  "level": "Knowledge",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Sort the following animals into two major groups and state the basis of your grouping: starfish, frog, earthworm, shark, butterfly, pigeon. Which of the two groups has more species?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Invertebrates are starfish, earthworm and butterfly.",
+      "marks": 1
+     },
+     {
+      "text": "Vertebrates are frog, shark and pigeon.",
+      "marks": 1
+     },
+     {
+      "text": "The basis is the presence or absence of a backbone (vertebral column).",
+      "marks": 1
+     },
+     {
+      "text": "Invertebrates have more species, about 95% of the known animals.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Invertebrates are starfish, earthworm and butterfly.",
+   "Vertebrates are frog, shark and pigeon.",
+   "The basis is the presence or absence of a backbone (vertebral column).",
+   "Invertebrates have more species, about 95% of the known animals."
+  ],
+  "pages": [
+   274,
+   284,
+   285
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.274, 284, 285",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-002",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Sponges",
+  "slo_id": "B-11-B-20",
+  "slo": "Describe the general characteristics, importance and example of sponges cnidarians, Platyhelminthes, Aschelminthes (nematodes), molluscs, annelid, arthropods and echinoderms",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A sponge has no mouth, no gut and no nerves, yet it feeds and grows. Explain how it gets its food, naming the openings and cells involved. State one use of sponges to man that depends on their structure.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Water carrying food enters the body through many pores called ostia.",
+      "marks": 1
+     },
+     {
+      "text": "Flagellated collar cells (choanocytes) of the inner layer keep the current moving and take food from it.",
+      "marks": 1
+     },
+     {
+      "text": "Water passes through the spongocoel and leaves by a large opening, the osculum.",
+      "marks": 1
+     },
+     {
+      "text": "Use: the skeleton absorbs much water, so sponges are used in bathing or for soaking up blood in surgery.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Water carrying food enters the body through many pores called ostia.",
+   "Flagellated collar cells (choanocytes) of the inner layer keep the current moving and take food from it.",
+   "Water passes through the spongocoel and leaves by a large opening, the osculum.",
+   "Use: the skeleton absorbs much water, so sponges are used in bathing or for soaking up blood in surgery."
+  ],
+  "pages": [
+   275,
+   276
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.275, 276",
+  "confidence": "medium",
+  "confidence_note": "The book says that sponges depend on food in water currents; the feeding role of collar cells is standard knowledge.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-003",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Cnidarians",
+  "slo_id": "B-11-B-20",
+  "slo": "Describe the general characteristics, importance and example of sponges cnidarians, Platyhelminthes, Aschelminthes (nematodes), molluscs, annelid, arthropods and echinoderms",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Hydra is fixed and hunts small animals, although it has no brain. Name the structures that help it to catch prey and to coordinate. How do polyps and medusae share the work in a colony such as Obelia?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Nematocysts (stinging organelles) on its tentacles catch and paralyse the prey.",
+      "marks": 1
+     },
+     {
+      "text": "A nerve net spread in the body coordinates its responses.",
+      "marks": 1
+     },
+     {
+      "text": "Polyps are the feeding zooids of the colony.",
+      "marks": 1
+     },
+     {
+      "text": "Medusae are the reproductive zooids; this division of labour among zooids is called polymorphism.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Nematocysts (stinging organelles) on its tentacles catch and paralyse the prey.",
+   "A nerve net spread in the body coordinates its responses.",
+   "Polyps are the feeding zooids of the colony.",
+   "Medusae are the reproductive zooids; this division of labour among zooids is called polymorphism."
+  ],
+  "pages": [
+   277,
+   278
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.277, 278",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-004",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Lower invertebrates",
+  "slo_id": "B-11-B-20",
+  "slo": "Describe the general characteristics, importance and example of sponges cnidarians, Platyhelminthes, Aschelminthes (nematodes), molluscs, annelid, arthropods and echinoderms",
+  "level": "Application",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Three animals have the characters given below. Identify the phylum of each and name one example of each. Which one has a true mesoderm but no body cavity?",
+  "table": [
+   [
+    "Animal",
+    "Characters"
+   ],
+   [
+    "P",
+    "Radial symmetry, two germ layers, stinging cells"
+   ],
+   [
+    "Q",
+    "Flat body, bilateral symmetry, no coelom"
+   ],
+   [
+    "R",
+    "Cylindrical body tapering at both ends, pseudocoelom"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "P is a cnidarian, e.g. Hydra or jelly fish.",
+      "marks": 1
+     },
+     {
+      "text": "Q is a platyhelminth (flatworm), e.g. Planaria, liver fluke or tapeworm.",
+      "marks": 1
+     },
+     {
+      "text": "R is an aschelminth (nematode), e.g. Ascaris or pinworm.",
+      "marks": 1
+     },
+     {
+      "text": "Q has mesoderm but no body cavity, so it is acoelomate.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "P is a cnidarian, e.g. Hydra or jelly fish.",
+   "Q is a platyhelminth (flatworm), e.g. Planaria, liver fluke or tapeworm.",
+   "R is an aschelminth (nematode), e.g. Ascaris or pinworm.",
+   "Q has mesoderm but no body cavity, so it is acoelomate."
+  ],
+  "pages": [
+   272,
+   273,
+   277,
+   278,
+   279
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.272, 273, 277, 278, 279",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-005",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Three groups of worms",
+  "slo_id": "B-11-B-20",
+  "slo": "Describe the general characteristics, importance and example of sponges cnidarians, Platyhelminthes, Aschelminthes (nematodes), molluscs, annelid, arthropods and echinoderms",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Construct a table to compare a tapeworm, an Ascaris and an earthworm with respect to body shape, body cavity, sexes and importance to man.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Shape: tapeworm is flat; Ascaris is cylindrical and unsegmented; earthworm is cylindrical with true segments.",
+      "marks": 1
+     },
+     {
+      "text": "Body cavity: tapeworm has none; Ascaris has a pseudocoelom; earthworm has a true coelom.",
+      "marks": 1
+     },
+     {
+      "text": "Sexes: tapeworm and earthworm are hermaphrodite; Ascaris has separate sexes.",
+      "marks": 1
+     },
+     {
+      "text": "Importance: tapeworm and Ascaris are intestinal parasites of man; earthworm improves the soil.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Shape: tapeworm is flat; Ascaris is cylindrical and unsegmented; earthworm is cylindrical with true segments.",
+   "Body cavity: tapeworm has none; Ascaris has a pseudocoelom; earthworm has a true coelom.",
+   "Sexes: tapeworm and earthworm are hermaphrodite; Ascaris has separate sexes.",
+   "Importance: tapeworm and Ascaris are intestinal parasites of man; earthworm improves the soil."
+  ],
+  "pages": [
+   278,
+   279,
+   280
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.278, 279, 280",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-006",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Molluscs",
+  "slo_id": "B-11-B-20",
+  "slo": "Describe the general characteristics, importance and example of sponges cnidarians, Platyhelminthes, Aschelminthes (nematodes), molluscs, annelid, arthropods and echinoderms",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What do a snail, a cuttlefish and an octopus have in common that places them in phylum Mollusca? How do their shells differ? State one benefit and one harm of molluscs.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "All have a soft, unsegmented body with a head, muscular foot and visceral mass covered by a mantle.",
+      "marks": 1
+     },
+     {
+      "text": "The shell is external in snail, internal in cuttlefish and absent in octopus.",
+      "marks": 1
+     },
+     {
+      "text": "Benefit: some oysters give pearls, and clams and mussels are eaten.",
+      "marks": 1
+     },
+     {
+      "text": "Harm: slugs damage gardens, or shipworm (Teredo) damages the wooden parts of ships.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "All have a soft, unsegmented body with a head, muscular foot and visceral mass covered by a mantle.",
+   "The shell is external in snail, internal in cuttlefish and absent in octopus.",
+   "Benefit: some oysters give pearls, and clams and mussels are eaten.",
+   "Harm: slugs damage gardens, or shipworm (Teredo) damages the wooden parts of ships."
+  ],
+  "pages": [
+   279,
+   280
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.279, 280",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-007",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Annelids",
+  "slo_id": "B-11-B-20",
+  "slo": "Describe the general characteristics, importance and example of sponges cnidarians, Platyhelminthes, Aschelminthes (nematodes), molluscs, annelid, arthropods and echinoderms",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An earthworm has no bones and no legs, but it can move through soil. Explain how it moves. Why is a leech placed in the same phylum although it lives differently?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Its circular and longitudinal muscles act on the coelomic fluid, which works as a hydrostatic skeleton.",
+      "marks": 1
+     },
+     {
+      "text": "Chitinous setae (chaetae) grip the soil and help it to move forward.",
+      "marks": 1
+     },
+     {
+      "text": "A leech has the same basic characters: a segmented body, true coelom, closed circulation and a ventral nerve cord.",
+      "marks": 1
+     },
+     {
+      "text": "It differs only in its mode of life, as an ectoparasite that sucks blood.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Its circular and longitudinal muscles act on the coelomic fluid, which works as a hydrostatic skeleton.",
+   "Chitinous setae (chaetae) grip the soil and help it to move forward.",
+   "A leech has the same basic characters: a segmented body, true coelom, closed circulation and a ventral nerve cord.",
+   "It differs only in its mode of life, as an ectoparasite that sucks blood."
+  ],
+  "pages": [
+   280,
+   281
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.280, 281",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-008",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Arthropods",
+  "slo_id": "B-11-B-20",
+  "slo": "Describe the general characteristics, importance and example of sponges cnidarians, Platyhelminthes, Aschelminthes (nematodes), molluscs, annelid, arthropods and echinoderms",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Insects are the most successful animals on land. Support this statement with two characters. Give one example each of an insect that is useful and an insect that is harmful to man, with the reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "The body is covered by a chitinous exoskeleton that protects it and prevents loss of water.",
+      "marks": 1
+     },
+     {
+      "text": "Jointed appendages allow quick movement, and many insects can fly.",
+      "marks": 1
+     },
+     {
+      "text": "Larvae and pupae do not compete with adults for food or habitat, because of metamorphosis.",
+      "marks": 1
+     },
+     {
+      "text": "Mimicry and protective colouration save them from enemies.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Useful: honeybee gives honey and wax and pollinates flowers (or silkworm gives silk).",
+      "marks": 1
+     },
+     {
+      "text": "Harmful: mosquito spreads malaria and dengue fever (or insects that destroy crops).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The body is covered by a chitinous exoskeleton that protects it and prevents loss of water.",
+   "Jointed appendages allow quick movement, and many insects can fly.",
+   "Useful: honeybee gives honey and wax and pollinates flowers (or silkworm gives silk).",
+   "Harmful: mosquito spreads malaria and dengue fever (or insects that destroy crops)."
+  ],
+  "pages": [
+   281,
+   282
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.281, 282",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-009",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Echinoderms",
+  "slo_id": "B-11-B-20",
+  "slo": "Describe the general characteristics, importance and example of sponges cnidarians, Platyhelminthes, Aschelminthes (nematodes), molluscs, annelid, arthropods and echinoderms",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A starfish can live only in the sea. Name the system by which it moves and explain how it works. Give two reasons why echinoderms are placed near the chordates.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "It moves by the water vascular system.",
+      "marks": 1
+     },
+     {
+      "text": "Water-filled canals of this system work the tube feet, which attach to surfaces and pull the body along.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Both have an endoskeleton of mesodermal origin.",
+      "marks": 1
+     },
+     {
+      "text": "Both show a similar early development; they are deuterostomes, in which the blastopore forms the anus.",
+      "marks": 1
+     },
+     {
+      "text": "Both are triploblastic animals with a true coelom.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It moves by the water vascular system.",
+   "Water-filled canals of this system work the tube feet, which attach to surfaces and pull the body along.",
+   "Both have an endoskeleton of mesodermal origin.",
+   "Both show a similar early development; they are deuterostomes, in which the blastopore forms the anus."
+  ],
+  "pages": [
+   282
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.282",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-010",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Higher invertebrates",
+  "slo_id": "B-11-B-20",
+  "slo": "Describe the general characteristics, importance and example of sponges cnidarians, Platyhelminthes, Aschelminthes (nematodes), molluscs, annelid, arthropods and echinoderms",
+  "level": "Application",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the phylum of the animal in which each of the following structures is found and state the work of the structure: radula; setae; jointed exoskeleton; tube feet.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Radula is found in Mollusca; it is a tongue-like structure used in feeding.",
+      "marks": 1
+     },
+     {
+      "text": "Setae are found in Annelida; they help in locomotion.",
+      "marks": 1
+     },
+     {
+      "text": "Jointed exoskeleton is found in Arthropoda; it protects the body and gives attachment to muscles.",
+      "marks": 1
+     },
+     {
+      "text": "Tube feet are found in Echinodermata; they are used in locomotion and attachment.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Radula is found in Mollusca; it is a tongue-like structure used in feeding.",
+   "Setae are found in Annelida; they help in locomotion.",
+   "Jointed exoskeleton is found in Arthropoda; it protects the body and gives attachment to muscles.",
+   "Tube feet are found in Echinodermata; they are used in locomotion and attachment."
+  ],
+  "pages": [
+   279,
+   280,
+   281,
+   282
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.279, 280, 281, 282",
+  "confidence": "medium",
+  "confidence_note": "The book names the radula as a tongue-like structure but does not describe its use in feeding.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-011",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Characters of chordates",
+  "slo_id": "B-11-B-21",
+  "slo": "Describe the general characteristics of chordates and vertebrates.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Describe the four basic characters that every chordate shows at some stage of its life. State what happens to any one of them in an adult human.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Notochord: a solid unjointed rod between the gut and the nerve cord that supports the body; in man it is replaced by the vertebral column.",
+      "marks": 1
+     },
+     {
+      "text": "Dorsal hollow nerve cord: a single, tubular, fluid-filled cord above the notochord.",
+      "marks": 1
+     },
+     {
+      "text": "Gill slits: paired openings on the sides of the pharynx.",
+      "marks": 1
+     },
+     {
+      "text": "Post-anal tail: a tail beyond the anus; in man it is reduced to the tail bone.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Notochord: a solid unjointed rod between the gut and the nerve cord that supports the body; in man it is replaced by the vertebral column.",
+   "Dorsal hollow nerve cord: a single, tubular, fluid-filled cord above the notochord.",
+   "Gill slits: paired openings on the sides of the pharynx.",
+   "Post-anal tail: a tail beyond the anus; in man it is reduced to the tail bone."
+  ],
+  "pages": [
+   284,
+   285
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.284, 285",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH10-012",
+  "chapter": 10,
+  "chapter_title": "Animalia",
+  "topic": "Chordates and vertebrates",
+  "slo_id": "B-11-B-21",
+  "slo": "Describe the general characteristics of chordates and vertebrates.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "\"All vertebrates are chordates, but all chordates are not vertebrates.\" Justify this statement with an example. Give two characters found in vertebrates only.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Vertebrates have all the four chordate characters at some stage, so they belong to phylum Chordata.",
+      "marks": 1
+     },
+     {
+      "text": "Some chordates, such as Amphioxus or Ascidia, have a notochord but never form a backbone, so they are not vertebrates.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Vertebrates have a vertebral column that replaces the notochord.",
+      "marks": 1
+     },
+     {
+      "text": "Their brain is enclosed in a cranium (brain case).",
+      "marks": 1
+     },
+     {
+      "text": "They show a high degree of cephalization and a closed circulation with paired appendages.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Vertebrates have all the four chordate characters at some stage, so they belong to phylum Chordata.",
+   "Some chordates, such as Amphioxus or Ascidia, have a notochord but never form a backbone, so they are not vertebrates.",
+   "Vertebrates have a vertebral column that replaces the notochord.",
+   "Their brain is enclosed in a cranium (brain case)."
+  ],
+  "pages": [
+   284,
+   285,
+   287
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.284, 285, 287",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

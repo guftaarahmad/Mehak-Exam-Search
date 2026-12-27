@@ -1,0 +1,580 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH08-001",
+  "chapter": 8,
+  "chapter_title": "Kingdom Plantae",
+  "topic": "Non-vascular plants",
+  "slo_id": "B-11-B-08",
+  "slo": "Describe non vascular plants (Bryophytes,)",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Mosses rarely grow taller than a few centimetres and are common in damp places. Explain both facts from the general characters of bryophytes.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Bryophytes have no specialized vascular tissue (xylem and phloem), so water and food cannot be carried far.",
+      "marks": 1
+     },
+     {
+      "text": "They have no true roots, stems and leaves, only root-like, stem-like and leaf-like parts, so the body stays small.",
+      "marks": 1
+     },
+     {
+      "text": "They need moist places because water is not carried up quickly from the ground.",
+      "marks": 1
+     },
+     {
+      "text": "Their male gametes swim to the egg, so water is essential for reproduction.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Bryophytes have no specialized vascular tissue (xylem and phloem), so water and food cannot be carried far.",
+   "They have no true roots, stems and leaves, only root-like, stem-like and leaf-like parts, so the body stays small.",
+   "They need moist places because water is not carried up quickly from the ground.",
+   "Their male gametes swim to the egg, so water is essential for reproduction."
+  ],
+  "pages": [
+   207
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.207",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH08-002",
+  "chapter": 8,
+  "chapter_title": "Kingdom Plantae",
+  "topic": "Bryophyte generations",
+  "slo_id": "B-11-B-08",
+  "slo": "Describe non vascular plants (Bryophytes,)",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In a moss plant, which generation is the green leafy plant and which is the stalk with a capsule? Give one reason why the second one cannot live on its own. State its ploidy and the process by which it makes spores.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The green leafy plant is the gametophyte.",
+      "marks": 1
+     },
+     {
+      "text": "The stalk (seta) with a capsule is the sporophyte.",
+      "marks": 1
+     },
+     {
+      "text": "It gets its food from the gametophyte, in which its foot is embedded, so it cannot live alone.",
+      "marks": 1
+     },
+     {
+      "text": "It is diploid and makes haploid spores by meiosis.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The green leafy plant is the gametophyte.",
+   "The stalk (seta) with a capsule is the sporophyte.",
+   "It gets its food from the gametophyte, in which its foot is embedded, so it cannot live alone.",
+   "It is diploid and makes haploid spores by meiosis."
+  ],
+  "pages": [
+   207,
+   209
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.207, 209",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH08-003",
+  "chapter": 8,
+  "chapter_title": "Kingdom Plantae",
+  "topic": "Land adaptations of bryophytes",
+  "slo_id": "B-11-B-08",
+  "slo": "Describe non vascular plants (Bryophytes,)",
+  "level": "Knowledge",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Match each land problem with an adaptation of bryophytes that solves it: loss of water; anchorage; protection of gametes; protection of the young embryo.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Loss of water: a compact multicellular body covered with cuticle reduces evaporation.",
+      "marks": 1
+     },
+     {
+      "text": "Anchorage: rhizoids fix the plant and also absorb water.",
+      "marks": 1
+     },
+     {
+      "text": "Protection of gametes: multicellular sex organs, antheridia and archegonia, protect them.",
+      "marks": 1
+     },
+     {
+      "text": "Protection of embryo: the embryo is retained inside the female sex organ during development.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Loss of water: a compact multicellular body covered with cuticle reduces evaporation.",
+   "Anchorage: rhizoids fix the plant and also absorb water.",
+   "Protection of gametes: multicellular sex organs, antheridia and archegonia, protect them.",
+   "Protection of embryo: the embryo is retained inside the female sex organ during development."
+  ],
+  "pages": [
+   207,
+   208
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.207, 208",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH08-004",
+  "chapter": 8,
+  "chapter_title": "Kingdom Plantae",
+  "topic": "Vascular plants",
+  "slo_id": "B-11-B-10",
+  "slo": "Describe the general features of vascular plants",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Vascular plants are the most successful plants on land. Give four characters that explain this success.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": true,
+    "points": [
+     {
+      "text": "The main plant body is the sporophyte with true roots, stems and leaves.",
+      "marks": 1
+     },
+     {
+      "text": "Xylem and phloem conduct water, minerals and organic food to all parts.",
+      "marks": 1
+     },
+     {
+      "text": "Protected sporangia led to the development of seeds.",
+      "marks": 1
+     },
+     {
+      "text": "The pollen tube carries male gametes to the egg without the need of water.",
+      "marks": 1
+     },
+     {
+      "text": "Flowers and fruits increase the success of reproduction.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The main plant body is the sporophyte with true roots, stems and leaves.",
+   "Xylem and phloem conduct water, minerals and organic food to all parts.",
+   "Protected sporangia led to the development of seeds.",
+   "The pollen tube carries male gametes to the egg without the need of water."
+  ],
+  "pages": [
+   210
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.210",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH08-005",
+  "chapter": 8,
+  "chapter_title": "Kingdom Plantae",
+  "topic": "Bryophytes and vascular plants",
+  "slo_id": "B-11-B-10",
+  "slo": "Describe the general features of vascular plants",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Construct a table to compare bryophytes with angiosperms on the basis of dominant generation, conducting tissue, true roots and need of water for fertilization.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Dominant generation: gametophyte in bryophytes; sporophyte in angiosperms.",
+      "marks": 1
+     },
+     {
+      "text": "Conducting tissue: absent in bryophytes; xylem and phloem present in angiosperms.",
+      "marks": 1
+     },
+     {
+      "text": "True roots: absent in bryophytes, which have rhizoids; present in angiosperms.",
+      "marks": 1
+     },
+     {
+      "text": "Water for fertilization: needed by the swimming sperms of bryophytes; not needed in angiosperms because of the pollen tube.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Dominant generation: gametophyte in bryophytes; sporophyte in angiosperms.",
+   "Conducting tissue: absent in bryophytes; xylem and phloem present in angiosperms.",
+   "True roots: absent in bryophytes, which have rhizoids; present in angiosperms.",
+   "Water for fertilization: needed by the swimming sperms of bryophytes; not needed in angiosperms because of the pollen tube."
+  ],
+  "pages": [
+   207,
+   210,
+   220
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.207, 210, 220",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH08-006",
+  "chapter": 8,
+  "chapter_title": "Kingdom Plantae",
+  "topic": "Groups of vascular plants",
+  "slo_id": "B-11-B-11",
+  "slo": "Identify the division between vascular plants (pteridophytes, gymnosperms, angiosperms)",
+  "level": "Application",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Three vascular plants are described below. Place each one in its group with a reason. Which two of these groups together are called spermatophyta?",
+  "table": [
+   [
+    "Plant",
+    "Description"
+   ],
+   [
+    "P",
+    "Large leaves with sporangia on their underside, no seeds"
+   ],
+   [
+    "Q",
+    "Ovules exposed on woody scales of a cone"
+   ],
+   [
+    "R",
+    "Seeds inside a fruit"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "P is a pteridophyte (fern), because it is vascular but seedless.",
+      "marks": 1
+     },
+     {
+      "text": "Q is a gymnosperm, because its seeds are naked and borne in cones, not in fruits.",
+      "marks": 1
+     },
+     {
+      "text": "R is an angiosperm, because its seeds are enclosed in a fruit formed from the ovary.",
+      "marks": 1
+     },
+     {
+      "text": "Gymnosperms and angiosperms together form the spermatophyta, the seed plants.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "P is a pteridophyte (fern), because it is vascular but seedless.",
+   "Q is a gymnosperm, because its seeds are naked and borne in cones, not in fruits.",
+   "R is an angiosperm, because its seeds are enclosed in a fruit formed from the ovary.",
+   "Gymnosperms and angiosperms together form the spermatophyta, the seed plants."
+  ],
+  "pages": [
+   207,
+   210,
+   219
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.207, 210, 219",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH08-007",
+  "chapter": 8,
+  "chapter_title": "Kingdom Plantae",
+  "topic": "Pteridophytes",
+  "slo_id": "B-11-B-12",
+  "slo": "Explain the general characteristics pteridophytes",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why are pteridophytes placed between bryophytes and seed plants? Answer by giving two characters which show advance over bryophytes and two which show that they are less advanced than seed plants.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Advance: they have vascular tissue (xylem and phloem).",
+      "marks": 1
+     },
+     {
+      "text": "Advance: the sporophyte is the large, dominant and independent plant body.",
+      "marks": 1
+     },
+     {
+      "text": "Less advanced: they produce no seeds and spread by spores.",
+      "marks": 1
+     },
+     {
+      "text": "Less advanced: they have no pollen tube, flowers or fruits, and their sperms need water to reach the egg.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Advance: they have vascular tissue (xylem and phloem).",
+   "Advance: the sporophyte is the large, dominant and independent plant body.",
+   "Less advanced: they produce no seeds and spread by spores.",
+   "Less advanced: they have no pollen tube, flowers or fruits, and their sperms need water to reach the egg."
+  ],
+  "pages": [
+   210,
+   211,
+   212
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.210, 211, 212",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH08-008",
+  "chapter": 8,
+  "chapter_title": "Kingdom Plantae",
+  "topic": "Groups of pteridophytes",
+  "slo_id": "B-11-B-12",
+  "slo": "Explain the general characteristics pteridophytes",
+  "level": "Application",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the sub-division of pteridophytes shown by each clue and give one example of each.",
+  "table": [
+   [
+    "Clue"
+   ],
+   [
+    "1. No true roots and no true leaves; only small green scales"
+   ],
+   [
+    "2. Leaves with a single vascular strand and club-shaped strobili"
+   ],
+   [
+    "3. Hollow, jointed stem with whorls of leaves at the nodes"
+   ],
+   [
+    "4. Young leaves are coiled like a watch spring"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Clue 1 is Psilopsida (whisk ferns), e.g. Psilotum.",
+      "marks": 1
+     },
+     {
+      "text": "Clue 2 is Lycopsida (club mosses), e.g. Lycopodium or Selaginella.",
+      "marks": 1
+     },
+     {
+      "text": "Clue 3 is Sphenopsida (horsetails), e.g. Equisetum.",
+      "marks": 1
+     },
+     {
+      "text": "Clue 4 is Pteropsida, class Filicinae (ferns), e.g. Adiantum; the pattern is circinate vernation.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Clue 1 is Psilopsida (whisk ferns), e.g. Psilotum.",
+   "Clue 2 is Lycopsida (club mosses), e.g. Lycopodium or Selaginella.",
+   "Clue 3 is Sphenopsida (horsetails), e.g. Equisetum.",
+   "Clue 4 is Pteropsida, class Filicinae (ferns), e.g. Adiantum; the pattern is circinate vernation."
+  ],
+  "pages": [
+   211,
+   212
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.211, 212",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH08-009",
+  "chapter": 8,
+  "chapter_title": "Kingdom Plantae",
+  "topic": "Angiosperms",
+  "slo_id": "B-11-B-16",
+  "slo": "Describe the general characteristic of angiosperms and classify them",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What does the name angiosperm mean? State any three general characteristics of angiosperms that gymnosperms do not have.",
+  "table": [],
+  "marking": [
+   {
+    "need": 1,
+    "any": false,
+    "points": [
+     {
+      "text": "Angiosperm means enclosed seed, because the seeds are enclosed within a fruit.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 3,
+    "any": true,
+    "points": [
+     {
+      "text": "They bear flowers as reproductive structures.",
+      "marks": 1
+     },
+     {
+      "text": "Their ovules lie inside an ovary, which becomes the fruit.",
+      "marks": 1
+     },
+     {
+      "text": "Their xylem has vessels and their phloem has companion cells.",
+      "marks": 1
+     },
+     {
+      "text": "They show double fertilization, which gives a zygote and an endosperm nucleus.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Angiosperm means enclosed seed, because the seeds are enclosed within a fruit.",
+   "They bear flowers as reproductive structures.",
+   "Their ovules lie inside an ovary, which becomes the fruit.",
+   "Their xylem has vessels and their phloem has companion cells."
+  ],
+  "pages": [
+   219,
+   220,
+   222
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.219, 220, 222",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH08-010",
+  "chapter": 8,
+  "chapter_title": "Kingdom Plantae",
+  "topic": "Monocots and dicots",
+  "slo_id": "B-11-B-16",
+  "slo": "Describe the general characteristic of angiosperms and classify them",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A plant has leaves with parallel veins, floral parts in threes and a fibrous root system. Classify it as monocot or dicot. Predict its number of cotyledons, the arrangement of vascular bundles in its stem and whether its stem can become thick by secondary growth.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is a monocot.",
+      "marks": 1
+     },
+     {
+      "text": "Its seed has one cotyledon.",
+      "marks": 1
+     },
+     {
+      "text": "The vascular bundles are scattered in the stem.",
+      "marks": 1
+     },
+     {
+      "text": "It shows no secondary growth, because vascular cambium is usually absent.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is a monocot.",
+   "Its seed has one cotyledon.",
+   "The vascular bundles are scattered in the stem.",
+   "It shows no secondary growth, because vascular cambium is usually absent."
+  ],
+  "pages": [
+   222
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.222",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

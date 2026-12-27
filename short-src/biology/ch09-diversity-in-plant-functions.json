@@ -1,0 +1,1570 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH09-001",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Carnivorous plants",
+  "slo_id": "B-11-Q-02",
+  "slo": "State the examples of carnivorous plant.",
+  "level": "Knowledge",
+  "task": "state",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Name two carnivorous plants. Why do these plants catch insects although they can photosynthesize?",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Pitcher plant (Nepenthes).",
+      "marks": 1
+     },
+     {
+      "text": "Venus flytrap (Dionaea muscipula).",
+      "marks": 1
+     },
+     {
+      "text": "Sundew (Drosera intermedia).",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "They grow in marshy places where nitrogenous salts are scarce.",
+      "marks": 1
+     },
+     {
+      "text": "Insects are digested to give a supplementary source of nitrogen, while photosynthesis supplies carbohydrates.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Pitcher plant (Nepenthes).",
+   "Venus flytrap (Dionaea muscipula).",
+   "They grow in marshy places where nitrogenous salts are scarce.",
+   "Insects are digested to give a supplementary source of nitrogen, while photosynthesis supplies carbohydrates."
+  ],
+  "pages": [
+   238
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.238",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-002",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Stomata and mesophyll",
+  "slo_id": "B-11-Q-03",
+  "slo": "Explain the role of stomata and palisade tissue in the exchange of gasses in plants.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Relate the structure of palisade mesophyll and spongy mesophyll of a dicot leaf to their role in photosynthesis and gas exchange. Why are most stomata on the lower epidermis?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Palisade cells are elongated, tightly packed and lie under the upper epidermis, so they carry out most of the photosynthesis.",
+      "marks": 1
+     },
+     {
+      "text": "Spongy cells are loosely arranged with large spaces, so carbon dioxide and oxygen can diffuse quickly.",
+      "marks": 1
+     },
+     {
+      "text": "The lower epidermis lies next to the spongy mesophyll, so gases entering its stomata reach the air spaces directly.",
+      "marks": 1
+     },
+     {
+      "text": "The lower side is shaded and cooler, so less water is lost through the stomata.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Palisade cells are elongated, tightly packed and lie under the upper epidermis, so they carry out most of the photosynthesis.",
+   "Spongy cells are loosely arranged with large spaces, so carbon dioxide and oxygen can diffuse quickly.",
+   "The lower epidermis lies next to the spongy mesophyll, so gases entering its stomata reach the air spaces directly.",
+   "The lower side is shaded and cooler, so less water is lost through the stomata."
+  ],
+  "pages": [
+   239
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.239",
+  "confidence": "medium",
+  "confidence_note": "The last point, on shade and water loss, is general knowledge; the book states only the position of the stomata and air spaces.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-003",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Gas exchange through the day",
+  "slo_id": "B-11-Q-03",
+  "slo": "Explain the role of stomata and palisade tissue in the exchange of gasses in plants.",
+  "level": "Application",
+  "task": "interpret",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Net exchange of carbon dioxide by a leaf is recorded below. Explain the reading at each of the three times and name the condition at 6 am.",
+  "table": [
+   [
+    "Time",
+    "Net carbon dioxide"
+   ],
+   [
+    "6 am (sunrise)",
+    "none"
+   ],
+   [
+    "12 noon",
+    "taken in"
+   ],
+   [
+    "10 pm",
+    "given out"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At noon photosynthesis is faster than respiration, so carbon dioxide is taken in and oxygen is released.",
+      "marks": 1
+     },
+     {
+      "text": "At night photosynthesis stops, and respiration gives out carbon dioxide.",
+      "marks": 1
+     },
+     {
+      "text": "At sunrise the rates of photosynthesis and respiration are equal, so there is no net exchange.",
+      "marks": 1
+     },
+     {
+      "text": "The condition at 6 am is the compensation point.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At noon photosynthesis is faster than respiration, so carbon dioxide is taken in and oxygen is released.",
+   "At night photosynthesis stops, and respiration gives out carbon dioxide.",
+   "At sunrise the rates of photosynthesis and respiration are equal, so there is no net exchange.",
+   "The condition at 6 am is the compensation point."
+  ],
+  "pages": [
+   238
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.238",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-004",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Transpiration and gas exchange",
+  "slo_id": "B-11-Q-04",
+  "slo": "Relate transpiration with gas exchange in plants.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "\"Transpiration is the price a plant pays for photosynthesis.\" Justify this statement. State one benefit that the plant gets from transpiration.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Carbon dioxide for photosynthesis enters the leaf through open stomata.",
+      "marks": 1
+     },
+     {
+      "text": "When stomata are open, water vapour also escapes through them, so water loss cannot be avoided.",
+      "marks": 1
+     },
+     {
+      "text": "When a plant closes its stomata to save water, the intake of carbon dioxide also falls and photosynthesis slows down.",
+      "marks": 1
+     },
+     {
+      "text": "Benefit: transpiration creates the pull that lifts water and minerals to the leaves.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Carbon dioxide for photosynthesis enters the leaf through open stomata.",
+   "When stomata are open, water vapour also escapes through them, so water loss cannot be avoided.",
+   "When a plant closes its stomata to save water, the intake of carbon dioxide also falls and photosynthesis slows down.",
+   "Benefit: transpiration creates the pull that lifts water and minerals to the leaves."
+  ],
+  "pages": [
+   239,
+   245
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.239, 245",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-005",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Xylem and phloem cells",
+  "slo_id": "B-11-Q-05",
+  "slo": "Assess the structure of xylem vessel elements, sieve tube elements, companion cells, tracheids and relate their structures with functions.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Relate one structural feature to the function of each of the following: vessel element, tracheid, sieve tube element, companion cell.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Vessel elements are dead, hollow and joined end to end, so they form a continuous pipeline for water.",
+      "marks": 1
+     },
+     {
+      "text": "Tracheids are elongated with tapering ends and lignified walls, so they conduct water and also give support.",
+      "marks": 1
+     },
+     {
+      "text": "Sieve tube elements have thin walls, no nucleus and perforated sieve plates, so organic solutes pass easily from cell to cell.",
+      "marks": 1
+     },
+     {
+      "text": "Companion cells have a nucleus and supply energy, so they control and support the sieve tube elements.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Vessel elements are dead, hollow and joined end to end, so they form a continuous pipeline for water.",
+   "Tracheids are elongated with tapering ends and lignified walls, so they conduct water and also give support.",
+   "Sieve tube elements have thin walls, no nucleus and perforated sieve plates, so organic solutes pass easily from cell to cell.",
+   "Companion cells have a nucleus and supply energy, so they control and support the sieve tube elements."
+  ],
+  "pages": [
+   244,
+   245
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.244, 245",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-006",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Living and dead conducting cells",
+  "slo_id": "B-11-Q-05",
+  "slo": "Assess the structure of xylem vessel elements, sieve tube elements, companion cells, tracheids and relate their structures with functions.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A poison kills all living cells in a part of the stem. Water still rises through this part, but sugar no longer passes. Explain both observations.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Xylem vessels and tracheids are already dead, hollow cells, so the poison does not affect them.",
+      "marks": 1
+     },
+     {
+      "text": "Water moves through them by transpiration pull and not by the energy of these cells.",
+      "marks": 1
+     },
+     {
+      "text": "Sieve tube elements and companion cells of the phloem are living cells.",
+      "marks": 1
+     },
+     {
+      "text": "When they die, companion cells give no energy and sugar cannot be carried through the sieve tubes.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Xylem vessels and tracheids are already dead, hollow cells, so the poison does not affect them.",
+   "Water moves through them by transpiration pull and not by the energy of these cells.",
+   "Sieve tube elements and companion cells of the phloem are living cells.",
+   "When they die, companion cells give no energy and sugar cannot be carried through the sieve tubes."
+  ],
+  "pages": [
+   244,
+   245
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.244, 245",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-007",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Pathways of water in roots",
+  "slo_id": "B-11-Q-07",
+  "slo": "Describe the movement of water through roots in terms of symplast, apoplast and vacuolar pathways.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Three pathways carry water across the root. Describe the route of water in each, and state at which layer one of them is blocked and by what.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Apoplast: water moves through the spaces of adjacent cell walls.",
+      "marks": 1
+     },
+     {
+      "text": "Symplast: water moves through the cytoplasm of cells joined by plasmodesmata.",
+      "marks": 1
+     },
+     {
+      "text": "Vacuolar: water moves from vacuole to vacuole by osmosis, crossing membranes and tonoplasts.",
+      "marks": 1
+     },
+     {
+      "text": "The apoplast is blocked at the endodermis by the Casparian strips, made of suberin and lignin.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Apoplast: water moves through the spaces of adjacent cell walls.",
+   "Symplast: water moves through the cytoplasm of cells joined by plasmodesmata.",
+   "Vacuolar: water moves from vacuole to vacuole by osmosis, crossing membranes and tonoplasts.",
+   "The apoplast is blocked at the endodermis by the Casparian strips, made of suberin and lignin."
+  ],
+  "pages": [
+   242,
+   243
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.242, 243",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-008",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "TACT mechanism",
+  "slo_id": "B-11-Q-08",
+  "slo": "Explain the movement of water in xylem through TACT mechanism.",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Water rises to the top of a tall tree without any pump. Explain the part played by transpiration, adhesion, cohesion and tension in this movement.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Transpiration pull: water evaporates from the leaf, and the leaf cells pull water from the xylem.",
+      "marks": 1
+     },
+     {
+      "text": "Adhesion: water molecules are attracted to the walls of xylem, which holds the column against gravity.",
+      "marks": 1
+     },
+     {
+      "text": "Cohesion: hydrogen bonds hold water molecules to one another in an unbroken column.",
+      "marks": 1
+     },
+     {
+      "text": "Tension: as long as transpiration continues the column is kept tense and is pulled up as one string.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Transpiration pull: water evaporates from the leaf, and the leaf cells pull water from the xylem.",
+   "Adhesion: water molecules are attracted to the walls of xylem, which holds the column against gravity.",
+   "Cohesion: hydrogen bonds hold water molecules to one another in an unbroken column.",
+   "Tension: as long as transpiration continues the column is kept tense and is pulled up as one string."
+  ],
+  "pages": [
+   245,
+   246
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.245, 246",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-009",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Ascent of sap",
+  "slo_id": "B-11-Q-08",
+  "slo": "Explain the movement of water in xylem through TACT mechanism.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An air bubble enters the xylem of a cut flower and the flower wilts even though its stem is in water. Explain. Predict how the rate of ascent of sap changes on a hot, dry afternoon compared with a cool, humid night.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The air bubble breaks the continuous column of water, so cohesion between water molecules is lost at that point.",
+      "marks": 1
+     },
+     {
+      "text": "The transpiration pull cannot pass below the bubble, so water does not reach the flower.",
+      "marks": 1
+     },
+     {
+      "text": "On a hot, dry afternoon the ascent of sap is faster, because transpiration and its pull are strong.",
+      "marks": 1
+     },
+     {
+      "text": "On a cool, humid night it is slow, because stomata are mostly closed and little water evaporates.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The air bubble breaks the continuous column of water, so cohesion between water molecules is lost at that point.",
+   "The transpiration pull cannot pass below the bubble, so water does not reach the flower.",
+   "On a hot, dry afternoon the ascent of sap is faster, because transpiration and its pull are strong.",
+   "On a cool, humid night it is slow, because stomata are mostly closed and little water evaporates."
+  ],
+  "pages": [
+   245,
+   246
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.245, 246",
+  "confidence": "medium",
+  "confidence_note": "The air-bubble case is our own application of the TACT theory in the book.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-010",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Opening of stomata",
+  "slo_id": "B-11-Q-09",
+  "slo": "Describe the mechanisms involved in the opening and closing of stomata.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Arrange in a flow chart the events by which stomata open in the morning according to the potassium ion theory.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Blue light falls on guard cells and malic acid in them ionizes into malate and hydrogen ions.",
+      "marks": 1
+     },
+     {
+      "text": "Hydrogen ions are pumped out and potassium ions enter the guard cells, where they form potassium malate.",
+      "marks": 1
+     },
+     {
+      "text": "The water potential of the guard cells falls, and water enters them from the neighbouring epidermal cells by osmosis.",
+      "marks": 1
+     },
+     {
+      "text": "The guard cells become turgid and curve, so the stoma opens.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Blue light falls on guard cells and malic acid in them ionizes into malate and hydrogen ions.",
+   "Hydrogen ions are pumped out and potassium ions enter the guard cells, where they form potassium malate.",
+   "The water potential of the guard cells falls, and water enters them from the neighbouring epidermal cells by osmosis.",
+   "The guard cells become turgid and curve, so the stoma opens."
+  ],
+  "pages": [
+   246,
+   247
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.246, 247",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-011",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Closing of stomata",
+  "slo_id": "B-11-Q-09",
+  "slo": "Describe the mechanisms involved in the opening and closing of stomata.",
+  "level": "Application",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "By evening the glucose in guard cells has fallen. Explain how this closes the stomata according to the starch-sugar theory. How does a high carbon dioxide level in the leaf have the same effect?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The remaining glucose changes into insoluble starch, so the solute concentration falls and the water potential of guard cells rises.",
+      "marks": 1
+     },
+     {
+      "text": "Water moves out of the guard cells, they become flaccid and the stomata close.",
+      "marks": 1
+     },
+     {
+      "text": "High carbon dioxide causes potassium ions to leave the guard cells.",
+      "marks": 1
+     },
+     {
+      "text": "Water follows the ions by osmosis, so the guard cells become flaccid and the stomata close.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The remaining glucose changes into insoluble starch, so the solute concentration falls and the water potential of guard cells rises.",
+   "Water moves out of the guard cells, they become flaccid and the stomata close.",
+   "High carbon dioxide causes potassium ions to leave the guard cells.",
+   "Water follows the ions by osmosis, so the guard cells become flaccid and the stomata close."
+  ],
+  "pages": [
+   247
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.247",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-012",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Translocation of sugar",
+  "slo_id": "B-11-Q-10",
+  "slo": "Explain the movement of sugars within plants.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Describe with a flow chart how sugar moves from a leaf to a root by pressure flow.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Companion cells load sucrose into the sieve tubes of the leaf (source) by active transport.",
+      "marks": 1
+     },
+     {
+      "text": "The water potential of the sieve tube falls, and water enters from the xylem by osmosis, raising the hydrostatic pressure.",
+      "marks": 1
+     },
+     {
+      "text": "The solution flows from high pressure at the source to low pressure at the sink.",
+      "marks": 1
+     },
+     {
+      "text": "Root cells (sink) actively take up the sugar, and water returns to the xylem.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Companion cells load sucrose into the sieve tubes of the leaf (source) by active transport.",
+   "The water potential of the sieve tube falls, and water enters from the xylem by osmosis, raising the hydrostatic pressure.",
+   "The solution flows from high pressure at the source to low pressure at the sink.",
+   "Root cells (sink) actively take up the sugar, and water returns to the xylem."
+  ],
+  "pages": [
+   248,
+   249
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.248, 249",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-013",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Source and sink",
+  "slo_id": "B-11-Q-10",
+  "slo": "Explain the movement of sugars within plants.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A potato tuber stores food in summer and sprouts in the next spring. State whether the tuber is a source or a sink in each season, with a reason. Name the main solute of phloem sap and its share of the dry matter.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In summer the tuber is a sink, because it receives and stores food made by the leaves.",
+      "marks": 1
+     },
+     {
+      "text": "In spring it is a source, because it supplies stored food to the growing shoots.",
+      "marks": 1
+     },
+     {
+      "text": "The main solute is sucrose.",
+      "marks": 1
+     },
+     {
+      "text": "Sucrose makes up about 90% of the dry matter of the sap.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In summer the tuber is a sink, because it receives and stores food made by the leaves.",
+   "In spring it is a source, because it supplies stored food to the growing shoots.",
+   "The main solute is sucrose.",
+   "Sucrose makes up about 90% of the dry matter of the sap."
+  ],
+  "pages": [
+   248
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.248",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-014",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Osmotic adjustment",
+  "slo_id": "B-11-Q-11",
+  "slo": "Define osmotic adjustment.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define osmotic adjustment. Why does a plant cell in fresh water need it less for its shape than an animal cell would? Name the group of plants that face the problem of too little water.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Osmotic adjustment (osmoregulation) is the maintenance of water and solute level in the body.",
+      "marks": 1
+     },
+     {
+      "text": "A plant cell has a strong cell wall that resists the pressure of entering water.",
+      "marks": 1
+     },
+     {
+      "text": "So the plant cell becomes turgid but does not burst, whereas an animal cell without a wall may burst.",
+      "marks": 1
+     },
+     {
+      "text": "Xerophytes, such as cactus, face the problem of too little water.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Osmotic adjustment (osmoregulation) is the maintenance of water and solute level in the body.",
+   "A plant cell has a strong cell wall that resists the pressure of entering water.",
+   "So the plant cell becomes turgid but does not burst, whereas an animal cell without a wall may burst.",
+   "Xerophytes, such as cactus, face the problem of too little water."
+  ],
+  "pages": [
+   251,
+   253
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.251, 253",
+  "confidence": "medium",
+  "confidence_note": "The definition and the example are from the book; the comparison with an animal cell uses the role of the cell wall given in Chapter 1.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-015",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Osmotic conditions",
+  "slo_id": "B-11-Q-12",
+  "slo": "- State movement of water into or out of the cell in isotonic, hypotonic, and hypertonic conditions.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Similar plant cells with a cell sap of water potential -0.8 MPa are kept in three solutions. For each solution state the type of medium and the change in the cell. In which one is there no net movement of water, and why?",
+  "table": [
+   [
+    "Solution",
+    "Water potential"
+   ],
+   [
+    "A",
+    "-0.2 MPa"
+   ],
+   [
+    "B",
+    "-0.8 MPa"
+   ],
+   [
+    "C",
+    "-2.0 MPa"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A is hypotonic: water enters by endosmosis and the cell becomes turgid.",
+      "marks": 1
+     },
+     {
+      "text": "C is hypertonic: water leaves by exosmosis and the cell becomes flaccid.",
+      "marks": 1
+     },
+     {
+      "text": "B is isotonic to the cell sap.",
+      "marks": 1
+     },
+     {
+      "text": "There is no net movement in B, because the water potential inside and outside is equal.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A is hypotonic: water enters by endosmosis and the cell becomes turgid.",
+   "C is hypertonic: water leaves by exosmosis and the cell becomes flaccid.",
+   "B is isotonic to the cell sap.",
+   "There is no net movement in B, because the water potential inside and outside is equal."
+  ],
+  "pages": [
+   251,
+   252
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.251, 252",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-016",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Hydrophytes and xerophytes",
+  "slo_id": "B-11-Q-13",
+  "slo": "Explain the osmotic adjustments in hydrophytic (marine and freshwater), xerophytic and mesophytic plants and plants in saline soil.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Construct a table to compare hydrophytes and xerophytes with respect to osmotic condition, stomata, cuticle and storage of water.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Osmotic condition: hydrophytes live in a hypotonic medium; xerophytes in a strongly hypertonic one.",
+      "marks": 1
+     },
+     {
+      "text": "Stomata: on the upper epidermis and always open in hydrophytes; sunken, closed in day and open at night in xerophytes.",
+      "marks": 1
+     },
+     {
+      "text": "Cuticle: very thin or absent in hydrophytes; very thick in xerophytes.",
+      "marks": 1
+     },
+     {
+      "text": "Storage of water: none in hydrophytes; very high in xerophytes, which are succulent.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Osmotic condition: hydrophytes live in a hypotonic medium; xerophytes in a strongly hypertonic one.",
+   "Stomata: on the upper epidermis and always open in hydrophytes; sunken, closed in day and open at night in xerophytes.",
+   "Cuticle: very thin or absent in hydrophytes; very thick in xerophytes.",
+   "Storage of water: none in hydrophytes; very high in xerophytes, which are succulent."
+  ],
+  "pages": [
+   252,
+   253
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.252, 253",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-017",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Plants of saline soil",
+  "slo_id": "B-11-Q-13",
+  "slo": "Explain the osmotic adjustments in hydrophytic (marine and freshwater), xerophytic and mesophytic plants and plants in saline soil.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A wheat plant wilts in a salty, wet soil, but a halophyte grows well there. Explain why wheat wilts although water is present. State two ways in which halophytes solve this problem.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Salt makes the water potential of the soil very low.",
+      "marks": 1
+     },
+     {
+      "text": "So the roots of wheat cannot absorb water even though it is present; this is physiological drought.",
+      "marks": 1
+     },
+     {
+      "text": "Some halophytes take up sodium and chloride ions and collect them in the vacuoles of leaf cells, away from the enzymes.",
+      "marks": 1
+     },
+     {
+      "text": "Others make compatible solutes, such as sorbitol, to lower the water potential of their cells.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Salt makes the water potential of the soil very low.",
+   "So the roots of wheat cannot absorb water even though it is present; this is physiological drought.",
+   "Some halophytes take up sodium and chloride ions and collect them in the vacuoles of leaf cells, away from the enzymes.",
+   "Others make compatible solutes, such as sorbitol, to lower the water potential of their cells."
+  ],
+  "pages": [
+   253
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.253",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-018",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Temperature adaptations of plants",
+  "slo_id": "B-11-Q-14",
+  "slo": "List the adaptations in plants to cope with low and high temperatures",
+  "level": "Knowledge",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Plant A lives where nights are freezing and plant B where noon temperature is above 40 degrees C. Suggest two adaptations that you would expect in each plant.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Plant A: it increases unsaturated fatty acids in the membranes, which keeps the membrane fluid.",
+      "marks": 1
+     },
+     {
+      "text": "Plant A: it changes the solutes of the cytosol so that it super cools without forming ice.",
+      "marks": 1
+     },
+     {
+      "text": "Plant A: ice crystals are allowed to form only in the cell wall and not in the cytoplasm.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Plant B: a shiny cuticle reflects much of the light.",
+      "marks": 1
+     },
+     {
+      "text": "Plant B: numerous stomata allow transpiration, which removes heat.",
+      "marks": 1
+     },
+     {
+      "text": "Plant B: heat shock proteins protect enzymes from denaturation.",
+      "marks": 1
+     },
+     {
+      "text": "Plant B: stomata close above 45 degrees C to prevent loss of water.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Plant A: it increases unsaturated fatty acids in the membranes, which keeps the membrane fluid.",
+   "Plant A: it changes the solutes of the cytosol so that it super cools without forming ice.",
+   "Plant B: a shiny cuticle reflects much of the light.",
+   "Plant B: numerous stomata allow transpiration, which removes heat."
+  ],
+  "pages": [
+   254
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.254",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-019",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Turgor pressure",
+  "slo_id": "B-11-Q-15",
+  "slo": "Describe Explain the turgor pressure and its significance in providing support to herbaceous plants.",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A potted herb droops at noon and stands upright again after it is watered. Explain both changes. Why does a woody tree not droop in the same way?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "At noon its parenchyma cells lose water, so their turgor pressure falls and the soft stem cannot stay upright.",
+      "marks": 1
+     },
+     {
+      "text": "After watering, the vacuoles fill, and the water presses on the cell walls, which makes the cells stiff again.",
+      "marks": 1
+     },
+     {
+      "text": "A herb depends mainly on turgor, because special supporting tissues are not common in it.",
+      "marks": 1
+     },
+     {
+      "text": "A tree has lignified tissues (sclerenchyma and xylem), which stay rigid even when water is short.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "At noon its parenchyma cells lose water, so their turgor pressure falls and the soft stem cannot stay upright.",
+   "After watering, the vacuoles fill, and the water presses on the cell walls, which makes the cells stiff again.",
+   "A herb depends mainly on turgor, because special supporting tissues are not common in it.",
+   "A tree has lignified tissues (sclerenchyma and xylem), which stay rigid even when water is short."
+  ],
+  "pages": [
+   255
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.255",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-020",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Supporting tissues",
+  "slo_id": "B-11-Q-16",
+  "slo": "Describe the structure of supporting tissues in plants.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Differentiate between the two mechanical tissues of plants with respect to wall thickening, living or dead state, ability to stretch and location.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Wall: collenchyma has extra cellulose at the corners; sclerenchyma has a very thick lignified secondary wall.",
+      "marks": 1
+     },
+     {
+      "text": "State: collenchyma cells are living; mature sclerenchyma cells are dead.",
+      "marks": 1
+     },
+     {
+      "text": "Stretch: collenchyma can grow and stretch; sclerenchyma is rigid and cannot.",
+      "marks": 1
+     },
+     {
+      "text": "Location: collenchyma lies near the epidermis of young stems and petioles; sclerenchyma occurs in the pericycle, xylem, phloem, fruit walls and seed coats.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Wall: collenchyma has extra cellulose at the corners; sclerenchyma has a very thick lignified secondary wall.",
+   "State: collenchyma cells are living; mature sclerenchyma cells are dead.",
+   "Stretch: collenchyma can grow and stretch; sclerenchyma is rigid and cannot.",
+   "Location: collenchyma lies near the epidermis of young stems and petioles; sclerenchyma occurs in the pericycle, xylem, phloem, fruit walls and seed coats."
+  ],
+  "pages": [
+   255
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.255",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-021",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Primary and secondary growth",
+  "slo_id": "B-11-Q-17",
+  "slo": "Define growth and explain primary and secondary growth in plants.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "1+3",
+  "question": "Define growth. A nail is hammered into a tree trunk 1 metre above the ground. Will the nail be higher after ten years? Explain with reference to primary and secondary growth.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Growth is an irreversible increase in the size and mass of an organism.",
+      "marks": 1
+     },
+     {
+      "text": "The nail will stay at the same height.",
+      "marks": 1
+     },
+     {
+      "text": "Primary growth, which increases length, takes place only at the tips by the apical meristems.",
+      "marks": 1
+     },
+     {
+      "text": "In the trunk only secondary growth takes place; the vascular and cork cambia increase its thickness, so the nail gets buried in the wood.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Growth is an irreversible increase in the size and mass of an organism.",
+   "The nail will stay at the same height.",
+   "Primary growth, which increases length, takes place only at the tips by the apical meristems.",
+   "In the trunk only secondary growth takes place; the vascular and cork cambia increase its thickness, so the nail gets buried in the wood."
+  ],
+  "pages": [
+   256,
+   257
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.256, 257",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-022",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Cambium and secondary tissues",
+  "slo_id": "B-11-Q-17",
+  "slo": "Define growth and explain primary and secondary growth in plants.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Complete the account of secondary growth by naming the tissues made on the inner and outer side by (i) the vascular cambium and (ii) the cork cambium. Which of these tissues forms wood and which becomes dead first at the surface?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Vascular cambium forms secondary xylem on the inner side and secondary phloem on the outer side.",
+      "marks": 1
+     },
+     {
+      "text": "Cork cambium forms secondary cortex on the inner side and cork on the outer side.",
+      "marks": 1
+     },
+     {
+      "text": "Wood is mainly secondary xylem, which is made faster than secondary phloem.",
+      "marks": 1
+     },
+     {
+      "text": "Cork cells become dead, and the epidermis outside them also dies, so the surface becomes rough.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Vascular cambium forms secondary xylem on the inner side and secondary phloem on the outer side.",
+   "Cork cambium forms secondary cortex on the inner side and cork on the outer side.",
+   "Wood is mainly secondary xylem, which is made faster than secondary phloem.",
+   "Cork cells become dead, and the epidermis outside them also dies, so the surface becomes rough."
+  ],
+  "pages": [
+   257,
+   258
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.257, 258",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-023",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Annual rings",
+  "slo_id": "B-11-Q-18",
+  "slo": "Justify the formation of annual rings",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The cut stem of a tree shows 12 rings; some are wide and two are very narrow. What is the age of the tree? Justify the formation of one ring in a year and suggest a reason for the narrow rings.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The tree is about 12 years old, because one ring is formed each year.",
+      "marks": 1
+     },
+     {
+      "text": "In spring and summer water is available, and the vascular cambium forms large xylem cells.",
+      "marks": 1
+     },
+     {
+      "text": "In autumn and winter water is short, and it forms small cells; one band of each makes one annual ring.",
+      "marks": 1
+     },
+     {
+      "text": "The narrow rings were formed in years of drought or poor conditions, when little growth took place.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The tree is about 12 years old, because one ring is formed each year.",
+   "In spring and summer water is available, and the vascular cambium forms large xylem cells.",
+   "In autumn and winter water is short, and it forms small cells; one band of each makes one annual ring.",
+   "The narrow rings were formed in years of drought or poor conditions, when little growth took place."
+  ],
+  "pages": [
+   257,
+   258
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.257, 258",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-024",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Apical dominance",
+  "slo_id": "B-11-Q-19",
+  "slo": "Explain influence of apical meristem on the growth of lateral shoots.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A gardener cuts the tips of a hedge every month to make it bushy. Explain the scientific reason. What would happen if auxin paste were put on the cut tips?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The apical bud releases auxin, which stops the growth of lateral buds (apical dominance).",
+      "marks": 1
+     },
+     {
+      "text": "When the tip is cut the auxin source is removed, and cytokinin from the lateral buds lets them grow into branches.",
+      "marks": 1
+     },
+     {
+      "text": "With auxin paste the lateral buds would remain inhibited.",
+      "marks": 1
+     },
+     {
+      "text": "The paste replaces the auxin of the missing apical bud, so the hedge would not become bushy.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The apical bud releases auxin, which stops the growth of lateral buds (apical dominance).",
+   "When the tip is cut the auxin source is removed, and cytokinin from the lateral buds lets them grow into branches.",
+   "With auxin paste the lateral buds would remain inhibited.",
+   "The paste replaces the auxin of the missing apical bud, so the hedge would not become bushy."
+  ],
+  "pages": [
+   259
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.259",
+  "confidence": "medium",
+  "confidence_note": "The auxin-paste experiment is a well-known test and is not described in the book.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-025",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Growth movements",
+  "slo_id": "B-11-Q-21",
+  "slo": "Explain the types of movement in plants in response to light, force of gravity, touch and chemicals.",
+  "level": "Understanding",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the type of movement and the stimulus in each case.",
+  "table": [
+   [
+    "Observation"
+   ],
+   [
+    "1. A shoot bends towards a window"
+   ],
+   [
+    "2. The root of a seed laid sideways turns down"
+   ],
+   [
+    "3. A pea plant coils round a stick"
+   ],
+   [
+    "4. Fungal hyphae grow towards a drop of sugar solution"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Case 1 is positive phototropism; the stimulus is light.",
+      "marks": 1
+     },
+     {
+      "text": "Case 2 is positive geotropism; the stimulus is gravity.",
+      "marks": 1
+     },
+     {
+      "text": "Case 3 is thigmotropism; the stimulus is touch.",
+      "marks": 1
+     },
+     {
+      "text": "Case 4 is chemotropism; the stimulus is a chemical (nutrient).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Case 1 is positive phototropism; the stimulus is light.",
+   "Case 2 is positive geotropism; the stimulus is gravity.",
+   "Case 3 is thigmotropism; the stimulus is touch.",
+   "Case 4 is chemotropism; the stimulus is a chemical (nutrient)."
+  ],
+  "pages": [
+   262
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.262",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-026",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Photoperiodism",
+  "slo_id": "B-11-Q-22",
+  "slo": "Define photoperiodism.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define photoperiod and photoperiodism. What happens to a plant that does not get its required photoperiod?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Photoperiod is the total duration of light in the whole day.",
+      "marks": 1
+     },
+     {
+      "text": "Photoperiodism is the effect of photoperiod on the development of flowers in some plants.",
+      "marks": 1
+     },
+     {
+      "text": "The plant continues its vegetative growth.",
+      "marks": 1
+     },
+     {
+      "text": "Its vegetative buds do not change into floral buds, so it does not flower.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Photoperiod is the total duration of light in the whole day.",
+   "Photoperiodism is the effect of photoperiod on the development of flowers in some plants.",
+   "The plant continues its vegetative growth.",
+   "Its vegetative buds do not change into floral buds, so it does not flower."
+  ],
+  "pages": [
+   263
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.263",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-027",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Photoperiodism and phytochrome",
+  "slo_id": "B-11-Q-23",
+  "slo": "Classify with examples plants on the basis of photoperiodism and Describe the mechanism of photoperiodism with reference to the mode of action of phytochromes.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Cocklebur is a short-day plant with a critical day length of 15.5 hours. State whether it will flower in each case and give a reason for case 3 with reference to phytochrome.",
+  "table": [
+   [
+    "Case",
+    "Treatment"
+   ],
+   [
+    "1",
+    "14 hours light, 10 hours dark"
+   ],
+   [
+    "2",
+    "17 hours light, 7 hours dark"
+   ],
+   [
+    "3",
+    "14 hours light, 10 hours dark broken by a flash of red light"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In case 1 it will flower, because the day is shorter than 15.5 hours and the night is long enough.",
+      "marks": 1
+     },
+     {
+      "text": "In case 2 it will not flower, because the day is too long and the night too short.",
+      "marks": 1
+     },
+     {
+      "text": "In case 3 it will not flower, because the long dark period is interrupted.",
+      "marks": 1
+     },
+     {
+      "text": "The red flash changes PR back into PFR, so the ratio of PFR to PR stays high, while a short-day plant needs a low ratio.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In case 1 it will flower, because the day is shorter than 15.5 hours and the night is long enough.",
+   "In case 2 it will not flower, because the day is too long and the night too short.",
+   "In case 3 it will not flower, because the long dark period is interrupted.",
+   "The red flash changes PR back into PFR, so the ratio of PFR to PR stays high, while a short-day plant needs a low ratio."
+  ],
+  "pages": [
+   263,
+   264,
+   265
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.263, 264, 265",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH09-028",
+  "chapter": 9,
+  "chapter_title": "Diversity in Plant Functions",
+  "topic": "Plants and photoperiod",
+  "slo_id": "B-11-Q-23",
+  "slo": "Classify with examples plants on the basis of photoperiodism and Describe the mechanism of photoperiodism with reference to the mode of action of phytochromes.",
+  "level": "Knowledge",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Classify plants into three groups on the basis of photoperiodism with one example each. Which hormone finally changes a vegetative bud into a floral bud?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Short-day plants flower when the photoperiod is less than a critical length, e.g. tobacco or chrysanthemum.",
+      "marks": 1
+     },
+     {
+      "text": "Long-day plants flower when the photoperiod is more than a critical length, e.g. spinach or henbane.",
+      "marks": 1
+     },
+     {
+      "text": "Day-neutral plants flower in any photoperiod, e.g. tomato or rose.",
+      "marks": 1
+     },
+     {
+      "text": "The hormone is florigen, produced when the ratio of the two phytochromes is suitable.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Short-day plants flower when the photoperiod is less than a critical length, e.g. tobacco or chrysanthemum.",
+   "Long-day plants flower when the photoperiod is more than a critical length, e.g. spinach or henbane.",
+   "Day-neutral plants flower in any photoperiod, e.g. tomato or rose.",
+   "The hormone is florigen, produced when the ratio of the two phytochromes is suitable."
+  ],
+  "pages": [
+   263,
+   265
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.263, 265",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH15-001",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Levels of ecology",
+  "slo_id": "B-11-N-01",
+  "slo": "Define species, population, community and ecosystem.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Arrange the terms community, species, ecosystem and population from the smallest to the largest level and define each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Species: a group of related organisms that can interbreed freely in nature and produce fertile offspring.",
+      "marks": 1
+     },
+     {
+      "text": "Population: members of one species living in a particular area at a given time.",
+      "marks": 1
+     },
+     {
+      "text": "Community: interacting populations of different species living together.",
+      "marks": 1
+     },
+     {
+      "text": "Ecosystem: the community together with its non-living environment, forming a self-sustained unit.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Species: a group of related organisms that can interbreed freely in nature and produce fertile offspring.",
+   "Population: members of one species living in a particular area at a given time.",
+   "Community: interacting populations of different species living together.",
+   "Ecosystem: the community together with its non-living environment, forming a self-sustained unit."
+  ],
+  "pages": [
+   390
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.390",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-002",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Population and community",
+  "slo_id": "B-11-N-01",
+  "slo": "Define species, population, community and ecosystem.",
+  "level": "Application",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A lake contains 500 rohu fish, many frogs, algae and bacteria, with water, mud and sunlight. Using this lake, give one example each of a population, a community, a biotic and an abiotic component.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The 500 rohu fish are a population.",
+      "marks": 1
+     },
+     {
+      "text": "All the fish, frogs, algae and bacteria together are the community.",
+      "marks": 1
+     },
+     {
+      "text": "Algae (or fish, frogs, bacteria) are a biotic component.",
+      "marks": 1
+     },
+     {
+      "text": "Water (or mud, light) is an abiotic component.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The 500 rohu fish are a population.",
+   "All the fish, frogs, algae and bacteria together are the community.",
+   "Algae (or fish, frogs, bacteria) are a biotic component.",
+   "Water (or mud, light) is an abiotic component."
+  ],
+  "pages": [
+   390
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.390",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-003",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Modes of nutrition",
+  "slo_id": "B-11-N-02",
+  "slo": "Distinguish between the various modes of nutrition different species possess.",
+  "level": "Understanding",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State the mode of nutrition and the role in the ecosystem of each of the following: phytoplankton, grasshopper, owl, bread mould.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Phytoplankton are autotrophs; they make food by photosynthesis and are producers.",
+      "marks": 1
+     },
+     {
+      "text": "Grasshopper is a herbivorous heterotroph; it feeds on plants and is a primary consumer.",
+      "marks": 1
+     },
+     {
+      "text": "Owl is a carnivorous heterotroph; it feeds on other animals and is a tertiary (or secondary) consumer.",
+      "marks": 1
+     },
+     {
+      "text": "Bread mould is a saprotrophic heterotroph; it secretes enzymes on dead organic matter and is a decomposer.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Phytoplankton are autotrophs; they make food by photosynthesis and are producers.",
+   "Grasshopper is a herbivorous heterotroph; it feeds on plants and is a primary consumer.",
+   "Owl is a carnivorous heterotroph; it feeds on other animals and is a tertiary (or secondary) consumer.",
+   "Bread mould is a saprotrophic heterotroph; it secretes enzymes on dead organic matter and is a decomposer."
+  ],
+  "pages": [
+   390,
+   391
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.390, 391",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-004",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Decomposers",
+  "slo_id": "B-11-N-02",
+  "slo": "Distinguish between the various modes of nutrition different species possess.",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What would happen to producers in a forest if all decomposers were removed? Explain how decomposers feed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Dead bodies and wastes would pile up, and minerals would stay locked in them.",
+      "marks": 1
+     },
+     {
+      "text": "Producers would run short of mineral nutrients, so their growth would fall.",
+      "marks": 1
+     },
+     {
+      "text": "Bacteria and fungi secrete digestive enzymes on dead organic matter and break it into simple molecules.",
+      "marks": 1
+     },
+     {
+      "text": "They absorb some of these for their own use, and the rest is released to be used again by producers.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Dead bodies and wastes would pile up, and minerals would stay locked in them.",
+   "Producers would run short of mineral nutrients, so their growth would fall.",
+   "Bacteria and fungi secrete digestive enzymes on dead organic matter and break it into simple molecules.",
+   "They absorb some of these for their own use, and the rest is released to be used again by producers."
+  ],
+  "pages": [
+   391
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.391",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-005",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Trophic levels",
+  "slo_id": "B-11-N-04",
+  "slo": "Define trophic levels.",
+  "level": "Knowledge",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "1+3",
+  "question": "Define trophic level. In the food chain grass -> grasshopper -> frog -> snake -> hawk, name the trophic level of the grasshopper, snake and hawk.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A trophic level is each stage of a food chain through which energy and nutrients pass.",
+      "marks": 1
+     },
+     {
+      "text": "Grasshopper is at the second trophic level (T2), a primary consumer.",
+      "marks": 1
+     },
+     {
+      "text": "Snake is at the fourth trophic level (T4), a tertiary consumer.",
+      "marks": 1
+     },
+     {
+      "text": "Hawk is at the fifth trophic level (T5), a quaternary consumer.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A trophic level is each stage of a food chain through which energy and nutrients pass.",
+   "Grasshopper is at the second trophic level (T2), a primary consumer.",
+   "Snake is at the fourth trophic level (T4), a tertiary consumer.",
+   "Hawk is at the fifth trophic level (T5), a quaternary consumer."
+  ],
+  "pages": [
+   392
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.392",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-006",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Loss of energy between trophic levels",
+  "slo_id": "B-11-N-05",
+  "slo": "Discuss the loss of energy between trophic levels.",
+  "level": "Application",
+  "task": "calculate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Producers of a grassland hold 20,000 kJ of energy. If 90% of the energy is lost at each step, how much reaches the secondary consumers? State two ways in which the energy is lost.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Primary consumers get 10% of 20,000 = 2,000 kJ.",
+      "marks": 1
+     },
+     {
+      "text": "Secondary consumers get 10% of 2,000 = 200 kJ.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Energy is used in respiration and given off as heat.",
+      "marks": 1
+     },
+     {
+      "text": "Energy is lost in excretory products and faeces.",
+      "marks": 1
+     },
+     {
+      "text": "Some organisms die without being eaten by consumers.",
+      "marks": 1
+     },
+     {
+      "text": "Energy is used in growth and reproduction.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Primary consumers get 10% of 20,000 = 2,000 kJ.",
+   "Secondary consumers get 10% of 2,000 = 200 kJ.",
+   "Energy is used in respiration and given off as heat.",
+   "Energy is lost in excretory products and faeces."
+  ],
+  "pages": [
+   393,
+   394
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.393, 394",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-007",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Length of food chains",
+  "slo_id": "B-11-N-05",
+  "slo": "Discuss the loss of energy between trophic levels.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why do food chains rarely have more than five links? Explain why a country can feed more people on wheat than on beef from the same land.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Energy is lost at every trophic level, so the total energy decreases along the food chain.",
+      "marks": 1
+     },
+     {
+      "text": "After four or five levels too little energy is left to support another population.",
+      "marks": 1
+     },
+     {
+      "text": "People who eat wheat feed as primary consumers, next to the producers.",
+      "marks": 1
+     },
+     {
+      "text": "People who eat beef are secondary consumers; one more step is added, in which most of the energy is lost by the cattle.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Energy is lost at every trophic level, so the total energy decreases along the food chain.",
+   "After four or five levels too little energy is left to support another population.",
+   "People who eat wheat feed as primary consumers, next to the producers.",
+   "People who eat beef are secondary consumers; one more step is added, in which most of the energy is lost by the cattle."
+  ],
+  "pages": [
+   392,
+   393
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.392, 393",
+  "confidence": "medium",
+  "confidence_note": "The wheat and beef comparison is our own application of the energy loss described in the book.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-008",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Greenhouse effect",
+  "slo_id": "B-11-N-06",
+  "slo": "Explain the greenhouse effect with examples of gases that exhibit this behaviour.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does the greenhouse effect keep the Earth warm? Name any two greenhouse gases with one source of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Some heat radiations of the Sun are absorbed by the Earth's surface, and the rest are sent back towards space.",
+      "marks": 1
+     },
+     {
+      "text": "Greenhouse gases trap a part of this outgoing heat, so the surface stays warmer than it would be without them.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Carbon dioxide: from burning of fossil fuels (and deforestation).",
+      "marks": 1
+     },
+     {
+      "text": "Methane: from livestock or from production and transport of coal, oil and gas.",
+      "marks": 1
+     },
+     {
+      "text": "Nitrous oxide: from agricultural and industrial activities.",
+      "marks": 1
+     },
+     {
+      "text": "Fluorinated gases: from industrial production and use.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Some heat radiations of the Sun are absorbed by the Earth's surface, and the rest are sent back towards space.",
+   "Greenhouse gases trap a part of this outgoing heat, so the surface stays warmer than it would be without them.",
+   "Carbon dioxide: from burning of fossil fuels (and deforestation).",
+   "Methane: from livestock or from production and transport of coal, oil and gas."
+  ],
+  "pages": [
+   402,
+   403
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.402, 403",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-009",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Effects of greenhouse gases",
+  "slo_id": "B-11-N-07",
+  "slo": "Describe the harmful effects of greenhouse gases on the environment.",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Excess carbon dioxide harms life both on the coast and in the sea. Explain one effect through rising temperature and one through change in sea water.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Global warming melts polar ice caps and glaciers at a faster rate.",
+      "marks": 1
+     },
+     {
+      "text": "The sea level rises, which threatens coastal communities and ecosystems.",
+      "marks": 1
+     },
+     {
+      "text": "Oceans absorb excess carbon dioxide, which forms carbonic acid and lowers the pH of sea water.",
+      "marks": 1
+     },
+     {
+      "text": "Corals and shellfish then cannot build or keep their calcium carbonate shells and skeletons.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Global warming melts polar ice caps and glaciers at a faster rate.",
+   "The sea level rises, which threatens coastal communities and ecosystems.",
+   "Oceans absorb excess carbon dioxide, which forms carbonic acid and lowers the pH of sea water.",
+   "Corals and shellfish then cannot build or keep their calcium carbonate shells and skeletons."
+  ],
+  "pages": [
+   403,
+   404,
+   405
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.403, 404, 405",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-010",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Effects of greenhouse gases",
+  "slo_id": "B-11-N-07",
+  "slo": "Describe the harmful effects of greenhouse gases on the environment.",
+  "level": "Knowledge",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State the effect of increased greenhouse gases on each of the following: weather, agriculture, human health and biodiversity.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Weather: patterns of rain change, with more storms, droughts, floods and heat waves.",
+      "marks": 1
+     },
+     {
+      "text": "Agriculture: crop yields fall because of drought, heat, pests and diseases, which may cause food shortage.",
+      "marks": 1
+     },
+     {
+      "text": "Human health: heat-related illness, breathing problems and diseases spread by insects increase.",
+      "marks": 1
+     },
+     {
+      "text": "Biodiversity: habitats are disturbed, and species that cannot adapt or migrate may become extinct.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Weather: patterns of rain change, with more storms, droughts, floods and heat waves.",
+   "Agriculture: crop yields fall because of drought, heat, pests and diseases, which may cause food shortage.",
+   "Human health: heat-related illness, breathing problems and diseases spread by insects increase.",
+   "Biodiversity: habitats are disturbed, and species that cannot adapt or migrate may become extinct."
+  ],
+  "pages": [
+   403,
+   404
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.403, 404",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-011",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Biogeochemical cycles",
+  "slo_id": "B-11-N-09",
+  "slo": "Define biogeochemical cycles and locate the primary reservoirs of the chemicals in these cycles.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define biogeochemical cycle. Name the main reservoir of water and of nitrogen. Why are the nutrients in coal and oil called unavailable, and how do they become available?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the flow of nutrients from the environment to organisms and back to the environment.",
+      "marks": 1
+     },
+     {
+      "text": "The ocean is the main reservoir of water, and the atmosphere is the main reservoir of nitrogen gas.",
+      "marks": 1
+     },
+     {
+      "text": "Coal and oil were formed from buried dead organisms, and living things cannot use these deposits directly.",
+      "marks": 1
+     },
+     {
+      "text": "They become available when fossil fuels are burned and release their elements into the atmosphere.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the flow of nutrients from the environment to organisms and back to the environment.",
+   "The ocean is the main reservoir of water, and the atmosphere is the main reservoir of nitrogen gas.",
+   "Coal and oil were formed from buried dead organisms, and living things cannot use these deposits directly.",
+   "They become available when fossil fuels are burned and release their elements into the atmosphere."
+  ],
+  "pages": [
+   394,
+   395
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.394, 395",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-012",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Aquifer and water table",
+  "slo_id": "B-11-N-11",
+  "slo": "Define the terms aquifers and water table.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between water table and aquifer. Why may wells of a city become dry after years of heavy pumping?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Water table is the upper level of the ground that is saturated with water.",
+      "marks": 1
+     },
+     {
+      "text": "An aquifer is ground water located in underground rivers (water-bearing layers).",
+      "marks": 1
+     },
+     {
+      "text": "Rain water that sinks into the ground refills this store only slowly.",
+      "marks": 1
+     },
+     {
+      "text": "When water is pumped out faster than it is refilled, the aquifer is depleted and the water table falls below the wells.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Water table is the upper level of the ground that is saturated with water.",
+   "An aquifer is ground water located in underground rivers (water-bearing layers).",
+   "Rain water that sinks into the ground refills this store only slowly.",
+   "When water is pumped out faster than it is refilled, the aquifer is depleted and the water table falls below the wells."
+  ],
+  "pages": [
+   395
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.395",
+  "confidence": "medium",
+  "confidence_note": "The book's line on the water table is printed unclearly; the standard definition is used here.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-013",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Nitrogen cycle",
+  "slo_id": "B-11-N-12",
+  "slo": "Discuss nitrogen cycle in detail.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the process of the nitrogen cycle in each of the following changes and one organism or agent that carries it out: proteins to ammonia; ammonia to nitrate; nitrates to nitrogen gas; nitrogen gas to ammonia in root nodules.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Proteins to ammonia: ammonification, by saprophytic soil bacteria and fungi.",
+      "marks": 1
+     },
+     {
+      "text": "Ammonia to nitrate: nitrification, by Nitrosomonas (to nitrite) and Nitrobacter (to nitrate).",
+      "marks": 1
+     },
+     {
+      "text": "Nitrates to nitrogen gas: denitrification, by Pseudomonas.",
+      "marks": 1
+     },
+     {
+      "text": "Nitrogen gas to ammonia: biological nitrogen fixation, by Rhizobium.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Proteins to ammonia: ammonification, by saprophytic soil bacteria and fungi.",
+   "Ammonia to nitrate: nitrification, by Nitrosomonas (to nitrite) and Nitrobacter (to nitrate).",
+   "Nitrates to nitrogen gas: denitrification, by Pseudomonas.",
+   "Nitrogen gas to ammonia: biological nitrogen fixation, by Rhizobium."
+  ],
+  "pages": [
+   395,
+   396,
+   397
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.395, 396, 397",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-014",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Nitrogen cycle",
+  "slo_id": "B-11-N-12",
+  "slo": "Discuss nitrogen cycle in detail.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A farmer ploughs the field to let air into the soil and grows a legume between two wheat crops. Explain how each practice increases the nitrogen available to wheat.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Ploughing gives oxygen to nitrifying bacteria, which are aerobic, so more ammonia is changed into nitrates.",
+      "marks": 1
+     },
+     {
+      "text": "Denitrifying bacteria act in the absence of oxygen, so less nitrate is lost as nitrogen gas in aerated soil.",
+      "marks": 1
+     },
+     {
+      "text": "Legumes have Rhizobium in their root nodules.",
+      "marks": 1
+     },
+     {
+      "text": "Rhizobium fixes nitrogen gas into ammonia, which enriches the soil for the next wheat crop.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Ploughing gives oxygen to nitrifying bacteria, which are aerobic, so more ammonia is changed into nitrates.",
+   "Denitrifying bacteria act in the absence of oxygen, so less nitrate is lost as nitrogen gas in aerated soil.",
+   "Legumes have Rhizobium in their root nodules.",
+   "Rhizobium fixes nitrogen gas into ammonia, which enriches the soil for the next wheat crop."
+  ],
+  "pages": [
+   396,
+   397
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.396, 397",
+  "confidence": "medium",
+  "confidence_note": "The farming practices are our own application of the conditions for each group of bacteria given in the book.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-015",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Ecological succession",
+  "slo_id": "B-11-N-15",
+  "slo": "Define ecological succession as the process through which ecosystems change from simple to complex.",
+  "level": "Understanding",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define ecological succession. Explain why the first species that settle in an area are finally replaced by others. What is the last stage called?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Ecological succession is the process by which species of a community are replaced by others over time, from simple to complex.",
+      "marks": 1
+     },
+     {
+      "text": "Pioneers add organic matter, moisture and nitrogen to the soil by their death and decay.",
+      "marks": 1
+     },
+     {
+      "text": "The changed environment suits new species better than the pioneers, so the new species take over.",
+      "marks": 1
+     },
+     {
+      "text": "The last, relatively stable stage is the climax community.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Ecological succession is the process by which species of a community are replaced by others over time, from simple to complex.",
+   "Pioneers add organic matter, moisture and nitrogen to the soil by their death and decay.",
+   "The changed environment suits new species better than the pioneers, so the new species take over.",
+   "The last, relatively stable stage is the climax community."
+  ],
+  "pages": [
+   397,
+   398
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.397, 398",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-016",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Primary and secondary succession",
+  "slo_id": "B-11-N-16",
+  "slo": "Describe primary and secondary succession.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Succession starts on fresh volcanic lava and on a wheat field left uncultivated. Name the type of succession in each and state which will reach a forest sooner, with a reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "On fresh lava it is primary succession, because no organisms lived there before.",
+      "marks": 1
+     },
+     {
+      "text": "On the abandoned field it is secondary succession, because the area was already changed by an earlier community.",
+      "marks": 1
+     },
+     {
+      "text": "The abandoned field will reach a forest sooner.",
+      "marks": 1
+     },
+     {
+      "text": "Soil is already present there, while on lava soil must first be formed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "On fresh lava it is primary succession, because no organisms lived there before.",
+   "On the abandoned field it is secondary succession, because the area was already changed by an earlier community.",
+   "The abandoned field will reach a forest sooner.",
+   "Soil is already present there, while on lava soil must first be formed."
+  ],
+  "pages": [
+   397
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.397",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-017",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Xerarch and hydrarch succession",
+  "slo_id": "B-11-N-17",
+  "slo": "Differentiate between xerarch and hydrarch succession.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Differentiate between xerarch and hydrarch succession on the basis of starting place, water condition, name of the stages and one example of the place.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Starting place: xerarch starts on a dry surface; hydrarch starts in water.",
+      "marks": 1
+     },
+     {
+      "text": "Water condition: water is deficient in xerarch; it is in excess in hydrarch.",
+      "marks": 1
+     },
+     {
+      "text": "Stages: they are called xerosere in xerarch and hydroseres in hydrarch.",
+      "marks": 1
+     },
+     {
+      "text": "Example: bare rock or sand dune for xerarch; pond, lake or marsh for hydrarch.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Starting place: xerarch starts on a dry surface; hydrarch starts in water.",
+   "Water condition: water is deficient in xerarch; it is in excess in hydrarch.",
+   "Stages: they are called xerosere in xerarch and hydroseres in hydrarch.",
+   "Example: bare rock or sand dune for xerarch; pond, lake or marsh for hydrarch."
+  ],
+  "pages": [
+   397,
+   398
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.397, 398",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-018",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Xerarch succession",
+  "slo_id": "B-11-N-18",
+  "slo": "Explain the xerarch succession on a bare rock starting from the small pockets of lichens to the vegetations of flowering plants.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Arrange the following stages of succession on a bare rock in order and state how the first two make the place suitable for the next: moss, shrub, crustose lichen, herb, foliose lichen, tree.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The order begins with crustose lichen, foliose lichen and moss.",
+      "marks": 1
+     },
+     {
+      "text": "It goes on with herb, shrub and tree, and ends in a climax forest.",
+      "marks": 1
+     },
+     {
+      "text": "Crustose lichens resist drying and secrete acids that break down the rock into a little soil.",
+      "marks": 1
+     },
+     {
+      "text": "Foliose lichens collect a thin layer of soil and, by their decay, make it suitable for mosses.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The order begins with crustose lichen, foliose lichen and moss.",
+   "It goes on with herb, shrub and tree, and ends in a climax forest.",
+   "Crustose lichens resist drying and secrete acids that break down the rock into a little soil.",
+   "Foliose lichens collect a thin layer of soil and, by their decay, make it suitable for mosses."
+  ],
+  "pages": [
+   398,
+   399
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.398, 399",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-019",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Herb and shrub stages",
+  "slo_id": "B-11-N-18",
+  "slo": "Explain the xerarch succession on a bare rock starting from the small pockets of lichens to the vegetations of flowering plants.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In xerarch succession herbs help the shrubs to come in, but are then removed by them. Explain both parts of this statement.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The roots of herbs go deep and secrete acids that weather the rock, so more soil is formed.",
+      "marks": 1
+     },
+     {
+      "text": "Their leaf litter and death add humus, and their shade reduces evaporation from the soil.",
+      "marks": 1
+     },
+     {
+      "text": "Shrubs grow taller and overshadow the herbs.",
+      "marks": 1
+     },
+     {
+      "text": "Herbs cannot compete for light and other needs and are replaced.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The roots of herbs go deep and secrete acids that weather the rock, so more soil is formed.",
+   "Their leaf litter and death add humus, and their shade reduces evaporation from the soil.",
+   "Shrubs grow taller and overshadow the herbs.",
+   "Herbs cannot compete for light and other needs and are replaced."
+  ],
+  "pages": [
+   399
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.399",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-020",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Human population and ecosystem",
+  "slo_id": "B-11-N-20",
+  "slo": "Explain the effect of growth of human population on the ecosystem.",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A growing town cuts a nearby forest for houses and releases its waste into a river. Explain one effect of each activity on the ecosystem and suggest one measure to reduce each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Cutting the forest destroys and breaks up habitats, so species are lost and less carbon dioxide is absorbed.",
+      "marks": 1
+     },
+     {
+      "text": "Waste pollutes the water, harms aquatic life and disturbs the food chains of the river.",
+      "marks": 1
+     },
+     {
+      "text": "Measure: plan the use of land, protect forests and plant trees in place of those cut.",
+      "marks": 1
+     },
+     {
+      "text": "Measure: treat the waste water before it is released into the river.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Cutting the forest destroys and breaks up habitats, so species are lost and less carbon dioxide is absorbed.",
+   "Waste pollutes the water, harms aquatic life and disturbs the food chains of the river.",
+   "Measure: plan the use of land, protect forests and plant trees in place of those cut.",
+   "Measure: treat the waste water before it is released into the river."
+  ],
+  "pages": [
+   401,
+   402
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.401, 402",
+  "confidence": "medium",
+  "confidence_note": "The effects are from the book; the measures are simple suggestions, since the book asks only in general terms for conservation and sustainable practices.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH15-021",
+  "chapter": 15,
+  "chapter_title": "Ecology",
+  "topic": "Human impact on ecosystem",
+  "slo_id": "B-11-N-20",
+  "slo": "Explain the effect of growth of human population on the ecosystem.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State how each of the following results of population growth harms ecosystems: overfishing, monoculture farming, burning of fossil fuels and excessive use of ground water.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Overfishing reduces fish populations and disrupts marine food chains.",
+      "marks": 1
+     },
+     {
+      "text": "Monoculture farming reduces biodiversity and makes ecosystems weaker against pests and diseases.",
+      "marks": 1
+     },
+     {
+      "text": "Burning of fossil fuels releases carbon dioxide and other gases, which cause global warming.",
+      "marks": 1
+     },
+     {
+      "text": "Excessive use of ground water depletes aquifers and dries up wetlands.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Overfishing reduces fish populations and disrupts marine food chains.",
+   "Monoculture farming reduces biodiversity and makes ecosystems weaker against pests and diseases.",
+   "Burning of fossil fuels releases carbon dioxide and other gases, which cause global warming.",
+   "Excessive use of ground water depletes aquifers and dries up wetlands."
+  ],
+  "pages": [
+   401,
+   402
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.401, 402",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

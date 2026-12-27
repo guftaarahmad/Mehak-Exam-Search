@@ -1,0 +1,977 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH05-001",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Classification of viruses",
+  "slo_id": "B-11-P-03",
+  "slo": "Classify viruses on the bases of their hosts and structure.",
+  "level": "Application",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Complete the classification of the viruses given below by naming the host group and the type of capsid or covering of each.",
+  "table": [
+   [
+    "Virus"
+   ],
+   [
+    "1. Tobacco mosaic virus"
+   ],
+   [
+    "2. T-type bacteriophage"
+   ],
+   [
+    "3. Adenovirus"
+   ],
+   [
+    "4. Influenza virus"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Tobacco mosaic virus: a plant virus with a helical capsid.",
+      "marks": 1
+     },
+     {
+      "text": "Bacteriophage: a bacterial virus with a complex capsid (polyhedral head and a tail).",
+      "marks": 1
+     },
+     {
+      "text": "Adenovirus: an animal virus with a polyhedral capsid.",
+      "marks": 1
+     },
+     {
+      "text": "Influenza virus: an animal virus with an envelope around its capsid.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Tobacco mosaic virus: a plant virus with a helical capsid.",
+   "Bacteriophage: a bacterial virus with a complex capsid (polyhedral head and a tail).",
+   "Adenovirus: an animal virus with a polyhedral capsid.",
+   "Influenza virus: an animal virus with an envelope around its capsid."
+  ],
+  "pages": [
+   134,
+   135
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.134, 135",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-002",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Viral genomes",
+  "slo_id": "B-11-P-03",
+  "slo": "Classify viruses on the bases of their hosts and structure.",
+  "level": "Understanding",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Viruses are also classified by their genome. Name any four types of viral genome with one example of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": true,
+    "points": [
+     {
+      "text": "Double-stranded DNA, e.g. smallpox virus.",
+      "marks": 1
+     },
+     {
+      "text": "Single-stranded DNA, e.g. mild rash virus.",
+      "marks": 1
+     },
+     {
+      "text": "Double-stranded RNA, e.g. diarrhoea virus.",
+      "marks": 1
+     },
+     {
+      "text": "Single-stranded RNA that serves as mRNA, e.g. rubella virus.",
+      "marks": 1
+     },
+     {
+      "text": "Single-stranded RNA that is a template for mRNA, e.g. influenza virus.",
+      "marks": 1
+     },
+     {
+      "text": "Single-stranded RNA that is a template for DNA, e.g. HIV.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Double-stranded DNA, e.g. smallpox virus.",
+   "Single-stranded DNA, e.g. mild rash virus.",
+   "Double-stranded RNA, e.g. diarrhoea virus.",
+   "Single-stranded RNA that serves as mRNA, e.g. rubella virus."
+  ],
+  "pages": [
+   135
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.135",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-003",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Structure of bacteriophage",
+  "slo_id": "B-11-P-04",
+  "slo": "Describe the structure of a model bacteriophage, and HIV",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Relate the structure of the following parts of a bacteriophage to their function: head, contractile sheath, tail fibres and lysozyme.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Head: it is icosahedral, made of protein, and holds and protects the DNA genome.",
+      "marks": 1
+     },
+     {
+      "text": "Contractile sheath: it surrounds the hollow tail tube and contracts to push the tube into the bacterium.",
+      "marks": 1
+     },
+     {
+      "text": "Tail fibres: they are attached to the base plate and bind the phage to receptors on the bacterial cell.",
+      "marks": 1
+     },
+     {
+      "text": "Lysozyme: this enzyme at the bottom of the tail digests a part of the bacterial wall so that the tube can enter.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Head: it is icosahedral, made of protein, and holds and protects the DNA genome.",
+   "Contractile sheath: it surrounds the hollow tail tube and contracts to push the tube into the bacterium.",
+   "Tail fibres: they are attached to the base plate and bind the phage to receptors on the bacterial cell.",
+   "Lysozyme: this enzyme at the bottom of the tail digests a part of the bacterial wall so that the tube can enter."
+  ],
+  "pages": [
+   136,
+   137
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.136, 137",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-004",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Structure of HIV",
+  "slo_id": "B-11-P-04",
+  "slo": "Describe the structure of a model bacteriophage, and HIV",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Draw a labelled diagram of HIV and state the role of gp120 and of integrase.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Diagram: spherical outline with a lipoprotein envelope that carries spikes of gp120 and gp41.",
+      "marks": 1
+     },
+     {
+      "text": "Diagram: a conical capsid inside, holding two single strands of RNA and the enzymes.",
+      "marks": 1
+     },
+     {
+      "text": "gp120 attaches the virus to the CD4 receptor of the host cell.",
+      "marks": 1
+     },
+     {
+      "text": "Integrase inserts the viral DNA into the DNA of the host cell.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Diagram: spherical outline with a lipoprotein envelope that carries spikes of gp120 and gp41.",
+   "Diagram: a conical capsid inside, holding two single strands of RNA and the enzymes.",
+   "gp120 attaches the virus to the CD4 receptor of the host cell.",
+   "Integrase inserts the viral DNA into the DNA of the host cell."
+  ],
+  "pages": [
+   139
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.139",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-005",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Survival outside the host",
+  "slo_id": "B-11-P-07",
+  "slo": "Determine the method a virus employs to survive/ pass over unfavourable conditions when it does not have a host to complete the life cycle.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A non-enveloped virus and an enveloped virus are left on a table in sunlight. Which one is likely to stay infective for longer? Explain. In what state does a virus remain outside its host?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The non-enveloped virus stays infective for longer.",
+      "marks": 1
+     },
+     {
+      "text": "The envelope is sensitive to sunlight and cleaning, and an enveloped virus needs its envelope proteins to attach to the host cell.",
+      "marks": 1
+     },
+     {
+      "text": "Outside the host a virus is dormant (inactive) and shows no metabolic activity.",
+      "marks": 1
+     },
+     {
+      "text": "Its genome remains viable inside the protein coat until it meets a suitable host.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The non-enveloped virus stays infective for longer.",
+   "The envelope is sensitive to sunlight and cleaning, and an enveloped virus needs its envelope proteins to attach to the host cell.",
+   "Outside the host a virus is dormant (inactive) and shows no metabolic activity.",
+   "Its genome remains viable inside the protein coat until it meets a suitable host."
+  ],
+  "pages": [
+   136
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.136",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-006",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Lytic and lysogenic cycles",
+  "slo_id": "B-11-P-08",
+  "slo": "Describe the Lytic and Lysogenic life cycles of a virus.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Compare the lytic and lysogenic life cycles on the basis of type of phage, fate of host DNA, relationship with the host and result for the host cell.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Type of phage: a virulent (lytic) phage in the lytic cycle; a temperate (lysogenic) phage in the lysogenic cycle.",
+      "marks": 1
+     },
+     {
+      "text": "Host DNA: it is broken down in the lytic cycle; it stays intact in the lysogenic cycle and the phage DNA joins it.",
+      "marks": 1
+     },
+     {
+      "text": "Relationship: master-slave in the lytic cycle; host-guest in the lysogenic cycle.",
+      "marks": 1
+     },
+     {
+      "text": "Result: the host cell bursts and releases about 200 phages in the lytic cycle; in the lysogenic cycle the cell lives, divides and passes the prophage to daughter cells.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Type of phage: a virulent (lytic) phage in the lytic cycle; a temperate (lysogenic) phage in the lysogenic cycle.",
+   "Host DNA: it is broken down in the lytic cycle; it stays intact in the lysogenic cycle and the phage DNA joins it.",
+   "Relationship: master-slave in the lytic cycle; host-guest in the lysogenic cycle.",
+   "Result: the host cell bursts and releases about 200 phages in the lytic cycle; in the lysogenic cycle the cell lives, divides and passes the prophage to daughter cells."
+  ],
+  "pages": [
+   137,
+   138
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.137, 138",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-007",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Induction of prophage",
+  "slo_id": "B-11-P-08",
+  "slo": "Describe the Lytic and Lysogenic life cycles of a virus.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A culture of healthy bacteria was exposed to ultraviolet rays. Within an hour many cells burst and released phages, although no virus had been added. Explain this result and name the process.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The bacteria were already lysogenic, that is, they carried phage DNA as a prophage in their chromosome.",
+      "marks": 1
+     },
+     {
+      "text": "The prophage had been copied quietly with the bacterial DNA, so the cells looked healthy.",
+      "marks": 1
+     },
+     {
+      "text": "Ultraviolet rays made the phage DNA separate from the chromosome; this process is induction.",
+      "marks": 1
+     },
+     {
+      "text": "The separated DNA started the lytic cycle, which made new phages and burst the cells.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The bacteria were already lysogenic, that is, they carried phage DNA as a prophage in their chromosome.",
+   "The prophage had been copied quietly with the bacterial DNA, so the cells looked healthy.",
+   "Ultraviolet rays made the phage DNA separate from the chromosome; this process is induction.",
+   "The separated DNA started the lytic cycle, which made new phages and burst the cells."
+  ],
+  "pages": [
+   138
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.138",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-008",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Life cycle of HIV",
+  "slo_id": "B-11-P-10",
+  "slo": "Explain the life cycle of HIV.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Three drugs block reverse transcriptase, integrase and protease of HIV. State the step of the life cycle that each drug stops. Which of the three acts on a cell that is already producing viral proteins?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The first drug stops reverse transcription, that is, the making of DNA from viral RNA.",
+      "marks": 1
+     },
+     {
+      "text": "The second drug stops integration, that is, the insertion of viral DNA into the host DNA as a provirus.",
+      "marks": 1
+     },
+     {
+      "text": "The third drug stops the cutting of large viral proteins into the structural proteins needed to assemble virions.",
+      "marks": 1
+     },
+     {
+      "text": "The protease drug acts on such a cell, because the other two steps come before viral proteins are made.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The first drug stops reverse transcription, that is, the making of DNA from viral RNA.",
+   "The second drug stops integration, that is, the insertion of viral DNA into the host DNA as a provirus.",
+   "The third drug stops the cutting of large viral proteins into the structural proteins needed to assemble virions.",
+   "The protease drug acts on such a cell, because the other two steps come before viral proteins are made."
+  ],
+  "pages": [
+   140,
+   141
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.140, 141",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-009",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Life cycle of HIV",
+  "slo_id": "B-11-P-10",
+  "slo": "Explain the life cycle of HIV.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Outline in a flow chart the events from attachment of HIV to the formation of a provirus.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "gp120 binds to the CD4 receptor, and the envelope fuses with the cell membrane by means of gp41.",
+      "marks": 1
+     },
+     {
+      "text": "The virus enters and sheds its coat, which leaves RNA and enzymes in the cytoplasm.",
+      "marks": 1
+     },
+     {
+      "text": "Reverse transcriptase makes a single-stranded cDNA from the RNA; the RNA is broken down and the cDNA becomes double stranded.",
+      "marks": 1
+     },
+     {
+      "text": "Integrase inserts the double-stranded DNA into the host DNA; it is now called a provirus.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "gp120 binds to the CD4 receptor, and the envelope fuses with the cell membrane by means of gp41.",
+   "The virus enters and sheds its coat, which leaves RNA and enzymes in the cytoplasm.",
+   "Reverse transcriptase makes a single-stranded cDNA from the RNA; the RNA is broken down and the cDNA becomes double stranded.",
+   "Integrase inserts the double-stranded DNA into the host DNA; it is now called a provirus."
+  ],
+  "pages": [
+   140
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.140",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-010",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Name of HIV",
+  "slo_id": "B-11-P-11",
+  "slo": "Justify the name of the virus i.e., “Human",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A patient with HIV has a very low count of helper T cells. Explain how this affects the B cells and cytotoxic T cells of the patient. How does this justify the word \"immunodeficiency\" in the name of the virus?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Helper T cells activate B cells, so with few of them fewer antibodies are secreted.",
+      "marks": 1
+     },
+     {
+      "text": "Helper T cells also activate cytotoxic T cells, so virus-infected and cancerous cells are not killed properly.",
+      "marks": 1
+     },
+     {
+      "text": "Helper T cells regulate the whole immune response by helping other immune cells.",
+      "marks": 1
+     },
+     {
+      "text": "Their loss makes the human immune system deficient, so the virus is called human immunodeficiency virus.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Helper T cells activate B cells, so with few of them fewer antibodies are secreted.",
+   "Helper T cells also activate cytotoxic T cells, so virus-infected and cancerous cells are not killed properly.",
+   "Helper T cells regulate the whole immune response by helping other immune cells.",
+   "Their loss makes the human immune system deficient, so the virus is called human immunodeficiency virus."
+  ],
+  "pages": [
+   141
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.141",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-011",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Host specificity of HIV",
+  "slo_id": "B-11-P-12",
+  "slo": "Reason out the specificity of HIV on its host cells.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "HIV infects helper T cells and macrophages but not muscle cells or red blood cells. Give reasons. Name one other type of cell that HIV can attack.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "HIV can attach only to a cell that carries the CD4 receptor.",
+      "marks": 1
+     },
+     {
+      "text": "Its envelope protein gp120 fits and binds the CD4 receptor.",
+      "marks": 1
+     },
+     {
+      "text": "Muscle cells and red blood cells have no CD4 receptors, so the virus cannot attach or enter.",
+      "marks": 1
+     },
+     {
+      "text": "Certain brain cells also have CD4 receptors and can be attacked.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "HIV can attach only to a cell that carries the CD4 receptor.",
+   "Its envelope protein gp120 fits and binds the CD4 receptor.",
+   "Muscle cells and red blood cells have no CD4 receptors, so the virus cannot attach or enter.",
+   "Certain brain cells also have CD4 receptors and can be attacked."
+  ],
+  "pages": [
+   140
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.140",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-012",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Symptoms of AIDS",
+  "slo_id": "B-11-P-13",
+  "slo": "List the symptoms of AIDS.",
+  "level": "Knowledge",
+  "task": "state",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "An infected person looks healthy for months but can still pass HIV to others. Name this stage and explain it. Give any two symptoms each for AIDS related complex and full blown AIDS.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the asymptomatic carrier stage.",
+      "marks": 1
+     },
+     {
+      "text": "The first mild symptoms (fever, chills, rash) disappear for nine months or longer, but the person is highly infectious and the antibody test becomes positive.",
+      "marks": 1
+     },
+     {
+      "text": "AIDS related complex: any two of swollen lymph glands for months, night sweats, persistent cough or flu, persistent diarrhoea, loss of memory.",
+      "marks": 1
+     },
+     {
+      "text": "Full blown AIDS: any two of severe weight loss, weakness, opportunistic infections.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the asymptomatic carrier stage.",
+   "The first mild symptoms (fever, chills, rash) disappear for nine months or longer, but the person is highly infectious and the antibody test becomes positive.",
+   "AIDS related complex: any two of swollen lymph glands for months, night sweats, persistent cough or flu, persistent diarrhoea, loss of memory.",
+   "Full blown AIDS: any two of severe weight loss, weakness, opportunistic infections."
+  ],
+  "pages": [
+   141
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.141",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-013",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Opportunistic diseases",
+  "slo_id": "B-11-P-14",
+  "slo": "Explain opportunistic diseases that may attack an AIDS victim.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "\"HIV itself does not kill the patient.\" Explain this statement and name any two groups of diseases that may attack an AIDS patient.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "HIV destroys the helper T cells of the immune system and does not itself cause the fatal disease.",
+      "marks": 1
+     },
+     {
+      "text": "The weak defence lets other diseases, which a healthy body resists, attack the patient; these are opportunistic diseases.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Fungal infections.",
+      "marks": 1
+     },
+     {
+      "text": "Skin cancer.",
+      "marks": 1
+     },
+     {
+      "text": "Viral infections.",
+      "marks": 1
+     },
+     {
+      "text": "Respiratory diseases.",
+      "marks": 1
+     },
+     {
+      "text": "Gastrointestinal, nervous system or eye diseases.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "HIV destroys the helper T cells of the immune system and does not itself cause the fatal disease.",
+   "The weak defence lets other diseases, which a healthy body resists, attack the patient; these are opportunistic diseases.",
+   "Fungal infections.",
+   "Skin cancer."
+  ],
+  "pages": [
+   141
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.141",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-014",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Treatment of AIDS",
+  "slo_id": "B-11-P-15",
+  "slo": "Describe the treatments available for AIDS.",
+  "level": "Understanding",
+  "task": "evaluate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A patient believes that antiretroviral therapy (ART) has cured the HIV infection. Correct this belief and state one benefit and two limitations of ART.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "ART is not a cure; it is a combination of medicines that only controls the virus.",
+      "marks": 1
+     },
+     {
+      "text": "Benefit: the patient can live a longer, healthier life and the risk of passing HIV to others is reduced.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Limitation: the medicines can be toxic.",
+      "marks": 1
+     },
+     {
+      "text": "Limitation: the treatment is often costly.",
+      "marks": 1
+     },
+     {
+      "text": "Limitation: pills must be taken strictly every day.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "ART is not a cure; it is a combination of medicines that only controls the virus.",
+   "Benefit: the patient can live a longer, healthier life and the risk of passing HIV to others is reduced.",
+   "Limitation: the medicines can be toxic.",
+   "Limitation: the treatment is often costly."
+  ],
+  "pages": [
+   141,
+   142
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.141, 142",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-015",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Control of HIV",
+  "slo_id": "B-11-P-16",
+  "slo": "List some common control measures against the transmission of HIV.",
+  "level": "Knowledge",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "As a health worker, write four instructions for a village meeting to prevent the spread of HIV.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": true,
+    "points": [
+     {
+      "text": "Do not use used syringes and needles.",
+      "marks": 1
+     },
+     {
+      "text": "Use blood for transfusion only after screening it for HIV.",
+      "marks": 1
+     },
+     {
+      "text": "Do not share toothbrushes, blades and towels.",
+      "marks": 1
+     },
+     {
+      "text": "Surgical instruments must be properly sterilized.",
+      "marks": 1
+     },
+     {
+      "text": "Avoid immoral sexual activity.",
+      "marks": 1
+     },
+     {
+      "text": "A mother having HIV should not feed her baby.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Do not use used syringes and needles.",
+   "Use blood for transfusion only after screening it for HIV.",
+   "Do not share toothbrushes, blades and towels.",
+   "Surgical instruments must be properly sterilized."
+  ],
+  "pages": [
+   142
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.142",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-016",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Prions and viroids",
+  "slo_id": "B-11-P-19",
+  "slo": "Describe the structure of prions and viroids.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Two infectious agents are smaller than any virus. Agent A is only a protein, and agent B is only a nucleic acid. Name both agents and describe the structure and method of increase or effect of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Agent A is a prion and agent B is a viroid.",
+      "marks": 1
+     },
+     {
+      "text": "A prion is made of a single protein with no nucleic acid, and it resists heat and ultraviolet light.",
+      "marks": 1
+     },
+     {
+      "text": "A viroid is a short, circular, single-stranded RNA without a protein coat, and it codes for no protein.",
+      "marks": 1
+     },
+     {
+      "text": "Prion proteins cause clumping and damage of brain cells, while viroid RNA is copied by the RNA polymerase of the host.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Agent A is a prion and agent B is a viroid.",
+   "A prion is made of a single protein with no nucleic acid, and it resists heat and ultraviolet light.",
+   "A viroid is a short, circular, single-stranded RNA without a protein coat, and it codes for no protein.",
+   "Prion proteins cause clumping and damage of brain cells, while viroid RNA is copied by the RNA polymerase of the host."
+  ],
+  "pages": [
+   145
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.145",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH05-017",
+  "chapter": 5,
+  "chapter_title": "Acellular Life",
+  "topic": "Diseases caused by prions and viroids",
+  "slo_id": "B-11-P-20",
+  "slo": "List the diseases caused by prions and viroids.",
+  "level": "Knowledge",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name two diseases caused by prions and two caused by viroids, and state how each agent spreads.",
+  "table": [],
+  "marking": [
+   {
+    "need": 1,
+    "any": false,
+    "points": [
+     {
+      "text": "Kuru in humans (prion).",
+      "marks": 0.5
+     },
+     {
+      "text": "Mad cow disease in cattle (prion).",
+      "marks": 0.5
+     }
+    ]
+   },
+   {
+    "need": 1,
+    "any": true,
+    "points": [
+     {
+      "text": "Hepatitis D (viroid).",
+      "marks": 0.5
+     },
+     {
+      "text": "Potato spindle tuber disease (viroid).",
+      "marks": 0.5
+     },
+     {
+      "text": "Cucumber pale fruit disease (viroid).",
+      "marks": 0.5
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Prions spread through body fluids and by direct or indirect contact.",
+      "marks": 1
+     },
+     {
+      "text": "Viroids spread by mechanical damage, seed, pollen or biological vectors.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Kuru in humans (prion).",
+   "Mad cow disease in cattle (prion).",
+   "Hepatitis D (viroid).",
+   "Potato spindle tuber disease (viroid).",
+   "Prions spread through body fluids and by direct or indirect contact.",
+   "Viroids spread by mechanical damage, seed, pollen or biological vectors."
+  ],
+  "pages": [
+   145
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.145",
+  "confidence": "medium",
+  "confidence_note": "The book lists hepatitis D under viroids; many references call its agent a viroid-like satellite virus.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

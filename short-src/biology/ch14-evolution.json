@@ -1,0 +1,686 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH14-001",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Variation and selection pressure",
+  "slo_id": "B-11-B-01",
+  "slo": "Explain that evolution happens due to variation in organisms and the selection pressures that organisms face",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A dry season left only large, hard seeds on an island. Finches with thick beaks survived better than those with thin beaks. Explain the role of variation and of selection pressure in this case. How would the population look after many generations?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Variation: the finches already differed in the thickness of their beaks.",
+      "marks": 1
+     },
+     {
+      "text": "Selection pressure: shortage of soft food made the birds compete, and only thick beaks could break the hard seeds.",
+      "marks": 1
+     },
+     {
+      "text": "Birds with thick beaks survived and passed this heritable trait to more offspring.",
+      "marks": 1
+     },
+     {
+      "text": "After many generations most finches of the island would have thick beaks.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Variation: the finches already differed in the thickness of their beaks.",
+   "Selection pressure: shortage of soft food made the birds compete, and only thick beaks could break the hard seeds.",
+   "Birds with thick beaks survived and passed this heritable trait to more offspring.",
+   "After many generations most finches of the island would have thick beaks."
+  ],
+  "pages": [
+   382,
+   383,
+   384
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.382, 383, 384",
+  "confidence": "medium",
+  "confidence_note": "The case is our own example; the book gives the principles and Darwin's finches on pages 381 to 384.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-002",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Natural selection",
+  "slo_id": "B-11-B-01",
+  "slo": "Explain that evolution happens due to variation in organisms and the selection pressures that organisms face",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name and explain, in the correct order, the four observations on which Darwin based evolution by natural selection.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Overproduction: each species can produce more offspring than can survive.",
+      "marks": 1
+     },
+     {
+      "text": "Variations: individuals of a population differ in their traits, some of which improve survival.",
+      "marks": 1
+     },
+     {
+      "text": "Struggle for existence: individuals compete for limited food, water, light and space.",
+      "marks": 1
+     },
+     {
+      "text": "Survival of the fittest: those with the most favourable traits survive, reproduce and pass on their traits.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Overproduction: each species can produce more offspring than can survive.",
+   "Variations: individuals of a population differ in their traits, some of which improve survival.",
+   "Struggle for existence: individuals compete for limited food, water, light and space.",
+   "Survival of the fittest: those with the most favourable traits survive, reproduce and pass on their traits."
+  ],
+  "pages": [
+   383,
+   384
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.383, 384",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-003",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Evidence from biogeography",
+  "slo_id": "B-11-B-02",
+  "slo": "Discuss the evidence that is provided by biogeography",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "There were no rabbits in Australia, but they multiplied rapidly when man brought them there. What does this tell us about the origin and spread of species? Name two types of barrier that restrict the spread of a species, with an example of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "A species originates in one particular area and spreads outwards from there.",
+      "marks": 1
+     },
+     {
+      "text": "Absence of rabbits did not mean that the place was unsuitable; it had been separated from their place of origin and they could not reach it.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Physical barrier, such as an ocean, desert or mountain.",
+      "marks": 1
+     },
+     {
+      "text": "Environmental barrier, such as an unfavourable climate.",
+      "marks": 1
+     },
+     {
+      "text": "Ecological barrier, such as organisms that compete for food and shelter.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A species originates in one particular area and spreads outwards from there.",
+   "Absence of rabbits did not mean that the place was unsuitable; it had been separated from their place of origin and they could not reach it.",
+   "Physical barrier, such as an ocean, desert or mountain.",
+   "Environmental barrier, such as an unfavourable climate."
+  ],
+  "pages": [
+   384,
+   385
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.384, 385",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-004",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Evidence from biogeography",
+  "slo_id": "B-11-B-02",
+  "slo": "Discuss the evidence that is provided by biogeography",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Animals of the Galapagos Islands resemble those of South America more than those of other islands with a similar climate. How does this support evolution from a common ancestor? Why are the island species still different from the mainland ones?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The resemblance shows that the island animals came from ancestors on the nearby mainland.",
+      "marks": 1
+     },
+     {
+      "text": "If species had been made separately to suit each climate, they would resemble species of other similar islands.",
+      "marks": 1
+     },
+     {
+      "text": "The sea separated the island populations from the mainland.",
+      "marks": 1
+     },
+     {
+      "text": "They gradually gathered adaptations to their own environment over many generations and became different species.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The resemblance shows that the island animals came from ancestors on the nearby mainland.",
+   "If species had been made separately to suit each climate, they would resemble species of other similar islands.",
+   "The sea separated the island populations from the mainland.",
+   "They gradually gathered adaptations to their own environment over many generations and became different species."
+  ],
+  "pages": [
+   381,
+   382,
+   384
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.381, 382, 384",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-005",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Evidence from molecular biology",
+  "slo_id": "B-11-B-03",
+  "slo": "Analyse the evidence of evolution that comes from molecular biology.",
+  "level": "Application",
+  "task": "interpret",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The number of differences in cytochrome c between man and three other organisms is given. Which organism is the closest relative of man and which is the most distant? Explain. State one more molecular similarity shared by all living organisms.",
+  "table": [
+   [
+    "Organism",
+    "Differences from man"
+   ],
+   [
+    "Monkey",
+    "1"
+   ],
+   [
+    "Tuna fish",
+    "21"
+   ],
+   [
+    "Yeast",
+    "45"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Monkey is the closest relative and yeast is the most distant.",
+      "marks": 1
+     },
+     {
+      "text": "Differences in a protein collect with time, so fewer differences mean a more recent common ancestor.",
+      "marks": 1
+     },
+     {
+      "text": "Presence of the same protein in all of them shows that they share a common ancestry.",
+      "marks": 1
+     },
+     {
+      "text": "All organisms have DNA with the same kinds of nucleotides and a universal genetic code (or ATP as energy currency, or the same 20 amino acids).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Monkey is the closest relative and yeast is the most distant.",
+   "Differences in a protein collect with time, so fewer differences mean a more recent common ancestor.",
+   "Presence of the same protein in all of them shows that they share a common ancestry.",
+   "All organisms have DNA with the same kinds of nucleotides and a universal genetic code (or ATP as energy currency, or the same 20 amino acids)."
+  ],
+  "pages": [
+   385
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.385",
+  "confidence": "medium",
+  "confidence_note": "The book mentions cytochrome c but not these numbers; the table uses commonly quoted values.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-006",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Homologous and analogous structures",
+  "slo_id": "B-11-B-04",
+  "slo": "Differentiate between convergent and divergent evolution on the basis of inheritance of the homologous and analogous structures.",
+  "level": "Application",
+  "task": "classify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Classify each pair as homologous or analogous, and state the type of evolution it shows: (i) flipper of whale and arm of man, (ii) wing of butterfly and wing of bird. Give the reason in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Flipper of whale and arm of man are homologous.",
+      "marks": 1
+     },
+     {
+      "text": "They have the same basic pattern of bones from a common ancestor but do different work, so they show divergent evolution.",
+      "marks": 1
+     },
+     {
+      "text": "Wing of butterfly and wing of bird are analogous.",
+      "marks": 1
+     },
+     {
+      "text": "They do the same work but have different internal structure and origin, so they show convergent evolution.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Flipper of whale and arm of man are homologous.",
+   "They have the same basic pattern of bones from a common ancestor but do different work, so they show divergent evolution.",
+   "Wing of butterfly and wing of bird are analogous.",
+   "They do the same work but have different internal structure and origin, so they show convergent evolution."
+  ],
+  "pages": [
+   385,
+   386
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.385, 386",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-007",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Divergent and convergent evolution",
+  "slo_id": "B-11-B-04",
+  "slo": "Differentiate between convergent and divergent evolution on the basis of inheritance of the homologous and analogous structures.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between divergent and convergent evolution on the basis of ancestry and habitat. Why is the human appendix called a vestigial organ, and what does such an organ prove?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Ancestry: divergent evolution starts from a common ancestor; convergent evolution starts from different ancestors.",
+      "marks": 1
+     },
+     {
+      "text": "Habitat: in divergent evolution species adapt to different habitats; in convergent evolution they adapt to a common habitat.",
+      "marks": 1
+     },
+     {
+      "text": "The appendix is a reduced structure that has lost its original function in man.",
+      "marks": 1
+     },
+     {
+      "text": "It is homologous to the working organ of other animals, so it shows descent from a common ancestor.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Ancestry: divergent evolution starts from a common ancestor; convergent evolution starts from different ancestors.",
+   "Habitat: in divergent evolution species adapt to different habitats; in convergent evolution they adapt to a common habitat.",
+   "The appendix is a reduced structure that has lost its original function in man.",
+   "It is homologous to the working organ of other animals, so it shows descent from a common ancestor."
+  ],
+  "pages": [
+   385,
+   386
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.385, 386",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-008",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Endosymbiotic theory",
+  "slo_id": "B-11-B-05",
+  "slo": "Describe the Endosymbiotic theory about the mechanism of evolution of eukaryotes from prokaryotes",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "According to the endosymbiotic theory, how did mitochondria and chloroplasts come into eukaryotic cells? Give two features of these organelles that support the theory.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "A large anaerobic prokaryote ingested a small aerobic bacterium but did not digest it; the bacterium became a mitochondrion.",
+      "marks": 1
+     },
+     {
+      "text": "In the same way ingested photosynthetic bacteria became chloroplasts.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "They have their own DNA.",
+      "marks": 1
+     },
+     {
+      "text": "Their ribosomes are similar to those of bacteria.",
+      "marks": 1
+     },
+     {
+      "text": "They are similar in size to bacteria.",
+      "marks": 1
+     },
+     {
+      "text": "They make a part of their own enzymes and proteins.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A large anaerobic prokaryote ingested a small aerobic bacterium but did not digest it; the bacterium became a mitochondrion.",
+   "In the same way ingested photosynthetic bacteria became chloroplasts.",
+   "They have their own DNA.",
+   "Their ribosomes are similar to those of bacteria."
+  ],
+  "pages": [
+   378
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.378",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-009",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Endosymbiotic theory",
+  "slo_id": "B-11-B-05",
+  "slo": "Describe the Endosymbiotic theory about the mechanism of evolution of eukaryotes from prokaryotes",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "All eukaryotic cells have mitochondria but only some have chloroplasts. What does this suggest about the order of the two events of endosymbiosis? What did the host and the aerobic bacterium each gain? Why can a mitochondrion not live alone today?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It suggests that the ingestion of the aerobic bacterium came first, and photosynthetic bacteria were taken in later by only some cells.",
+      "marks": 1
+     },
+     {
+      "text": "The host gained aerobic respiration, that is, much more energy from food.",
+      "marks": 1
+     },
+     {
+      "text": "The bacterium gained shelter and a supply of food.",
+      "marks": 1
+     },
+     {
+      "text": "Over time many genes of the endosymbiont were transferred to the nucleus of the host, so it lost its independence.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It suggests that the ingestion of the aerobic bacterium came first, and photosynthetic bacteria were taken in later by only some cells.",
+   "The host gained aerobic respiration, that is, much more energy from food.",
+   "The bacterium gained shelter and a supply of food.",
+   "Over time many genes of the endosymbiont were transferred to the nucleus of the host, so it lost its independence."
+  ],
+  "pages": [
+   378
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.378",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-010",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Lamarckism",
+  "slo_id": "B-11-B-06",
+  "slo": "Describe the theory of inheritance of acquired characters, as proposed by Lamarck with example of giraffe neck",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Explain the evolution of the long neck of the giraffe according to Lamarck in four steps. Which step is not accepted today?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Early giraffes had short necks and fed on leaves of trees.",
+      "marks": 1
+     },
+     {
+      "text": "They stretched their necks constantly to reach higher leaves, and this use made the neck a little longer in their lifetime.",
+      "marks": 1
+     },
+     {
+      "text": "The acquired longer neck was passed on to the offspring, generation after generation, until the present length was reached.",
+      "marks": 1
+     },
+     {
+      "text": "The inheritance of the acquired character is not accepted, because it does not change the genes.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Early giraffes had short necks and fed on leaves of trees.",
+   "They stretched their necks constantly to reach higher leaves, and this use made the neck a little longer in their lifetime.",
+   "The acquired longer neck was passed on to the offspring, generation after generation, until the present length was reached.",
+   "The inheritance of the acquired character is not accepted, because it does not change the genes."
+  ],
+  "pages": [
+   379,
+   380
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.379, 380",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-011",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Use and disuse",
+  "slo_id": "B-11-B-06",
+  "slo": "Describe the theory of inheritance of acquired characters, as proposed by Lamarck with example of giraffe neck",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How would Lamarck explain the loss of legs in snakes and the webbed feet of ducks? Name the idea used in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Snakes crept through narrow holes and cracks to avoid enemies and get food and did not use their legs.",
+      "marks": 1
+     },
+     {
+      "text": "By disuse the legs became weak and disappeared over generations.",
+      "marks": 1
+     },
+     {
+      "text": "Water birds constantly spread their toes and stretched the skin between them to swim.",
+      "marks": 1
+     },
+     {
+      "text": "By use the skin developed into a web, which was passed on to the offspring.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Snakes crept through narrow holes and cracks to avoid enemies and get food and did not use their legs.",
+   "By disuse the legs became weak and disappeared over generations.",
+   "Water birds constantly spread their toes and stretched the skin between them to swim.",
+   "By use the skin developed into a web, which was passed on to the offspring."
+  ],
+  "pages": [
+   379
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.379",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH14-012",
+  "chapter": 14,
+  "chapter_title": "Evolution",
+  "topic": "Drawbacks of Lamarckism",
+  "slo_id": "B-11-B-07",
+  "slo": "State the drawbacks in Lamarckism.",
+  "level": "Knowledge",
+  "task": "state",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The tails of mice were cut for many generations, but the young were always born with normal tails. Which idea does this result reject and why? State two other drawbacks of Lamarckism.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "It rejects the inheritance of acquired characters.",
+      "marks": 1
+     },
+     {
+      "text": "Loss of the tail is a change in body (somatic) cells only and does not affect the genes in the gametes.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "There is no experimental proof of Lamarckism.",
+      "marks": 1
+     },
+     {
+      "text": "Use and disuse of organs cannot alter the genotype.",
+      "marks": 1
+     },
+     {
+      "text": "Organs are not modified by the wish or need of an organism.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It rejects the inheritance of acquired characters.",
+   "Loss of the tail is a change in body (somatic) cells only and does not affect the genes in the gametes.",
+   "There is no experimental proof of Lamarckism.",
+   "Use and disuse of organs cannot alter the genotype."
+  ],
+  "pages": [
+   380
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.380",
+  "confidence": "medium",
+  "confidence_note": "The mouse-tail experiment (Weismann) is well known but is not in the book; the drawbacks are from page 380.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

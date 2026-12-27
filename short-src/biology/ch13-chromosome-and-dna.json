@@ -1,0 +1,1484 @@
+[
+ {
+  "id": "GEN-BIO11-SQ-CH13-001",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Structure of chromosome",
+  "slo_id": "B-11-H-40",
+  "slo": "Annotate the detailed structure of a chromosome.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Draw a labelled diagram of a typical chromosome and state the function or importance of centromere, secondary constriction and telomere.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Diagram: two chromatids joined at the centromere, with arms, secondary constriction, satellite and telomeres labelled.",
+      "marks": 1
+     },
+     {
+      "text": "Centromere (primary constriction) holds the two chromatids together and divides the chromosome into arms.",
+      "marks": 1
+     },
+     {
+      "text": "Secondary constriction (nucleolar organizer) gives rise to the nucleolus in interphase.",
+      "marks": 1
+     },
+     {
+      "text": "Telomeres are the terminal ends; they prevent chromosomes from joining with each other at their ends.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Diagram: two chromatids joined at the centromere, with arms, secondary constriction, satellite and telomeres labelled.",
+   "Centromere (primary constriction) holds the two chromatids together and divides the chromosome into arms.",
+   "Secondary constriction (nucleolar organizer) gives rise to the nucleolus in interphase.",
+   "Telomeres are the terminal ends; they prevent chromosomes from joining with each other at their ends."
+  ],
+  "pages": [
+   347
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.347",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-002",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Packing of DNA",
+  "slo_id": "B-11-H-40",
+  "slo": "Annotate the detailed structure of a chromosome.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A human chromosome holds about 5 cm of DNA, yet it can be seen only under a microscope. Explain how histones make this packing possible. Arrange these in order of increasing thickness: chromatin fibre, chromatid, nucleosome string, DNA duplex, supercoil.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "DNA is negatively charged because of its phosphate groups, and histones are positively charged because of arginine and lysine, so they attract each other.",
+      "marks": 1
+     },
+     {
+      "text": "About 200 nucleotides of DNA wrap twice around a core of eight histones to form a nucleosome, which coils further.",
+      "marks": 1
+     },
+     {
+      "text": "The order begins with DNA duplex (2 nm), nucleosome string (10 nm) and chromatin fibre (30 nm).",
+      "marks": 1
+     },
+     {
+      "text": "It goes on with supercoil (300 nm) and chromatid (700 nm).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "DNA is negatively charged because of its phosphate groups, and histones are positively charged because of arginine and lysine, so they attract each other.",
+   "About 200 nucleotides of DNA wrap twice around a core of eight histones to form a nucleosome, which coils further.",
+   "The order begins with DNA duplex (2 nm), nucleosome string (10 nm) and chromatin fibre (30 nm).",
+   "It goes on with supercoil (300 nm) and chromatid (700 nm)."
+  ],
+  "pages": [
+   347,
+   348
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.347, 348",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-003",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Griffith's experiment",
+  "slo_id": "B-11-H-41",
+  "slo": "Narrate the experimental work of Griffith and Hershey Chase, which proved that DNA is the hereditary material.",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State whether the mice will live or die in each of the following and explain the result of the last case.",
+  "table": [
+   [
+    "Injection"
+   ],
+   [
+    "1. Living S-type bacteria"
+   ],
+   [
+    "2. Living R-type bacteria"
+   ],
+   [
+    "3. Heat-killed S-type bacteria"
+   ],
+   [
+    "4. Living R-type mixed with heat-killed S-type"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In case 1 the mice die, because the living S-type has a capsule and is virulent.",
+      "marks": 1
+     },
+     {
+      "text": "In cases 2 and 3 the mice live, because R-type is not virulent and the S-type is dead.",
+      "marks": 1
+     },
+     {
+      "text": "In case 4 the mice die, and living S-type bacteria are found in their blood.",
+      "marks": 1
+     },
+     {
+      "text": "Genetic material passed from dead S-type to living R-type and changed it into virulent S-type; this is transformation.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In case 1 the mice die, because the living S-type has a capsule and is virulent.",
+   "In cases 2 and 3 the mice live, because R-type is not virulent and the S-type is dead.",
+   "In case 4 the mice die, and living S-type bacteria are found in their blood.",
+   "Genetic material passed from dead S-type to living R-type and changed it into virulent S-type; this is transformation."
+  ],
+  "pages": [
+   349,
+   350
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.349, 350",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-004",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Hershey and Chase experiment",
+  "slo_id": "B-11-H-41",
+  "slo": "Narrate the experimental work of Griffith and Hershey Chase, which proved that DNA is the hereditary material.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why did Hershey and Chase use radioactive phosphorus and radioactive sulphur, and not radioactive carbon, to label the phage? What result would have shown that protein is the hereditary material?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Phosphorus is found in DNA but not in the protein coat, and sulphur is found in the protein but not in DNA, so each label marks only one of them.",
+      "marks": 1
+     },
+     {
+      "text": "Carbon is present in both DNA and protein, so it could not tell them apart.",
+      "marks": 1
+     },
+     {
+      "text": "Protein would be proved if radioactive sulphur (35S) had been found inside the bacterial cells.",
+      "marks": 1
+     },
+     {
+      "text": "Also radioactive phosphorus (32P) would have stayed outside in the medium; the actual result was the opposite.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Phosphorus is found in DNA but not in the protein coat, and sulphur is found in the protein but not in DNA, so each label marks only one of them.",
+   "Carbon is present in both DNA and protein, so it could not tell them apart.",
+   "Protein would be proved if radioactive sulphur (35S) had been found inside the bacterial cells.",
+   "Also radioactive phosphorus (32P) would have stayed outside in the medium; the actual result was the opposite."
+  ],
+  "pages": [
+   351
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.351",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-005",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Models of DNA replication",
+  "slo_id": "B-11-H-42",
+  "slo": "Describe the three models proposed about the mechanism of DNA replication.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "A DNA molecule with both strands labelled replicates once in an unlabelled medium. Describe the two daughter molecules expected under each of the three models of replication. Which model is correct?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Semi-conservative: each daughter molecule has one labelled and one new unlabelled strand.",
+      "marks": 1
+     },
+     {
+      "text": "Conservative: one daughter molecule has both labelled strands and the other has both new strands.",
+      "marks": 1
+     },
+     {
+      "text": "Dispersive: both daughter molecules have pieces of labelled and new DNA mixed in their strands.",
+      "marks": 1
+     },
+     {
+      "text": "The semi-conservative model is correct.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Semi-conservative: each daughter molecule has one labelled and one new unlabelled strand.",
+   "Conservative: one daughter molecule has both labelled strands and the other has both new strands.",
+   "Dispersive: both daughter molecules have pieces of labelled and new DNA mixed in their strands.",
+   "The semi-conservative model is correct."
+  ],
+  "pages": [
+   352
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.352",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-006",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Meselson and Stahl experiment",
+  "slo_id": "B-11-H-43",
+  "slo": "Narrate the work of Meselson and Stahl to justify the semiconservative replication as the correct method of",
+  "level": "Application",
+  "task": "interpret",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Bacteria grown in 15N were shifted to 14N medium. After one round of replication only one band of DNA, of intermediate density, was seen. Which model does this result reject and why? Describe the bands after the second round.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It rejects the conservative model.",
+      "marks": 1
+     },
+     {
+      "text": "That model predicts two bands after one round: one heavy (both strands 15N) and one light (both strands 14N).",
+      "marks": 1
+     },
+     {
+      "text": "After the second round there are two bands, one intermediate and one light.",
+      "marks": 1
+     },
+     {
+      "text": "The hybrid molecules separate; each 15N strand makes another hybrid and each 14N strand makes a light molecule, which supports the semi-conservative model.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It rejects the conservative model.",
+   "That model predicts two bands after one round: one heavy (both strands 15N) and one light (both strands 14N).",
+   "After the second round there are two bands, one intermediate and one light.",
+   "The hybrid molecules separate; each 15N strand makes another hybrid and each 14N strand makes a light molecule, which supports the semi-conservative model."
+  ],
+  "pages": [
+   353,
+   354
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.353, 354",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-007",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Enzymes of DNA replication",
+  "slo_id": "B-11-H-44",
+  "slo": "Describe the events of the process of DNA replication.",
+  "level": "Understanding",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State what would go wrong in DNA replication if each of the following enzymes were missing: helicase, primase, DNA polymerase III, ligase.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Without helicase the two strands of the duplex would not separate and no replication fork would form.",
+      "marks": 1
+     },
+     {
+      "text": "Without primase no RNA primer would be made, so DNA polymerase could not start.",
+      "marks": 1
+     },
+     {
+      "text": "Without DNA polymerase III no daughter strand would be synthesized along the template.",
+      "marks": 1
+     },
+     {
+      "text": "Without ligase the fragments of the lagging strand would remain unjoined.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Without helicase the two strands of the duplex would not separate and no replication fork would form.",
+   "Without primase no RNA primer would be made, so DNA polymerase could not start.",
+   "Without DNA polymerase III no daughter strand would be synthesized along the template.",
+   "Without ligase the fragments of the lagging strand would remain unjoined."
+  ],
+  "pages": [
+   354,
+   355,
+   356
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.354, 355, 356",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-008",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Leading and lagging strands",
+  "slo_id": "B-11-H-44",
+  "slo": "Describe the events of the process of DNA replication.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "At a replication fork one daughter strand grows continuously and the other in short pieces. Explain why, and name the pieces. How are the primers finally removed?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "DNA polymerase III adds nucleotides only at the 3' end, so a strand grows only in the 5' to 3' direction.",
+      "marks": 1
+     },
+     {
+      "text": "The leading strand grows towards the fork without a break, while the lagging strand must grow away from it, in short pieces.",
+      "marks": 1
+     },
+     {
+      "text": "The pieces are called Okazaki fragments.",
+      "marks": 1
+     },
+     {
+      "text": "DNA polymerase I replaces the RNA primers with DNA nucleotides, and ligase joins the fragments.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "DNA polymerase III adds nucleotides only at the 3' end, so a strand grows only in the 5' to 3' direction.",
+   "The leading strand grows towards the fork without a break, while the lagging strand must grow away from it, in short pieces.",
+   "The pieces are called Okazaki fragments.",
+   "DNA polymerase I replaces the RNA primers with DNA nucleotides, and ligase joins the fragments."
+  ],
+  "pages": [
+   355,
+   356
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.355, 356",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-009",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Genetic code",
+  "slo_id": "B-11-H-46",
+  "slo": "Describe the characteristics of genetic code (universal, triplet, non-overlapping, degenerate, has no punctuation).",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Identify the property of the genetic code shown by each statement.",
+  "table": [
+   [
+    "Statement"
+   ],
+   [
+    "1. AGA codes for arginine in bacteria and in man"
+   ],
+   [
+    "2. Six codons code for leucine"
+   ],
+   [
+    "3. AUGAGC is read as AUG, AGC and not as AUG, UGA"
+   ],
+   [
+    "4. There is no gap or extra base between two codons"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Statement 1 shows that the code is universal.",
+      "marks": 1
+     },
+     {
+      "text": "Statement 2 shows that the code is degenerate.",
+      "marks": 1
+     },
+     {
+      "text": "Statement 3 shows that the code is non-overlapping.",
+      "marks": 1
+     },
+     {
+      "text": "Statement 4 shows that the code has no punctuation.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Statement 1 shows that the code is universal.",
+   "Statement 2 shows that the code is degenerate.",
+   "Statement 3 shows that the code is non-overlapping.",
+   "Statement 4 shows that the code has no punctuation."
+  ],
+  "pages": [
+   361,
+   362
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.361, 362",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-010",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Triplet nature of the code",
+  "slo_id": "B-11-H-46",
+  "slo": "Describe the characteristics of genetic code (universal, triplet, non-overlapping, degenerate, has no punctuation).",
+  "level": "Application",
+  "task": "calculate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain mathematically why a code of two bases is not sufficient for 20 amino acids while a code of three bases is. Of the total codons how many code for amino acids, and what do the others do?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Two bases give only 4 x 4 = 16 combinations, which are fewer than 20.",
+      "marks": 1
+     },
+     {
+      "text": "Three bases give 4 x 4 x 4 = 64 combinations, which are more than enough.",
+      "marks": 1
+     },
+     {
+      "text": "61 codons code for amino acids.",
+      "marks": 1
+     },
+     {
+      "text": "The other three (UAA, UAG, UGA) are stop codons, which end the polypeptide chain.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Two bases give only 4 x 4 = 16 combinations, which are fewer than 20.",
+   "Three bases give 4 x 4 x 4 = 64 combinations, which are more than enough.",
+   "61 codons code for amino acids.",
+   "The other three (UAA, UAG, UGA) are stop codons, which end the polypeptide chain."
+  ],
+  "pages": [
+   361
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.361",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-011",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Genetic code and codon",
+  "slo_id": "B-11-H-47",
+  "slo": "Differentiate between the terms genetic code and codon.",
+  "level": "Application",
+  "task": "calculate",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Distinguish between genetic code and codon. An mRNA has 303 bases from the start codon to the end of the stop codon. How many codons does it have and how many amino acids will be in the polypeptide at first?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Genetic code is the whole relationship between the nucleotide sequence of DNA or mRNA and the amino acid sequence of a protein.",
+      "marks": 1
+     },
+     {
+      "text": "A codon is one triplet of bases on mRNA that specifies one amino acid, e.g. AUG for methionine.",
+      "marks": 1
+     },
+     {
+      "text": "It has 303 / 3 = 101 codons.",
+      "marks": 1
+     },
+     {
+      "text": "It makes 100 amino acids, because the last codon is a stop codon and codes for none.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Genetic code is the whole relationship between the nucleotide sequence of DNA or mRNA and the amino acid sequence of a protein.",
+   "A codon is one triplet of bases on mRNA that specifies one amino acid, e.g. AUG for methionine.",
+   "It has 303 / 3 = 101 codons.",
+   "It makes 100 amino acids, because the last codon is a stop codon and codes for none."
+  ],
+  "pages": [
+   360,
+   361
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.360, 361",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-012",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Transcription",
+  "slo_id": "B-11-H-48",
+  "slo": "Explain the mechanism of transcription.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Outline in a flow chart the steps by which the message of a gene is copied into mRNA in a prokaryotic cell.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "RNA polymerase, with its sigma factor, binds to the promoter region of the gene.",
+      "marks": 1
+     },
+     {
+      "text": "The DNA duplex unwinds and forms a transcription bubble; the sigma factor leaves.",
+      "marks": 1
+     },
+     {
+      "text": "The core enzyme adds ribonucleotides complementary to the template strand, in the 5' to 3' direction.",
+      "marks": 1
+     },
+     {
+      "text": "At the terminator region a GC hairpin forms, RNA polymerase stops, and the mRNA is released.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "RNA polymerase, with its sigma factor, binds to the promoter region of the gene.",
+   "The DNA duplex unwinds and forms a transcription bubble; the sigma factor leaves.",
+   "The core enzyme adds ribonucleotides complementary to the template strand, in the 5' to 3' direction.",
+   "At the terminator region a GC hairpin forms, RNA polymerase stops, and the mRNA is released."
+  ],
+  "pages": [
+   357,
+   358,
+   359
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.357, 358, 359",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-013",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Transcription",
+  "slo_id": "B-11-H-48",
+  "slo": "Explain the mechanism of transcription.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The template strand of a piece of DNA reads 3' TAC GGA CTT ATC 5'. Write the sequence of the mRNA made from it with its ends. State two ways in which transcription differs from DNA replication.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "The mRNA is 5' AUG CCU GAA UAG 3' (one mark for correct bases).",
+      "marks": 1
+     },
+     {
+      "text": "The direction is correct (5' to 3', antiparallel to the template) and uracil is used in place of thymine.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Only one strand of the gene acts as template, while in replication both strands do.",
+      "marks": 1
+     },
+     {
+      "text": "RNA polymerase needs no primer, while DNA polymerase does.",
+      "marks": 1
+     },
+     {
+      "text": "Transcription makes a single-stranded RNA, while replication makes double-stranded DNA.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The mRNA is 5' AUG CCU GAA UAG 3' (one mark for correct bases).",
+   "The direction is correct (5' to 3', antiparallel to the template) and uracil is used in place of thymine.",
+   "Only one strand of the gene acts as template, while in replication both strands do.",
+   "RNA polymerase needs no primer, while DNA polymerase does."
+  ],
+  "pages": [
+   357,
+   358,
+   359
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.357, 358, 359",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-014",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Processing of mRNA",
+  "slo_id": "B-11-H-49",
+  "slo": "Explain why the length of transcribed mRNA molecule (in Eukaryotes) shortens as it enters the cytoplasm for translation.",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A eukaryotic gene is 3000 base pairs long but the mRNA found in the cytoplasm has only 1200 nucleotides. Explain the difference and name the process and its agent. What else is added to the two ends of the mRNA?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The first mRNA has non-coding regions (introns) that are cut out before it leaves the nucleus.",
+      "marks": 1
+     },
+     {
+      "text": "The process is RNA splicing; spliceosomes remove the introns and ligase joins the exons.",
+      "marks": 1
+     },
+     {
+      "text": "A cap of 7-methyl GTP is added to the 5' end.",
+      "marks": 1
+     },
+     {
+      "text": "A poly-A tail is added to the 3' end; cap and tail protect the mRNA from enzymes.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The first mRNA has non-coding regions (introns) that are cut out before it leaves the nucleus.",
+   "The process is RNA splicing; spliceosomes remove the introns and ligase joins the exons.",
+   "A cap of 7-methyl GTP is added to the 5' end.",
+   "A poly-A tail is added to the 3' end; cap and tail protect the mRNA from enzymes."
+  ],
+  "pages": [
+   359,
+   360
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.359, 360",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-015",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Translation",
+  "slo_id": "B-11-H-50",
+  "slo": "Describe the mechanism of protein synthesis.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "An mRNA reads 5' AUG UUU GGC UAA 3'. Write the anticodons of the tRNAs needed and the number of amino acids and peptide bonds in the product. Why does no tRNA bind to the last codon?",
+  "table": [
+   [
+    "Codon",
+    "Meaning"
+   ],
+   [
+    "AUG",
+    "Methionine (start)"
+   ],
+   [
+    "UUU",
+    "Phenylalanine"
+   ],
+   [
+    "GGC",
+    "Glycine"
+   ],
+   [
+    "UAA",
+    "Stop"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The anticodons are UAC, AAA and CCG.",
+      "marks": 1
+     },
+     {
+      "text": "The product is methionine - phenylalanine - glycine, which has three amino acids.",
+      "marks": 1
+     },
+     {
+      "text": "It has two peptide bonds.",
+      "marks": 1
+     },
+     {
+      "text": "UAA is a stop codon; it is recognized by a release factor and not by any tRNA, so translation ends.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The anticodons are UAC, AAA and CCG.",
+   "The product is methionine - phenylalanine - glycine, which has three amino acids.",
+   "It has two peptide bonds.",
+   "UAA is a stop codon; it is recognized by a release factor and not by any tRNA, so translation ends."
+  ],
+  "pages": [
+   361,
+   362,
+   363,
+   364
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.361, 362, 363, 364",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-016",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Elongation in translation",
+  "slo_id": "B-11-H-50",
+  "slo": "Describe the mechanism of protein synthesis.",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Describe the events at the A, P and E sites of a ribosome during one cycle of elongation.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A tRNA carrying an amino acid binds to the codon exposed at the A site by its matching anticodon.",
+      "marks": 1
+     },
+     {
+      "text": "Peptidyl transferase joins the amino acid chain at the P site to the new amino acid at the A site by a peptide bond.",
+      "marks": 1
+     },
+     {
+      "text": "The ribosome moves one codon along the mRNA in the 5' to 3' direction (translocation).",
+      "marks": 1
+     },
+     {
+      "text": "The tRNA with the chain shifts to the P site, and the empty tRNA leaves through the E site.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A tRNA carrying an amino acid binds to the codon exposed at the A site by its matching anticodon.",
+   "Peptidyl transferase joins the amino acid chain at the P site to the new amino acid at the A site by a peptide bond.",
+   "The ribosome moves one codon along the mRNA in the 5' to 3' direction (translocation).",
+   "The tRNA with the chain shifts to the P site, and the empty tRNA leaves through the E site."
+  ],
+  "pages": [
+   363,
+   364
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.363, 364",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-017",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Fate of synthesized protein",
+  "slo_id": "B-11-H-52",
+  "slo": "Suggest possible ways in which the synthesized protein can be used within or outside a cell that synthesized it.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Classify the following proteins as used inside or outside the cell that makes them: histone, antibody, digestive enzyme, membrane protein. Through which organelle does a protein pass for modification before it is used?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Histone is used inside the cell, to pack DNA in chromosomes.",
+      "marks": 1
+     },
+     {
+      "text": "Membrane protein stays with the cell, for example as a channel or receptor.",
+      "marks": 1
+     },
+     {
+      "text": "Antibody and digestive enzyme are secreted and work outside the cell.",
+      "marks": 1
+     },
+     {
+      "text": "The protein passes through the Golgi complex, where it is modified.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Histone is used inside the cell, to pack DNA in chromosomes.",
+   "Membrane protein stays with the cell, for example as a channel or receptor.",
+   "Antibody and digestive enzyme are secreted and work outside the cell.",
+   "The protein passes through the Golgi complex, where it is modified."
+  ],
+  "pages": [
+   364
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.364",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-018",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Regulation of gene expression",
+  "slo_id": "B-11-H-53",
+  "slo": "State the importance of the regulation of gene expression.",
+  "level": "Knowledge",
+  "task": "state",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "All body cells of a person have the same genes, yet a nerve cell is very different from a muscle cell. Explain. State two reasons why regulation of gene expression is important.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "Different cells express different genes; this is differential gene expression.",
+      "marks": 1
+     },
+     {
+      "text": "Some genes are switched ON and others OFF in each type of cell in response to signals.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "The cell makes a protein only when it is needed, so material and energy are not wasted.",
+      "marks": 1
+     },
+     {
+      "text": "It is the basis of cellular differentiation and formation of body parts.",
+      "marks": 1
+     },
+     {
+      "text": "It helps the organism to adapt to changes in the environment.",
+      "marks": 1
+     },
+     {
+      "text": "It prevents imbalances and diseases such as cancer.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Different cells express different genes; this is differential gene expression.",
+   "Some genes are switched ON and others OFF in each type of cell in response to signals.",
+   "The cell makes a protein only when it is needed, so material and energy are not wasted.",
+   "It is the basis of cellular differentiation and formation of body parts."
+  ],
+  "pages": [
+   365
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.365",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-019",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Mutation and its sources",
+  "slo_id": "B-11-H-56",
+  "slo": "Define mutation and identify various sources of mutation.",
+  "level": "Knowledge",
+  "task": "define",
+  "marks": 4,
+  "mark_split": "1+3",
+  "question": "Define mutation. Name the three classes of mutagens with one example of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Mutation is a permanent change in the DNA sequence (or in the structure or number of chromosomes) of an organism.",
+      "marks": 1
+     },
+     {
+      "text": "Physical mutagens: radiations such as UV, X-rays or gamma rays, and high temperature.",
+      "marks": 1
+     },
+     {
+      "text": "Chemical mutagens: e.g. colchicine, mustard gas or acridine orange.",
+      "marks": 1
+     },
+     {
+      "text": "Biological mutagens: e.g. certain viruses and transposons.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Mutation is a permanent change in the DNA sequence (or in the structure or number of chromosomes) of an organism.",
+   "Physical mutagens: radiations such as UV, X-rays or gamma rays, and high temperature.",
+   "Chemical mutagens: e.g. colchicine, mustard gas or acridine orange.",
+   "Biological mutagens: e.g. certain viruses and transposons."
+  ],
+  "pages": [
+   367
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.367",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-020",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Natural and induced mutations",
+  "slo_id": "B-11-H-57",
+  "slo": "Differentiate between natural and induced mutations and mutagens.",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A mutation X arose from an error during DNA replication. A mutation Y was produced by treating seeds with gamma rays to get a new variety. Name the type of each mutation and give the difference between them. What is meant by the term mutant?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "X is a natural mutation; it occurs by itself through internal or external factors.",
+      "marks": 1
+     },
+     {
+      "text": "Y is an induced mutation; it is produced artificially with a mutagen.",
+      "marks": 1
+     },
+     {
+      "text": "Gamma rays are the physical mutagen in the case of Y, whereas X needed no treatment by man.",
+      "marks": 1
+     },
+     {
+      "text": "A mutant is the cell or organism in which a mutation has occurred.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "X is a natural mutation; it occurs by itself through internal or external factors.",
+   "Y is an induced mutation; it is produced artificially with a mutagen.",
+   "Gamma rays are the physical mutagen in the case of Y, whereas X needed no treatment by man.",
+   "A mutant is the cell or organism in which a mutation has occurred."
+  ],
+  "pages": [
+   367
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.367",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-021",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Harmful mutations",
+  "slo_id": "B-11-H-58",
+  "slo": "Justify most mutations are harmful.",
+  "level": "Application",
+  "task": "justify",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Justify the statement that most mutations are harmful. Why is the loss of one base from a gene usually more serious than the change of one base into another?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A gene codes for a working protein, and a random change usually damages the protein.",
+      "marks": 1
+     },
+     {
+      "text": "So the fitness of the organism falls, as in sickle cell anaemia, phenylketonuria or cancer.",
+      "marks": 1
+     },
+     {
+      "text": "Loss of a base shifts the reading frame, so all the codons after it are changed (frame shift) and a non-functional protein is made.",
+      "marks": 1
+     },
+     {
+      "text": "Change of one base alters only one codon, so at most one amino acid changes.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A gene codes for a working protein, and a random change usually damages the protein.",
+   "So the fitness of the organism falls, as in sickle cell anaemia, phenylketonuria or cancer.",
+   "Loss of a base shifts the reading frame, so all the codons after it are changed (frame shift) and a non-functional protein is made.",
+   "Change of one base alters only one codon, so at most one amino acid changes."
+  ],
+  "pages": [
+   367,
+   369,
+   370
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.367, 369, 370",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-022",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Mutation and evolution",
+  "slo_id": "B-11-H-59",
+  "slo": "Rationalize that mutations might be a contributing factor towards evolution.",
+  "level": "Application",
+  "task": "rationalize",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A few insects in a field carry a mutation that lets them survive an insecticide. After some years most insects of the field are resistant. Explain how mutation and natural selection together brought this change. What usually happens to harmful mutations?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Mutation produced a new allele, which gave variation in the population.",
+      "marks": 1
+     },
+     {
+      "text": "When the insecticide was used, the resistant insects survived and reproduced more, passing the allele to their offspring.",
+      "marks": 1
+     },
+     {
+      "text": "So the useful allele accumulated over generations, which is evolution.",
+      "marks": 1
+     },
+     {
+      "text": "Harmful mutations are removed from the gene pool by natural selection, because their carriers die early or reproduce less.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Mutation produced a new allele, which gave variation in the population.",
+   "When the insecticide was used, the resistant insects survived and reproduced more, passing the allele to their offspring.",
+   "So the useful allele accumulated over generations, which is evolution.",
+   "Harmful mutations are removed from the gene pool by natural selection, because their carriers die early or reproduce less."
+  ],
+  "pages": [
+   368
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.368",
+  "confidence": "medium",
+  "confidence_note": "The insecticide case is our own example of the idea given in the book.",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-023",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Chromosomal mutations",
+  "slo_id": "B-11-H-60",
+  "slo": "Describe the symptoms, causes and possible available treatments of some of the chromosomal mutations. (Down‟s, Klinefelter‟s and Turner‟s syndrome)",
+  "level": "Application",
+  "task": "identify",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Identify the syndrome from the chromosomes of each person and give one symptom of each. What is the common cause of all three?",
+  "table": [
+   [
+    "Person",
+    "Chromosomes"
+   ],
+   [
+    "1",
+    "45, one X only"
+   ],
+   [
+    "2",
+    "47, XXY"
+   ],
+   [
+    "3",
+    "47, three copies of chromosome 21"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Person 1 has Turner's syndrome: a short, infertile female with a webbed neck.",
+      "marks": 1
+     },
+     {
+      "text": "Person 2 has Klinefelter's syndrome: a male with enlarged breasts, small testes and little body hair.",
+      "marks": 1
+     },
+     {
+      "text": "Person 3 has Down's syndrome: flattened nose, small ears and mouth, short hands with a single crease.",
+      "marks": 1
+     },
+     {
+      "text": "The common cause is non-disjunction, the failure of a chromosome pair to separate during meiosis.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Person 1 has Turner's syndrome: a short, infertile female with a webbed neck.",
+   "Person 2 has Klinefelter's syndrome: a male with enlarged breasts, small testes and little body hair.",
+   "Person 3 has Down's syndrome: flattened nose, small ears and mouth, short hands with a single crease.",
+   "The common cause is non-disjunction, the failure of a chromosome pair to separate during meiosis."
+  ],
+  "pages": [
+   368,
+   369
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.368, 369",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-024",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Treatment of chromosomal mutations",
+  "slo_id": "B-11-H-60",
+  "slo": "Describe the symptoms, causes and possible available treatments of some of the chromosomal mutations. (Down‟s, Klinefelter‟s and Turner‟s syndrome)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why can no medicine cure Down, Klinefelter or Turner syndrome? State how a person with each of the last two can still be helped.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The defect is in the number of chromosomes, which is present in the cells of the body from the zygote.",
+      "marks": 1
+     },
+     {
+      "text": "Medicines cannot add or remove a chromosome, so only the symptoms can be managed.",
+      "marks": 1
+     },
+     {
+      "text": "In Klinefelter syndrome testosterone from the age of puberty helps normal male development, though not fertility.",
+      "marks": 1
+     },
+     {
+      "text": "In Turner syndrome growth hormone increases height and estrogen helps the changes of puberty.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The defect is in the number of chromosomes, which is present in the cells of the body from the zygote.",
+   "Medicines cannot add or remove a chromosome, so only the symptoms can be managed.",
+   "In Klinefelter syndrome testosterone from the age of puberty helps normal male development, though not fertility.",
+   "In Turner syndrome growth hormone increases height and estrogen helps the changes of puberty."
+  ],
+  "pages": [
+   368,
+   369
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.368, 369",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-025",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Phenylketonuria",
+  "slo_id": "B-11-H-61",
+  "slo": "Describe the symptoms, causes and possible available treatments of some of the gene mutations.",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A child with phenylketonuria is healthy at birth but may become mentally retarded if not treated. Explain the cause. What change in diet prevents the damage and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A point mutation makes the enzyme phenylalanine hydroxylase defective, so phenylalanine is not changed into tyrosine.",
+      "marks": 1
+     },
+     {
+      "text": "Phenylalanine is changed into toxic phenylketones, which collect and damage the central nervous system.",
+      "marks": 1
+     },
+     {
+      "text": "The child should get a diet very low in phenylalanine (such as Lofenalac milk).",
+      "marks": 1
+     },
+     {
+      "text": "With little phenylalanine few phenylketones are formed, so the brain develops normally.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A point mutation makes the enzyme phenylalanine hydroxylase defective, so phenylalanine is not changed into tyrosine.",
+   "Phenylalanine is changed into toxic phenylketones, which collect and damage the central nervous system.",
+   "The child should get a diet very low in phenylalanine (such as Lofenalac milk).",
+   "With little phenylalanine few phenylketones are formed, so the brain develops normally."
+  ],
+  "pages": [
+   371
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.371",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-BIO11-SQ-CH13-026",
+  "chapter": 13,
+  "chapter_title": "Chromosome and DNA",
+  "topic": "Sickle cell anaemia",
+  "slo_id": "B-11-H-61",
+  "slo": "Describe the symptoms, causes and possible available treatments of some of the gene mutations.",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two healthy parents have a child with sickle cell anaemia. What does this show about the gene? What is the chance that their next child has the disease? State two treatments of the disease.",
+  "table": [],
+  "marking": [
+   {
+    "need": 2,
+    "any": false,
+    "points": [
+     {
+      "text": "The gene is recessive (autosomal), and both parents are heterozygous carriers.",
+      "marks": 1
+     },
+     {
+      "text": "The chance is 1/4 (25%).",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "need": 2,
+    "any": true,
+    "points": [
+     {
+      "text": "Blood transfusions.",
+      "marks": 1
+     },
+     {
+      "text": "Medicines to relieve pain, with plenty of fluids.",
+      "marks": 1
+     },
+     {
+      "text": "Bone marrow or stem cell transplant, which can cure it.",
+      "marks": 1
+     },
+     {
+      "text": "Folic acid supplements.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The gene is recessive (autosomal), and both parents are heterozygous carriers.",
+   "The chance is 1/4 (25%).",
+   "Blood transfusions.",
+   "Medicines to relieve pain, with plenty of fluids."
+  ],
+  "pages": [
+   370,
+   371
+  ],
+  "source": "NBF Biology Grade 11 (1st Ed. 2024), PDF p.370, 371",
+  "confidence": "high",
+  "confidence_note": "",
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]
