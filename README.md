@@ -59,3 +59,13 @@ FBISE's Assessment Framework for Biology Grade XI (National Curriculum 2022-23, 
 - To bring the questions back, set `EXCLUDE_FORMATIVE = false` at the top of `practice.js` and `test.js`.
 - Questions on SLOs that are "summative for practical only" (PBA) are flagged `practical: true` (list in `assessment-framework/test-practical.json` for past papers) and also skipped (`EXCLUDE_PRACTICAL`); they are kept for class 12.
 - `af_ambiguous: true` means the question could belong to a formative or a summative SLO; see `af_note`. 
+
+## Installable app (PWA)
+
+The site can be installed on a phone and used offline. This is a layer on top of the pages; they work the same without it.
+
+- `manifest.webmanifest` and `icons/` (PNG files drawn from `icons/icon.svg`): app name, colours and icon. All paths are relative, except `id`, which must stay the same so installed apps are recognised.
+- `sw.js`: the offline worker. It finds the pages, scripts and data files by reading the site itself, so **no list needs updating** when a page or data file is added. For this to work, link pages from `index.html` as `href="name.html"`, and write data files in scripts as `"data/name.json?v=1"`.
+- `pwa.js`: loaded by every page. It shows the install hint (home page only, hidden for 30 days after closing) and the "Refresh" bar when files used by the open page have changed.
+- Keep raising the `?v=` numbers as before: a higher number is fetched at once. Without it, students get the change at the next check, about once an hour.
+- A new page needs the same block of tags in its `<head>` as the other pages, from `rel="manifest"` to `pwa.js`.
