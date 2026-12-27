@@ -1,0 +1,1979 @@
+{
+ "source": "FBISE Assessment Framework, Chemistry XI (HSSC-I), read December 2026. Texts are shortened. \"form\" is the framework's own Summative / Formative label; \"pba\" marks SLOs for the practical paper only.",
+ "slos": [
+  {
+   "id": "C-11-A-01",
+   "chapter": 1,
+   "form": "formative",
+   "pba": false,
+   "text": "Al-Ghazali's burning-cotton thought experiment and the limits of inductive reasoning"
+  },
+  {
+   "id": "C-11-B-01",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Each shell and subshell is divided into degenerate orbitals of the same energy"
+  },
+  {
+   "id": "C-11-B-02",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe protons, neutrons and electrons in terms of their relative charges and relative masses"
+  },
+  {
+   "id": "C-11-B-03",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Recognize that the terms atomic and proton number represent the same concept"
+  },
+  {
+   "id": "C-11-B-04",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Recognize the terms mass and nucleon number represent the same concept"
+  },
+  {
+   "id": "C-11-B-05",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the behavior of beams of protons, neutrons and electrons moving at the same velocity in an electric field"
+  },
+  {
+   "id": "C-11-B-06",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Determine the numbers of protons, neutrons and electrons present in both atoms and ions given atomic or proton number, mass/or nucleon number and charge"
+  },
+  {
+   "id": "C-11-B-07",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the change in atomic and ionic radius across a period and down a group"
+  },
+  {
+   "id": "C-11-B-08",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Electronic configuration of elements and ions; properties governed by valence electrons"
+  },
+  {
+   "id": "C-11-B-09",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Define terms related to electronic configuration (Some examples include shells, subshells, orbitals, principal quantum number (n), ground state)"
+  },
+  {
+   "id": "C-11-B-10",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Relate Quantum Numbers to Electronic distribution of elements"
+  },
+  {
+   "id": "C-11-B-11",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the number of orbitals making up s, p d and f subshells, and the number of electrons that can fill s, p d and f subshells"
+  },
+  {
+   "id": "C-11-B-12",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Apply aufbau principle, pauli exclusion principle and hunds rule to write the electronic configuration of elements"
+  },
+  {
+   "id": "C-11-B-13",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the order of increasing energy of the subshells (s,p,d and f)"
+  },
+  {
+   "id": "C-11-B-14",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the electronic configurations to include the number of electrons in each shell, subshell and orbital"
+  },
+  {
+   "id": "C-11-B-15",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the electronic configurations in terms of energy of the electrons and inter-electron repulsion"
+  },
+  {
+   "id": "C-11-B-16",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Determine the electronic configuration of atoms and ions given the proton or electron number and charge,"
+  },
+  {
+   "id": "C-11-B-17",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Illustrate the importance of electronic configurations in the development of new materials for electronic devices, such as silicon semiconductors"
+  },
+  {
+   "id": "C-11-B-18",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the shapes of s, p and d orbitals"
+  },
+  {
+   "id": "C-11-B-19",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe a free radical as a species with one or more unpaired electrons"
+  },
+  {
+   "id": "C-11-B-20",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that ionization energies are due to the attraction between the nucleus and the outer electron"
+  },
+  {
+   "id": "C-11-B-21",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain how ionization energy helps account for the trends across a period and down a group of the Periodic Table"
+  },
+  {
+   "id": "C-11-B-22",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Account for the variation in successive ionization energies of an element"
+  },
+  {
+   "id": "C-11-B-23",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the factors influencing ionization energies: nuclear charge, atomic/ionic radius, shielding by inner shells and subshells, and spin-pair repulsion"
+  },
+  {
+   "id": "C-11-B-24",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Deduce the electronic configurations of elements using successive ionization energy data"
+  },
+  {
+   "id": "C-11-B-25",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Deduce the position of an element in the Periodic Table using successive ionization energy data"
+  },
+  {
+   "id": "C-11-B-26",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain how a mass spectrometer can be used to determine the relative atomic mass of an element from its isotopic composition"
+  },
+  {
+   "id": "C-11-B-27",
+   "chapter": 2,
+   "form": "summative",
+   "pba": false,
+   "text": "Perform calculations involving non-integer relative atomic masses and abundance of isotopes from given data, including mass spectra"
+  },
+  {
+   "id": "C-11-B-28",
+   "chapter": 2,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the concept of emission spectra. Use the concept of emission spectra to deduce the electronic configuration of elements"
+  },
+  {
+   "id": "C-11-B-29",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Define electronegativity as the power of an atom to attract electrons to itself"
+  },
+  {
+   "id": "C-11-B-30",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the factors influencing the electronegativities of elements in terms of nuclear charge, atomic radius, shielding by inner shells and subshells"
+  },
+  {
+   "id": "C-11-B-31",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the trends in electronegativity across a period and down a group of the Periodic Table"
+  },
+  {
+   "id": "C-11-B-32",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Use the differences in Pauling electronegativity values to predict the formation of ionic and covalent bonds"
+  },
+  {
+   "id": "C-11-B-33",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe covalent bonding in molecules using the concept of hybridization to describe sp, sp2 and sp3 orbitals"
+  },
+  {
+   "id": "C-11-B-34",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Use bond energy values and the concept of bond length to compare the reactivity of covalent molecules"
+  },
+  {
+   "id": "C-11-B-35",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the shapes and bond angles in molecules using VSEPR theory (including describing by sketching)"
+  },
+  {
+   "id": "C-11-B-36",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Predict the shapes, and bond angles in molecules and ions"
+  },
+  {
+   "id": "C-11-B-37",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain hybridization and types of hybridization"
+  },
+  {
+   "id": "C-11-B-38",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain valence bond theory"
+  },
+  {
+   "id": "C-11-B-39",
+   "chapter": 3,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the importance of VSEPR theory in the field of drug design by discussing how the shape and bond angles of the molecules helps chemists predict their interactions …"
+  },
+  {
+   "id": "C-11-B-40",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the salient features of molecular orbital theory"
+  },
+  {
+   "id": "C-11-B-41",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the paramagnetic nature of Oxygen molecule in the light of MOT"
+  },
+  {
+   "id": "C-11-B-42",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate Bond order of N2, O2, F2& He"
+  },
+  {
+   "id": "C-11-B-43",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Van der Waals forces: induced dipole (London), permanent dipole, hydrogen bonding"
+  },
+  {
+   "id": "C-11-B-44",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe hydrogen bonding, limited to molecules containing N–H, O–H and H–F groups, (including ammonia, water and H–F as simple examples)"
+  },
+  {
+   "id": "C-11-B-45",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Use the concept of hydrogen bonding to explain the anomalous properties of H2O (ice and water)"
+  },
+  {
+   "id": "C-11-B-46",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "Use the concept of electronegativity to explain bond polarity and dipole moments of molecules"
+  },
+  {
+   "id": "C-11-B-47",
+   "chapter": 3,
+   "form": "summative",
+   "pba": false,
+   "text": "State that, in general, ionic, covalent and metallic bonding are stronger than intermolecular forces"
+  },
+  {
+   "id": "C-11-B-50",
+   "chapter": 4,
+   "form": "summative",
+   "pba": false,
+   "text": "Express balanced equations in terms of moles, particles, masses and volumes of gases at STP"
+  },
+  {
+   "id": "C-11-B-51",
+   "chapter": 4,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the concept of limiting reagents"
+  },
+  {
+   "id": "C-11-B-52",
+   "chapter": 4,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate the maximum amount of product and amount of any unreacted excess reagent"
+  },
+  {
+   "id": "C-11-B-53",
+   "chapter": 4,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate theoretical yield, actual yield, and percentage yield when given appropriate information"
+  },
+  {
+   "id": "C-11-B-54",
+   "chapter": 4,
+   "form": "summative",
+   "pba": false,
+   "text": "State the volume of one mole of a gas at STP"
+  },
+  {
+   "id": "C-11-B-55",
+   "chapter": 4,
+   "form": "summative",
+   "pba": false,
+   "text": "Use the volume of one mole of gas at STP to solve mole volume problem"
+  },
+  {
+   "id": "C-11-B-56",
+   "chapter": 4,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate the gram molecular mass of a gas from density measurements at STP"
+  },
+  {
+   "id": "C-11-B-57",
+   "chapter": 4,
+   "form": "summative",
+   "pba": false,
+   "text": "Derive measurements of mass, volume, and number of particles using moles"
+  },
+  {
+   "id": "C-11-B-58",
+   "chapter": 4,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate the quantities of reactants and products involved in a chemical reaction using stoichiometric principles (reacting masses, gas volumes, solutions)"
+  },
+  {
+   "id": "C-11-B-59",
+   "chapter": 4,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain, with examples, the importance of stoichiometry in the production and dosage of medicine"
+  },
+  {
+   "id": "C-11-B-61",
+   "chapter": 5,
+   "form": "formative",
+   "pba": false,
+   "text": "Simple properties of liquids on the kinetic molecular theory"
+  },
+  {
+   "id": "C-11-B-62",
+   "chapter": 5,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe types of intermolecular forces"
+  },
+  {
+   "id": "C-11-B-63",
+   "chapter": 5,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the strength and applications of dipole-dipole forces, hydrogen bonding and London forces"
+  },
+  {
+   "id": "C-11-B-64",
+   "chapter": 5,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe physical properties of liquids such as evaporation, vapor pressure, boiling point, viscosity and surface tension"
+  },
+  {
+   "id": "C-11-B-65",
+   "chapter": 5,
+   "form": "summative",
+   "pba": false,
+   "text": "Apply the concept of hydrogen bonding to explain the properties of water (surface tension, specific heat, vapour pressure, heat of vaporization, boiling point)"
+  },
+  {
+   "id": "C-11-B-66",
+   "chapter": 5,
+   "form": "formative",
+   "pba": false,
+   "text": "Define molar heat of fusion and molar heat of vaporization"
+  },
+  {
+   "id": "C-11-B-67",
+   "chapter": 5,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe how heat of fusion and heat of vaporization affect the particles that make up matter"
+  },
+  {
+   "id": "C-11-B-68",
+   "chapter": 5,
+   "form": "summative",
+   "pba": false,
+   "text": "Outline the importance of heat of fusion in the study of glaciers and ice sheets (particularly while studying polar ice caps)"
+  },
+  {
+   "id": "C-11-B-69",
+   "chapter": 5,
+   "form": "formative",
+   "pba": false,
+   "text": "Physical properties of gases (compressibility, expandability, pressure)"
+  },
+  {
+   "id": "C-11-B-70",
+   "chapter": 5,
+   "form": "formative",
+   "pba": false,
+   "text": "Liquid crystals and their uses"
+  },
+  {
+   "id": "C-11-B-71",
+   "chapter": 5,
+   "form": "formative",
+   "pba": false,
+   "text": "Differentiate liquid crystals from pure liquids and crystalline solids"
+  },
+  {
+   "id": "C-11-B-72",
+   "chapter": 5,
+   "form": "formative",
+   "pba": false,
+   "text": "Simple properties of solids on the kinetic molecular theory"
+  },
+  {
+   "id": "C-11-B-73",
+   "chapter": 5,
+   "form": "summative",
+   "pba": false,
+   "text": "Differentiate between amorphous and crystalline solids"
+  },
+  {
+   "id": "C-11-B-74",
+   "chapter": 5,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe properties of crystalline solids like geometrical shape, melting point, cleavage planes, habit of a crystal, crystal growth"
+  },
+  {
+   "id": "C-11-B-100",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Apply Hess’s Law to calculate enthalpy changes in a reaction carried out in multiple steps"
+  },
+  {
+   "id": "C-11-B-101",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the relationship between bond formation energy, and bond breaking energy"
+  },
+  {
+   "id": "C-11-B-102",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain Gibbs free energy"
+  },
+  {
+   "id": "C-11-B-103",
+   "chapter": 6,
+   "form": "formative",
+   "pba": false,
+   "text": "Apply Gibbs free energy to solve problems"
+  },
+  {
+   "id": "C-11-B-104",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Outline how enthalpy change relates to the calorie content of the food we eat"
+  },
+  {
+   "id": "C-11-B-75",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Reactions have enthalpy changes that are exothermic (ΔH negative) or endothermic (ΔH positive)"
+  },
+  {
+   "id": "C-11-B-76",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Interpret a reaction pathway diagram, in terms of the enthalpy change of the reaction and of the activation energy"
+  },
+  {
+   "id": "C-11-B-77",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Define terms such as standard conditions, enthalpy change, reaction, formation, combustion, neutralization"
+  },
+  {
+   "id": "C-11-B-78",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that energy transfer occurs during chemical reactions because of the breaking and making of bonds"
+  },
+  {
+   "id": "C-11-B-79",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate the bond energies for the enthalpy change of reaction,∆𝐻"
+  },
+  {
+   "id": "C-11-B-80",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe that some bond energies are exact, and some bond energies are approximate"
+  },
+  {
+   "id": "C-11-B-81",
+   "chapter": 6,
+   "form": "formative",
+   "pba": false,
+   "text": "Calculate enthalpy changes from appropriate experimental results, including the use of the relationships q = mcΔT and ΔH = –mcΔT/n"
+  },
+  {
+   "id": "C-11-B-82",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Define terms such as enthalpy change of atomization, ΔHatm, lattice energy, ΔHLattice, first electron affinity, EA"
+  },
+  {
+   "id": "C-11-B-83",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Use terms such as enthalpy change of atomization, ΔH, lattice energy, ΔH, first electron affinity, EA"
+  },
+  {
+   "id": "C-11-B-84",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the factors affecting the electron affinities of elements"
+  },
+  {
+   "id": "C-11-B-85",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Construct Born–Haber cycles for ionic solids"
+  },
+  {
+   "id": "C-11-B-86",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Perform calculations involving Born–Haber cycles"
+  },
+  {
+   "id": "C-11-B-87",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the effect of ionic charge and ionic radius on the numerical magnitude of lattice energy"
+  },
+  {
+   "id": "C-11-B-88",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Apply enthalpy change with reference to hydration, and solution"
+  },
+  {
+   "id": "C-11-B-89",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Construct an energy cycle involving enthalpy change of solution, lattice energy and enthalpy change of hydration"
+  },
+  {
+   "id": "C-11-B-90",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Perform calculations involving the energy cycles"
+  },
+  {
+   "id": "C-11-B-91",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the effect of ionic charge and ionic radius on the numerical magnitude of an enthalpy change of hydration"
+  },
+  {
+   "id": "C-11-B-92",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Define the term entropy, S, as the number of possible arrangements of the particles and their energy in a given system"
+  },
+  {
+   "id": "C-11-B-93",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the sign of the entropy changes that occur during a change in state, a temperature change and a reaction in which the number of gaseous molecules changes"
+  },
+  {
+   "id": "C-11-B-94",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate the entropy change for a reaction, ΔS, given the standard entropies, S, of the reactants and products"
+  },
+  {
+   "id": "C-11-B-95",
+   "chapter": 6,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the concept of heat as a form of energy"
+  },
+  {
+   "id": "C-11-B-96",
+   "chapter": 6,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the relationship between temperature and kinetic energy of particles"
+  },
+  {
+   "id": "C-11-B-97",
+   "chapter": 6,
+   "form": "formative",
+   "pba": false,
+   "text": "State that total energy is conserved in chemical reaction"
+  },
+  {
+   "id": "C-11-B-98",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the concept of standard conditions and standard states in measuring energy changes"
+  },
+  {
+   "id": "C-11-B-99",
+   "chapter": 6,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain Hess's Law"
+  },
+  {
+   "id": "C-11-B-105",
+   "chapter": 7,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the rate of reaction and rate constant"
+  },
+  {
+   "id": "C-11-B-106",
+   "chapter": 7,
+   "form": "summative",
+   "pba": false,
+   "text": "Use experimental data to calculate the rate of a reaction"
+  },
+  {
+   "id": "C-11-B-107",
+   "chapter": 7,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the concept of activation energy and its role in chemical reactions"
+  },
+  {
+   "id": "C-11-B-108",
+   "chapter": 7,
+   "form": "summative",
+   "pba": false,
+   "text": "Use the Boltzmann distribution curve to explain the effect of temperature on the rate of a reaction"
+  },
+  {
+   "id": "C-11-B-109",
+   "chapter": 7,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the concept of catalyst and how they increase the rate of a reaction by lowering the activation energy"
+  },
+  {
+   "id": "C-11-B-110",
+   "chapter": 7,
+   "form": "summative",
+   "pba": false,
+   "text": "Interpret reaction pathway diagrams, including in the presence and absence of catalysts"
+  },
+  {
+   "id": "C-11-B-111",
+   "chapter": 7,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the relationship between Gibbs free energy change, ΔG, and the feasibility of a reaction"
+  },
+  {
+   "id": "C-11-B-112",
+   "chapter": 7,
+   "form": "summative",
+   "pba": false,
+   "text": "Use rate equations, including orders of reaction and rate constants"
+  },
+  {
+   "id": "C-11-B-113",
+   "chapter": 7,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate the numerical value of a rate constant using the initial rates and half-life method"
+  },
+  {
+   "id": "C-11-B-114",
+   "chapter": 7,
+   "form": "summative",
+   "pba": false,
+   "text": "Suggest a reaction mechanism that is consistent with a given rate equation and rate-determining step"
+  },
+  {
+   "id": "C-11-B-115",
+   "chapter": 7,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the effect of temperature change on the rate constant and rate of a reaction"
+  },
+  {
+   "id": "C-11-B-116",
+   "chapter": 8,
+   "form": "summative",
+   "pba": false,
+   "text": "Reversible reaction and dynamic equilibrium: equal rates and constant concentrations"
+  },
+  {
+   "id": "C-11-B-117",
+   "chapter": 8,
+   "form": "summative",
+   "pba": false,
+   "text": "Define dynamic equilibrium between two physical states"
+  },
+  {
+   "id": "C-11-B-118",
+   "chapter": 8,
+   "form": "summative",
+   "pba": false,
+   "text": "State the necessary conditions for equilibrium and the ways that equilibrium can be recognized"
+  },
+  {
+   "id": "C-11-B-119",
+   "chapter": 8,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the microscopic events when a chemical system is in equilibrium"
+  },
+  {
+   "id": "C-11-B-120",
+   "chapter": 8,
+   "form": "summative",
+   "pba": false,
+   "text": "Deduce the equilibrium constant expression Kc from an equation for homogeneous reaction"
+  },
+  {
+   "id": "C-11-B-121",
+   "chapter": 8,
+   "form": "formative",
+   "pba": false,
+   "text": "Determine the relationship between different equilibrium constants (Kc) for the same reaction at the same temperature"
+  },
+  {
+   "id": "C-11-B-122",
+   "chapter": 8,
+   "form": "summative",
+   "pba": false,
+   "text": "Write the equilibrium expression for a given chemical reaction in terms of concentration, Kc, partial pressure, number of moles and mole fraction"
+  },
+  {
+   "id": "C-11-B-123",
+   "chapter": 8,
+   "form": "formative",
+   "pba": false,
+   "text": "Differentiate between Microscopic and Macroscopic events in a chemical reaction"
+  },
+  {
+   "id": "C-11-B-124",
+   "chapter": 8,
+   "form": "formative",
+   "pba": false,
+   "text": "Propose microscopic events that account for observed macroscopic changes that take place during a shift in equilibrium"
+  },
+  {
+   "id": "C-11-B-125",
+   "chapter": 8,
+   "form": "summative",
+   "pba": false,
+   "text": "Determine if the equilibrium constant will increase or decrease when temperature is changed, given the equation for the reaction"
+  },
+  {
+   "id": "C-11-B-126",
+   "chapter": 8,
+   "form": "summative",
+   "pba": false,
+   "text": "State Le Chatelier's Principle and be able to apply it to systems in equilibrium with changes in concentration, pressure, temperature, or the addition of catalyst"
+  },
+  {
+   "id": "C-11-B-127",
+   "chapter": 8,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain industrial applications of Le Chatelier's Principle using Haber's process and the Contact Process as an example"
+  },
+  {
+   "id": "C-11-B-128",
+   "chapter": 8,
+   "form": "summative",
+   "pba": false,
+   "text": "Industrial applications of chemical equilibria: maximise yield, minimise waste"
+  },
+  {
+   "id": "C-11-B-129",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Use hydrolysis to explain why solutions of some salts are acidic or basic"
+  },
+  {
+   "id": "C-11-B-130",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Define conjugate acid-base pair"
+  },
+  {
+   "id": "C-11-B-131",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Identify conjugate acid-base pairs in reactions"
+  },
+  {
+   "id": "C-11-B-132",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Apply the concept of conjugate acid and conjugate base on salt hydrolysis"
+  },
+  {
+   "id": "C-11-B-133",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Define mathematically the terms pH, Ka , pKa and Kw and use them in calculations (Kb and the equation Kw = Ka x Kb will not be tested)"
+  },
+  {
+   "id": "C-11-B-134",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate [H+ (aq) ] and pH values for (a) strong acids (b) strong alkalis (c) weak acids (d) weak alkalis"
+  },
+  {
+   "id": "C-11-B-135",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Distinguish that Lewis acids accept lone pair, and Lewis bases donate lone pair to make a coordinate covalent bond"
+  },
+  {
+   "id": "C-11-B-136",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate the pH of buffer solutions from given data"
+  },
+  {
+   "id": "C-11-B-137",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Demonstrate the ability to comprehend and effectively apply the concept of solubility product. (Ksp)"
+  },
+  {
+   "id": "C-11-B-138",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Construct an expression for Ksp"
+  },
+  {
+   "id": "C-11-B-139",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate Ksp from concentrations and vice versa"
+  },
+  {
+   "id": "C-11-B-140",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Apply the concept of the common ion effect to describe why the solubility of a substance changes when it is dissolved in a solution containing a common ion"
+  },
+  {
+   "id": "C-11-B-141",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Perform calculations using Ksp values and concentration of a common ion"
+  },
+  {
+   "id": "C-11-B-142",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Use the concept of hydrolysis to explain why aqueous solutions of some salts are acidic or basic"
+  },
+  {
+   "id": "C-11-B-143",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate the [H3O+] given the Ka and molar concentration of weak acid"
+  },
+  {
+   "id": "C-11-B-144",
+   "chapter": 9,
+   "form": "summative",
+   "pba": false,
+   "text": "Calculate concentrations of ions of slightly soluble salts"
+  },
+  {
+   "id": "C-11-B-145",
+   "chapter": 9,
+   "form": "summative",
+   "pba": true,
+   "text": "Perform acid-base titrations to calculate molarity and strength (practical, PBA)"
+  },
+  {
+   "id": "C-11-B-146",
+   "chapter": 9,
+   "form": "summative",
+   "pba": true,
+   "text": "Select suitable indicators for acid-alkali titrations (PBA)"
+  },
+  {
+   "id": "C-11-C-01",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the arrangement of elements in the periodic table"
+  },
+  {
+   "id": "C-11-C-02",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that the periodic table is arranged into four blocks associated with the four sublevels—s, p, d, and f"
+  },
+  {
+   "id": "C-11-C-03",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Recognize that the period number (n) is the outer energy level that is occupied by electrons"
+  },
+  {
+   "id": "C-11-C-04",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "State that the number of the principal energy level and the number of the valence electrons in an atom can be deduced from its position on the periodic table"
+  },
+  {
+   "id": "C-11-C-05",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Identify the positions of metals, nonmetals and metalloids in the periodic table"
+  },
+  {
+   "id": "C-11-C-06",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain that vertical and horizontal trends in the periodic table exist for atomic radius, ionic radius, ionization energy, electron affinity and electronegativity"
+  },
+  {
+   "id": "C-11-C-07",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Recognize that trends in metallic and non-metallic behavior are due to the trends in valence electrons"
+  },
+  {
+   "id": "C-11-C-08",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Deduce the electron configuration of an atom from the element’s position on the periodic table, and vice versa (based on s,p,d and f subshells)"
+  },
+  {
+   "id": "C-11-C-09",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Write equations for, the reactions of Na and Mg with oxygen, chlorine and water"
+  },
+  {
+   "id": "C-11-C-10",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Variation in the oxidation number of oxides and chlorides in terms of valence electrons"
+  },
+  {
+   "id": "C-11-C-11",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe (including writing equations for ) the reactions, if any, of the oxides (acidic and basic ) with water (including the likely pHs of the solutions obtained)"
+  },
+  {
+   "id": "C-11-C-12",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain with equations the acid/base behaviour of the oxides and the hydroxides NaOH and Mg(OH)2, including amphoteric behaviour"
+  },
+  {
+   "id": "C-11-C-13",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain with equations for, the reactions of the chlorides with water including the likely pHs of the solutions obtained"
+  },
+  {
+   "id": "C-11-C-14",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the variations and trends in terms of bonding and electronegativity"
+  },
+  {
+   "id": "C-11-C-15",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Suggest the types of chemical bonding present in the chlorides and oxides from observations of their chemical and physical properties"
+  },
+  {
+   "id": "C-11-C-16",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Predict the characteristic properties of an element in a given group by using knowledge of chemical periodicity"
+  },
+  {
+   "id": "C-11-C-17",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Deduce the nature, possible position in the Periodic Table and identity of unknown elements from given information about physical and chemical properties"
+  },
+  {
+   "id": "C-11-C-18",
+   "chapter": 10,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the trends in the ionization energies and electron affinities of the Group 1 and Group 17 elements"
+  },
+  {
+   "id": "C-11-C-30",
+   "chapter": 11,
+   "form": "formative",
+   "pba": false,
+   "text": "Lack of reactivity of nitrogen (triple bond, no polarity)"
+  },
+  {
+   "id": "C-11-C-31",
+   "chapter": 11,
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the basicity of ammonia using the Brønsted–Lowry theory"
+  },
+  {
+   "id": "C-11-C-32",
+   "chapter": 11,
+   "form": "formative",
+   "pba": false,
+   "text": "Identify the structure of the ammonium ion and explain how it is formed by an acid-base reaction"
+  },
+  {
+   "id": "C-11-C-33",
+   "chapter": 11,
+   "form": "formative",
+   "pba": false,
+   "text": "Describe how ammonia can be displaced from ammonium salts through acid-base reactions"
+  },
+  {
+   "id": "C-11-C-34",
+   "chapter": 11,
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the natural and man-made occurrences of oxides of nitrogen and their catalytic removal from exhaust gases of internal combustion engines"
+  },
+  {
+   "id": "C-11-C-35",
+   "chapter": 11,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the role of NO and NO2 in the formation of photochemical smog, specifically in the reaction with unburned hydrocarbons to form Peroxyacetyl nitrate (PAN)"
+  },
+  {
+   "id": "C-11-C-36",
+   "chapter": 11,
+   "form": "formative",
+   "pba": false,
+   "text": "Differentiate between nitrification and denitrification"
+  },
+  {
+   "id": "C-11-C-37",
+   "chapter": 11,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the lack of reactivity of sulfur, with reference to its bonding and stability of its compounds"
+  },
+  {
+   "id": "C-11-C-38",
+   "chapter": 11,
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the different oxidation states of sulfur and their relative stability"
+  },
+  {
+   "id": "C-11-C-39",
+   "chapter": 11,
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the properties and uses of sulfuric acid, including its production and industrial applications"
+  },
+  {
+   "id": "C-11-C-40",
+   "chapter": 11,
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the chemical reactions and processes involving sulfur, such as combustion and oxidation"
+  },
+  {
+   "id": "C-11-C-41",
+   "chapter": 11,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the uses of sulfur compounds in industry and everyday life: fertilizers, gunpowder, rubber, and the synthesis of dyes, drugs and fragrances"
+  },
+  {
+   "id": "C-11-C-19",
+   "chapter": 12,
+   "form": "formative",
+   "pba": false,
+   "text": "Colours and trend in volatility of chlorine, bromine and iodine"
+  },
+  {
+   "id": "C-11-C-20",
+   "chapter": 12,
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the trend in bond strength of halogen molecules"
+  },
+  {
+   "id": "C-11-C-21",
+   "chapter": 12,
+   "form": "formative",
+   "pba": false,
+   "text": "Interpret the volatility of the elements in terms of instantaneous dipole-induced dipole forces"
+  },
+  {
+   "id": "C-11-C-22",
+   "chapter": 12,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the relative reactivity of the halogen elements as oxidizing agents"
+  },
+  {
+   "id": "C-11-C-23",
+   "chapter": 12,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the reactions of the elements with hydrogen and explain their relative reactivity in these reactions"
+  },
+  {
+   "id": "C-11-C-24",
+   "chapter": 12,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the relative thermal stabilities of the hydrogen halides and explain these in terms of bond strengths"
+  },
+  {
+   "id": "C-11-C-25",
+   "chapter": 12,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the relative reactivity of halide ions as reducing agents"
+  },
+  {
+   "id": "C-11-C-26",
+   "chapter": 12,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the reactions of halide ions with aqueous silver ions and concentrated sulfuric acid"
+  },
+  {
+   "id": "C-11-C-27",
+   "chapter": 12,
+   "form": "summative",
+   "pba": true,
+   "text": "Halides with aqueous silver ions followed by aqueous ammonia (PBA)"
+  },
+  {
+   "id": "C-11-C-28",
+   "chapter": 12,
+   "form": "formative",
+   "pba": false,
+   "text": "Interpret the reaction of chlorine with cold and hot aqueous sodium hydroxide as disproportionation reactions"
+  },
+  {
+   "id": "C-11-C-29",
+   "chapter": 12,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the use of chlorine in water purification, including the production of the active species HOCl and ClO- which kill bacteria"
+  },
+  {
+   "id": "C-11-D-01",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Properties and composition of the atmosphere (4 layers)"
+  },
+  {
+   "id": "C-11-D-02",
+   "chapter": 13,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the factors that affect air quality"
+  },
+  {
+   "id": "C-11-D-03",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Sources and effects of air pollution"
+  },
+  {
+   "id": "C-11-D-04",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Familiarize with use of the methods and techniques to measure and monitor air quality"
+  },
+  {
+   "id": "C-11-D-05",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the impact of human activities on the atmosphere, including the effects of burning fossil fuels and deforestation"
+  },
+  {
+   "id": "C-11-D-06",
+   "chapter": 13,
+   "form": "summative",
+   "pba": false,
+   "text": "Identify the chemical reactions and processes that occur in the atmosphere (some examples include the formation of smog and acid rain)"
+  },
+  {
+   "id": "C-11-D-07",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Identify laws and regulations related to air quality and the measures used to control air pollution"
+  },
+  {
+   "id": "C-11-D-08",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Analyze data and interpret air quality measurements and trends"
+  },
+  {
+   "id": "C-11-D-09",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the link between air quality and human health"
+  },
+  {
+   "id": "C-11-D-10",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Evaluate the potential health risks associated with air pollution"
+  },
+  {
+   "id": "C-11-D-11",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the technologies and strategies used to reduce air pollution and improve air quality, such as emissions control and renewable energy sources"
+  },
+  {
+   "id": "C-11-D-12",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Design experiments and collect data to test hypotheses about air quality"
+  },
+  {
+   "id": "C-11-D-13",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Identify the global scale problems of air pollution, such as global warming and the greenhouse effect"
+  },
+  {
+   "id": "C-11-D-14",
+   "chapter": 13,
+   "form": "formative",
+   "pba": false,
+   "text": "Analyze the economic, social and political issues related to air pollution and air quality management and demonstrate through answers"
+  },
+  {
+   "id": "C-11-D-15",
+   "chapter": 14,
+   "form": "formative",
+   "pba": false,
+   "text": "Types of water pollution (point and nonpoint source)"
+  },
+  {
+   "id": "C-11-D-16",
+   "chapter": 14,
+   "form": "formative",
+   "pba": false,
+   "text": "Identify common water pollutants (Some examples include oil, pesticides, and heavy metals"
+  },
+  {
+   "id": "C-11-D-17",
+   "chapter": 14,
+   "form": "formative",
+   "pba": false,
+   "text": "Identify and explain the sources and effects of water pollution on human health and the environment"
+  },
+  {
+   "id": "C-11-D-18",
+   "chapter": 14,
+   "form": "formative",
+   "pba": false,
+   "text": "Identify and explain water treatment methods and technologies, such as filtration and purification"
+  },
+  {
+   "id": "C-11-D-19",
+   "chapter": 14,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the laws and regulations related to water pollution and conservation"
+  },
+  {
+   "id": "C-11-D-20",
+   "chapter": 14,
+   "form": "formative",
+   "pba": false,
+   "text": "Evaluate the impact of human activities on water resources, such as agriculture and industrial processes"
+  },
+  {
+   "id": "C-11-D-21",
+   "chapter": 14,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain conservation and management strategies for protecting and preserving water resources"
+  },
+  {
+   "id": "C-11-D-22",
+   "chapter": 14,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the chemical properties of water and how they relate to water quality and pollution"
+  },
+  {
+   "id": "C-11-E-01",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Hydrocarbons are compounds of C and H only"
+  },
+  {
+   "id": "C-11-E-02",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Recognize that alkanes are simple hydrocarbons with no functional group"
+  },
+  {
+   "id": "C-11-E-03",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Recognize that compounds contain a functional group which dictates their physical and chemical properties"
+  },
+  {
+   "id": "C-11-E-04",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Interpret the general, structural, displayed, and skeletal formulae of the classes of compounds"
+  },
+  {
+   "id": "C-11-E-05",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the use of systematic nomenclature of simple aliphatic organic molecules with functional groups"
+  },
+  {
+   "id": "C-11-E-06",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Deduce the molecular and/or empirical formula of a compound, given its structural, displayed, or skeletal formula"
+  },
+  {
+   "id": "C-11-E-07",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Terminology of organic compounds and reactions (saturated, homolytic, electrophile, nucleophile, addition …)"
+  },
+  {
+   "id": "C-11-E-08",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Define catenation and explain its importance in organic chemistry"
+  },
+  {
+   "id": "C-11-E-09",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe terminology of organic mechanisms: free-radical substitution, electrophilic addition, nucleophilic substitution, nucleophilic addition"
+  },
+  {
+   "id": "C-11-E-10",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Draw mechanisms with curly arrows showing the movement of electron pairs: nucleophilic substitution, electrophilic addition and elimination"
+  },
+  {
+   "id": "C-11-E-11",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Apply the term ‘planar’ when describing the arrangement of atoms in organic molecules"
+  },
+  {
+   "id": "C-11-E-12",
+   "chapter": 15,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe structural isomerism (in the context of organic molecules) and its division into chain, positional, functional group isomerism metamerism and tautomerism"
+  },
+  {
+   "id": "C-11-E-13",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Classify hydrocarbons as aliphatic and aromatic"
+  },
+  {
+   "id": "C-11-E-14",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe nomenclature of alkanes and cycloalkanes"
+  },
+  {
+   "id": "C-11-E-15",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the shapes of alkanes and cycloalkanes exemplified by ethane and cyclopropane"
+  },
+  {
+   "id": "C-11-E-16",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain unreactive nature of alkanes towards polar reagents"
+  },
+  {
+   "id": "C-11-E-17",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Define homolytic and heterolytic fission, free radical initiation, propagation, and termination"
+  },
+  {
+   "id": "C-11-E-18",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the mechanism of free radical substitution in alkanes exemplified by methane and ethane"
+  },
+  {
+   "id": "C-11-E-19",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Identify organic redox reactions"
+  },
+  {
+   "id": "C-11-E-20",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the nomenclature of alkenes"
+  },
+  {
+   "id": "C-11-E-21",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain shape of ethene molecule in terms of structure and bonding"
+  },
+  {
+   "id": "C-11-E-22",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the structure and reactivity of alkenes as exemplified by ethene"
+  },
+  {
+   "id": "C-11-E-23",
+   "chapter": 16,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain with suitable examples the terms isomerism, stereoisomerism and structural isomerism"
+  },
+  {
+   "id": "C-11-E-24",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain dehydration of alcohols and dehydrohalogenation of RX for the preparation of ethene"
+  },
+  {
+   "id": "C-11-E-25",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the reactions of ethene: hydrogenation, hydrohalogenation, hydration, halogenation, halohydration, epoxidation, ozonolysis, polymerization"
+  },
+  {
+   "id": "C-11-E-26",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the concept of conjugation in alkenes having alternate double bonds"
+  },
+  {
+   "id": "C-11-E-27",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Use the IUPAC naming system for alkenes"
+  },
+  {
+   "id": "C-11-E-28",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the mechanism of electrophilic addition in alkenes, using bromine / ethene and hydrogen bromide /propene as examples"
+  },
+  {
+   "id": "C-11-E-29",
+   "chapter": 16,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the inductive effects of alkyl groups on the stability of primary, secondary and tertiary cations, and use this to explain Markovnikov addition"
+  },
+  {
+   "id": "C-11-E-30",
+   "chapter": 17,
+   "form": "summative",
+   "pba": false,
+   "text": "Classify halogenoalkanes (halogen, position in chain) and explain how structure affects reactivity"
+  },
+  {
+   "id": "C-11-E-31",
+   "chapter": 17,
+   "form": "summative",
+   "pba": false,
+   "text": "Synthesis of halogenoalkanes: free-radical substitution, electrophilic addition, substitution of alcohols; predict major products"
+  },
+  {
+   "id": "C-11-E-32",
+   "chapter": 17,
+   "form": "summative",
+   "pba": false,
+   "text": "Nucleophilic substitution of halogenoalkanes: NaOH(aq), KCN, NH₃, AgNO₃ in ethanol"
+  },
+  {
+   "id": "C-11-E-33",
+   "chapter": 17,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the elimination reaction with NaOH in ethanol and heat to produce an alkene as exemplified by bromoethane"
+  },
+  {
+   "id": "C-11-E-34",
+   "chapter": 18,
+   "form": "summative",
+   "pba": false,
+   "text": "Reactions, reagents and conditions by which alcohols are produced (hydration, cold KMnO₄ to diol, NaOH(aq), NaBH₄/LiAlH₄, ester hydrolysis); combustion"
+  },
+  {
+   "id": "C-11-E-35",
+   "chapter": 18,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe substitution to halogenoalkanes, e.g. by reaction with HX or KBr with H2SO4 or H3PO4 ; or with PCl3 and heat; or with PCl5 ; or with SOCl2"
+  },
+  {
+   "id": "C-11-E-36",
+   "chapter": 18,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the reaction of hydroxy organic compounds with Na(s)"
+  },
+  {
+   "id": "C-11-E-37",
+   "chapter": 18,
+   "form": "summative",
+   "pba": false,
+   "text": "Oxidation of alcohols with K₂Cr₂O₇ or KMnO₄: distil to carbonyl, reflux to acid; tertiary not oxidised"
+  },
+  {
+   "id": "C-11-E-38",
+   "chapter": 18,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the dehydration of alcohols to alkenes by using a heated catalyst, e.g. Al2O3 or a concentrated acid"
+  },
+  {
+   "id": "C-11-E-39",
+   "chapter": 18,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the formation of esters by reaction with carboxylic acids and concentrated H2SO4 or H3PO4 as catalyst as exemplified by ethanol"
+  },
+  {
+   "id": "C-11-E-40",
+   "chapter": 18,
+   "form": "summative",
+   "pba": false,
+   "text": "Classify alcohols as primary, secondary and tertiary alcohols, to include examples with more than one alcohol group"
+  },
+  {
+   "id": "C-11-E-41",
+   "chapter": 18,
+   "form": "summative",
+   "pba": false,
+   "text": "State characteristic distinguishing reactions, e.g. mild oxidation with acidified K2Cr2O7 , colour change from orange to green"
+  },
+  {
+   "id": "C-11-E-42",
+   "chapter": 18,
+   "form": "summative",
+   "pba": false,
+   "text": "Deduce the presence of a CH3CH(OH)- group in an alcohol from its reaction with alkaline I2(aq) to form a yellow precipitate of tri-iodomethane and an ion, RCO2-"
+  },
+  {
+   "id": "C-11-E-43",
+   "chapter": 18,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the acidity of alcohols compared with water"
+  },
+  {
+   "id": "C-11-E-44",
+   "chapter": 19,
+   "form": "summative",
+   "pba": false,
+   "text": "Produce aldehydes and ketones by oxidation of primary and secondary alcohols with distillation"
+  },
+  {
+   "id": "C-11-E-45",
+   "chapter": 19,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the reduction of aldehydes and ketones with NaBH4 or LiAlH4, and their reaction with HCN (KCN catalyst) to give hydroxynitriles"
+  },
+  {
+   "id": "C-11-E-46",
+   "chapter": 19,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the mechanism of the nucleophilic addition reactions of hydrogen cyanide with aldehydes and ketones"
+  },
+  {
+   "id": "C-11-E-47",
+   "chapter": 19,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the use of 2,4-dinitrophenylhydrazine (2,4-DNPH reagent) to detect the presence of carbonyl compounds"
+  },
+  {
+   "id": "C-11-E-48",
+   "chapter": 19,
+   "form": "summative",
+   "pba": false,
+   "text": "Deduce the nature (aldehyde or ketone) of an unknown carbonyl compound from the results of simple tests (Fehling’s and Tollens’ reagents; ease of oxidation)"
+  },
+  {
+   "id": "C-11-E-49",
+   "chapter": 19,
+   "form": "summative",
+   "pba": false,
+   "text": "Deduce the presence of a CH3CO- group in an aldehyde or ketone from its reaction with alkaline I2(aq) to form a yellow precipitate of tri-iodomethane and an ion, RCO2-"
+  },
+  {
+   "id": "C-11-E-50",
+   "chapter": 19,
+   "form": "summative",
+   "pba": false,
+   "text": "Production of carboxylic acids: oxidation, hydrolysis of nitriles, hydrolysis of esters"
+  },
+  {
+   "id": "C-11-E-51",
+   "chapter": 19,
+   "form": "summative",
+   "pba": false,
+   "text": "Carboxylic acids with metals, alkalis, carbonates, alcohols and LiAlH₄"
+  },
+  {
+   "id": "C-11-E-52",
+   "chapter": 19,
+   "form": "summative",
+   "pba": false,
+   "text": "Recall the condensation reaction between an alcohol and a carboxylic acid with concentrated H2SO4 as catalyst by which esters are produced"
+  },
+  {
+   "id": "C-11-E-53",
+   "chapter": 19,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the hydrolysis of esters by dilute acid and by dilute alkali and heat"
+  },
+  {
+   "id": "C-11-E-54",
+   "chapter": 20,
+   "form": "summative",
+   "pba": false,
+   "text": "Define primary and secondary amines; basic properties and reactivity"
+  },
+  {
+   "id": "C-11-E-55",
+   "chapter": 20,
+   "form": "summative",
+   "pba": false,
+   "text": "Differences between primary and secondary amines in structure and chemical properties"
+  },
+  {
+   "id": "C-11-E-56",
+   "chapter": 20,
+   "form": "summative",
+   "pba": false,
+   "text": "Describe the preparation methods of primary and secondary amines, including nucleophilic substitution reactions and reduction of nitro compounds"
+  },
+  {
+   "id": "C-11-E-57",
+   "chapter": 20,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the properties and reactivity of phenylamine and azo compounds, including their use as dyes and pigments"
+  },
+  {
+   "id": "C-11-E-58",
+   "chapter": 21,
+   "form": "summative",
+   "pba": false,
+   "text": "Organic synthesis and functional group interconversions"
+  },
+  {
+   "id": "C-11-E-59",
+   "chapter": 21,
+   "form": "summative",
+   "pba": false,
+   "text": "Identify organic functional groups using the reactions in this progression grid"
+  },
+  {
+   "id": "C-11-E-60",
+   "chapter": 21,
+   "form": "summative",
+   "pba": false,
+   "text": "Predict properties and reactions of organic molecules based on functional group presence"
+  },
+  {
+   "id": "C-11-E-61",
+   "chapter": 21,
+   "form": "summative",
+   "pba": false,
+   "text": "Devise multi-step synthetic routes for preparing organic molecules"
+  },
+  {
+   "id": "C-11-E-62",
+   "chapter": 21,
+   "form": "summative",
+   "pba": false,
+   "text": "Analyze a given synthetic route in terms of type of reaction and reagents used for each step of it, and possible by products"
+  },
+  {
+   "id": "C-11-E-63",
+   "chapter": 21,
+   "form": "formative",
+   "pba": false,
+   "text": "Retrosynthesis and its applications"
+  },
+  {
+   "id": "C-11-B-60",
+   "chapter": 22,
+   "form": "formative",
+   "pba": false,
+   "text": "Merits of photovoltaic cells (photovoltaic principle)"
+  },
+  {
+   "id": "C-11-F-01",
+   "chapter": 22,
+   "form": "formative",
+   "pba": false,
+   "text": "Difference between petrochemicals and chemicals derived from them"
+  },
+  {
+   "id": "C-11-F-02",
+   "chapter": 22,
+   "form": "formative",
+   "pba": false,
+   "text": "Identify the various raw materials for the petrochemical industry"
+  },
+  {
+   "id": "C-11-F-03",
+   "chapter": 22,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the process of fractional distillation and refining of petroleum and identify the important fractions"
+  },
+  {
+   "id": "C-11-F-04",
+   "chapter": 22,
+   "form": "formative",
+   "pba": false,
+   "text": "Describe the basic building block processes in petrochemical technology and explain the petrochemical process technology"
+  },
+  {
+   "id": "C-11-F-05",
+   "chapter": 22,
+   "form": "formative",
+   "pba": false,
+   "text": "List some major petrochemicals and understand the importance of petrochemicals in the modern world"
+  },
+  {
+   "id": "C-11-F-06",
+   "chapter": 22,
+   "form": "formative",
+   "pba": false,
+   "text": "Distinguish between energy density and specific energy of different energy sources, and explain the efficiency of energy transfer"
+  },
+  {
+   "id": "C-11-F-07",
+   "chapter": 22,
+   "form": "summative",
+   "pba": false,
+   "text": "Explain the formation, properties, and uses of fossil fuels, and the importance of fossil fuels in the modern world"
+  },
+  {
+   "id": "C-11-F-08",
+   "chapter": 22,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the mechanism and importance of nuclear fusion and fission and explain the importance of nuclear energy in the modern world"
+  },
+  {
+   "id": "C-11-F-09",
+   "chapter": 22,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the importance and mechanism of solar energy and its importance as a source of renewable energy in the modern world"
+  },
+  {
+   "id": "C-11-F-10",
+   "chapter": 22,
+   "form": "formative",
+   "pba": false,
+   "text": "Explain the environmental impact of energy consumption, particularly in relation to global warming and its relation to the importance of reducing carbon footprint and …"
+  },
+  {
+   "id": "C-11-F-11",
+   "chapter": 22,
+   "form": "summative",
+   "pba": true,
+   "text": "Apply knowledge of energy sources and their properties to critically evaluate the advantages and disadvantages of different energy sources and make informed decisions …"
+  }
+ ]
+}

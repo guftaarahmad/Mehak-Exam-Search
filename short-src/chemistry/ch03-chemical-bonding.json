@@ -1,0 +1,1569 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH03-001",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Electronegativity",
+  "slo_id": "C-11-B-29",
+  "slo": "Define electronegativity as the power of an atom to attract electrons to itself",
+  "level": "Knowledge",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define electronegativity. How does it differ from electron affinity? Why has it no unit?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Electronegativity is the power of a bonded atom to attract the shared pair of electrons towards itself.",
+      "marks": 1
+     },
+     {
+      "text": "Electron affinity is the energy change when an isolated gaseous atom gains an electron.",
+      "marks": 1
+     },
+     {
+      "text": "Electronegativity is a property of an atom in a bond, while electron affinity is a property of a single atom.",
+      "marks": 1
+     },
+     {
+      "text": "It is only a tendency, expressed on a relative scale such as Pauling's, so it has no unit.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Electronegativity is the power of a bonded atom to attract the shared pair of electrons towards itself.",
+   "Electron affinity is the energy change when an isolated gaseous atom gains an electron.",
+   "Electronegativity is a property of an atom in a bond, while electron affinity is a property of a single atom.",
+   "It is only a tendency, expressed on a relative scale such as Pauling's, so it has no unit."
+  ],
+  "pages": [
+   40,
+   220
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.40, 220",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-002",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Factors affecting electronegativity",
+  "slo_id": "C-11-B-30",
+  "slo": "Explain the factors influencing the electronegativities of elements in terms of nuclear charge, atomic radius, shielding by inner shells and subshells",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Explain how nuclear charge, atomic radius and shielding affect the electronegativity of an element. Which element has the highest value?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A greater nuclear charge attracts the shared pair more strongly and increases electronegativity.",
+      "marks": 1
+     },
+     {
+      "text": "A larger atomic radius puts the shared pair farther from the nucleus and decreases it.",
+      "marks": 1
+     },
+     {
+      "text": "More inner electrons (shielding) reduce the pull of the nucleus and decrease it.",
+      "marks": 1
+     },
+     {
+      "text": "Fluorine has the highest value, about 4.0.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A greater nuclear charge attracts the shared pair more strongly and increases electronegativity.",
+   "A larger atomic radius puts the shared pair farther from the nucleus and decreases it.",
+   "More inner electrons (shielding) reduce the pull of the nucleus and decrease it.",
+   "Fluorine has the highest value, about 4.0."
+  ],
+  "pages": [
+   40,
+   41
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.40, 41",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-003",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Trend in electronegativity",
+  "slo_id": "C-11-B-31",
+  "slo": "Explain the trends in electronegativity across a period and down a group of the Periodic Table",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The electronegativity falls from fluorine to iodine although the nuclear charge increases. Explain. Arrange Mg, Cl, Na and S in order of increasing electronegativity, with a reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Each step down the group adds a shell, so the shared pair is farther from the nucleus.",
+      "marks": 1
+     },
+     {
+      "text": "The increase in radius and shielding outweighs the increase in nuclear charge.",
+      "marks": 1
+     },
+     {
+      "text": "Na < Mg < S < Cl.",
+      "marks": 1
+     },
+     {
+      "text": "They are in one period: the nuclear charge increases from left to right with the same shielding, and the radius decreases.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Each step down the group adds a shell, so the shared pair is farther from the nucleus.",
+   "The increase in radius and shielding outweighs the increase in nuclear charge.",
+   "Na < Mg < S < Cl.",
+   "They are in one period: the nuclear charge increases from left to right with the same shielding, and the radius decreases."
+  ],
+  "pages": [
+   41
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.41",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-004",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Bond type from electronegativity",
+  "slo_id": "C-11-B-32",
+  "slo": "Use the differences in Pauling electronegativity values to predict the formation of ionic and covalent bonds",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Electronegativities: Na = 0.93, Cl = 3.16, H = 2.20, N = 3.04. Find the electronegativity difference for the bonds in NaCl, NH₃ and Cl₂ and predict the type of each bond. Which bond has the greatest ionic character?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "NaCl: 3.16 - 0.93 = 2.23, more than 1.8, so ionic.",
+      "marks": 1
+     },
+     {
+      "text": "NH₃: 3.04 - 2.20 = 0.84, between 0.4 and 1.8, so polar covalent.",
+      "marks": 1
+     },
+     {
+      "text": "Cl₂: difference 0, so non-polar covalent.",
+      "marks": 1
+     },
+     {
+      "text": "The bond in NaCl, because it has the greatest difference.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "NaCl: 3.16 - 0.93 = 2.23, more than 1.8, so ionic.",
+   "NH₃: 3.04 - 2.20 = 0.84, between 0.4 and 1.8, so polar covalent.",
+   "Cl₂: difference 0, so non-polar covalent.",
+   "The bond in NaCl, because it has the greatest difference."
+  ],
+  "pages": [
+   42
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.42",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-005",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Hybrid orbitals and covalent bonds",
+  "slo_id": "C-11-B-33",
+  "slo": "Describe covalent bonding in molecules using the concept of hybridization to describe sp, sp2 and sp3 orbitals",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Which orbitals of carbon mix in sp² hybridization, and how are the new orbitals arranged? Describe how the carbon-carbon double bond of ethene is formed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "One 2s and two 2p orbitals mix to give three equal sp² orbitals.",
+      "marks": 1
+     },
+     {
+      "text": "They lie in one plane at 120° to each other; one 2p orbital stays unhybridized.",
+      "marks": 1
+     },
+     {
+      "text": "Head-on overlap of one sp² orbital from each carbon gives a sigma bond.",
+      "marks": 1
+     },
+     {
+      "text": "Sideways overlap of the two unhybridized 2p orbitals gives a pi bond, so the double bond is one σ and one π bond.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "One 2s and two 2p orbitals mix to give three equal sp² orbitals.",
+   "They lie in one plane at 120° to each other; one 2p orbital stays unhybridized.",
+   "Head-on overlap of one sp² orbital from each carbon gives a sigma bond.",
+   "Sideways overlap of the two unhybridized 2p orbitals gives a pi bond, so the double bond is one σ and one π bond."
+  ],
+  "pages": [
+   57,
+   58
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.57, 58",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-006",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Hybrid orbitals and covalent bonds",
+  "slo_id": "C-11-B-33",
+  "slo": "Describe covalent bonding in molecules using the concept of hybridization to describe sp, sp2 and sp3 orbitals",
+  "level": "Application",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Compare sp and sp³ hybrid orbitals in their number, s-character and angle. Give one molecule with each type.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "sp: two orbitals, 50% s-character, at 180°.",
+      "marks": 1
+     },
+     {
+      "text": "sp³: four orbitals, 25% s-character, at 109.5°.",
+      "marks": 1
+     },
+     {
+      "text": "sp is found in BeCl₂ (or C₂H₂).",
+      "marks": 1
+     },
+     {
+      "text": "sp³ is found in CH₄ (or NH₃, H₂O, C₂H₆).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "sp: two orbitals, 50% s-character, at 180°.",
+   "sp³: four orbitals, 25% s-character, at 109.5°.",
+   "sp is found in BeCl₂ (or C₂H₂).",
+   "sp³ is found in CH₄ (or NH₃, H₂O, C₂H₆)."
+  ],
+  "pages": [
+   55,
+   57,
+   59
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.55, 57, 59",
+  "confidence": "medium",
+  "confidence_note": "The value of 25% s-character is worked out from one s and three p orbitals; the book prints only the value for sp.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-007",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Bond energy and reactivity",
+  "slo_id": "C-11-B-34",
+  "slo": "Use bond energy values and the concept of bond length to compare the reactivity of covalent molecules",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The bond energies of C-F, C-Cl and C-I are about 467, 346 and 228 kJ mol⁻¹. Arrange CH₃F, CH₃Cl and CH₃I in order of increasing reactivity and explain. How is the bond length related to this order?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃F < CH₃Cl < CH₃I.",
+      "marks": 1
+     },
+     {
+      "text": "A bond with a smaller bond energy is broken more easily, so the molecule is more reactive.",
+      "marks": 1
+     },
+     {
+      "text": "The bond length increases from C-F to C-I, because the halogen atom becomes larger.",
+      "marks": 1
+     },
+     {
+      "text": "A longer bond is weaker, so the longest bond (C-I) reacts fastest.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃F < CH₃Cl < CH₃I.",
+   "A bond with a smaller bond energy is broken more easily, so the molecule is more reactive.",
+   "The bond length increases from C-F to C-I, because the halogen atom becomes larger.",
+   "A longer bond is weaker, so the longest bond (C-I) reacts fastest."
+  ],
+  "pages": [
+   44,
+   45
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.44, 45",
+  "confidence": "medium",
+  "confidence_note": "The bond energies are the values given in the book's chapter on halogenoalkanes (p.343) or close to them.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-008",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Bond energy of hydrogen halides",
+  "slo_id": "C-11-B-34",
+  "slo": "Use bond energy values and the concept of bond length to compare the reactivity of covalent molecules",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The bond energies of H-F, H-Cl, H-Br and H-I are 562, 431, 366 and 299 kJ mol⁻¹. What does the value for H-F mean? Account for the trend.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "562 kJ of energy is needed to break one mole of H-F bonds in the gaseous state.",
+      "marks": 1
+     },
+     {
+      "text": "The greater the bond energy, the stronger the bond, so H-F is the strongest of the four.",
+      "marks": 1
+     },
+     {
+      "text": "The size of the halogen atom and the bond length increase from F to I.",
+      "marks": 1
+     },
+     {
+      "text": "The electronegativity difference and so the polarity of the bond decrease, and the bond becomes weaker.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "562 kJ of energy is needed to break one mole of H-F bonds in the gaseous state.",
+   "The greater the bond energy, the stronger the bond, so H-F is the strongest of the four.",
+   "The size of the halogen atom and the bond length increase from F to I.",
+   "The electronegativity difference and so the polarity of the bond decrease, and the bond becomes weaker."
+  ],
+  "pages": [
+   44
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.44",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-009",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "VSEPR theory",
+  "slo_id": "C-11-B-35",
+  "slo": "Describe the shapes and bond angles in molecules using VSEPR theory (including describing by sketching)",
+  "level": "Understanding",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Use VSEPR theory to describe the shapes of BeF₂ and PCl₅, with sketches and bond angles.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "BeF₂ has two bond pairs and no lone pair on beryllium.",
+      "marks": 1
+     },
+     {
+      "text": "It is linear, F-Be-F, with an angle of 180°.",
+      "marks": 1
+     },
+     {
+      "text": "PCl₅ has five bond pairs and no lone pair on phosphorus.",
+      "marks": 1
+     },
+     {
+      "text": "It is trigonal bipyramidal: three Cl atoms in a plane at 120°, and two above and below it at 90° to the plane.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "BeF₂ has two bond pairs and no lone pair on beryllium.",
+   "It is linear, F-Be-F, with an angle of 180°.",
+   "PCl₅ has five bond pairs and no lone pair on phosphorus.",
+   "It is trigonal bipyramidal: three Cl atoms in a plane at 120°, and two above and below it at 90° to the plane."
+  ],
+  "pages": [
+   46,
+   48
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.46, 48",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-010",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "VSEPR theory",
+  "slo_id": "C-11-B-35",
+  "slo": "Describe the shapes and bond angles in molecules using VSEPR theory (including describing by sketching)",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Methane, ammonia and water all have four electron pairs around the central atom. Why are their bond angles 109.5°, 107° and 104.5°? Give the order of repulsion used.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₄ has four bond pairs that repel equally, so the angle is 109.5°.",
+      "marks": 1
+     },
+     {
+      "text": "NH₃ has one lone pair, which pushes the bond pairs closer: 107°.",
+      "marks": 1
+     },
+     {
+      "text": "H₂O has two lone pairs, which push them even closer: 104.5°.",
+      "marks": 1
+     },
+     {
+      "text": "Repulsion: lone pair-lone pair > lone pair-bond pair > bond pair-bond pair.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₄ has four bond pairs that repel equally, so the angle is 109.5°.",
+   "NH₃ has one lone pair, which pushes the bond pairs closer: 107°.",
+   "H₂O has two lone pairs, which push them even closer: 104.5°.",
+   "Repulsion: lone pair-lone pair > lone pair-bond pair > bond pair-bond pair."
+  ],
+  "pages": [
+   46,
+   47,
+   48
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.46, 47, 48",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-011",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Predicting shapes",
+  "slo_id": "C-11-B-36",
+  "slo": "Predict the shapes, and bond angles in molecules and ions",
+  "level": "Application",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Predict the shape and the bond angle of (i) the carbonate ion CO₃²⁻ and (ii) PCl₃. Show the number of bond pairs and lone pairs in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CO₃²⁻: three bonding regions and no lone pair on carbon.",
+      "marks": 1
+     },
+     {
+      "text": "It is trigonal planar with angles of 120°.",
+      "marks": 1
+     },
+     {
+      "text": "PCl₃: three bond pairs and one lone pair on phosphorus.",
+      "marks": 1
+     },
+     {
+      "text": "It is trigonal pyramidal with angles smaller than 109.5°.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CO₃²⁻: three bonding regions and no lone pair on carbon.",
+   "It is trigonal planar with angles of 120°.",
+   "PCl₃: three bond pairs and one lone pair on phosphorus.",
+   "It is trigonal pyramidal with angles smaller than 109.5°."
+  ],
+  "pages": [
+   46,
+   49,
+   50
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.46, 49, 50",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-012",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Predicting shapes",
+  "slo_id": "C-11-B-36",
+  "slo": "Predict the shapes, and bond angles in molecules and ions",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Arrange CO₂, SO₂ and SO₄²⁻ in order of decreasing bond angle, naming the shape of each. Why is the angle in SO₂ slightly less than 120°?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CO₂ (linear, 180°) > SO₂ (bent, a little less than 120°).",
+      "marks": 1
+     },
+     {
+      "text": "SO₂ > SO₄²⁻ (tetrahedral, 109.5°).",
+      "marks": 1
+     },
+     {
+      "text": "Sulphur in SO₂ has two bonding regions and one lone pair, arranged at about 120°.",
+      "marks": 1
+     },
+     {
+      "text": "The lone pair repels more strongly than the bonding pairs and pushes them together.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CO₂ (linear, 180°) > SO₂ (bent, a little less than 120°).",
+   "SO₂ > SO₄²⁻ (tetrahedral, 109.5°).",
+   "Sulphur in SO₂ has two bonding regions and one lone pair, arranged at about 120°.",
+   "The lone pair repels more strongly than the bonding pairs and pushes them together."
+  ],
+  "pages": [
+   47,
+   49
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.47, 49",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-013",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Hybridization",
+  "slo_id": "C-11-B-37",
+  "slo": "Explain hybridization and types of hybridization",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is hybridization? Explain the formation of the four equal C-H bonds in methane by sp³ hybridization.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the mixing of atomic orbitals of different energy and shape to give the same number of orbitals of equal energy and shape.",
+      "marks": 1
+     },
+     {
+      "text": "In the excited state carbon is 2s¹ 2p³, with four unpaired electrons.",
+      "marks": 1
+     },
+     {
+      "text": "One 2s and three 2p orbitals mix to give four sp³ orbitals directed to the corners of a tetrahedron.",
+      "marks": 1
+     },
+     {
+      "text": "Each overlaps with the 1s orbital of a hydrogen atom to form a sigma bond, with angles of 109.5°.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the mixing of atomic orbitals of different energy and shape to give the same number of orbitals of equal energy and shape.",
+   "In the excited state carbon is 2s¹ 2p³, with four unpaired electrons.",
+   "One 2s and three 2p orbitals mix to give four sp³ orbitals directed to the corners of a tetrahedron.",
+   "Each overlaps with the 1s orbital of a hydrogen atom to form a sigma bond, with angles of 109.5°."
+  ],
+  "pages": [
+   59,
+   60
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.59, 60",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-014",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Hybridization",
+  "slo_id": "C-11-B-37",
+  "slo": "Explain hybridization and types of hybridization",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State the hybridization of the central or named atom, and the shape around it, in (i) C₂H₂ (carbon) (ii) BCl₃ (iii) NH₃ (iv) BeCl₂.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "C in C₂H₂ is sp, linear.",
+      "marks": 1
+     },
+     {
+      "text": "B in BCl₃ is sp², trigonal planar.",
+      "marks": 1
+     },
+     {
+      "text": "N in NH₃ is sp³, trigonal pyramidal.",
+      "marks": 1
+     },
+     {
+      "text": "Be in BeCl₂ is sp, linear.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "C in C₂H₂ is sp, linear.",
+   "B in BCl₃ is sp², trigonal planar.",
+   "N in NH₃ is sp³, trigonal pyramidal.",
+   "Be in BeCl₂ is sp, linear."
+  ],
+  "pages": [
+   56,
+   57,
+   58,
+   60
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.56, 57, 58, 60",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-015",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Sigma and pi bonds",
+  "slo_id": "C-11-B-38",
+  "slo": "Explain valence bond theory",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How are sigma and pi bonds formed according to valence bond theory? Count the sigma and pi bonds in N₂ and in O₂.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A sigma bond is formed by the head-on overlap of orbitals along the line joining the nuclei.",
+      "marks": 1
+     },
+     {
+      "text": "A pi bond is formed by the sideways (parallel) overlap of two p orbitals, above and below this line.",
+      "marks": 1
+     },
+     {
+      "text": "N₂ has one sigma and two pi bonds.",
+      "marks": 1
+     },
+     {
+      "text": "O₂ has one sigma and one pi bond.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A sigma bond is formed by the head-on overlap of orbitals along the line joining the nuclei.",
+   "A pi bond is formed by the sideways (parallel) overlap of two p orbitals, above and below this line.",
+   "N₂ has one sigma and two pi bonds.",
+   "O₂ has one sigma and one pi bond."
+  ],
+  "pages": [
+   51,
+   52,
+   53,
+   54
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.51, 52, 53, 54",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-016",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Valence bond theory",
+  "slo_id": "C-11-B-38",
+  "slo": "Explain valence bond theory",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State the main idea of valence bond theory. Why is a sigma bond stronger than a pi bond?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A covalent bond is formed when half-filled orbitals of two atoms overlap.",
+      "marks": 1
+     },
+     {
+      "text": "The two electrons in the overlap have opposite spins; the greater the overlap, the stronger the bond.",
+      "marks": 1
+     },
+     {
+      "text": "In a sigma bond the head-on overlap is greater, with the electron density between the two nuclei.",
+      "marks": 1
+     },
+     {
+      "text": "In a pi bond the sideways overlap is smaller and the density lies above and below the axis, so it is weaker.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A covalent bond is formed when half-filled orbitals of two atoms overlap.",
+   "The two electrons in the overlap have opposite spins; the greater the overlap, the stronger the bond.",
+   "In a sigma bond the head-on overlap is greater, with the electron density between the two nuclei.",
+   "In a pi bond the sideways overlap is smaller and the density lies above and below the axis, so it is weaker."
+  ],
+  "pages": [
+   52,
+   53
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.52, 53",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-017",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Molecular orbital theory",
+  "slo_id": "C-11-B-40",
+  "slo": "Explain the salient features of molecular orbital theory",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between bonding and antibonding molecular orbitals in energy and in electron density. Which three rules are followed when electrons are filled into them?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A bonding orbital has lower energy than the atomic orbitals; an antibonding orbital has higher energy.",
+      "marks": 1
+     },
+     {
+      "text": "A bonding orbital has high electron density between the nuclei; an antibonding orbital has none there (a node).",
+      "marks": 1
+     },
+     {
+      "text": "The aufbau principle: the orbital of lowest energy is filled first.",
+      "marks": 1
+     },
+     {
+      "text": "Pauli's exclusion principle and Hund's rule are also followed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A bonding orbital has lower energy than the atomic orbitals; an antibonding orbital has higher energy.",
+   "A bonding orbital has high electron density between the nuclei; an antibonding orbital has none there (a node).",
+   "The aufbau principle: the orbital of lowest energy is filled first.",
+   "Pauli's exclusion principle and Hund's rule are also followed."
+  ],
+  "pages": [
+   68
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.68",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-018",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Paramagnetism of oxygen",
+  "slo_id": "C-11-B-41",
+  "slo": "Explain the paramagnetic nature of Oxygen molecule in the light of MOT",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Liquid oxygen is attracted by a magnet. Explain this by molecular orbital theory. Why could valence bond theory not explain it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "O₂ has 16 electrons; the last two enter π*2p_y and π*2p_z.",
+      "marks": 1
+     },
+     {
+      "text": "These orbitals have equal energy, so by Hund's rule each holds one electron. The two unpaired electrons make O₂ paramagnetic.",
+      "marks": 1
+     },
+     {
+      "text": "Valence bond theory describes O₂ with a double bond formed by pairing all the valence electrons.",
+      "marks": 1
+     },
+     {
+      "text": "It therefore predicts no unpaired electron, that is a diamagnetic molecule.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "O₂ has 16 electrons; the last two enter π*2p_y and π*2p_z.",
+   "These orbitals have equal energy, so by Hund's rule each holds one electron. The two unpaired electrons make O₂ paramagnetic.",
+   "Valence bond theory describes O₂ with a double bond formed by pairing all the valence electrons.",
+   "It therefore predicts no unpaired electron, that is a diamagnetic molecule."
+  ],
+  "pages": [
+   72,
+   73
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.72, 73",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-019",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Bond order",
+  "slo_id": "C-11-B-42",
+  "slo": "Calculate Bond order of N2, O2, F2& He",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Calculate the bond orders of F₂ and He₂ from their numbers of bonding and antibonding electrons. What do the values show about the two molecules?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "F₂ has 10 bonding and 8 antibonding electrons: bond order = (10 - 8)/2 = 1.",
+      "marks": 1
+     },
+     {
+      "text": "He₂ has 2 bonding and 2 antibonding electrons: bond order = (2 - 2)/2 = 0.",
+      "marks": 1
+     },
+     {
+      "text": "F₂ exists, with a single bond.",
+      "marks": 1
+     },
+     {
+      "text": "He₂ has no net bond, so it is not formed; helium is monoatomic.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "F₂ has 10 bonding and 8 antibonding electrons: bond order = (10 - 8)/2 = 1.",
+   "He₂ has 2 bonding and 2 antibonding electrons: bond order = (2 - 2)/2 = 0.",
+   "F₂ exists, with a single bond.",
+   "He₂ has no net bond, so it is not formed; helium is monoatomic."
+  ],
+  "pages": [
+   69,
+   71,
+   73
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.69, 71, 73",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-020",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Bond order",
+  "slo_id": "C-11-B-42",
+  "slo": "Calculate Bond order of N2, O2, F2& He",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "O₂ has 10 bonding and 6 antibonding electrons. Calculate the bond orders of O₂ and of O₂⁺, which is formed by removing one π* electron. In which of them is the bond stronger, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "O₂: bond order = (10 - 6)/2 = 2.",
+      "marks": 1
+     },
+     {
+      "text": "O₂⁺: bond order = (10 - 5)/2 = 2.5.",
+      "marks": 1
+     },
+     {
+      "text": "The bond is stronger in O₂⁺.",
+      "marks": 1
+     },
+     {
+      "text": "An antibonding electron, which weakens the bond, has been removed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "O₂: bond order = (10 - 6)/2 = 2.",
+   "O₂⁺: bond order = (10 - 5)/2 = 2.5.",
+   "The bond is stronger in O₂⁺.",
+   "An antibonding electron, which weakens the bond, has been removed."
+  ],
+  "pages": [
+   69,
+   72,
+   73
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.69, 72, 73",
+  "confidence": "medium",
+  "confidence_note": "O₂⁺ is not worked out in the book; the same formula is used.",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-021",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Van der Waals forces",
+  "slo_id": "C-11-B-43",
+  "slo": "Van der Waals forces: induced dipole (London), permanent dipole, hydrogen bonding",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How do instantaneous dipole-induced dipole (London) forces arise between non-polar molecules? Why does propane boil at a higher temperature than ethane?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The electrons move all the time, so at one instant they are unevenly spread and the molecule has a temporary dipole.",
+      "marks": 1
+     },
+     {
+      "text": "This induces a dipole in a neighbouring molecule, and the two attract each other.",
+      "marks": 1
+     },
+     {
+      "text": "Propane (M_r 44) has more electrons and a larger molecule than ethane (M_r 30).",
+      "marks": 1
+     },
+     {
+      "text": "Its London forces are stronger, so more energy is needed to separate the molecules.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The electrons move all the time, so at one instant they are unevenly spread and the molecule has a temporary dipole.",
+   "This induces a dipole in a neighbouring molecule, and the two attract each other.",
+   "Propane (M_r 44) has more electrons and a larger molecule than ethane (M_r 30).",
+   "Its London forces are stronger, so more energy is needed to separate the molecules."
+  ],
+  "pages": [
+   63,
+   64
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.63, 64",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-022",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Van der Waals forces",
+  "slo_id": "C-11-B-43",
+  "slo": "Van der Waals forces: induced dipole (London), permanent dipole, hydrogen bonding",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Br₂ and ICl have the same number of electrons (70), but ICl boils about 40 °C higher. Explain. Name all the intermolecular forces in each substance.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Br₂ is non-polar, while ICl is polar because Cl is more electronegative than I.",
+      "marks": 1
+     },
+     {
+      "text": "ICl molecules have an additional attraction between permanent dipoles, so more energy is needed.",
+      "marks": 1
+     },
+     {
+      "text": "Br₂: only instantaneous dipole-induced dipole (London) forces.",
+      "marks": 1
+     },
+     {
+      "text": "ICl: London forces and permanent dipole-dipole forces.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Br₂ is non-polar, while ICl is polar because Cl is more electronegative than I.",
+   "ICl molecules have an additional attraction between permanent dipoles, so more energy is needed.",
+   "Br₂: only instantaneous dipole-induced dipole (London) forces.",
+   "ICl: London forces and permanent dipole-dipole forces."
+  ],
+  "pages": [
+   63,
+   66
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.63, 66",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-023",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Hydrogen bonding",
+  "slo_id": "C-11-B-44",
+  "slo": "Describe hydrogen bonding, limited to molecules containing N–H, O–H and H–F groups, (including ammonia, water and H–F as simple examples)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What two conditions are needed for hydrogen bonding? Draw a hydrogen bond between two molecules of HF, showing the partial charges and the lone pair.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A hydrogen atom must be covalently bonded to a small, highly electronegative atom: N, O or F.",
+      "marks": 1
+     },
+     {
+      "text": "There must be a lone pair on an N, O or F atom of a neighbouring molecule.",
+      "marks": 1
+     },
+     {
+      "text": "Diagram: H(δ+)-F(δ-) ···· H(δ+)-F(δ-), with a dotted line between the molecules.",
+      "marks": 1
+     },
+     {
+      "text": "The dotted line goes from the lone pair on F of one molecule to the H of the next.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A hydrogen atom must be covalently bonded to a small, highly electronegative atom: N, O or F.",
+   "There must be a lone pair on an N, O or F atom of a neighbouring molecule.",
+   "Diagram: H(δ+)-F(δ-) ···· H(δ+)-F(δ-), with a dotted line between the molecules.",
+   "The dotted line goes from the lone pair on F of one molecule to the H of the next."
+  ],
+  "pages": [
+   64
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.64",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-024",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Hydrogen bonding",
+  "slo_id": "C-11-B-44",
+  "slo": "Describe hydrogen bonding, limited to molecules containing N–H, O–H and H–F groups, (including ammonia, water and H–F as simple examples)",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Ammonia is very soluble in water but methane is not. Explain. Which has the higher boiling point, NH₃ or PH₃, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "NH₃ forms hydrogen bonds with water through the lone pair on N and its N-H bonds.",
+      "marks": 1
+     },
+     {
+      "text": "CH₄ is non-polar and cannot form hydrogen bonds with water.",
+      "marks": 1
+     },
+     {
+      "text": "NH₃ has the higher boiling point.",
+      "marks": 1
+     },
+     {
+      "text": "NH₃ molecules are held by hydrogen bonds, while P is not electronegative enough for them in PH₃.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "NH₃ forms hydrogen bonds with water through the lone pair on N and its N-H bonds.",
+   "CH₄ is non-polar and cannot form hydrogen bonds with water.",
+   "NH₃ has the higher boiling point.",
+   "NH₃ molecules are held by hydrogen bonds, while P is not electronegative enough for them in PH₃."
+  ],
+  "pages": [
+   64,
+   65
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.64, 65",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-025",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Anomalous properties of water",
+  "slo_id": "C-11-B-45",
+  "slo": "Use the concept of hydrogen bonding to explain the anomalous properties of H2O (ice and water)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain, in terms of hydrogen bonding, why ice floats on water. How does this help fish to live in a frozen lake?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In ice each molecule is held by hydrogen bonds in an open tetrahedral network.",
+      "marks": 1
+     },
+     {
+      "text": "The molecules are farther apart than in liquid water, so ice has a lower density and floats.",
+      "marks": 1
+     },
+     {
+      "text": "The layer of ice stays on the top of the lake and insulates the water below.",
+      "marks": 1
+     },
+     {
+      "text": "The water below stays liquid, so fish can live in it.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In ice each molecule is held by hydrogen bonds in an open tetrahedral network.",
+   "The molecules are farther apart than in liquid water, so ice has a lower density and floats.",
+   "The layer of ice stays on the top of the lake and insulates the water below.",
+   "The water below stays liquid, so fish can live in it."
+  ],
+  "pages": [
+   65
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.65",
+  "confidence": "medium",
+  "confidence_note": "The effect on fish is general knowledge and is not on the cited page.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-026",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Anomalous properties of water",
+  "slo_id": "C-11-B-45",
+  "slo": "Use the concept of hydrogen bonding to explain the anomalous properties of H2O (ice and water)",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "H₂O boils at 100 °C but H₂S boils at about -60 °C, although H₂S has the heavier molecule. Explain. What would the boiling point of water be like without hydrogen bonds?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Water molecules are held together by strong hydrogen bonds, because O is small and highly electronegative.",
+      "marks": 1
+     },
+     {
+      "text": "H₂S molecules have only weaker dipole-dipole and London forces.",
+      "marks": 1
+     },
+     {
+      "text": "Hydrogen bonds need more energy to overcome, which outweighs the effect of the greater mass of H₂S.",
+      "marks": 1
+     },
+     {
+      "text": "It would be lower than that of H₂S (far below 0 °C), so water would be a gas at room temperature.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Water molecules are held together by strong hydrogen bonds, because O is small and highly electronegative.",
+   "H₂S molecules have only weaker dipole-dipole and London forces.",
+   "Hydrogen bonds need more energy to overcome, which outweighs the effect of the greater mass of H₂S.",
+   "It would be lower than that of H₂S (far below 0 °C), so water would be a gas at room temperature."
+  ],
+  "pages": [
+   65
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.65",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-027",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Polarity of molecules",
+  "slo_id": "C-11-B-46",
+  "slo": "Use the concept of electronegativity to explain bond polarity and dipole moments of molecules",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The C-Cl bond is polar, yet CCl₄ has no dipole moment while CHCl₃ has one. Explain. What is meant by dipole moment, and what is its unit?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CCl₄ is a symmetrical tetrahedron, so its four bond dipoles cancel.",
+      "marks": 1
+     },
+     {
+      "text": "In CHCl₃ one bond is different (C-H), so the dipoles do not cancel and there is a net dipole.",
+      "marks": 1
+     },
+     {
+      "text": "Dipole moment is the product of the charge and the distance between the positive and negative charges.",
+      "marks": 1
+     },
+     {
+      "text": "It is measured in debye (1 D = 3.335 × 10⁻³⁰ C m).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CCl₄ is a symmetrical tetrahedron, so its four bond dipoles cancel.",
+   "In CHCl₃ one bond is different (C-H), so the dipoles do not cancel and there is a net dipole.",
+   "Dipole moment is the product of the charge and the distance between the positive and negative charges.",
+   "It is measured in debye (1 D = 3.335 × 10⁻³⁰ C m)."
+  ],
+  "pages": [
+   43
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.43",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-028",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Polarity of molecules",
+  "slo_id": "C-11-B-46",
+  "slo": "Use the concept of electronegativity to explain bond polarity and dipole moments of molecules",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Predict whether BF₃ and NF₃ are polar or non-polar. Explain your answer with the help of their shapes.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "BF₃ is non-polar.",
+      "marks": 1
+     },
+     {
+      "text": "It is trigonal planar and symmetrical, so its three B-F dipoles cancel.",
+      "marks": 1
+     },
+     {
+      "text": "NF₃ is polar.",
+      "marks": 1
+     },
+     {
+      "text": "It is trigonal pyramidal because of a lone pair on N, so its N-F dipoles do not cancel.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "BF₃ is non-polar.",
+   "It is trigonal planar and symmetrical, so its three B-F dipoles cancel.",
+   "NF₃ is polar.",
+   "It is trigonal pyramidal because of a lone pair on N, so its N-F dipoles do not cancel."
+  ],
+  "pages": [
+   43,
+   49
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.43, 49",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH03-029",
+  "chapter": 3,
+  "chapter_title": "Chemical Bonding",
+  "topic": "Bonds and intermolecular forces",
+  "slo_id": "C-11-B-47",
+  "slo": "State that, in general, ionic, covalent and metallic bonding are stronger than intermolecular forces",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Sodium chloride melts at about 801 °C but methane melts at -182 °C. Explain in terms of the forces to be overcome. Are the C-H bonds of methane broken when it melts?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "In NaCl the strong attraction between oppositely charged ions must be overcome.",
+      "marks": 1
+     },
+     {
+      "text": "In methane only the weak forces between the molecules must be overcome.",
+      "marks": 1
+     },
+     {
+      "text": "No, the C-H bonds are not broken.",
+      "marks": 1
+     },
+     {
+      "text": "They are strong covalent bonds (hundreds of kJ mol⁻¹), much stronger than intermolecular forces.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "In NaCl the strong attraction between oppositely charged ions must be overcome.",
+   "In methane only the weak forces between the molecules must be overcome.",
+   "No, the C-H bonds are not broken.",
+   "They are strong covalent bonds (hundreds of kJ mol⁻¹), much stronger than intermolecular forces."
+  ],
+  "pages": [
+   65,
+   67
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.65, 67",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

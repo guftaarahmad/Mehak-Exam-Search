@@ -12,6 +12,14 @@
         "Prokaryotes", "Protista and Fungi", "Kingdom Plantae", "Diversity in Plant Functions", "Animalia",
         "Reproduction", "Inheritance", "Chromosome and DNA", "Evolution", "Ecology"],
     },
+    chemistry: {
+      name: "Chemistry", edition: "1st edition 2024", data: "data/short-chemistry.json?v=1", subscripts: true,
+      chapters: ["History of Chemistry", "Atomic Structure", "Chemical Bonding", "Stoichiometry",
+        "States and Phases of Matter", "Energetics", "Chemical Kinetics", "Chemical Equilibrium",
+        "Acids-Bases Chemistry", "Periodic Table", "Nitrogen and Sulphur", "Halogens",
+        "Environmental Chemistry: Air", "Environmental Chemistry: Water", "Organic Chemistry", "Hydrocarbons",
+        "Halogenoalkanes", "Alcohols", "Carbonyl Compounds", "Nitrogen Compounds: Amines", "Organic Synthesis", "Energy"],
+    },
     // subscripts: "v_i" in the data is shown as v with a lowered i. Not for Biology, where B_ee is a genotype.
     physics: {
       name: "Physics", edition: "2nd edition 2025", data: "data/short-physics.json?v=1", subscripts: true,
@@ -30,7 +38,7 @@
   const cache = {};
   const chapterName = (n) => `${n}. ${SUBJECTS[subject].chapters[n - 1]}`;
   // Question text as HTML: escaped, with subscripts where the subject uses them.
-  const rich = (s) => (SUBJECTS[subject].subscripts ? esc(s).replace(/_(iy|[A-Za-z])/g, "<sub>$1</sub>") : esc(s));
+  const rich = (s) => (SUBJECTS[subject].subscripts ? esc(s).replace(/_(iy|sp|xy|yz|xz|[A-Za-z])/g, "<sub>$1</sub>") : esc(s));
   const half = (n) => (n % 1 ? `${Math.floor(n) || ""}½` : String(n));
   const markWord = (n) => `${half(n)} mark${n > 1 ? "s" : ""}`;
   const sum = (a) => a.reduce((x, y) => x + y, 0);
@@ -62,6 +70,8 @@
   function renderChapters() {
     $("chapters").innerHTML = SUBJECTS[subject].chapters.map((_, i) => {
       const n = i + 1;
+      // Chemistry chapter 1 is not examined, so it has no questions and is not listed.
+      if (!pool.some((q) => q.chapter === n)) return "";
       return `<label class="chap"><input type="checkbox" value="${n}">
         <span>${esc(chapterName(n))}</span><b>${pool.filter((q) => q.chapter === n).length}</b></label>`;
     }).join("");

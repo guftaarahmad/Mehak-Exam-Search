@@ -41,9 +41,10 @@ No HSSC-I exam was held in 2020 and no 2021 paper was found.
 
 ## Advanced Short Question Test (generated, not past papers)
 
-`short.html` + `short.js` (fourth button on the home page) is a self-marked test of **generated short questions**. Biology and Physics so far; the subject menu switches data files, and `?subject=physics` opens Physics directly. Each question carries 4 marks, as in Section B of the FBISE 2027 pattern (notification of 7 August 2026). The student writes an answer, opens the marking points and ticks the ones the answer has; the page adds up the marks and lists the points to revise.
+`short.html` + `short.js` (fourth button on the home page) is a self-marked test of **generated short questions**. The subject menu (Biology, Chemistry, Physics) switches data files, and `?subject=chemistry` or `?subject=physics` opens that subject directly. Each question carries 4 marks, as in Section B of the FBISE 2027 pattern (notification of 7 August 2026). The student writes an answer, opens the marking points and ticks the ones the answer has; the page adds up the marks and lists the points to revise.
 
 - Biology: 272 questions in 15 chapters, written from the NBF Grade 11 Biology book (1st edition 2024). They cover all 181 SLOs that FBISE examines in the written theory paper; formative and practical-only SLOs are left out.
+- Chemistry: 386 questions in Chapters 2 to 22, written from the NBF Grade 11 Chemistry book (1st edition 2024). They cover all 214 SLOs that FBISE examines in the written theory paper. Chapter 1 has only formative SLOs, so it has no questions and is not listed.
 - Physics: 295 questions in 14 chapters, written from the NBF Grade 11 Physics book (2nd edition 2025). They cover all 150 summative SLOs. In the text, `v_i` is shown with a subscript (`subscripts` in `short.js`).
 - The marking points together form the model answer. They are not an official FBISE marking scheme, and no question is copied from a past paper.
 - In the data, `groups` holds the marking points; `need` is the most marks a group can give, so "any 2" lists cannot give more than 2.

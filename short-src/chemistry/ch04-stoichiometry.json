@@ -1,0 +1,974 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH04-001",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Meaning of a balanced equation",
+  "slo_id": "C-11-B-50",
+  "slo": "Express balanced equations in terms of moles, particles, masses and volumes of gases at STP",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Read the equation N₂(g) + 3H₂(g) → 2NH₃(g) in terms of (i) moles, (ii) molecules, (iii) masses and (iv) volumes at STP.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "1 mol of N₂ reacts with 3 mol of H₂ to give 2 mol of NH₃.",
+      "marks": 1
+     },
+     {
+      "text": "6.02 × 10²³ molecules of N₂ react with 3 × 6.02 × 10²³ molecules of H₂ to give 2 × 6.02 × 10²³ molecules of NH₃.",
+      "marks": 1
+     },
+     {
+      "text": "28 g of N₂ reacts with 6 g of H₂ to give 34 g of NH₃.",
+      "marks": 1
+     },
+     {
+      "text": "22.4 dm³ of N₂ reacts with 67.2 dm³ of H₂ to give 44.8 dm³ of NH₃.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "1 mol of N₂ reacts with 3 mol of H₂ to give 2 mol of NH₃.",
+   "6.02 × 10²³ molecules of N₂ react with 3 × 6.02 × 10²³ molecules of H₂ to give 2 × 6.02 × 10²³ molecules of NH₃.",
+   "28 g of N₂ reacts with 6 g of H₂ to give 34 g of NH₃.",
+   "22.4 dm³ of N₂ reacts with 67.2 dm³ of H₂ to give 44.8 dm³ of NH₃."
+  ],
+  "pages": [
+   81,
+   82
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.81, 82",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-002",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Meaning of a balanced equation",
+  "slo_id": "C-11-B-50",
+  "slo": "Express balanced equations in terms of moles, particles, masses and volumes of gases at STP",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Propane burns as C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. Calculate the volume of oxygen at STP needed to burn 0.50 mol of propane, and the number of CO₂ molecules formed.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "0.50 mol of C₃H₈ needs 0.50 × 5 = 2.5 mol of O₂.",
+      "marks": 1
+     },
+     {
+      "text": "Volume = 2.5 × 22.4 = 56 dm³ at STP.",
+      "marks": 1
+     },
+     {
+      "text": "0.50 mol of C₃H₈ gives 0.50 × 3 = 1.5 mol of CO₂.",
+      "marks": 1
+     },
+     {
+      "text": "Molecules = 1.5 × 6.02 × 10²³ = 9.03 × 10²³.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "0.50 mol of C₃H₈ needs 0.50 × 5 = 2.5 mol of O₂.",
+   "Volume = 2.5 × 22.4 = 56 dm³ at STP.",
+   "0.50 mol of C₃H₈ gives 0.50 × 3 = 1.5 mol of CO₂.",
+   "Molecules = 1.5 × 6.02 × 10²³ = 9.03 × 10²³."
+  ],
+  "pages": [
+   81,
+   82,
+   83
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.81, 82, 83",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-003",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Limiting reactant",
+  "slo_id": "C-11-B-51",
+  "slo": "Explain the concept of limiting reagents",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is a limiting reactant? 1 mol of N₂ is mixed with 2 mol of H₂ for the reaction N₂ + 3H₂ → 2NH₃. Which one is limiting? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the reactant that is completely used up and so limits the amount of product.",
+      "marks": 1
+     },
+     {
+      "text": "The other reactant, part of which is left over, is the excess (non-limiting) reactant.",
+      "marks": 1
+     },
+     {
+      "text": "1 mol of N₂ needs 3 mol of H₂, but only 2 mol are present.",
+      "marks": 1
+     },
+     {
+      "text": "So H₂ is limiting, although it has the greater number of moles.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the reactant that is completely used up and so limits the amount of product.",
+   "The other reactant, part of which is left over, is the excess (non-limiting) reactant.",
+   "1 mol of N₂ needs 3 mol of H₂, but only 2 mol are present.",
+   "So H₂ is limiting, although it has the greater number of moles."
+  ],
+  "pages": [
+   88,
+   89
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.88, 89",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-004",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Limiting reactant",
+  "slo_id": "C-11-B-51",
+  "slo": "Explain the concept of limiting reagents",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "5 molecules of O₂ are mixed with 8 molecules of H₂ and a spark is passed: 2H₂ + O₂ → 2H₂O. How many molecules of water are formed and what is left? Why does adding more O₂ not increase the amount of water?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "8 molecules of H₂ need 4 molecules of O₂, so H₂ is limiting. They give 8 molecules of H₂O.",
+      "marks": 1
+     },
+     {
+      "text": "5 - 4 = 1 molecule of O₂ is left.",
+      "marks": 1
+     },
+     {
+      "text": "The amount of product is fixed by the limiting reactant, H₂.",
+      "marks": 1
+     },
+     {
+      "text": "All the H₂ has been used, so extra O₂ has nothing to react with.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "8 molecules of H₂ need 4 molecules of O₂, so H₂ is limiting. They give 8 molecules of H₂O.",
+   "5 - 4 = 1 molecule of O₂ is left.",
+   "The amount of product is fixed by the limiting reactant, H₂.",
+   "All the H₂ has been used, so extra O₂ has nothing to react with."
+  ],
+  "pages": [
+   88,
+   89
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.88, 89",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-005",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Maximum product and excess reactant",
+  "slo_id": "C-11-B-52",
+  "slo": "Calculate the maximum amount of product and amount of any unreacted excess reagent",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "10.0 g of hydrogen reacts with 64.0 g of oxygen: 2H₂ + O₂ → 2H₂O. Calculate the maximum mass of water and the mass of the reactant left over. (H = 1, O = 16)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles: H₂ = 10.0/2 = 5.0 mol and O₂ = 64.0/32 = 2.0 mol.",
+      "marks": 1
+     },
+     {
+      "text": "2.0 mol of O₂ needs 4.0 mol of H₂, so O₂ is limiting.",
+      "marks": 1
+     },
+     {
+      "text": "Water = 4.0 mol = 4.0 × 18 = 72 g.",
+      "marks": 1
+     },
+     {
+      "text": "H₂ left = 5.0 - 4.0 = 1.0 mol = 2.0 g.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles: H₂ = 10.0/2 = 5.0 mol and O₂ = 64.0/32 = 2.0 mol.",
+   "2.0 mol of O₂ needs 4.0 mol of H₂, so O₂ is limiting.",
+   "Water = 4.0 mol = 4.0 × 18 = 72 g.",
+   "H₂ left = 5.0 - 4.0 = 1.0 mol = 2.0 g."
+  ],
+  "pages": [
+   88,
+   89
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.88, 89",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-006",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Maximum product and excess reactant",
+  "slo_id": "C-11-B-52",
+  "slo": "Calculate the maximum amount of product and amount of any unreacted excess reagent",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "4.80 g of magnesium is burnt in 4.80 g of oxygen: 2Mg + O₂ → 2MgO. Which reactant is in excess, and by what mass? What mass of MgO is formed? (Mg = 24, O = 16)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Mg = 4.80/24 = 0.200 mol; O₂ = 4.80/32 = 0.150 mol. 0.200 mol of Mg needs only 0.100 mol of O₂, so oxygen is in excess.",
+      "marks": 1
+     },
+     {
+      "text": "Excess O₂ = 0.150 - 0.100 = 0.050 mol = 1.60 g.",
+      "marks": 1
+     },
+     {
+      "text": "MgO formed = 0.200 mol.",
+      "marks": 1
+     },
+     {
+      "text": "Mass = 0.200 × 40 = 8.00 g.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Mg = 4.80/24 = 0.200 mol; O₂ = 4.80/32 = 0.150 mol. 0.200 mol of Mg needs only 0.100 mol of O₂, so oxygen is in excess.",
+   "Excess O₂ = 0.150 - 0.100 = 0.050 mol = 1.60 g.",
+   "MgO formed = 0.200 mol.",
+   "Mass = 0.200 × 40 = 8.00 g."
+  ],
+  "pages": [
+   88,
+   89
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.88, 89",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-007",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Percentage yield",
+  "slo_id": "C-11-B-53",
+  "slo": "Calculate theoretical yield, actual yield, and percentage yield when given appropriate information",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "50.0 g of CaCO₃ is heated and 25.2 g of CaO is obtained: CaCO₃ → CaO + CO₂. Calculate the theoretical yield and the percentage yield. (Ca = 40, C = 12, O = 16)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles of CaCO₃ = 50.0/100 = 0.500 mol, which gives 0.500 mol of CaO.",
+      "marks": 1
+     },
+     {
+      "text": "Theoretical yield = 0.500 × 56 = 28.0 g.",
+      "marks": 1
+     },
+     {
+      "text": "Percentage yield = (actual yield/theoretical yield) × 100 = (25.2/28.0) × 100.",
+      "marks": 1
+     },
+     {
+      "text": "Percentage yield = 90.0%.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles of CaCO₃ = 50.0/100 = 0.500 mol, which gives 0.500 mol of CaO.",
+   "Theoretical yield = 0.500 × 56 = 28.0 g.",
+   "Percentage yield = (actual yield/theoretical yield) × 100 = (25.2/28.0) × 100.",
+   "Percentage yield = 90.0%."
+  ],
+  "pages": [
+   89,
+   90
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.89, 90",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-008",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Percentage yield",
+  "slo_id": "C-11-B-53",
+  "slo": "Calculate theoretical yield, actual yield, and percentage yield when given appropriate information",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A factory needs 34.0 kg of ammonia. The process N₂ + 3H₂ → 2NH₃ has a yield of 20.0%. What mass of hydrogen must be used? Give one reason why the actual yield is less than the theoretical yield. (N = 14, H = 1)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Theoretical yield needed = 34.0 × 100/20.0 = 170 kg of NH₃.",
+      "marks": 1
+     },
+     {
+      "text": "34 kg of NH₃ needs 6 kg of H₂ (2 × 17 from 3 × 2).",
+      "marks": 1
+     },
+     {
+      "text": "H₂ = 170 × 6/34 = 30.0 kg.",
+      "marks": 1
+     },
+     {
+      "text": "The reaction is reversible and does not go to completion (or side reactions, or loss of product).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Theoretical yield needed = 34.0 × 100/20.0 = 170 kg of NH₃.",
+   "34 kg of NH₃ needs 6 kg of H₂ (2 × 17 from 3 × 2).",
+   "H₂ = 170 × 6/34 = 30.0 kg.",
+   "The reaction is reversible and does not go to completion (or side reactions, or loss of product)."
+  ],
+  "pages": [
+   89,
+   90
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.89, 90",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-009",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Molar volume",
+  "slo_id": "C-11-B-54",
+  "slo": "State the volume of one mole of a gas at STP",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "State the molar volume of a gas at STP. Why do 2 g of H₂ and 32 g of O₂ occupy the same volume at STP?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "One mole of any gas occupies 22.414 dm³ (about 22.4 dm³) at STP.",
+      "marks": 1
+     },
+     {
+      "text": "STP means 0 °C (273 K) and 1 atm pressure.",
+      "marks": 1
+     },
+     {
+      "text": "2 g of H₂ and 32 g of O₂ are each one mole.",
+      "marks": 1
+     },
+     {
+      "text": "They contain the same number of molecules (6.02 × 10²³), and the volume of a gas depends on the number of molecules, not on their mass.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "One mole of any gas occupies 22.414 dm³ (about 22.4 dm³) at STP.",
+   "STP means 0 °C (273 K) and 1 atm pressure.",
+   "2 g of H₂ and 32 g of O₂ are each one mole.",
+   "They contain the same number of molecules (6.02 × 10²³), and the volume of a gas depends on the number of molecules, not on their mass."
+  ],
+  "pages": [
+   81
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.81",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-010",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Molar volume problems",
+  "slo_id": "C-11-B-55",
+  "slo": "Use the volume of one mole of gas at STP to solve mole volume problem",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Calculate the volume at STP of 8.8 g of CO₂, and the mass of 5.6 dm³ of N₂ at STP. (C = 12, O = 16, N = 14)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles of CO₂ = 8.8/44 = 0.20 mol.",
+      "marks": 1
+     },
+     {
+      "text": "Volume = 0.20 × 22.4 = 4.48 dm³.",
+      "marks": 1
+     },
+     {
+      "text": "Moles of N₂ = 5.6/22.4 = 0.25 mol.",
+      "marks": 1
+     },
+     {
+      "text": "Mass = 0.25 × 28 = 7.0 g.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles of CO₂ = 8.8/44 = 0.20 mol.",
+   "Volume = 0.20 × 22.4 = 4.48 dm³.",
+   "Moles of N₂ = 5.6/22.4 = 0.25 mol.",
+   "Mass = 0.25 × 28 = 7.0 g."
+  ],
+  "pages": [
+   81,
+   82
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.81, 82",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-011",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Molar volume problems",
+  "slo_id": "C-11-B-55",
+  "slo": "Use the volume of one mole of gas at STP to solve mole volume problem",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What mass of calcium carbonate gives 1.12 dm³ of CO₂ at STP with excess acid? CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. How many molecules of CO₂ are formed? (Ca = 40, C = 12, O = 16)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles of CO₂ = 1.12/22.4 = 0.050 mol, so 0.050 mol of CaCO₃ is needed.",
+      "marks": 1
+     },
+     {
+      "text": "Mass = 0.050 × 100 = 5.0 g.",
+      "marks": 1
+     },
+     {
+      "text": "Molecules = 0.050 × 6.02 × 10²³.",
+      "marks": 1
+     },
+     {
+      "text": "Molecules = 3.01 × 10²².",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles of CO₂ = 1.12/22.4 = 0.050 mol, so 0.050 mol of CaCO₃ is needed.",
+   "Mass = 0.050 × 100 = 5.0 g.",
+   "Molecules = 0.050 × 6.02 × 10²³.",
+   "Molecules = 3.01 × 10²²."
+  ],
+  "pages": [
+   81,
+   82,
+   83
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.81, 82, 83",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-012",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Molar mass from density",
+  "slo_id": "C-11-B-56",
+  "slo": "Calculate the gram molecular mass of a gas from density measurements at STP",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A gas has a density of 1.96 g dm⁻³ at STP. Calculate its molar mass. The gas is an oxide of carbon; identify it with a reason. (C = 12, O = 16)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Mass of 1 mole = density × molar volume = 1.96 × 22.4.",
+      "marks": 1
+     },
+     {
+      "text": "Molar mass = 43.9 g mol⁻¹, about 44 g mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "The gas is CO₂.",
+      "marks": 1
+     },
+     {
+      "text": "M_r of CO₂ is 12 + 2 × 16 = 44, while CO has only 28.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Mass of 1 mole = density × molar volume = 1.96 × 22.4.",
+   "Molar mass = 43.9 g mol⁻¹, about 44 g mol⁻¹.",
+   "The gas is CO₂.",
+   "M_r of CO₂ is 12 + 2 × 16 = 44, while CO has only 28."
+  ],
+  "pages": [
+   82
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.82",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-013",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Molar mass from density",
+  "slo_id": "C-11-B-56",
+  "slo": "Calculate the gram molecular mass of a gas from density measurements at STP",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Calculate the densities of NH₃ and Cl₂ at STP. A leak of which gas collects near the floor of a laboratory? Explain. (N = 14, H = 1, Cl = 35.5; mean molar mass of air = 29 g mol⁻¹)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "NH₃: 17/22.4 = 0.759 g dm⁻³.",
+      "marks": 1
+     },
+     {
+      "text": "Cl₂: 71/22.4 = 3.17 g dm⁻³.",
+      "marks": 1
+     },
+     {
+      "text": "Chlorine collects near the floor.",
+      "marks": 1
+     },
+     {
+      "text": "At the same conditions density is proportional to molar mass; Cl₂ is denser than air (1.29 g dm⁻³) and NH₃ is lighter.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "NH₃: 17/22.4 = 0.759 g dm⁻³.",
+   "Cl₂: 71/22.4 = 3.17 g dm⁻³.",
+   "Chlorine collects near the floor.",
+   "At the same conditions density is proportional to molar mass; Cl₂ is denser than air (1.29 g dm⁻³) and NH₃ is lighter."
+  ],
+  "pages": [
+   82
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.82",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-014",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Moles, mass and particles",
+  "slo_id": "C-11-B-57",
+  "slo": "Derive measurements of mass, volume, and number of particles using moles",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Calculate the number of molecules in 9.0 g of water and the total number of atoms in it. (H = 1, O = 16)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles = 9.0/18 = 0.50 mol.",
+      "marks": 1
+     },
+     {
+      "text": "Molecules = 0.50 × 6.02 × 10²³ = 3.01 × 10²³.",
+      "marks": 1
+     },
+     {
+      "text": "Each molecule has 3 atoms.",
+      "marks": 1
+     },
+     {
+      "text": "Atoms = 3 × 3.01 × 10²³ = 9.03 × 10²³.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles = 9.0/18 = 0.50 mol.",
+   "Molecules = 0.50 × 6.02 × 10²³ = 3.01 × 10²³.",
+   "Each molecule has 3 atoms.",
+   "Atoms = 3 × 3.01 × 10²³ = 9.03 × 10²³."
+  ],
+  "pages": [
+   81,
+   85
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.81, 85",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-015",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Moles, mass and particles",
+  "slo_id": "C-11-B-57",
+  "slo": "Derive measurements of mass, volume, and number of particles using moles",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "11.1 g of CaCl₂ is dissolved in water and ionizes completely. Find the numbers of Ca²⁺ and Cl⁻ ions. What mass of chloride ions is present? (Ca = 40, Cl = 35.5)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles of CaCl₂ = 11.1/111 = 0.100 mol, so Ca²⁺ = 0.100 × 6.02 × 10²³ = 6.02 × 10²² ions.",
+      "marks": 1
+     },
+     {
+      "text": "Cl⁻ = 2 × 6.02 × 10²² = 1.204 × 10²³ ions.",
+      "marks": 1
+     },
+     {
+      "text": "Moles of Cl⁻ = 0.200 mol.",
+      "marks": 1
+     },
+     {
+      "text": "Mass of Cl⁻ = 0.200 × 35.5 = 7.10 g.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles of CaCl₂ = 11.1/111 = 0.100 mol, so Ca²⁺ = 0.100 × 6.02 × 10²³ = 6.02 × 10²² ions.",
+   "Cl⁻ = 2 × 6.02 × 10²² = 1.204 × 10²³ ions.",
+   "Moles of Cl⁻ = 0.200 mol.",
+   "Mass of Cl⁻ = 0.200 × 35.5 = 7.10 g."
+  ],
+  "pages": [
+   81,
+   85,
+   86
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.81, 85, 86",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-016",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Reacting masses",
+  "slo_id": "C-11-B-58",
+  "slo": "Calculate the quantities of reactants and products involved in a chemical reaction using stoichiometric principles (reacting masses, gas volumes, solutions)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "32.0 g of iron(III) oxide is reduced by carbon monoxide: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Calculate the mass of iron formed and the volume of CO needed at STP. (Fe = 56, O = 16)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles of Fe₂O₃ = 32.0/160 = 0.200 mol, which gives 0.400 mol of Fe.",
+      "marks": 1
+     },
+     {
+      "text": "Mass of Fe = 0.400 × 56 = 22.4 g.",
+      "marks": 1
+     },
+     {
+      "text": "CO needed = 3 × 0.200 = 0.600 mol.",
+      "marks": 1
+     },
+     {
+      "text": "Volume = 0.600 × 22.4 = 13.4 dm³.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles of Fe₂O₃ = 32.0/160 = 0.200 mol, which gives 0.400 mol of Fe.",
+   "Mass of Fe = 0.400 × 56 = 22.4 g.",
+   "CO needed = 3 × 0.200 = 0.600 mol.",
+   "Volume = 0.600 × 22.4 = 13.4 dm³."
+  ],
+  "pages": [
+   83,
+   84
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.83, 84",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-017",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Reacting solutions",
+  "slo_id": "C-11-B-58",
+  "slo": "Calculate the quantities of reactants and products involved in a chemical reaction using stoichiometric principles (reacting masses, gas volumes, solutions)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "25.0 cm³ of NaOH solution is neutralized by 20.0 cm³ of 0.100 M H₂SO₄: 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O. Calculate the molarity of the NaOH and the mass of NaOH in 1 dm³ of it. (Na = 23, O = 16, H = 1)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles of H₂SO₄ = 0.100 × 20.0/1000 = 0.00200 mol, so moles of NaOH = 2 × 0.00200 = 0.00400 mol.",
+      "marks": 1
+     },
+     {
+      "text": "Molarity of NaOH = 0.00400/0.0250 = 0.160 M.",
+      "marks": 1
+     },
+     {
+      "text": "Mass in 1 dm³ = 0.160 × 40.",
+      "marks": 1
+     },
+     {
+      "text": "Mass = 6.40 g.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles of H₂SO₄ = 0.100 × 20.0/1000 = 0.00200 mol, so moles of NaOH = 2 × 0.00200 = 0.00400 mol.",
+   "Molarity of NaOH = 0.00400/0.0250 = 0.160 M.",
+   "Mass in 1 dm³ = 0.160 × 40.",
+   "Mass = 6.40 g."
+  ],
+  "pages": [
+   86,
+   87,
+   88
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.86, 87, 88",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH04-018",
+  "chapter": 4,
+  "chapter_title": "Stoichiometry",
+  "topic": "Precipitation from solutions",
+  "slo_id": "C-11-B-58",
+  "slo": "Calculate the quantities of reactants and products involved in a chemical reaction using stoichiometric principles (reacting masses, gas volumes, solutions)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "100 cm³ of 0.20 M Pb(NO₃)₂ is added to excess KI solution: Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃. Calculate the mass of PbI₂ formed. What least volume of 0.50 M KI is needed? (Pb = 207, I = 127)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles of Pb(NO₃)₂ = 0.20 × 100/1000 = 0.020 mol.",
+      "marks": 1
+     },
+     {
+      "text": "So 0.020 mol of PbI₂ is formed; its molar mass is 207 + 2 × 127 = 461 g mol⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Mass = 0.020 × 461 = 9.22 g.",
+      "marks": 1
+     },
+     {
+      "text": "KI needed = 0.040 mol, so volume = 0.040/0.50 = 0.080 dm³ (80 cm³).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles of Pb(NO₃)₂ = 0.20 × 100/1000 = 0.020 mol.",
+   "So 0.020 mol of PbI₂ is formed; its molar mass is 207 + 2 × 127 = 461 g mol⁻¹.",
+   "Mass = 0.020 × 461 = 9.22 g.",
+   "KI needed = 0.040 mol, so volume = 0.040/0.50 = 0.080 dm³ (80 cm³)."
+  ],
+  "pages": [
+   87
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.87",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

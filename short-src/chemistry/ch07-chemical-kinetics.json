@@ -1,0 +1,1198 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH07-001",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Rate of reaction and rate constant",
+  "slo_id": "C-11-B-105",
+  "slo": "Explain the rate of reaction and rate constant",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between the rate of a reaction and its rate constant. When do the two have the same numerical value?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Rate: the change in concentration of a reactant or product per unit time; its unit is mol dm⁻³ s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Rate constant k: the constant that relates the rate to the concentrations in the rate law.",
+      "marks": 1
+     },
+     {
+      "text": "The rate falls as the reactants are used up, but k does not depend on concentration or time and changes only with temperature (or a catalyst).",
+      "marks": 1
+     },
+     {
+      "text": "They are equal when the molar concentration of each reactant is unity (1 M), because then rate = k.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Rate: the change in concentration of a reactant or product per unit time; its unit is mol dm⁻³ s⁻¹.",
+   "Rate constant k: the constant that relates the rate to the concentrations in the rate law.",
+   "The rate falls as the reactants are used up, but k does not depend on concentration or time and changes only with temperature (or a catalyst).",
+   "They are equal when the molar concentration of each reactant is unity (1 M), because then rate = k."
+  ],
+  "pages": [
+   145,
+   146,
+   147
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.145, 146, 147",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-002",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Rate of reaction",
+  "slo_id": "C-11-B-105",
+  "slo": "Explain the rate of reaction and rate constant",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why does the curve of reactant concentration against time become less steep and finally horizontal? Why is there a negative sign in rate = -d[A]/dt?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "As time passes the concentration of the reactant falls, so there are fewer collisions and the reaction slows down.",
+      "marks": 1
+     },
+     {
+      "text": "The curve is horizontal when the concentration no longer changes, that is, the rate has become zero.",
+      "marks": 1
+     },
+     {
+      "text": "[A] decreases with time, so d[A] is negative.",
+      "marks": 1
+     },
+     {
+      "text": "The negative sign makes the value of the rate positive.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "As time passes the concentration of the reactant falls, so there are fewer collisions and the reaction slows down.",
+   "The curve is horizontal when the concentration no longer changes, that is, the rate has become zero.",
+   "[A] decreases with time, so d[A] is negative.",
+   "The negative sign makes the value of the rate positive."
+  ],
+  "pages": [
+   145,
+   146
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.145, 146",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-003",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Rate from experimental data",
+  "slo_id": "C-11-B-106",
+  "slo": "Use experimental data to calculate the rate of a reaction",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The concentration of a product C was measured during a reaction. Calculate the average rate for 0-20 s and for 20-40 s. What do the two values show?",
+  "table": [
+   [
+    "Time / s",
+    "0",
+    "20",
+    "40"
+   ],
+   [
+    "[C] / mol dm⁻³",
+    "0.00",
+    "0.24",
+    "0.36"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Rate (0-20 s) = (0.24 - 0.00)/20 = 0.012 mol dm⁻³ s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Rate (20-40 s) = (0.36 - 0.24)/20 = 0.006 mol dm⁻³ s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "The rate becomes smaller with time.",
+      "marks": 1
+     },
+     {
+      "text": "The reactants are being used up, so their concentration is lower.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Rate (0-20 s) = (0.24 - 0.00)/20 = 0.012 mol dm⁻³ s⁻¹.",
+   "Rate (20-40 s) = (0.36 - 0.24)/20 = 0.006 mol dm⁻³ s⁻¹.",
+   "The rate becomes smaller with time.",
+   "The reactants are being used up, so their concentration is lower."
+  ],
+  "pages": [
+   146,
+   147
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.146, 147",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-004",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Rate from experimental data",
+  "slo_id": "C-11-B-106",
+  "slo": "Use experimental data to calculate the rate of a reaction",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In the reaction A → B, [A] falls from 0.500 M to 0.440 M in 30 s. Calculate the average rate of disappearance of A in mol dm⁻³ s⁻¹. Why is this only an average rate, and how does the initial rate compare with it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Rate = -(0.440 - 0.500)/30.",
+      "marks": 1
+     },
+     {
+      "text": "Rate = 2.0 × 10⁻³ mol dm⁻³ s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "It is an average because the rate changes continuously during the 30 s.",
+      "marks": 1
+     },
+     {
+      "text": "The initial rate is greater, because the concentration of A is highest at the start.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Rate = -(0.440 - 0.500)/30.",
+   "Rate = 2.0 × 10⁻³ mol dm⁻³ s⁻¹.",
+   "It is an average because the rate changes continuously during the 30 s.",
+   "The initial rate is greater, because the concentration of A is highest at the start."
+  ],
+  "pages": [
+   146,
+   147
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.146, 147",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-005",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Activation energy",
+  "slo_id": "C-11-B-107",
+  "slo": "Explain the concept of activation energy and its role in chemical reactions",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define activation energy. Two reactions P and Q have activation energies of 45 and 110 kJ mol⁻¹. Which is faster at the same temperature and concentration, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the minimum energy, in addition to the average kinetic energy, that particles must have for effective collisions.",
+      "marks": 1
+     },
+     {
+      "text": "Reaction P is faster.",
+      "marks": 1
+     },
+     {
+      "text": "Its activation energy is low, so a larger fraction of the molecules has enough energy to react.",
+      "marks": 1
+     },
+     {
+      "text": "Therefore there are more effective collisions per second.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the minimum energy, in addition to the average kinetic energy, that particles must have for effective collisions.",
+   "Reaction P is faster.",
+   "Its activation energy is low, so a larger fraction of the molecules has enough energy to react.",
+   "Therefore there are more effective collisions per second."
+  ],
+  "pages": [
+   153,
+   158,
+   159
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.153, 158, 159",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-006",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Effective collisions",
+  "slo_id": "C-11-B-107",
+  "slo": "Explain the concept of activation energy and its role in chemical reactions",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Not every collision between reactant molecules gives a product. State the two conditions for an effective collision. What is the activated complex?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The colliding particles must have energy equal to or greater than the activation energy.",
+      "marks": 1
+     },
+     {
+      "text": "They must have the proper orientation, so that the atoms that form new bonds meet each other.",
+      "marks": 1
+     },
+     {
+      "text": "The activated complex (transition state) is the unstable, high-energy species formed in an effective collision.",
+      "marks": 1
+     },
+     {
+      "text": "It is short-lived and quickly breaks down into the products.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The colliding particles must have energy equal to or greater than the activation energy.",
+   "They must have the proper orientation, so that the atoms that form new bonds meet each other.",
+   "The activated complex (transition state) is the unstable, high-energy species formed in an effective collision.",
+   "It is short-lived and quickly breaks down into the products."
+  ],
+  "pages": [
+   158,
+   159
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.158, 159",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-007",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Maxwell-Boltzmann distribution curve",
+  "slo_id": "C-11-B-108",
+  "slo": "Use the Boltzmann distribution curve to explain the effect of temperature on the rate of a reaction",
+  "level": "Understanding",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Sketch the Maxwell-Boltzmann distribution curves of a gas at temperatures T₁ and T₂ (T₂ > T₁) on the same axes and mark Eₐ. Use them to explain why a reaction is faster at T₂.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The axes are number (fraction) of molecules against kinetic energy, and both curves start at the origin.",
+      "marks": 1
+     },
+     {
+      "text": "The T₂ curve has a lower peak that is shifted to the right.",
+      "marks": 1
+     },
+     {
+      "text": "Eₐ is marked on the energy axis, and the area beyond it is larger for T₂.",
+      "marks": 1
+     },
+     {
+      "text": "More molecules have energy equal to or greater than Eₐ at T₂, so there are more effective collisions per second.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The axes are number (fraction) of molecules against kinetic energy, and both curves start at the origin.",
+   "The T₂ curve has a lower peak that is shifted to the right.",
+   "Eₐ is marked on the energy axis, and the area beyond it is larger for T₂.",
+   "More molecules have energy equal to or greater than Eₐ at T₂, so there are more effective collisions per second."
+  ],
+  "pages": [
+   153
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.153",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-008",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Catalyst",
+  "slo_id": "C-11-B-109",
+  "slo": "Explain the concept of catalyst and how they increase the rate of a reaction by lowering the activation energy",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How does a catalyst increase the rate of a reaction? Explain why it does not change ΔH of the reaction.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It provides a new mechanism (path) for the reaction with a lower activation energy.",
+      "marks": 1
+     },
+     {
+      "text": "More molecules have this lower energy, so there are more effective collisions per second.",
+      "marks": 1
+     },
+     {
+      "text": "ΔH is the difference between the energies of products and reactants.",
+      "marks": 1
+     },
+     {
+      "text": "A catalyst does not change these energies; it is chemically unchanged at the end.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It provides a new mechanism (path) for the reaction with a lower activation energy.",
+   "More molecules have this lower energy, so there are more effective collisions per second.",
+   "ΔH is the difference between the energies of products and reactants.",
+   "A catalyst does not change these energies; it is chemically unchanged at the end."
+  ],
+  "pages": [
+   159,
+   160
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.159, 160",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-009",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Pathway diagram with a catalyst",
+  "slo_id": "C-11-B-110",
+  "slo": "Interpret reaction pathway diagrams, including in the presence and absence of catalysts",
+  "level": "Application",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Draw one energy diagram for an endothermic reaction with and without a catalyst. Label both activation energies and ΔH. Which quantity in your diagram is the same for both paths?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Energy is plotted against reaction path, and the products are higher than the reactants.",
+      "marks": 1
+     },
+     {
+      "text": "The path without a catalyst has the higher peak, and its Eₐ is marked from the reactants to this peak.",
+      "marks": 1
+     },
+     {
+      "text": "The catalysed path has a lower peak with a smaller Eₐ, and starts and ends at the same levels.",
+      "marks": 1
+     },
+     {
+      "text": "ΔH is the same for both paths.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Energy is plotted against reaction path, and the products are higher than the reactants.",
+   "The path without a catalyst has the higher peak, and its Eₐ is marked from the reactants to this peak.",
+   "The catalysed path has a lower peak with a smaller Eₐ, and starts and ends at the same levels.",
+   "ΔH is the same for both paths."
+  ],
+  "pages": [
+   159,
+   160
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.159, 160",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-010",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Reading a two-step pathway diagram",
+  "slo_id": "C-11-B-110",
+  "slo": "Interpret reaction pathway diagrams, including in the presence and absence of catalysts",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "The energy levels in a two-step reaction are given in the table. Find (i) Eₐ of step 1 (ii) Eₐ of step 2 (iii) ΔH of the overall reaction. (iv) Which step is rate-determining?",
+  "table": [
+   [
+    "Stage",
+    "Reactants",
+    "First peak",
+    "Intermediate",
+    "Second peak",
+    "Products"
+   ],
+   [
+    "Energy / kJ mol⁻¹",
+    "20",
+    "95",
+    "60",
+    "85",
+    "5"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) 95 - 20 = 75 kJ mol⁻¹",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 85 - 60 = 25 kJ mol⁻¹",
+      "marks": 1
+     },
+     {
+      "text": "(iii) 5 - 20 = -15 kJ mol⁻¹",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Step 1, because it has the greater activation energy and is the slower step.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) 95 - 20 = 75 kJ mol⁻¹",
+   "(ii) 85 - 60 = 25 kJ mol⁻¹",
+   "(iii) 5 - 20 = -15 kJ mol⁻¹",
+   "(iv) Step 1, because it has the greater activation energy and is the slower step."
+  ],
+  "pages": [
+   156,
+   157,
+   159
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.156, 157, 159",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-011",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Orders of reaction",
+  "slo_id": "C-11-B-112",
+  "slo": "Use rate equations, including orders of reaction and rate constants",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "From the data below, find the order with respect to X and to Y. Write the rate law and the overall order.",
+  "table": [
+   [
+    "Experiment",
+    "[X] / M",
+    "[Y] / M",
+    "Initial rate / M s⁻¹"
+   ],
+   [
+    "1",
+    "0.10",
+    "0.10",
+    "2.0 × 10⁻³"
+   ],
+   [
+    "2",
+    "0.20",
+    "0.10",
+    "8.0 × 10⁻³"
+   ],
+   [
+    "3",
+    "0.10",
+    "0.30",
+    "6.0 × 10⁻³"
+   ]
+  ],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Experiments 1 and 2: doubling [X] makes the rate 4 times greater, so the order in X is 2.",
+      "marks": 1
+     },
+     {
+      "text": "Experiments 1 and 3: making [Y] 3 times greater makes the rate 3 times greater, so the order in Y is 1.",
+      "marks": 1
+     },
+     {
+      "text": "Rate = k[X]²[Y].",
+      "marks": 1
+     },
+     {
+      "text": "Overall order = 2 + 1 = 3.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Experiments 1 and 2: doubling [X] makes the rate 4 times greater, so the order in X is 2.",
+   "Experiments 1 and 3: making [Y] 3 times greater makes the rate 3 times greater, so the order in Y is 1.",
+   "Rate = k[X]²[Y].",
+   "Overall order = 2 + 1 = 3."
+  ],
+  "pages": [
+   147,
+   148,
+   150,
+   151
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.147, 148, 150, 151",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-012",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Rate equation",
+  "slo_id": "C-11-B-112",
+  "slo": "Use rate equations, including orders of reaction and rate constants",
+  "level": "Understanding",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "For a reaction, rate = k[A][B]². What happens to the rate when (i) [A] is doubled (ii) [B] is halved (iii) both [A] and [B] are doubled? (iv) Why can this equation not be written from the balanced equation?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) The rate is doubled.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) The rate becomes one fourth.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) The rate becomes 8 times greater (2 × 2²).",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Orders are found only by experiment and may differ from the coefficients.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) The rate is doubled.",
+   "(ii) The rate becomes one fourth.",
+   "(iii) The rate becomes 8 times greater (2 × 2²).",
+   "(iv) Orders are found only by experiment and may differ from the coefficients."
+  ],
+  "pages": [
+   147,
+   148,
+   149
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.147, 148, 149",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-013",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Types of order",
+  "slo_id": "C-11-B-112",
+  "slo": "Use rate equations, including orders of reaction and rate constants",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is meant by a zero order and a pseudo first order reaction? Give one example of each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Zero order: the rate does not depend on the concentration of the reactant.",
+      "marks": 1
+     },
+     {
+      "text": "Example: decomposition of ammonia on heated tungsten.",
+      "marks": 1
+     },
+     {
+      "text": "Pseudo first order: a bimolecular reaction in which one reactant, such as the solvent, is in large excess, so its concentration stays constant.",
+      "marks": 1
+     },
+     {
+      "text": "Example: hydrolysis of (CH₃)₃CBr in excess water, rate = k[(CH₃)₃CBr].",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Zero order: the rate does not depend on the concentration of the reactant.",
+   "Example: decomposition of ammonia on heated tungsten.",
+   "Pseudo first order: a bimolecular reaction in which one reactant, such as the solvent, is in large excess, so its concentration stays constant.",
+   "Example: hydrolysis of (CH₃)₃CBr in excess water, rate = k[(CH₃)₃CBr]."
+  ],
+  "pages": [
+   148,
+   149,
+   150
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.148, 149, 150",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-014",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Rate constant from initial rates",
+  "slo_id": "C-11-B-113",
+  "slo": "Calculate the numerical value of a rate constant using the initial rates and half-life method",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "For a reaction, rate = k[NO]²[O₂]. When [NO] = 0.020 M and [O₂] = 0.010 M, the initial rate is 2.8 × 10⁻² M s⁻¹. Calculate k and give its unit. What will the value of k be if [NO] is doubled at the same temperature?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "k = rate/([NO]²[O₂]) = 2.8 × 10⁻² / (4.0 × 10⁻⁴ × 0.010).",
+      "marks": 1
+     },
+     {
+      "text": "k = 7.0 × 10³.",
+      "marks": 1
+     },
+     {
+      "text": "Unit: M⁻² s⁻¹ (mol⁻² dm⁶ s⁻¹).",
+      "marks": 1
+     },
+     {
+      "text": "k stays the same, because it does not depend on concentration.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "k = rate/([NO]²[O₂]) = 2.8 × 10⁻² / (4.0 × 10⁻⁴ × 0.010).",
+   "k = 7.0 × 10³.",
+   "Unit: M⁻² s⁻¹ (mol⁻² dm⁶ s⁻¹).",
+   "k stays the same, because it does not depend on concentration."
+  ],
+  "pages": [
+   151,
+   152
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.151, 152",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-015",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Half-life method",
+  "slo_id": "C-11-B-113",
+  "slo": "Calculate the numerical value of a rate constant using the initial rates and half-life method",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The half-life of a first order reaction is 45 s. Calculate its rate constant. What fraction of the reactant is left after 135 s?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "k = 0.693/t½ = 0.693/45.",
+      "marks": 1
+     },
+     {
+      "text": "k = 0.0154 s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "135 s = 3 half-lives.",
+      "marks": 1
+     },
+     {
+      "text": "Fraction left = (1/2)³ = 1/8 (12.5%).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "k = 0.693/t½ = 0.693/45.",
+   "k = 0.0154 s⁻¹.",
+   "135 s = 3 half-lives.",
+   "Fraction left = (1/2)³ = 1/8 (12.5%)."
+  ],
+  "pages": [
+   152,
+   153
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.152, 153",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-016",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Half-life method",
+  "slo_id": "C-11-B-113",
+  "slo": "Calculate the numerical value of a rate constant using the initial rates and half-life method",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The half-life of a second order reaction (rate = k[A]²) is 50 s when [A]₀ = 0.20 M. Calculate k. What will the half-life be when [A]₀ = 0.40 M?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "For second order t½ = 1/(k[A]₀), so k = 1/(50 × 0.20).",
+      "marks": 1
+     },
+     {
+      "text": "k = 0.10 M⁻¹ s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "t½ = 1/(0.10 × 0.40).",
+      "marks": 1
+     },
+     {
+      "text": "t½ = 25 s, so it is halved when the concentration is doubled.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "For second order t½ = 1/(k[A]₀), so k = 1/(50 × 0.20).",
+   "k = 0.10 M⁻¹ s⁻¹.",
+   "t½ = 1/(0.10 × 0.40).",
+   "t½ = 25 s, so it is halved when the concentration is doubled."
+  ],
+  "pages": [
+   153
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.153",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-017",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Mechanism from a rate law",
+  "slo_id": "C-11-B-114",
+  "slo": "Suggest a reaction mechanism that is consistent with a given rate equation and rate-determining step",
+  "level": "Application",
+  "task": "mechanism",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "For 2NO(g) + Br₂(g) → 2NOBr(g) a proposed mechanism is NO + Br₂ → NOBr₂ (slow) and NOBr₂ + NO → 2NOBr (fast). Write the rate law expected from it and name the reaction intermediate. Show that the steps give the overall equation.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Rate = k[NO][Br₂], because one NO and one Br₂ take part in the slow step.",
+      "marks": 1
+     },
+     {
+      "text": "The intermediate is NOBr₂: it is formed in step 1 and used up in step 2.",
+      "marks": 1
+     },
+     {
+      "text": "Adding the steps: NO + Br₂ + NOBr₂ + NO → NOBr₂ + 2NOBr.",
+      "marks": 1
+     },
+     {
+      "text": "Cancelling NOBr₂ gives 2NO + Br₂ → 2NOBr.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Rate = k[NO][Br₂], because one NO and one Br₂ take part in the slow step.",
+   "The intermediate is NOBr₂: it is formed in step 1 and used up in step 2.",
+   "Adding the steps: NO + Br₂ + NOBr₂ + NO → NOBr₂ + 2NOBr.",
+   "Cancelling NOBr₂ gives 2NO + Br₂ → 2NOBr."
+  ],
+  "pages": [
+   154,
+   155,
+   157
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.154, 155, 157",
+  "confidence": "medium",
+  "confidence_note": "The rate law here follows from the mechanism given in the question; it is not an experimental law from the book.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-018",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Mechanism from a rate law",
+  "slo_id": "C-11-B-114",
+  "slo": "Suggest a reaction mechanism that is consistent with a given rate equation and rate-determining step",
+  "level": "Application",
+  "task": "mechanism",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The reaction 2ICl(g) + H₂(g) → I₂(g) + 2HCl(g) has rate = k[ICl][H₂]. Suggest a two-step mechanism with HI as intermediate and mark the slow step. Why can the reaction not take place in a single step?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Step 1 (slow): ICl + H₂ → HI + HCl",
+      "marks": 1
+     },
+     {
+      "text": "Step 2 (fast): HI + ICl → I₂ + HCl",
+      "marks": 1
+     },
+     {
+      "text": "The rate law shows that only one ICl and one H₂ take part in the rate-determining step.",
+      "marks": 1
+     },
+     {
+      "text": "In a single step two ICl molecules would take part and the rate would depend on [ICl]².",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Step 1 (slow): ICl + H₂ → HI + HCl",
+   "Step 2 (fast): HI + ICl → I₂ + HCl",
+   "The rate law shows that only one ICl and one H₂ take part in the rate-determining step.",
+   "In a single step two ICl molecules would take part and the rate would depend on [ICl]²."
+  ],
+  "pages": [
+   154,
+   155
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.154, 155",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-019",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Rate-determining step",
+  "slo_id": "C-11-B-114",
+  "slo": "Suggest a reaction mechanism that is consistent with a given rate equation and rate-determining step",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define the rate-determining step. How does the rate law help in finding the number of molecules that take part in it? How can a catalyst be told from an intermediate in a mechanism?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the slowest step of the mechanism, which determines the overall rate.",
+      "marks": 1
+     },
+     {
+      "text": "The exponents in the rate law give the number of molecules of each reactant that take part in this step.",
+      "marks": 1
+     },
+     {
+      "text": "An intermediate is produced in one step and consumed in a later step.",
+      "marks": 1
+     },
+     {
+      "text": "A catalyst is consumed in one step and formed again in a later step.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the slowest step of the mechanism, which determines the overall rate.",
+   "The exponents in the rate law give the number of molecules of each reactant that take part in this step.",
+   "An intermediate is produced in one step and consumed in a later step.",
+   "A catalyst is consumed in one step and formed again in a later step."
+  ],
+  "pages": [
+   154,
+   155,
+   157
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.154, 155, 157",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-020",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Temperature and rate constant",
+  "slo_id": "C-11-B-115",
+  "slo": "Describe the effect of temperature change on the rate constant and rate of a reaction",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "How do the rate and the rate constant change when the temperature is increased? State what each of the terms A and Eₐ means in the Arrhenius equation.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Both increase; the rate generally becomes two to three times greater for every 10 K rise.",
+      "marks": 1
+     },
+     {
+      "text": "In k = Ae^(-Eₐ/RT), k increases as T increases.",
+      "marks": 1
+     },
+     {
+      "text": "Eₐ is the energy of activation of the reaction.",
+      "marks": 1
+     },
+     {
+      "text": "A is the Arrhenius constant; it is related to the collision frequency and the orientation of the molecules.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Both increase; the rate generally becomes two to three times greater for every 10 K rise.",
+   "In k = Ae^(-Eₐ/RT), k increases as T increases.",
+   "Eₐ is the energy of activation of the reaction.",
+   "A is the Arrhenius constant; it is related to the collision frequency and the orientation of the molecules."
+  ],
+  "pages": [
+   153,
+   154
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.153, 154",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH07-021",
+  "chapter": 7,
+  "chapter_title": "Chemical Kinetics",
+  "topic": "Temperature and rate",
+  "slo_id": "C-11-B-115",
+  "slo": "Describe the effect of temperature change on the rate constant and rate of a reaction",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The rate of a reaction doubles for every 10 K rise in temperature. Its rate constant at 300 K is 1.5 × 10⁻³ s⁻¹. Estimate the rate constant at 330 K. Why does such a small rise in temperature have so large an effect?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "330 K is three rises of 10 K, so k increases 2³ = 8 times.",
+      "marks": 1
+     },
+     {
+      "text": "k = 8 × 1.5 × 10⁻³ = 1.2 × 10⁻² s⁻¹.",
+      "marks": 1
+     },
+     {
+      "text": "Collisions become only slightly more frequent.",
+      "marks": 1
+     },
+     {
+      "text": "The main reason is that the fraction of molecules with energy equal to or above Eₐ becomes much larger.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "330 K is three rises of 10 K, so k increases 2³ = 8 times.",
+   "k = 8 × 1.5 × 10⁻³ = 1.2 × 10⁻² s⁻¹.",
+   "Collisions become only slightly more frequent.",
+   "The main reason is that the fraction of molecules with energy equal to or above Eₐ becomes much larger."
+  ],
+  "pages": [
+   153,
+   154
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.153, 154",
+  "confidence": "medium",
+  "confidence_note": "The book gives the 10 K rule only as a general statement; the estimate uses it as an exact factor of 2.",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

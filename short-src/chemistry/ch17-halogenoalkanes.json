@@ -1,0 +1,489 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH17-001",
+  "chapter": 17,
+  "chapter_title": "Halogenoalkanes",
+  "topic": "Classification of halogenoalkanes",
+  "slo_id": "C-11-E-30",
+  "slo": "Classify halogenoalkanes (halogen, position in chain) and explain how structure affects reactivity",
+  "level": "Knowledge",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Classify each compound as a primary, secondary or tertiary halogenoalkane: (i) CH₃CH₂CH(Br)CH₃ (ii) (CH₃)₃CI (iii) (CH₃)₂CHCH₂Cl (iv) CH₃Br. Give the reason in each case.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Secondary: the carbon with Br is attached to two alkyl groups.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Tertiary: the carbon with I is attached to three alkyl groups.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Primary: the carbon with Cl is attached to one alkyl group.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Primary: the carbon with Br is attached to no alkyl group.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Secondary: the carbon with Br is attached to two alkyl groups.",
+   "(ii) Tertiary: the carbon with I is attached to three alkyl groups.",
+   "(iii) Primary: the carbon with Cl is attached to one alkyl group.",
+   "(iv) Primary: the carbon with Br is attached to no alkyl group."
+  ],
+  "pages": [
+   340,
+   341
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.340, 341",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH17-002",
+  "chapter": 17,
+  "chapter_title": "Halogenoalkanes",
+  "topic": "Reactivity of halogenoalkanes",
+  "slo_id": "C-11-E-30",
+  "slo": "Classify halogenoalkanes (halogen, position in chain) and explain how structure affects reactivity",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Name the two factors that control the reactivity of halogenoalkanes. They predict opposite orders. Which one decides the actual order, and what is that order?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Polarity of the C-X bond.",
+      "marks": 1
+     },
+     {
+      "text": "Bond energy of the C-X bond.",
+      "marks": 1
+     },
+     {
+      "text": "The bond energy decides: the weaker the C-X bond, the faster the reaction.",
+      "marks": 1
+     },
+     {
+      "text": "R-I > R-Br > R-Cl > R-F",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Polarity of the C-X bond.",
+   "Bond energy of the C-X bond.",
+   "The bond energy decides: the weaker the C-X bond, the faster the reaction.",
+   "R-I > R-Br > R-Cl > R-F"
+  ],
+  "pages": [
+   342,
+   343
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.342, 343",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH17-003",
+  "chapter": 17,
+  "chapter_title": "Halogenoalkanes",
+  "topic": "Synthesis of halogenoalkanes",
+  "slo_id": "C-11-E-31",
+  "slo": "Synthesis of halogenoalkanes: free-radical substitution, electrophilic addition, substitution of alcohols; predict major products",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Give one equation, with reagents and conditions, for making (i) chloroethane from ethane (ii) bromoethane from ethene (iii) chloroethane from ethanol. (iv) Which method gives a mixture of products, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) C₂H₆ + Cl₂ → C₂H₅Cl + HCl (ultraviolet light)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CH₂=CH₂ + HBr → CH₃CH₂Br (room temperature)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) CH₃CH₂OH + SOCl₂ → CH₃CH₂Cl + SO₂ + HCl (in pyridine)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Method (i), because the other hydrogen atoms are also replaced in the free radical reaction.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) C₂H₆ + Cl₂ → C₂H₅Cl + HCl (ultraviolet light)",
+   "(ii) CH₂=CH₂ + HBr → CH₃CH₂Br (room temperature)",
+   "(iii) CH₃CH₂OH + SOCl₂ → CH₃CH₂Cl + SO₂ + HCl (in pyridine)",
+   "(iv) Method (i), because the other hydrogen atoms are also replaced in the free radical reaction."
+  ],
+  "pages": [
+   341,
+   342,
+   352,
+   353
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.341, 342, 352, 353",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH17-004",
+  "chapter": 17,
+  "chapter_title": "Halogenoalkanes",
+  "topic": "Synthesis of halogenoalkanes",
+  "slo_id": "C-11-E-31",
+  "slo": "Synthesis of halogenoalkanes: free-radical substitution, electrophilic addition, substitution of alcohols; predict major products",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Predict the major product when (i) but-1-ene reacts with HCl and (ii) propene reacts with bromine in CCl₄. Name the product and the type of reaction.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) CH₃CH₂CH(Cl)CH₃, 2-chlorobutane; H goes to the CH₂ carbon (Markovnikov's rule).",
+      "marks": 1
+     },
+     {
+      "text": "Electrophilic addition.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CH₃CH(Br)CH₂Br, 1,2-dibromopropane.",
+      "marks": 1
+     },
+     {
+      "text": "Electrophilic addition, which gives a vicinal dihalide.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) CH₃CH₂CH(Cl)CH₃, 2-chlorobutane; H goes to the CH₂ carbon (Markovnikov's rule).",
+   "Electrophilic addition.",
+   "(ii) CH₃CH(Br)CH₂Br, 1,2-dibromopropane.",
+   "Electrophilic addition, which gives a vicinal dihalide."
+  ],
+  "pages": [
+   326,
+   342
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.326, 342",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH17-005",
+  "chapter": 17,
+  "chapter_title": "Halogenoalkanes",
+  "topic": "Nucleophilic substitution",
+  "slo_id": "C-11-E-32",
+  "slo": "Nucleophilic substitution of halogenoalkanes: NaOH(aq), KCN, NH₃, AgNO₃ in ethanol",
+  "level": "Knowledge",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write equations for the reaction of 1-bromopropane with (i) NaOH(aq) and heat (ii) KCN in ethanol and heat (iii) excess NH₃ in ethanol and heat. (iv) In which of them does the carbon chain become longer?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) CH₃CH₂CH₂Br + NaOH → CH₃CH₂CH₂OH + NaBr",
+      "marks": 1
+     },
+     {
+      "text": "(ii) CH₃CH₂CH₂Br + KCN → CH₃CH₂CH₂CN + KBr",
+      "marks": 1
+     },
+     {
+      "text": "(iii) CH₃CH₂CH₂Br + NH₃ → CH₃CH₂CH₂NH₂ + HBr",
+      "marks": 1
+     },
+     {
+      "text": "(iv) In (ii): butanenitrile has four carbon atoms.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) CH₃CH₂CH₂Br + NaOH → CH₃CH₂CH₂OH + NaBr",
+   "(ii) CH₃CH₂CH₂Br + KCN → CH₃CH₂CH₂CN + KBr",
+   "(iii) CH₃CH₂CH₂Br + NH₃ → CH₃CH₂CH₂NH₂ + HBr",
+   "(iv) In (ii): butanenitrile has four carbon atoms."
+  ],
+  "pages": [
+   343,
+   344
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.343, 344",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH17-006",
+  "chapter": 17,
+  "chapter_title": "Halogenoalkanes",
+  "topic": "Nucleophilic substitution",
+  "slo_id": "C-11-E-32",
+  "slo": "Nucleophilic substitution of halogenoalkanes: NaOH(aq), KCN, NH₃, AgNO₃ in ethanol",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Explain why the carbon atom of the C-X bond is attacked by nucleophiles. In CH₃CH₂I + OH⁻ → CH₃CH₂OH + I⁻, name the substrate, the nucleophile and the leaving group.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The halogen is more electronegative than carbon, so the C-X bond is polar.",
+      "marks": 1
+     },
+     {
+      "text": "The carbon atom is δ+ and attracts species that have a lone pair of electrons.",
+      "marks": 1
+     },
+     {
+      "text": "Substrate: CH₃CH₂I; nucleophile: OH⁻.",
+      "marks": 1
+     },
+     {
+      "text": "Leaving group: I⁻.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The halogen is more electronegative than carbon, so the C-X bond is polar.",
+   "The carbon atom is δ+ and attracts species that have a lone pair of electrons.",
+   "Substrate: CH₃CH₂I; nucleophile: OH⁻.",
+   "Leaving group: I⁻."
+  ],
+  "pages": [
+   343,
+   344
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.343, 344",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH17-007",
+  "chapter": 17,
+  "chapter_title": "Halogenoalkanes",
+  "topic": "Silver nitrate test for halogenoalkanes",
+  "slo_id": "C-11-E-32",
+  "slo": "Nucleophilic substitution of halogenoalkanes: NaOH(aq), KCN, NH₃, AgNO₃ in ethanol",
+  "level": "Application",
+  "task": "test",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Two bottles contain 1-chlorobutane and 1-iodobutane. How can AgNO₃ in ethanol be used to identify them? In which one does the precipitate appear faster, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Each is warmed with AgNO₃ in ethanol: the chloro compound gives a white precipitate, which dissolves in aqueous ammonia.",
+      "marks": 1
+     },
+     {
+      "text": "The iodo compound gives a yellow precipitate, which does not dissolve in ammonia.",
+      "marks": 1
+     },
+     {
+      "text": "1-iodobutane.",
+      "marks": 1
+     },
+     {
+      "text": "The C-I bond is weaker than the C-Cl bond, so I⁻ is set free faster.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Each is warmed with AgNO₃ in ethanol: the chloro compound gives a white precipitate, which dissolves in aqueous ammonia.",
+   "The iodo compound gives a yellow precipitate, which does not dissolve in ammonia.",
+   "1-iodobutane.",
+   "The C-I bond is weaker than the C-Cl bond, so I⁻ is set free faster."
+  ],
+  "pages": [
+   344,
+   345
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.344, 345",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH17-008",
+  "chapter": 17,
+  "chapter_title": "Halogenoalkanes",
+  "topic": "Elimination and substitution",
+  "slo_id": "C-11-E-33",
+  "slo": "Describe the elimination reaction with NaOH in ethanol and heat to produce an alkene as exemplified by bromoethane",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Bromoethane reacts with aqueous NaOH and also with hot NaOH in ethanol. Write the equation for each and name the type of reaction.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃CH₂Br + NaOH(aq) → CH₃CH₂OH + NaBr",
+      "marks": 1
+     },
+     {
+      "text": "Nucleophilic substitution",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CH₂Br + NaOH(ethanol) → CH₂=CH₂ + NaBr + H₂O",
+      "marks": 1
+     },
+     {
+      "text": "Elimination",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃CH₂Br + NaOH(aq) → CH₃CH₂OH + NaBr",
+   "Nucleophilic substitution",
+   "CH₃CH₂Br + NaOH(ethanol) → CH₂=CH₂ + NaBr + H₂O",
+   "Elimination"
+  ],
+  "pages": [
+   344,
+   345
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.344, 345",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH17-009",
+  "chapter": 17,
+  "chapter_title": "Halogenoalkanes",
+  "topic": "Elimination reaction",
+  "slo_id": "C-11-E-33",
+  "slo": "Describe the elimination reaction with NaOH in ethanol and heat to produce an alkene as exemplified by bromoethane",
+  "level": "Application",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Describe how OH⁻ in ethanol removes HBr from bromoethane. Why can CH₃Br not give an alkene in this way?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The β-hydrogen is slightly acidic because of the electron withdrawing effect of bromine, and OH⁻ removes it as H₂O.",
+      "marks": 1
+     },
+     {
+      "text": "The electrons of this C-H bond form the pi bond between the two carbon atoms.",
+      "marks": 1
+     },
+     {
+      "text": "Bromine leaves with the electrons of the C-Br bond as Br⁻, and ethene is formed.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃Br has only one carbon atom, so it has no β-hydrogen.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The β-hydrogen is slightly acidic because of the electron withdrawing effect of bromine, and OH⁻ removes it as H₂O.",
+   "The electrons of this C-H bond form the pi bond between the two carbon atoms.",
+   "Bromine leaves with the electrons of the C-Br bond as Br⁻, and ethene is formed.",
+   "CH₃Br has only one carbon atom, so it has no β-hydrogen."
+  ],
+  "pages": [
+   345
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.345",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

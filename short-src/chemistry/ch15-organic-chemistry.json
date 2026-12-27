@@ -1,0 +1,1140 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH15-001",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Hydrocarbons",
+  "slo_id": "C-11-E-01",
+  "slo": "Hydrocarbons are compounds of C and H only",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What are hydrocarbons? Differentiate between saturated and unsaturated hydrocarbons with one example of each. Is C₂H₅Cl a hydrocarbon? Give a reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Compounds that contain only carbon and hydrogen.",
+      "marks": 1
+     },
+     {
+      "text": "Saturated: only single bonds between carbon atoms, e.g. ethane; unsaturated: at least one double or triple bond between carbon atoms, e.g. ethene.",
+      "marks": 1
+     },
+     {
+      "text": "No.",
+      "marks": 1
+     },
+     {
+      "text": "It also contains chlorine, so it is a halogenoalkane.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Compounds that contain only carbon and hydrogen.",
+   "Saturated: only single bonds between carbon atoms, e.g. ethane; unsaturated: at least one double or triple bond between carbon atoms, e.g. ethene.",
+   "No.",
+   "It also contains chlorine, so it is a halogenoalkane."
+  ],
+  "pages": [
+   293,
+   295
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.293, 295",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-002",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Alkanes",
+  "slo_id": "C-11-E-02",
+  "slo": "Recognize that alkanes are simple hydrocarbons with no functional group",
+  "level": "Understanding",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why are alkanes called hydrocarbons without a functional group? Give their general formula and two reasons for their low reactivity.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "They have only C-C and C-H single bonds and no reactive atom, group or multiple bond.",
+      "marks": 1
+     },
+     {
+      "text": "CₙH₂ₙ₊₂ for open chain alkanes.",
+      "marks": 1
+     },
+     {
+      "text": "C-C and C-H bonds are strong and difficult to break.",
+      "marks": 1
+     },
+     {
+      "text": "These bonds are non-polar, so polar reagents do not attack them.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "They have only C-C and C-H single bonds and no reactive atom, group or multiple bond.",
+   "CₙH₂ₙ₊₂ for open chain alkanes.",
+   "C-C and C-H bonds are strong and difficult to break.",
+   "These bonds are non-polar, so polar reagents do not attack them."
+  ],
+  "pages": [
+   291,
+   293
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.291, 293",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-003",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Functional groups",
+  "slo_id": "C-11-E-03",
+  "slo": "Recognize that compounds contain a functional group which dictates their physical and chemical properties",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is a functional group? Explain with ethanol and ethanoic acid how the functional group decides the chemical properties of a compound.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is an atom or a group of atoms in a molecule that gives the compound its characteristic properties.",
+      "marks": 1
+     },
+     {
+      "text": "Both compounds have two carbon atoms, but their functional groups are different.",
+      "marks": 1
+     },
+     {
+      "text": "Ethanol has -OH and is neutral; it does not react with Na₂CO₃.",
+      "marks": 1
+     },
+     {
+      "text": "Ethanoic acid has -COOH, so it is an acid and gives CO₂ with Na₂CO₃.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is an atom or a group of atoms in a molecule that gives the compound its characteristic properties.",
+   "Both compounds have two carbon atoms, but their functional groups are different.",
+   "Ethanol has -OH and is neutral; it does not react with Na₂CO₃.",
+   "Ethanoic acid has -COOH, so it is an acid and gives CO₂ with Na₂CO₃."
+  ],
+  "pages": [
+   291,
+   292
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.291, 292",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-004",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Functional groups",
+  "slo_id": "C-11-E-03",
+  "slo": "Recognize that compounds contain a functional group which dictates their physical and chemical properties",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the functional group in each compound and its homologous series: (i) CH₃CH₂CHO (ii) CH₃COCH₃ (iii) CH₃CONH₂ (iv) CH₃CH₂CN.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Aldehyde group, -CHO: aldehydes",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Ketone (carbonyl) group, -CO-: ketones",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Amide group, -CONH₂: amides",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Nitrile group, -CN: nitriles",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Aldehyde group, -CHO: aldehydes",
+   "(ii) Ketone (carbonyl) group, -CO-: ketones",
+   "(iii) Amide group, -CONH₂: amides",
+   "(iv) Nitrile group, -CN: nitriles"
+  ],
+  "pages": [
+   292
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.292",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-005",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Types of formulae",
+  "slo_id": "C-11-E-04",
+  "slo": "Interpret the general, structural, displayed, and skeletal formulae of the classes of compounds",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between the condensed structural, displayed and skeletal formulae of a compound. Write the condensed formula and the molecular formula of butan-2-ol.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Condensed: atoms are written carbon by carbon without showing single bonds; displayed: all atoms and all bonds are shown.",
+      "marks": 1
+     },
+     {
+      "text": "Skeletal: C and H atoms are not shown; each end and corner of the lines is a carbon atom.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃CH(OH)CH₂CH₃",
+      "marks": 1
+     },
+     {
+      "text": "C₄H₁₀O",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Condensed: atoms are written carbon by carbon without showing single bonds; displayed: all atoms and all bonds are shown.",
+   "Skeletal: C and H atoms are not shown; each end and corner of the lines is a carbon atom.",
+   "CH₃CH(OH)CH₂CH₃",
+   "C₄H₁₀O"
+  ],
+  "pages": [
+   286,
+   288,
+   289
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.286, 288, 289",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-006",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Types of formulae",
+  "slo_id": "C-11-E-04",
+  "slo": "Interpret the general, structural, displayed, and skeletal formulae of the classes of compounds",
+  "level": "Application",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Draw the displayed formula and the skeletal formula of butanone. Write its general formula and state how many carbon atoms are present at the ends and corners of the skeletal formula.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Displayed: a chain of four C atoms, with C=O at the second carbon and all H atoms and C-H bonds shown.",
+      "marks": 1
+     },
+     {
+      "text": "Skeletal: a zigzag line of three bonds with a double bond to O at the second carbon.",
+      "marks": 1
+     },
+     {
+      "text": "CₙH₂ₙO",
+      "marks": 1
+     },
+     {
+      "text": "Four: two ends and two corners.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Displayed: a chain of four C atoms, with C=O at the second carbon and all H atoms and C-H bonds shown.",
+   "Skeletal: a zigzag line of three bonds with a double bond to O at the second carbon.",
+   "CₙH₂ₙO",
+   "Four: two ends and two corners."
+  ],
+  "pages": [
+   289,
+   290,
+   304
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.289, 290, 304",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-007",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Systematic names",
+  "slo_id": "C-11-E-05",
+  "slo": "Describe the use of systematic nomenclature of simple aliphatic organic molecules with functional groups",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write the systematic (IUPAC) names of (i) CH₃CH(CH₃)CH₂CH(CH₃)CH₃ (ii) CH₃CH(Br)CH₂CH₃ (iii) CH₃C(CH₃)(OH)CH₃ (iv) CH₃CH₂CH(CH₃)CHO.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) 2,4-dimethylpentane",
+      "marks": 1
+     },
+     {
+      "text": "(ii) 2-bromobutane",
+      "marks": 1
+     },
+     {
+      "text": "(iii) 2-methylpropan-2-ol",
+      "marks": 1
+     },
+     {
+      "text": "(iv) 2-methylbutanal",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) 2,4-dimethylpentane",
+   "(ii) 2-bromobutane",
+   "(iii) 2-methylpropan-2-ol",
+   "(iv) 2-methylbutanal"
+  ],
+  "pages": [
+   297,
+   298,
+   299,
+   302,
+   303
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.297, 298, 299, 302, 303",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-008",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Systematic names",
+  "slo_id": "C-11-E-05",
+  "slo": "Describe the use of systematic nomenclature of simple aliphatic organic molecules with functional groups",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write the condensed structural formula of (i) pentan-3-one (ii) 3-methylbutanoic acid (iii) methyl propanoate (iv) propan-2-amine.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) CH₃CH₂COCH₂CH₃",
+      "marks": 1
+     },
+     {
+      "text": "(ii) (CH₃)₂CHCH₂COOH",
+      "marks": 1
+     },
+     {
+      "text": "(iii) CH₃CH₂COOCH₃",
+      "marks": 1
+     },
+     {
+      "text": "(iv) CH₃CH(NH₂)CH₃",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) CH₃CH₂COCH₂CH₃",
+   "(ii) (CH₃)₂CHCH₂COOH",
+   "(iii) CH₃CH₂COOCH₃",
+   "(iv) CH₃CH(NH₂)CH₃"
+  ],
+  "pages": [
+   304,
+   305,
+   306
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.304, 305, 306",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-009",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Correcting a wrong name",
+  "slo_id": "C-11-E-05",
+  "slo": "Describe the use of systematic nomenclature of simple aliphatic organic molecules with functional groups",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "A student names CH₃CH(C₂H₅)CH₂CH₃ as 2-ethylbutane. Explain the mistake and give the correct name. Do the same for the name 1-methylbutane.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "The longest chain was not chosen: it has five carbon atoms, not four.",
+      "marks": 1
+     },
+     {
+      "text": "Correct name: 3-methylpentane.",
+      "marks": 1
+     },
+     {
+      "text": "A methyl group on carbon 1 is only a part of the chain, so the chain has five carbon atoms.",
+      "marks": 1
+     },
+     {
+      "text": "Correct name: pentane.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "The longest chain was not chosen: it has five carbon atoms, not four.",
+   "Correct name: 3-methylpentane.",
+   "A methyl group on carbon 1 is only a part of the chain, so the chain has five carbon atoms.",
+   "Correct name: pentane."
+  ],
+  "pages": [
+   297,
+   298,
+   299
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.297, 298, 299",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-010",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Molecular and empirical formulae",
+  "slo_id": "C-11-E-06",
+  "slo": "Deduce the molecular and/or empirical formula of a compound, given its structural, displayed, or skeletal formula",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Deduce the molecular formula and the empirical formula of (i) CH₃CH₂CH₂COOH (ii) the skeletal formula of a regular six-sided ring with single lines only (cyclohexane).",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Molecular formula C₄H₈O₂",
+      "marks": 1
+     },
+     {
+      "text": "Empirical formula C₂H₄O",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Molecular formula C₆H₁₂, as each corner is CH₂",
+      "marks": 1
+     },
+     {
+      "text": "Empirical formula CH₂",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Molecular formula C₄H₈O₂",
+   "Empirical formula C₂H₄O",
+   "(ii) Molecular formula C₆H₁₂, as each corner is CH₂",
+   "Empirical formula CH₂"
+  ],
+  "pages": [
+   286,
+   287,
+   288,
+   289
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.286, 287, 288, 289",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-011",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Empirical and molecular formulae",
+  "slo_id": "C-11-E-06",
+  "slo": "Deduce the molecular and/or empirical formula of a compound, given its structural, displayed, or skeletal formula",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A compound contains 40.0% C, 6.7% H and 53.3% O by mass. Its molecular mass is 90. Find its empirical and molecular formula. Why is the empirical formula not enough to identify it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles: C 40.0/12 = 3.33, H 6.7/1 = 6.7, O 53.3/16 = 3.33, so the ratio is 1 : 2 : 1 and the empirical formula is CH₂O.",
+      "marks": 1
+     },
+     {
+      "text": "n = 90/30 = 3.",
+      "marks": 1
+     },
+     {
+      "text": "Molecular formula = C₃H₆O₃.",
+      "marks": 1
+     },
+     {
+      "text": "Several compounds, such as glucose and ethanoic acid, have the same empirical formula CH₂O.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles: C 40.0/12 = 3.33, H 6.7/1 = 6.7, O 53.3/16 = 3.33, so the ratio is 1 : 2 : 1 and the empirical formula is CH₂O.",
+   "n = 90/30 = 3.",
+   "Molecular formula = C₃H₆O₃.",
+   "Several compounds, such as glucose and ethanoic acid, have the same empirical formula CH₂O."
+  ],
+  "pages": [
+   287,
+   288
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.287, 288",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-012",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Electrophiles and nucleophiles",
+  "slo_id": "C-11-E-07",
+  "slo": "Terminology of organic compounds and reactions (saturated, homolytic, electrophile, nucleophile, addition …)",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between an electrophile and a nucleophile. Classify Br⁺, NH₃, CN⁻ and CH₃⁺.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Electrophile: an electron-deficient species (positive charge or empty orbital) that accepts an electron pair.",
+      "marks": 1
+     },
+     {
+      "text": "Nucleophile: an electron-rich species (lone pair or negative charge) that donates an electron pair.",
+      "marks": 1
+     },
+     {
+      "text": "Br⁺ and CH₃⁺ are electrophiles.",
+      "marks": 1
+     },
+     {
+      "text": "NH₃ and CN⁻ are nucleophiles.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Electrophile: an electron-deficient species (positive charge or empty orbital) that accepts an electron pair.",
+   "Nucleophile: an electron-rich species (lone pair or negative charge) that donates an electron pair.",
+   "Br⁺ and CH₃⁺ are electrophiles.",
+   "NH₃ and CN⁻ are nucleophiles."
+  ],
+  "pages": [
+   307
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.307",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-013",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Types of organic reactions",
+  "slo_id": "C-11-E-07",
+  "slo": "Terminology of organic compounds and reactions (saturated, homolytic, electrophile, nucleophile, addition …)",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the type of each reaction: (i) CH₃CH₂OH → CH₂=CH₂ + H₂O (ii) CH₂=CH₂ + HBr → CH₃CH₂Br (iii) CH₃CHO + 2[H] → CH₃CH₂OH (iv) CH₃COOCH₃ + H₂O → CH₃COOH + CH₃OH.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Elimination (dehydration)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Addition (electrophilic addition)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Reduction",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Hydrolysis",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Elimination (dehydration)",
+   "(ii) Addition (electrophilic addition)",
+   "(iii) Reduction",
+   "(iv) Hydrolysis"
+  ],
+  "pages": [
+   308,
+   309
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.308, 309",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-014",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Catenation",
+  "slo_id": "C-11-E-08",
+  "slo": "Define catenation and explain its importance in organic chemistry",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define catenation. Give two reasons why carbon shows it to a very large extent, and one more reason for the large number of organic compounds.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the ability of the atoms of an element to link with one another to form long chains and rings.",
+      "marks": 1
+     },
+     {
+      "text": "Carbon atoms form strong C-C bonds.",
+      "marks": 1
+     },
+     {
+      "text": "Carbon atoms are small, so their chains and rings are stable.",
+      "marks": 1
+     },
+     {
+      "text": "Isomerism, multiple bonds, or bonding of carbon with other elements also increases the number of compounds.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the ability of the atoms of an element to link with one another to form long chains and rings.",
+   "Carbon atoms form strong C-C bonds.",
+   "Carbon atoms are small, so their chains and rings are stable.",
+   "Isomerism, multiple bonds, or bonding of carbon with other elements also increases the number of compounds."
+  ],
+  "pages": [
+   286
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.286",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-015",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Terms of organic mechanisms",
+  "slo_id": "C-11-E-09",
+  "slo": "Describe terminology of organic mechanisms: free-radical substitution, electrophilic addition, nucleophilic substitution, nucleophilic addition",
+  "level": "Understanding",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "What do the following terms mean? (i) free radical substitution (ii) electrophilic addition (iii) nucleophilic substitution (iv) nucleophilic addition. Name one class of compounds that shows each.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) A free radical replaces a hydrogen atom: alkanes.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) An electrophile attacks a multiple bond and is added to it: alkenes.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) A nucleophile replaces an atom or group (the leaving group): halogenoalkanes.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) A nucleophile is added to the carbon of a C=O group: aldehydes and ketones.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) A free radical replaces a hydrogen atom: alkanes.",
+   "(ii) An electrophile attacks a multiple bond and is added to it: alkenes.",
+   "(iii) A nucleophile replaces an atom or group (the leaving group): halogenoalkanes.",
+   "(iv) A nucleophile is added to the carbon of a C=O group: aldehydes and ketones."
+  ],
+  "pages": [
+   308
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.308",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-016",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Curly arrow mechanism",
+  "slo_id": "C-11-E-10",
+  "slo": "Draw mechanisms with curly arrows showing the movement of electron pairs: nucleophilic substitution, electrophilic addition and elimination",
+  "level": "Application",
+  "task": "mechanism",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Draw the mechanism for the addition of HBr to ethene, showing dipoles and curly arrows. Why is this called an electrophilic addition?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Step 1: a curly arrow goes from the C=C bond to H of H(δ+)-Br(δ-), and another from the H-Br bond to Br; CH₃CH₂⁺ and Br⁻ form.",
+      "marks": 1
+     },
+     {
+      "text": "Step 2: a curly arrow goes from the lone pair of Br⁻ to the positive carbon, giving CH₃CH₂Br.",
+      "marks": 1
+     },
+     {
+      "text": "Hδ+ is an electron-deficient species, an electrophile, and it attacks first.",
+      "marks": 1
+     },
+     {
+      "text": "HBr is added across the double bond, and nothing is removed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Step 1: a curly arrow goes from the C=C bond to H of H(δ+)-Br(δ-), and another from the H-Br bond to Br; CH₃CH₂⁺ and Br⁻ form.",
+   "Step 2: a curly arrow goes from the lone pair of Br⁻ to the positive carbon, giving CH₃CH₂Br.",
+   "Hδ+ is an electron-deficient species, an electrophile, and it attacks first.",
+   "HBr is added across the double bond, and nothing is removed."
+  ],
+  "pages": [
+   311,
+   312
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.311, 312",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-017",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Curly arrow mechanism",
+  "slo_id": "C-11-E-10",
+  "slo": "Draw mechanisms with curly arrows showing the movement of electron pairs: nucleophilic substitution, electrophilic addition and elimination",
+  "level": "Understanding",
+  "task": "mechanism",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Show with curly arrows how OH⁻ and bromoethane form (i) ethanol by substitution and (ii) ethene by elimination. How is the role of OH⁻ different in the two?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) An arrow goes from the lone pair of OH⁻ to the δ+ carbon, and another from the C-Br bond to Br, giving CH₃CH₂OH + Br⁻.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) An arrow goes from OH⁻ to an H of the CH₃ group, one from this C-H bond to form C=C, and one from C-Br to Br, giving CH₂=CH₂ + H₂O + Br⁻.",
+      "marks": 1
+     },
+     {
+      "text": "In (i) OH⁻ acts as a nucleophile: it attacks carbon.",
+      "marks": 1
+     },
+     {
+      "text": "In (ii) OH⁻ acts as a base: it removes H⁺.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) An arrow goes from the lone pair of OH⁻ to the δ+ carbon, and another from the C-Br bond to Br, giving CH₃CH₂OH + Br⁻.",
+   "(ii) An arrow goes from OH⁻ to an H of the CH₃ group, one from this C-H bond to form C=C, and one from C-Br to Br, giving CH₂=CH₂ + H₂O + Br⁻.",
+   "In (i) OH⁻ acts as a nucleophile: it attacks carbon.",
+   "In (ii) OH⁻ acts as a base: it removes H⁺."
+  ],
+  "pages": [
+   311
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.311",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-018",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Planar molecules",
+  "slo_id": "C-11-E-11",
+  "slo": "Apply the term ‘planar’ when describing the arrangement of atoms in organic molecules",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is meant by a planar molecule? Is each planar or not: ethene, ethane, cyclopropane? Explain with hybridization.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A molecule in which all the atoms lie in the same plane.",
+      "marks": 1
+     },
+     {
+      "text": "Ethene is planar, because each carbon is sp² hybridized with bond angles of about 120°.",
+      "marks": 1
+     },
+     {
+      "text": "Ethane and cyclopropane are not planar.",
+      "marks": 1
+     },
+     {
+      "text": "Their carbon atoms are sp³ hybridized, with bonds directed in three dimensions.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A molecule in which all the atoms lie in the same plane.",
+   "Ethene is planar, because each carbon is sp² hybridized with bond angles of about 120°.",
+   "Ethane and cyclopropane are not planar.",
+   "Their carbon atoms are sp³ hybridized, with bonds directed in three dimensions."
+  ],
+  "pages": [
+   323,
+   324,
+   325
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.323, 324, 325",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-019",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Structural isomerism",
+  "slo_id": "C-11-E-12",
+  "slo": "Describe structural isomerism (in the context of organic molecules) and its division into chain, positional, functional group isomerism metamerism and tautomerism",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Name the type of structural isomerism shown by each pair: (i) CH₃CH₂CH₂Cl and CH₃CH(Cl)CH₃ (ii) CH₃OCH₃ and CH₃CH₂OH (iii) C₂H₅OC₂H₅ and CH₃OC₃H₇ (iv) CH₃CH₂CH₂CH₂CH₃ and (CH₃)₂CHCH₂CH₃.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Positional isomerism",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Functional group isomerism",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Metamerism",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Chain isomerism",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Positional isomerism",
+   "(ii) Functional group isomerism",
+   "(iii) Metamerism",
+   "(iv) Chain isomerism"
+  ],
+  "pages": [
+   312,
+   313
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.312, 313",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-020",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Structural isomerism",
+  "slo_id": "C-11-E-12",
+  "slo": "Describe structural isomerism (in the context of organic molecules) and its division into chain, positional, functional group isomerism metamerism and tautomerism",
+  "level": "Application",
+  "task": "draw",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Write the structural formulae and names of all the alkanes with the formula C₅H₁₂. What type of isomers are they?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃CH₂CH₂CH₂CH₃, pentane",
+      "marks": 1
+     },
+     {
+      "text": "(CH₃)₂CHCH₂CH₃, 2-methylbutane",
+      "marks": 1
+     },
+     {
+      "text": "C(CH₃)₄, 2,2-dimethylpropane",
+      "marks": 1
+     },
+     {
+      "text": "Chain isomers",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃CH₂CH₂CH₂CH₃, pentane",
+   "(CH₃)₂CHCH₂CH₃, 2-methylbutane",
+   "C(CH₃)₄, 2,2-dimethylpropane",
+   "Chain isomers"
+  ],
+  "pages": [
+   312,
+   313
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.312, 313",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH15-021",
+  "chapter": 15,
+  "chapter_title": "Organic Chemistry",
+  "topic": "Tautomerism",
+  "slo_id": "C-11-E-12",
+  "slo": "Describe structural isomerism (in the context of organic molecules) and its division into chain, positional, functional group isomerism metamerism and tautomerism",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is tautomerism? Show the keto and enol forms of a simple carbonyl compound such as propanone. How do tautomers differ from ordinary structural isomers?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Isomerism in which the isomers differ in the position of a mobile hydrogen atom (and a double bond).",
+      "marks": 1
+     },
+     {
+      "text": "CH₃COCH₃ (keto) ⇌ CH₂=C(OH)CH₃ (enol)",
+      "marks": 1
+     },
+     {
+      "text": "Tautomers change into each other and exist together in dynamic equilibrium.",
+      "marks": 1
+     },
+     {
+      "text": "Ordinary isomers are separate compounds that do not change into each other so easily.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Isomerism in which the isomers differ in the position of a mobile hydrogen atom (and a double bond).",
+   "CH₃COCH₃ (keto) ⇌ CH₂=C(OH)CH₃ (enol)",
+   "Tautomers change into each other and exist together in dynamic equilibrium.",
+   "Ordinary isomers are separate compounds that do not change into each other so easily."
+  ],
+  "pages": [
+   313
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.313",
+  "confidence": "medium",
+  "confidence_note": "The book uses ethyl acetoacetate as its example; propanone is used here as a simpler one.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

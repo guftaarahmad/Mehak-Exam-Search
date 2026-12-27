@@ -1,0 +1,1570 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH09-001",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Hydrolysis of salts",
+  "slo_id": "C-11-B-129",
+  "slo": "Use hydrolysis to explain why solutions of some salts are acidic or basic",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Aqueous K₂CO₃ turns red litmus blue. Explain this with the help of an equation. Will KNO₃ behave in the same way? Give a reason.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CO₃²⁻ is the anion of a weak acid (H₂CO₃) and a strong conjugate base, so it reacts with water.",
+      "marks": 1
+     },
+     {
+      "text": "CO₃²⁻(aq) + 2H₂O(l) ⇌ H₂CO₃(aq) + 2OH⁻(aq); the OH⁻ ions make the solution basic.",
+      "marks": 1
+     },
+     {
+      "text": "No, KNO₃ solution is neutral.",
+      "marks": 1
+     },
+     {
+      "text": "K⁺ comes from a strong base and NO₃⁻ from a strong acid, so neither ion is hydrolysed.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CO₃²⁻ is the anion of a weak acid (H₂CO₃) and a strong conjugate base, so it reacts with water.",
+   "CO₃²⁻(aq) + 2H₂O(l) ⇌ H₂CO₃(aq) + 2OH⁻(aq); the OH⁻ ions make the solution basic.",
+   "No, KNO₃ solution is neutral.",
+   "K⁺ comes from a strong base and NO₃⁻ from a strong acid, so neither ion is hydrolysed."
+  ],
+  "pages": [
+   202,
+   203,
+   204
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.202, 203, 204",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-002",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Nature of salt solutions",
+  "slo_id": "C-11-B-142",
+  "slo": "Use the concept of hydrolysis to explain why aqueous solutions of some salts are acidic or basic",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Predict whether the aqueous solution of each salt is acidic, basic or neutral and give the reason: (i) NH₄NO₃ (ii) NaCN (iii) Na₂SO₄ (iv) CuCl₂.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Acidic: NH₄⁺ is the cation of a weak base and is hydrolysed to give H⁺.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Basic: CN⁻ is the anion of a weak acid and gives OH⁻ with water.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Neutral: a salt of a strong acid and a strong base, so there is no hydrolysis.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Acidic: Cu²⁺ is the cation of a weak base and gives H⁺ with water.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Acidic: NH₄⁺ is the cation of a weak base and is hydrolysed to give H⁺.",
+   "(ii) Basic: CN⁻ is the anion of a weak acid and gives OH⁻ with water.",
+   "(iii) Neutral: a salt of a strong acid and a strong base, so there is no hydrolysis.",
+   "(iv) Acidic: Cu²⁺ is the cation of a weak base and gives H⁺ with water."
+  ],
+  "pages": [
+   203,
+   204
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.203, 204",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-003",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Hydrolysis and hydration",
+  "slo_id": "C-11-B-142",
+  "slo": "Use the concept of hydrolysis to explain why aqueous solutions of some salts are acidic or basic",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between hydrolysis and hydration. Write the equation for the hydrolysis of the ammonium ion and state its effect on pH.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Hydrolysis: the ions of a salt react with water and the H-OH bond is broken.",
+      "marks": 1
+     },
+     {
+      "text": "Hydration: water molecules are added to a substance and no bond of water is broken.",
+      "marks": 1
+     },
+     {
+      "text": "NH₄⁺(aq) + H₂O(l) ⇌ NH₄OH(aq) + H⁺(aq)",
+      "marks": 1
+     },
+     {
+      "text": "The pH falls below 7.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Hydrolysis: the ions of a salt react with water and the H-OH bond is broken.",
+   "Hydration: water molecules are added to a substance and no bond of water is broken.",
+   "NH₄⁺(aq) + H₂O(l) ⇌ NH₄OH(aq) + H⁺(aq)",
+   "The pH falls below 7."
+  ],
+  "pages": [
+   203
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.203",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-004",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Conjugate acid-base pairs",
+  "slo_id": "C-11-B-130",
+  "slo": "Define conjugate acid-base pair",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Define a conjugate acid and a conjugate base. How is the strength of an acid related to the strength of its conjugate base? Give one example.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A conjugate acid is the species formed when a base accepts a proton.",
+      "marks": 1
+     },
+     {
+      "text": "A conjugate base is the species that is left when an acid donates a proton.",
+      "marks": 1
+     },
+     {
+      "text": "The stronger the acid, the weaker its conjugate base.",
+      "marks": 1
+     },
+     {
+      "text": "Example: HCl is a strong acid and Cl⁻ is a very weak base (or CH₃COOH is weak and CH₃COO⁻ is relatively strong).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A conjugate acid is the species formed when a base accepts a proton.",
+   "A conjugate base is the species that is left when an acid donates a proton.",
+   "The stronger the acid, the weaker its conjugate base.",
+   "Example: HCl is a strong acid and Cl⁻ is a very weak base (or CH₃COOH is weak and CH₃COO⁻ is relatively strong)."
+  ],
+  "pages": [
+   190,
+   191
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.190, 191",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-005",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Identifying conjugate pairs",
+  "slo_id": "C-11-B-131",
+  "slo": "Identify conjugate acid-base pairs in reactions",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write the formula of (i) the conjugate base of H₂PO₄⁻ (ii) the conjugate acid of CO₃²⁻ (iii) the conjugate acid of NH₃ (iv) the conjugate base of HNO₃.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) HPO₄²⁻",
+      "marks": 1
+     },
+     {
+      "text": "(ii) HCO₃⁻",
+      "marks": 1
+     },
+     {
+      "text": "(iii) NH₄⁺",
+      "marks": 1
+     },
+     {
+      "text": "(iv) NO₃⁻",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) HPO₄²⁻",
+   "(ii) HCO₃⁻",
+   "(iii) NH₄⁺",
+   "(iv) NO₃⁻"
+  ],
+  "pages": [
+   190,
+   191
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.190, 191",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-006",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Identifying conjugate pairs",
+  "slo_id": "C-11-B-131",
+  "slo": "Identify conjugate acid-base pairs in reactions",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In the reaction HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻, identify the two conjugate acid-base pairs. Show by an equation that HCO₃⁻ can also act as an acid.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "H₂CO₃ (acid) and HCO₃⁻ (base).",
+      "marks": 1
+     },
+     {
+      "text": "H₂O (acid) and OH⁻ (base).",
+      "marks": 1
+     },
+     {
+      "text": "HCO₃⁻ + H₂O ⇌ CO₃²⁻ + H₃O⁺",
+      "marks": 1
+     },
+     {
+      "text": "Here HCO₃⁻ donates a proton to water, so it is an acid; it is amphoteric.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "H₂CO₃ (acid) and HCO₃⁻ (base).",
+   "H₂O (acid) and OH⁻ (base).",
+   "HCO₃⁻ + H₂O ⇌ CO₃²⁻ + H₃O⁺",
+   "Here HCO₃⁻ donates a proton to water, so it is an acid; it is amphoteric."
+  ],
+  "pages": [
+   190,
+   191
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.190, 191",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-007",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Conjugate pairs and hydrolysis",
+  "slo_id": "C-11-B-132",
+  "slo": "Apply the concept of conjugate acid and conjugate base on salt hydrolysis",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "The acetate ion is hydrolysed in water, but the chloride ion is not. Explain with the idea of conjugate bases. Write the equation for the acetate ion.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "CH₃COOH is a weak acid, so its conjugate base CH₃COO⁻ is relatively strong and takes a proton from water.",
+      "marks": 1
+     },
+     {
+      "text": "HCl is a strong acid, so its conjugate base Cl⁻ is too weak to accept a proton from water.",
+      "marks": 1
+     },
+     {
+      "text": "CH₃COO⁻(aq) + H₂O(l) ⇌ CH₃COOH(aq) + OH⁻(aq)",
+      "marks": 1
+     },
+     {
+      "text": "The solution of sodium acetate is therefore basic, but that of sodium chloride is neutral.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "CH₃COOH is a weak acid, so its conjugate base CH₃COO⁻ is relatively strong and takes a proton from water.",
+   "HCl is a strong acid, so its conjugate base Cl⁻ is too weak to accept a proton from water.",
+   "CH₃COO⁻(aq) + H₂O(l) ⇌ CH₃COOH(aq) + OH⁻(aq)",
+   "The solution of sodium acetate is therefore basic, but that of sodium chloride is neutral."
+  ],
+  "pages": [
+   190,
+   203
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.190, 203",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-008",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "pH, Ka, pKa and Kw",
+  "slo_id": "C-11-B-133",
+  "slo": "Define mathematically the terms pH, Ka , pKa and Kw and use them in calculations (Kb and the equation Kw = Ka x Kb will not be tested)",
+  "level": "Knowledge",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Define mathematically (i) pH (ii) K_a for a weak acid HX (iii) pK_a (iv) K_w. Give the value of K_w at 25 °C.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) pH = -log [H⁺]",
+      "marks": 1
+     },
+     {
+      "text": "(ii) K_a = [H₃O⁺][X⁻]/[HX]",
+      "marks": 1
+     },
+     {
+      "text": "(iii) pK_a = -log K_a",
+      "marks": 1
+     },
+     {
+      "text": "(iv) K_w = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 25 °C",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) pH = -log [H⁺]",
+   "(ii) K_a = [H₃O⁺][X⁻]/[HX]",
+   "(iii) pK_a = -log K_a",
+   "(iv) K_w = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 25 °C"
+  ],
+  "pages": [
+   194,
+   198
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.194, 198",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-009",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Ka and pKa",
+  "slo_id": "C-11-B-133",
+  "slo": "Define mathematically the terms pH, Ka , pKa and Kw and use them in calculations (Kb and the equation Kw = Ka x Kb will not be tested)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "The K_a values of acids P and Q are 6.3 × 10⁻⁵ and 4.0 × 10⁻⁸. Calculate the pK_a of each acid. Which acid is stronger, and why?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "pK_a = -log K_a.",
+      "marks": 1
+     },
+     {
+      "text": "pK_a of P = -log(6.3 × 10⁻⁵) = 4.20.",
+      "marks": 1
+     },
+     {
+      "text": "pK_a of Q = -log(4.0 × 10⁻⁸) = 7.40.",
+      "marks": 1
+     },
+     {
+      "text": "P is stronger, because it has the greater K_a and the smaller pK_a.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "pK_a = -log K_a.",
+   "pK_a of P = -log(6.3 × 10⁻⁵) = 4.20.",
+   "pK_a of Q = -log(4.0 × 10⁻⁸) = 7.40.",
+   "P is stronger, because it has the greater K_a and the smaller pK_a."
+  ],
+  "pages": [
+   198,
+   199
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.198, 199",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-010",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Ionic product of water",
+  "slo_id": "C-11-B-133",
+  "slo": "Define mathematically the terms pH, Ka , pKa and Kw and use them in calculations (Kb and the equation Kw = Ka x Kb will not be tested)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "At 40 °C, K_w = 3.8 × 10⁻¹⁴. Calculate [H⁺] and the pH of pure water at this temperature. Is the water acidic? Explain.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "[H⁺] = √(3.8 × 10⁻¹⁴) = 1.95 × 10⁻⁷ M.",
+      "marks": 1
+     },
+     {
+      "text": "pH = -log(1.95 × 10⁻⁷) = 6.71.",
+      "marks": 1
+     },
+     {
+      "text": "No, it is neutral.",
+      "marks": 1
+     },
+     {
+      "text": "[H⁺] and [OH⁻] are still equal; only the neutral pH has changed with temperature.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "[H⁺] = √(3.8 × 10⁻¹⁴) = 1.95 × 10⁻⁷ M.",
+   "pH = -log(1.95 × 10⁻⁷) = 6.71.",
+   "No, it is neutral.",
+   "[H⁺] and [OH⁻] are still equal; only the neutral pH has changed with temperature."
+  ],
+  "pages": [
+   194
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.194",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-011",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "pH of strong acid and strong alkali",
+  "slo_id": "C-11-B-134",
+  "slo": "Calculate [H+ (aq) ] and pH values for (a) strong acids (b) strong alkalis (c) weak acids (d) weak alkalis",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Calculate the pH of (i) 0.025 M HNO₃ and (ii) 0.040 M KOH at 25 °C.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) HNO₃ is fully ionized, so [H⁺] = 0.025 M.",
+      "marks": 1
+     },
+     {
+      "text": "pH = -log 0.025 = 1.60.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) [OH⁻] = 0.040 M, so pOH = -log 0.040 = 1.40.",
+      "marks": 1
+     },
+     {
+      "text": "pH = 14 - 1.40 = 12.60.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) HNO₃ is fully ionized, so [H⁺] = 0.025 M.",
+   "pH = -log 0.025 = 1.60.",
+   "(ii) [OH⁻] = 0.040 M, so pOH = -log 0.040 = 1.40.",
+   "pH = 14 - 1.40 = 12.60."
+  ],
+  "pages": [
+   195,
+   196
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.195, 196",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-012",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "pH of a strong acid",
+  "slo_id": "C-11-B-134",
+  "slo": "Calculate [H+ (aq) ] and pH values for (a) strong acids (b) strong alkalis (c) weak acids (d) weak alkalis",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "1.46 g of pure HCl is dissolved in water to make 2.0 dm³ of solution. Calculate the pH. (HCl = 36.5 g mol⁻¹) What happens to the pH if the solution is diluted ten times?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Moles of HCl = 1.46/36.5 = 0.040 mol.",
+      "marks": 1
+     },
+     {
+      "text": "[H⁺] = 0.040/2.0 = 0.020 M.",
+      "marks": 1
+     },
+     {
+      "text": "pH = -log 0.020 = 1.70.",
+      "marks": 1
+     },
+     {
+      "text": "[H⁺] becomes ten times smaller, so the pH rises by 1 to 2.70.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Moles of HCl = 1.46/36.5 = 0.040 mol.",
+   "[H⁺] = 0.040/2.0 = 0.020 M.",
+   "pH = -log 0.020 = 1.70.",
+   "[H⁺] becomes ten times smaller, so the pH rises by 1 to 2.70."
+  ],
+  "pages": [
+   195,
+   196
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.195, 196",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-013",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "pH of a weak alkali",
+  "slo_id": "C-11-B-134",
+  "slo": "Calculate [H+ (aq) ] and pH values for (a) strong acids (b) strong alkalis (c) weak acids (d) weak alkalis",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "In a 0.10 M solution of a weak base B only 1.3% of the base is ionized. Calculate [OH⁻] and the pH at 25 °C. How would the pH of 0.10 M NaOH compare with it?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "[OH⁻] = 0.10 × 1.3/100 = 1.3 × 10⁻³ M.",
+      "marks": 1
+     },
+     {
+      "text": "pOH = -log(1.3 × 10⁻³) = 2.89.",
+      "marks": 1
+     },
+     {
+      "text": "pH = 14 - 2.89 = 11.11.",
+      "marks": 1
+     },
+     {
+      "text": "0.10 M NaOH is fully ionized, so its pH is higher (13).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "[OH⁻] = 0.10 × 1.3/100 = 1.3 × 10⁻³ M.",
+   "pOH = -log(1.3 × 10⁻³) = 2.89.",
+   "pH = 14 - 2.89 = 11.11.",
+   "0.10 M NaOH is fully ionized, so its pH is higher (13)."
+  ],
+  "pages": [
+   200,
+   201
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.200, 201",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-014",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "[H₃O⁺] of a weak acid",
+  "slo_id": "C-11-B-143",
+  "slo": "Calculate the [H3O+] given the Ka and molar concentration of weak acid",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Calculate [H₃O⁺] in 0.20 M CH₃COOH (K_a = 1.8 × 10⁻⁵) and the pH of the solution. State the approximation you have used.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "K_a = [H₃O⁺][CH₃COO⁻]/[CH₃COOH] = x²/0.20.",
+      "marks": 1
+     },
+     {
+      "text": "x = √(1.8 × 10⁻⁵ × 0.20) = 1.9 × 10⁻³ M.",
+      "marks": 1
+     },
+     {
+      "text": "pH = -log(1.9 × 10⁻³) = 2.72.",
+      "marks": 1
+     },
+     {
+      "text": "x is very small compared with 0.20, so 0.20 - x is taken as 0.20.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "K_a = [H₃O⁺][CH₃COO⁻]/[CH₃COOH] = x²/0.20.",
+   "x = √(1.8 × 10⁻⁵ × 0.20) = 1.9 × 10⁻³ M.",
+   "pH = -log(1.9 × 10⁻³) = 2.72.",
+   "x is very small compared with 0.20, so 0.20 - x is taken as 0.20."
+  ],
+  "pages": [
+   199,
+   200
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.199, 200",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-015",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Ka from [H₃O⁺]",
+  "slo_id": "C-11-B-143",
+  "slo": "Calculate the [H3O+] given the Ka and molar concentration of weak acid",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A 0.050 M solution of a weak acid HX has [H₃O⁺] = 1.5 × 10⁻³ M. Calculate K_a and the percentage ionization of the acid. Is HX weaker or stronger than acetic acid (K_a = 1.8 × 10⁻⁵)?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "K_a = (1.5 × 10⁻³)²/(0.050 - 0.0015).",
+      "marks": 1
+     },
+     {
+      "text": "K_a = 4.6 × 10⁻⁵.",
+      "marks": 1
+     },
+     {
+      "text": "Percentage ionization = (1.5 × 10⁻³/0.050) × 100 = 3.0%.",
+      "marks": 1
+     },
+     {
+      "text": "Stronger, because its K_a is greater.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "K_a = (1.5 × 10⁻³)²/(0.050 - 0.0015).",
+   "K_a = 4.6 × 10⁻⁵.",
+   "Percentage ionization = (1.5 × 10⁻³/0.050) × 100 = 3.0%.",
+   "Stronger, because its K_a is greater."
+  ],
+  "pages": [
+   198,
+   199,
+   200
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.198, 199, 200",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-016",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Lewis acids and bases",
+  "slo_id": "C-11-B-135",
+  "slo": "Distinguish that Lewis acids accept lone pair, and Lewis bases donate lone pair to make a coordinate covalent bond",
+  "level": "Understanding",
+  "task": "compare",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Differentiate between a Lewis acid and a Lewis base. In BF₃ + F⁻ → BF₄⁻, identify each and explain your answer.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "A Lewis acid accepts a pair of electrons to form a coordinate covalent bond.",
+      "marks": 1
+     },
+     {
+      "text": "A Lewis base donates a pair of electrons to form a coordinate covalent bond.",
+      "marks": 1
+     },
+     {
+      "text": "BF₃ is the Lewis acid, because boron has only six valence electrons.",
+      "marks": 1
+     },
+     {
+      "text": "F⁻ is the Lewis base, because it has lone pairs to donate.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "A Lewis acid accepts a pair of electrons to form a coordinate covalent bond.",
+   "A Lewis base donates a pair of electrons to form a coordinate covalent bond.",
+   "BF₃ is the Lewis acid, because boron has only six valence electrons.",
+   "F⁻ is the Lewis base, because it has lone pairs to donate."
+  ],
+  "pages": [
+   191,
+   192
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.191, 192",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-017",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Lewis acids and bases",
+  "slo_id": "C-11-B-135",
+  "slo": "Distinguish that Lewis acids accept lone pair, and Lewis bases donate lone pair to make a coordinate covalent bond",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Classify each species as a Lewis acid or a Lewis base and give the reason: (i) H⁺ (ii) H₂O (iii) AlCl₃ (iv) CN⁻.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Lewis acid: it has an empty orbital and accepts an electron pair.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Lewis base: the oxygen atom has lone pairs.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Lewis acid: aluminium has an incomplete octet.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Lewis base: it has a negative charge and a lone pair to donate.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Lewis acid: it has an empty orbital and accepts an electron pair.",
+   "(ii) Lewis base: the oxygen atom has lone pairs.",
+   "(iii) Lewis acid: aluminium has an incomplete octet.",
+   "(iv) Lewis base: it has a negative charge and a lone pair to donate."
+  ],
+  "pages": [
+   191,
+   192,
+   193
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.191, 192, 193",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-018",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "pH of a buffer solution",
+  "slo_id": "C-11-B-136",
+  "slo": "Calculate the pH of buffer solutions from given data",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Calculate the pH of a buffer that is 0.25 M in CH₃COOH and 0.40 M in CH₃COONa. (pK_a = 4.74) What should the ratio [salt]/[acid] be to get a buffer of pH 4.74?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "pH = pK_a + log([salt]/[acid]).",
+      "marks": 1
+     },
+     {
+      "text": "= 4.74 + log(0.40/0.25) = 4.74 + 0.20.",
+      "marks": 1
+     },
+     {
+      "text": "pH = 4.94.",
+      "marks": 1
+     },
+     {
+      "text": "The ratio must be 1, because log 1 = 0.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "pH = pK_a + log([salt]/[acid]).",
+   "= 4.74 + log(0.40/0.25) = 4.74 + 0.20.",
+   "pH = 4.94.",
+   "The ratio must be 1, because log 1 = 0."
+  ],
+  "pages": [
+   201,
+   202
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.201, 202",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-019",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "pH of a basic buffer",
+  "slo_id": "C-11-B-136",
+  "slo": "Calculate the pH of buffer solutions from given data",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "A buffer contains 0.20 M NH₄OH and 0.10 M NH₄Cl. pK_b of NH₄OH is 4.74. Calculate its pOH and pH. What is meant by a buffer solution?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "pOH = pK_b + log([salt]/[base]) = 4.74 + log(0.10/0.20).",
+      "marks": 1
+     },
+     {
+      "text": "pOH = 4.74 - 0.30 = 4.44.",
+      "marks": 1
+     },
+     {
+      "text": "pH = 14 - 4.44 = 9.56.",
+      "marks": 1
+     },
+     {
+      "text": "A solution whose pH does not change much when a small amount of acid or base is added.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "pOH = pK_b + log([salt]/[base]) = 4.74 + log(0.10/0.20).",
+   "pOH = 4.74 - 0.30 = 4.44.",
+   "pH = 14 - 4.44 = 9.56.",
+   "A solution whose pH does not change much when a small amount of acid or base is added."
+  ],
+  "pages": [
+   201,
+   202
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.201, 202",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-020",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Will a precipitate form?",
+  "slo_id": "C-11-B-137",
+  "slo": "Demonstrate the ability to comprehend and effectively apply the concept of solubility product. (Ksp)",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Equal volumes of 2.0 × 10⁻³ M Pb(NO₃)₂ and 2.0 × 10⁻³ M Na₂SO₄ are mixed. K_sp of PbSO₄ = 1.6 × 10⁻⁸. Show by calculation whether a precipitate forms.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "On mixing, the volume doubles, so [Pb²⁺] = [SO₄²⁻] = 1.0 × 10⁻³ M.",
+      "marks": 1
+     },
+     {
+      "text": "Ion product Q = [Pb²⁺][SO₄²⁻].",
+      "marks": 1
+     },
+     {
+      "text": "Q = (1.0 × 10⁻³)² = 1.0 × 10⁻⁶.",
+      "marks": 1
+     },
+     {
+      "text": "Q is greater than K_sp, so PbSO₄ is precipitated.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "On mixing, the volume doubles, so [Pb²⁺] = [SO₄²⁻] = 1.0 × 10⁻³ M.",
+   "Ion product Q = [Pb²⁺][SO₄²⁻].",
+   "Q = (1.0 × 10⁻³)² = 1.0 × 10⁻⁶.",
+   "Q is greater than K_sp, so PbSO₄ is precipitated."
+  ],
+  "pages": [
+   205,
+   206
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.205, 206",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-021",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Solubility product",
+  "slo_id": "C-11-B-137",
+  "slo": "Demonstrate the ability to comprehend and effectively apply the concept of solubility product. (Ksp)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is the solubility product of a salt? State the conditions, in terms of the ion product Q and K_sp, for (i) precipitation (ii) no precipitation (iii) a saturated solution.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the product of the equilibrium concentrations of the ions of a slightly soluble salt, each raised to a power equal to its coefficient in the balanced equation.",
+      "marks": 1
+     },
+     {
+      "text": "(i) Q > K_sp",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Q < K_sp",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Q = K_sp",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the product of the equilibrium concentrations of the ions of a slightly soluble salt, each raised to a power equal to its coefficient in the balanced equation.",
+   "(i) Q > K_sp",
+   "(ii) Q < K_sp",
+   "(iii) Q = K_sp"
+  ],
+  "pages": [
+   204,
+   205
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.204, 205",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-022",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Ksp expressions",
+  "slo_id": "C-11-B-138",
+  "slo": "Construct an expression for Ksp",
+  "level": "Understanding",
+  "task": "equations",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "Write the K_sp expression for (i) AgI (ii) PbCl₂ (iii) Fe(OH)₃ (iv) Ag₂CrO₄.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) K_sp = [Ag⁺][I⁻]",
+      "marks": 1
+     },
+     {
+      "text": "(ii) K_sp = [Pb²⁺][Cl⁻]²",
+      "marks": 1
+     },
+     {
+      "text": "(iii) K_sp = [Fe³⁺][OH⁻]³",
+      "marks": 1
+     },
+     {
+      "text": "(iv) K_sp = [Ag⁺]²[CrO₄²⁻]",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) K_sp = [Ag⁺][I⁻]",
+   "(ii) K_sp = [Pb²⁺][Cl⁻]²",
+   "(iii) K_sp = [Fe³⁺][OH⁻]³",
+   "(iv) K_sp = [Ag⁺]²[CrO₄²⁻]"
+  ],
+  "pages": [
+   204,
+   205
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.204, 205",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-023",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Ksp from solubility",
+  "slo_id": "C-11-B-139",
+  "slo": "Calculate Ksp from concentrations and vice versa",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "The solubility of CaF₂ in water is 2.1 × 10⁻⁴ mol dm⁻³. Calculate its K_sp. Why is the concentration of solid CaF₂ not included in the expression?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "[Ca²⁺] = 2.1 × 10⁻⁴ M and [F⁻] = 2 × 2.1 × 10⁻⁴ = 4.2 × 10⁻⁴ M.",
+      "marks": 1
+     },
+     {
+      "text": "K_sp = [Ca²⁺][F⁻]² = (2.1 × 10⁻⁴)(4.2 × 10⁻⁴)².",
+      "marks": 1
+     },
+     {
+      "text": "K_sp = 3.7 × 10⁻¹¹.",
+      "marks": 1
+     },
+     {
+      "text": "It is a pure solid, so its concentration is constant.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "[Ca²⁺] = 2.1 × 10⁻⁴ M and [F⁻] = 2 × 2.1 × 10⁻⁴ = 4.2 × 10⁻⁴ M.",
+   "K_sp = [Ca²⁺][F⁻]² = (2.1 × 10⁻⁴)(4.2 × 10⁻⁴)².",
+   "K_sp = 3.7 × 10⁻¹¹.",
+   "It is a pure solid, so its concentration is constant."
+  ],
+  "pages": [
+   205,
+   206
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.205, 206",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-024",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Solubility from Ksp",
+  "slo_id": "C-11-B-139",
+  "slo": "Calculate Ksp from concentrations and vice versa",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "K_sp of BaSO₄ is 1.1 × 10⁻¹⁰ at 25 °C. Calculate its solubility in mol dm⁻³ and in g dm⁻³. (BaSO₄ = 233 g mol⁻¹)",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "K_sp = [Ba²⁺][SO₄²⁻] = s².",
+      "marks": 1
+     },
+     {
+      "text": "s = √(1.1 × 10⁻¹⁰).",
+      "marks": 1
+     },
+     {
+      "text": "s = 1.05 × 10⁻⁵ mol dm⁻³.",
+      "marks": 1
+     },
+     {
+      "text": "In grams: 1.05 × 10⁻⁵ × 233 = 2.4 × 10⁻³ g dm⁻³.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "K_sp = [Ba²⁺][SO₄²⁻] = s².",
+   "s = √(1.1 × 10⁻¹⁰).",
+   "s = 1.05 × 10⁻⁵ mol dm⁻³.",
+   "In grams: 1.05 × 10⁻⁵ × 233 = 2.4 × 10⁻³ g dm⁻³."
+  ],
+  "pages": [
+   205,
+   206
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.205, 206",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-025",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Ion concentrations of a slightly soluble salt",
+  "slo_id": "C-11-B-144",
+  "slo": "Calculate concentrations of ions of slightly soluble salts",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "K_sp of Mg(OH)₂ is 1.2 × 10⁻¹¹. Calculate [Mg²⁺] and [OH⁻] in its saturated solution. Is the solution acidic or basic?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "If [Mg²⁺] = s, then [OH⁻] = 2s and K_sp = s(2s)² = 4s³.",
+      "marks": 1
+     },
+     {
+      "text": "s = ∛(1.2 × 10⁻¹¹/4) = 1.44 × 10⁻⁴ M = [Mg²⁺].",
+      "marks": 1
+     },
+     {
+      "text": "[OH⁻] = 2s = 2.88 × 10⁻⁴ M.",
+      "marks": 1
+     },
+     {
+      "text": "Basic, because [OH⁻] is greater than 10⁻⁷ M.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "If [Mg²⁺] = s, then [OH⁻] = 2s and K_sp = s(2s)² = 4s³.",
+   "s = ∛(1.2 × 10⁻¹¹/4) = 1.44 × 10⁻⁴ M = [Mg²⁺].",
+   "[OH⁻] = 2s = 2.88 × 10⁻⁴ M.",
+   "Basic, because [OH⁻] is greater than 10⁻⁷ M."
+  ],
+  "pages": [
+   204,
+   205,
+   206
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.204, 205, 206",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-026",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Common ion effect",
+  "slo_id": "C-11-B-140",
+  "slo": "Apply the concept of the common ion effect to describe why the solubility of a substance changes when it is dissolved in a solution containing a common ion",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is the common ion effect? Explain why AgCl is less soluble in NaCl solution than in pure water.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is the decrease in the solubility (or ionization) of an electrolyte when a strong electrolyte with an ion in common is added.",
+      "marks": 1
+     },
+     {
+      "text": "AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)",
+      "marks": 1
+     },
+     {
+      "text": "NaCl gives Cl⁻ ions, so the ion product [Ag⁺][Cl⁻] becomes greater than K_sp.",
+      "marks": 1
+     },
+     {
+      "text": "The equilibrium shifts to the left and solid AgCl separates out until the ion product equals K_sp again.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is the decrease in the solubility (or ionization) of an electrolyte when a strong electrolyte with an ion in common is added.",
+   "AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)",
+   "NaCl gives Cl⁻ ions, so the ion product [Ag⁺][Cl⁻] becomes greater than K_sp.",
+   "The equilibrium shifts to the left and solid AgCl separates out until the ion product equals K_sp again."
+  ],
+  "pages": [
+   206,
+   207
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.206, 207",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-027",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Common ion effect",
+  "slo_id": "C-11-B-140",
+  "slo": "Apply the concept of the common ion effect to describe why the solubility of a substance changes when it is dissolved in a solution containing a common ion",
+  "level": "Application",
+  "task": "predict",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "HCl gas is passed through a saturated solution of NaCl. What is observed, and why? Will the same happen if CO₂ is passed instead?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Pure solid NaCl is precipitated.",
+      "marks": 1
+     },
+     {
+      "text": "HCl gives Cl⁻, the common ion, so [Na⁺][Cl⁻] becomes greater than the solubility product and the equilibrium NaCl(s) ⇌ Na⁺ + Cl⁻ shifts to the left.",
+      "marks": 1
+     },
+     {
+      "text": "No, NaCl will not separate with CO₂.",
+      "marks": 1
+     },
+     {
+      "text": "CO₂ gives neither Na⁺ nor Cl⁻, so there is no common ion.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Pure solid NaCl is precipitated.",
+   "HCl gives Cl⁻, the common ion, so [Na⁺][Cl⁻] becomes greater than the solubility product and the equilibrium NaCl(s) ⇌ Na⁺ + Cl⁻ shifts to the left.",
+   "No, NaCl will not separate with CO₂.",
+   "CO₂ gives neither Na⁺ nor Cl⁻, so there is no common ion."
+  ],
+  "pages": [
+   206,
+   207
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.206, 207",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-028",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Common ion calculation",
+  "slo_id": "C-11-B-141",
+  "slo": "Perform calculations using Ksp values and concentration of a common ion",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "K_sp of AgBr is 5.0 × 10⁻¹³. Calculate its solubility in (i) pure water and (ii) 0.010 M NaBr. How many times does the common ion decrease the solubility?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) s = √(5.0 × 10⁻¹³) = 7.1 × 10⁻⁷ M.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) [Br⁻] = 0.010 M (from NaBr), so s = [Ag⁺] = 5.0 × 10⁻¹³/0.010.",
+      "marks": 1
+     },
+     {
+      "text": "s = 5.0 × 10⁻¹¹ M.",
+      "marks": 1
+     },
+     {
+      "text": "About 1.4 × 10⁴ times (7.1 × 10⁻⁷/5.0 × 10⁻¹¹).",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) s = √(5.0 × 10⁻¹³) = 7.1 × 10⁻⁷ M.",
+   "(ii) [Br⁻] = 0.010 M (from NaBr), so s = [Ag⁺] = 5.0 × 10⁻¹³/0.010.",
+   "s = 5.0 × 10⁻¹¹ M.",
+   "About 1.4 × 10⁴ times (7.1 × 10⁻⁷/5.0 × 10⁻¹¹)."
+  ],
+  "pages": [
+   206,
+   207
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.206, 207",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH09-029",
+  "chapter": 9,
+  "chapter_title": "Acids-Bases Chemistry",
+  "topic": "Common ion calculation",
+  "slo_id": "C-11-B-141",
+  "slo": "Perform calculations using Ksp values and concentration of a common ion",
+  "level": "Application",
+  "task": "numerical",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Calculate the solubility of PbI₂ (K_sp = 8.0 × 10⁻⁹) in 0.10 M KI. What assumption did you make about the I⁻ ions?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "K_sp = [Pb²⁺][I⁻]².",
+      "marks": 1
+     },
+     {
+      "text": "[Pb²⁺] = 8.0 × 10⁻⁹/(0.10)².",
+      "marks": 1
+     },
+     {
+      "text": "Solubility = 8.0 × 10⁻⁷ M.",
+      "marks": 1
+     },
+     {
+      "text": "The I⁻ that comes from PbI₂ is negligible compared with the 0.10 M from KI.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "K_sp = [Pb²⁺][I⁻]².",
+   "[Pb²⁺] = 8.0 × 10⁻⁹/(0.10)².",
+   "Solubility = 8.0 × 10⁻⁷ M.",
+   "The I⁻ that comes from PbI₂ is negligible compared with the 0.10 M from KI."
+  ],
+  "pages": [
+   206,
+   207
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.206, 207",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": true,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]

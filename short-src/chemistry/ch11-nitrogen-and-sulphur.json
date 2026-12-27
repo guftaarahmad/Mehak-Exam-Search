@@ -1,0 +1,382 @@
+[
+ {
+  "id": "GEN-CHM11-SQ-CH11-001",
+  "chapter": 11,
+  "chapter_title": "Nitrogen and Sulphur",
+  "topic": "Photochemical smog",
+  "slo_id": "C-11-C-35",
+  "slo": "Explain the role of NO and NO2 in the formation of photochemical smog, specifically in the reaction with unburned hydrocarbons to form Peroxyacetyl nitrate (PAN)",
+  "level": "Knowledge",
+  "task": "describe",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "What is photochemical smog? Name the two types of pollutants from which it forms and the energy source needed. Why is it more common in summer?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It is a mixture of pollutants that makes a brown haze in the air.",
+      "marks": 1
+     },
+     {
+      "text": "It forms from oxides of nitrogen (NO and NO₂) and volatile organic compounds (unburned hydrocarbons).",
+      "marks": 1
+     },
+     {
+      "text": "Sunlight supplies the energy for the reactions.",
+      "marks": 1
+     },
+     {
+      "text": "Sunlight is strongest in summer, so more smog forms.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It is a mixture of pollutants that makes a brown haze in the air.",
+   "It forms from oxides of nitrogen (NO and NO₂) and volatile organic compounds (unburned hydrocarbons).",
+   "Sunlight supplies the energy for the reactions.",
+   "Sunlight is strongest in summer, so more smog forms."
+  ],
+  "pages": [
+   233,
+   234
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.233, 234",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH11-002",
+  "chapter": 11,
+  "chapter_title": "Nitrogen and Sulphur",
+  "topic": "Formation of PAN",
+  "slo_id": "C-11-C-35",
+  "slo": "Explain the role of NO and NO2 in the formation of photochemical smog, specifically in the reaction with unburned hydrocarbons to form Peroxyacetyl nitrate (PAN)",
+  "level": "Understanding",
+  "task": "mechanism",
+  "marks": 4,
+  "mark_split": "3+1",
+  "question": "Explain in steps how NO₂ and unburned hydrocarbons form peroxyacetyl nitrate (PAN) in sunlight. Why is PAN called a secondary pollutant?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "NO₂ absorbs sunlight and splits: NO₂ → NO + O",
+      "marks": 1
+     },
+     {
+      "text": "The oxygen atom reacts with unburned hydrocarbons to form peroxyacyl radicals, RCO₃•.",
+      "marks": 1
+     },
+     {
+      "text": "These radicals combine with an oxide of nitrogen: RCO₃• + NO₂ → RCO₃NO₂ (PAN)",
+      "marks": 1
+     },
+     {
+      "text": "It is not given out directly from a source; it forms in the air from other pollutants.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "NO₂ absorbs sunlight and splits: NO₂ → NO + O",
+   "The oxygen atom reacts with unburned hydrocarbons to form peroxyacyl radicals, RCO₃•.",
+   "These radicals combine with an oxide of nitrogen: RCO₃• + NO₂ → RCO₃NO₂ (PAN)",
+   "It is not given out directly from a source; it forms in the air from other pollutants."
+  ],
+  "pages": [
+   233,
+   234,
+   257
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.233, 234, 257",
+  "confidence": "medium",
+  "confidence_note": "The book prints NO in the last step; the balanced reaction that gives PAN uses NO₂, so NO₂ is shown here.",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH11-003",
+  "chapter": 11,
+  "chapter_title": "Nitrogen and Sulphur",
+  "topic": "Role of NO and NO₂ in smog",
+  "slo_id": "C-11-C-35",
+  "slo": "Explain the role of NO and NO2 in the formation of photochemical smog, specifically in the reaction with unburned hydrocarbons to form Peroxyacetyl nitrate (PAN)",
+  "level": "Application",
+  "task": "reason",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "In a city the amounts of NO and hydrocarbons are high in the early morning; NO₂ rises later, and PAN and ozone are highest around noon. Explain this order.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Morning traffic gives out NO and unburned hydrocarbons.",
+      "marks": 1
+     },
+     {
+      "text": "NO is then oxidized in the air to NO₂, for example by ozone: NO + O₃ → NO₂ + O₂",
+      "marks": 1
+     },
+     {
+      "text": "Strong sunlight splits NO₂ into NO and O atoms: NO₂ → NO + O",
+      "marks": 1
+     },
+     {
+      "text": "The O atoms give ozone with O₂ and start the reactions that change hydrocarbons into PAN.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Morning traffic gives out NO and unburned hydrocarbons.",
+   "NO is then oxidized in the air to NO₂, for example by ozone: NO + O₃ → NO₂ + O₂",
+   "Strong sunlight splits NO₂ into NO and O atoms: NO₂ → NO + O",
+   "The O atoms give ozone with O₂ and start the reactions that change hydrocarbons into PAN."
+  ],
+  "pages": [
+   233,
+   234,
+   257
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.233, 234, 257",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH11-004",
+  "chapter": 11,
+  "chapter_title": "Nitrogen and Sulphur",
+  "topic": "Effects of PAN",
+  "slo_id": "C-11-C-35",
+  "slo": "Explain the role of NO and NO2 in the formation of photochemical smog, specifically in the reaction with unburned hydrocarbons to form Peroxyacetyl nitrate (PAN)",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Give two harmful effects of PAN. How does PAN carry the oxides of nitrogen to places far from the city?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "It irritates the eyes.",
+      "marks": 1
+     },
+     {
+      "text": "It irritates the respiratory tract.",
+      "marks": 1
+     },
+     {
+      "text": "PAN is stable enough to travel long distances and acts as a store of NOₓ.",
+      "marks": 1
+     },
+     {
+      "text": "In warmer lower air it decomposes and releases NO₂, which forms smog there.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "It irritates the eyes.",
+   "It irritates the respiratory tract.",
+   "PAN is stable enough to travel long distances and acts as a store of NOₓ.",
+   "In warmer lower air it decomposes and releases NO₂, which forms smog there."
+  ],
+  "pages": [
+   233,
+   234
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.233, 234",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH11-005",
+  "chapter": 11,
+  "chapter_title": "Nitrogen and Sulphur",
+  "topic": "Uses of sulphur compounds",
+  "slo_id": "C-11-C-41",
+  "slo": "Explain the uses of sulfur compounds in industry and everyday life: fertilizers, gunpowder, rubber, and the synthesis of dyes, drugs and fragrances",
+  "level": "Knowledge",
+  "task": "list",
+  "marks": 4,
+  "mark_split": "4",
+  "question": "State how sulphur or its compounds are used in (i) fertilizers (ii) gunpowder (iii) the rubber industry (iv) the making of drugs.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Sulphuric acid and ammonium sulphate are used to make fertilizers that supply sulphur to crops.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Sulphur is mixed with charcoal and potassium nitrate and helps the combustion.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Sulphur is used in the vulcanization of rubber.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Sulphonyl chlorides are intermediates in the synthesis of sulphonamide antibiotics.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Sulphuric acid and ammonium sulphate are used to make fertilizers that supply sulphur to crops.",
+   "(ii) Sulphur is mixed with charcoal and potassium nitrate and helps the combustion.",
+   "(iii) Sulphur is used in the vulcanization of rubber.",
+   "(iv) Sulphonyl chlorides are intermediates in the synthesis of sulphonamide antibiotics."
+  ],
+  "pages": [
+   237,
+   238
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.237, 238",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH11-006",
+  "chapter": 11,
+  "chapter_title": "Nitrogen and Sulphur",
+  "topic": "Uses of sulphur compounds",
+  "slo_id": "C-11-C-41",
+  "slo": "Explain the uses of sulfur compounds in industry and everyday life: fertilizers, gunpowder, rubber, and the synthesis of dyes, drugs and fragrances",
+  "level": "Understanding",
+  "task": "explain",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Why do crops need sulphur? Name one fertilizer that supplies it. How does sulphur dioxide preserve food?",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "Plants need sulphur to make important amino acids and vitamins for their growth.",
+      "marks": 1
+     },
+     {
+      "text": "Ammonium sulphate, (NH₄)₂SO₄.",
+      "marks": 1
+     },
+     {
+      "text": "Sulphur dioxide is a reducing agent.",
+      "marks": 1
+     },
+     {
+      "text": "It is oxidized itself and so prevents the oxidation of the food.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "Plants need sulphur to make important amino acids and vitamins for their growth.",
+   "Ammonium sulphate, (NH₄)₂SO₄.",
+   "Sulphur dioxide is a reducing agent.",
+   "It is oxidized itself and so prevents the oxidation of the food."
+  ],
+  "pages": [
+   237,
+   238
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.237, 238",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ },
+ {
+  "id": "GEN-CHM11-SQ-CH11-007",
+  "chapter": 11,
+  "chapter_title": "Nitrogen and Sulphur",
+  "topic": "Uses of sulphur compounds",
+  "slo_id": "C-11-C-41",
+  "slo": "Explain the uses of sulfur compounds in industry and everyday life: fertilizers, gunpowder, rubber, and the synthesis of dyes, drugs and fragrances",
+  "level": "Application",
+  "task": "apply",
+  "marks": 4,
+  "mark_split": "2+2",
+  "question": "Suggest which sulphur substance each factory needs and for what purpose: (i) a factory that makes car tyres (ii) a factory that makes dyes and medicines.",
+  "table": [],
+  "marking": [
+   {
+    "need": 4,
+    "any": false,
+    "points": [
+     {
+      "text": "(i) Sulphur.",
+      "marks": 1
+     },
+     {
+      "text": "It is used to vulcanize rubber.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Sulphur-containing organic compounds such as thiols or sulphonyl chlorides.",
+      "marks": 1
+     },
+     {
+      "text": "They are intermediates in the synthesis of dyes, sulpha drugs and other organic molecules.",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": [
+   "(i) Sulphur.",
+   "It is used to vulcanize rubber.",
+   "(ii) Sulphur-containing organic compounds such as thiols or sulphonyl chlorides.",
+   "They are intermediates in the synthesis of dyes, sulpha drugs and other organic molecules."
+  ],
+  "pages": [
+   237,
+   238
+  ],
+  "source": "NBF Chemistry Grade 11 (1st Ed. 2024), PDF p.237, 238",
+  "confidence": "high",
+  "confidence_note": "",
+  "numerically_checked": false,
+  "origin": "generated-practice",
+  "is_past_paper": false
+ }
+]
