@@ -61,7 +61,7 @@
           </span>
           <span class="choice-body">
             <strong>Advanced MCQ Practice Test</strong>
-            <span>Chapter-wise practice test from the new 11th Biology book for 2027 exams. Generated practice questions, not past papers.</span>
+            <span>Chapter-wise practice test from the new 11th Biology and Physics books for 2027 exams. Generated practice questions, not past papers.</span>
           </span>
           <span class="choice-go" aria-hidden="true">&rarr;</span>
         </a>
@@ -82,6 +82,8 @@
         const q = name === "biology" ? "" : `?subject=${name}`;
         document.getElementById("goSearch").href = `search.html${q}`;
         document.getElementById("goTest").href = `test.html${q}`;
+        // Practice MCQs exist for Biology and Physics only; other subjects open the Biology set.
+        document.getElementById("goPractice").href = `practice.html${name === "physics" ? q : ""}`;
         buttons.forEach((b) => {
           const on = b.dataset.subject === name;
           b.classList.toggle("active", on);

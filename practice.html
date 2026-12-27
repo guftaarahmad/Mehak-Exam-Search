@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Advanced MCQ Practice Test: FBISE 11th Biology, Chapter-wise from the New NBF Book | Mehak's Exam Search</title>
-  <meta name="description" content="724 new practice MCQs for FBISE HSSC-I (11th class) Biology, written chapter-wise from the new NBF 11th book for 2027 exams. Pick chapters, answer shuffled MCQs and see your score with the correct answer and book page for each.">
+  <title>Advanced MCQ Practice Test: FBISE 11th Biology and Physics, Chapter-wise from the New NBF Books | Mehak's Exam Search</title>
+  <meta name="description" content="New practice MCQs for FBISE HSSC-I (11th class) Biology and Physics, written chapter-wise from the new NBF 11th books for 2027 exams. Pick chapters, answer shuffled MCQs and see your score with the correct answer and book page for each.">
   <meta name="theme-color" content="#0f2a24">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,8 +18,8 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>
         Home
       </a>
-      <span class="topbar-title">Advanced MCQ Practice Test · Biology</span>
-      <a class="top-link" href="test.html">MCQ test from Past papers &rarr;</a>
+      <span class="topbar-title">Advanced MCQ Practice Test · <span class="subj-name">Biology</span></span>
+      <a class="top-link test-link" href="test.html">MCQ test from Past papers &rarr;</a>
     </div>
   </div>
 
@@ -27,7 +27,11 @@
     <div class="wrap">
       <p class="eyebrow">Mehak's Exam Search · Advanced MCQ Practice Test (generated)</p>
       <h1>Practice test from<br><em>every chapter of the new book.</em></h1>
-      <p class="lede">New MCQs written chapter by chapter from the NBF 11th class Biology book (National Curriculum 2022-23) for students sitting the 2027 FBISE exams. Questions and options are shuffled every time.</p>
+      <p class="lede">New MCQs written chapter by chapter from the NBF 11th class <span class="subj-name">Biology</span> book (National Curriculum 2022-23) for students sitting the 2027 FBISE exams. Questions and options are shuffled every time.</p>
+      <div class="subjects" role="radiogroup" aria-label="Subject" id="subjects">
+        <button type="button" class="subject active" role="radio" aria-checked="true" data-subject="biology">Biology</button>
+        <button type="button" class="subject" role="radio" aria-checked="false" data-subject="physics">Physics</button>
+      </div>
       <p class="practice-badge"><strong>Generated practice questions, not past paper questions.</strong> They were written in FBISE's MCQ style from the textbook, so the answers are not official.</p>
     </div>
   </header>
@@ -36,7 +40,7 @@
     <!-- Setup -->
     <section id="setup" class="panel">
       <h2 class="panel-title">1. Choose chapters</h2>
-      <p class="panel-note">Biology only for now. Chapters follow the NBF 11th class Biology book (1st edition 2024). The number next to each chapter is how many practice MCQs it has. Topics that FBISE marks as formative (not examined) in its Assessment Framework are left out.</p>
+      <p class="panel-note">Biology and Physics for now. Chapters follow the NBF 11th class <span class="subj-name">Biology</span> book (<span class="subj-edition">1st edition 2024</span>). The number next to each chapter is how many practice MCQs it has. Topics that FBISE marks as formative (not examined) in its Assessment Framework are left out.</p>
       <div class="quick">
         <button type="button" class="pill" id="selAll">All MCQs</button>
         <button type="button" class="pill" id="selNone">Clear</button>
@@ -59,12 +63,12 @@
       </div>
       <details class="legend">
         <summary>Where do these questions come from?</summary>
-        <p>Every question was written from the NBF Grade 11 Biology book and checked against the book's text. After you submit, each answer shows the book page it comes from and a one-line reason.</p>
+        <p>Every question was written from the NBF Grade 11 <span class="subj-name">Biology</span> book and checked against the book's text. After you submit, each answer shows the book page it comes from and a one-line reason.</p>
         <ul>
           <li><span class="conf high">High confidence</span> the book states it clearly.</li>
           <li><span class="conf medium">Medium confidence</span> the book's wording is unclear, or it differs from other references; a note explains why.</li>
         </ul>
-        <p>None of these questions are copied from FBISE past papers. For real past paper MCQs, use <a href="test.html">MCQ test from Past papers</a>.</p>
+        <p>None of these questions are copied from FBISE past papers. For real past paper MCQs, use <a class="test-link" href="test.html">MCQ test from Past papers</a>.</p>
       </details>
     </section>
 
@@ -101,9 +105,9 @@
   </main>
 
   <footer class="wrap foot">
-    <p>Practice MCQs are generated from the NBF 11th class Biology book (1st edition 2024) and are not FBISE past paper questions. Answers are not official, so check any doubtful answer with your teacher or textbook.</p>
+    <p>Practice MCQs are generated from the NBF 11th class <span class="subj-name">Biology</span> book (<span class="subj-edition">1st edition 2024</span>) and are not FBISE past paper questions. Answers are not official, so check any doubtful answer with your teacher or textbook.</p>
   </footer>
 
-  <script src="practice.js?v=3" defer></script>
+  <script src="practice.js?v=4" defer></script>
 </body>
 </html>
